@@ -31,6 +31,9 @@ Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong a
 - So sánh hai trường phái: `noi-dung/so-sanh/<id>--<id>.yaml`. Mốc thời kỳ để lọc: `noi-dung/thoi-ky.yaml`, các mốc phải nối liền nhau. Trang trường phái và kỹ thuật tự gom tranh ví dụ.
 - Tranh luyện mắt chỉ hiện trong Khám phá sau khi người học đã gặp lúc ôn.
 - Đổi cấu trúc dữ liệu học thì sửa cả `src/luu-tru/db.ts` (PHIEN_BAN) và `sao-luu.ts` (PHIEN_BAN_FILE).
+- Offline (`src/sw.ts`, `src/ngoai-tuyen/`): khung app và ảnh 480 luôn tải sẵn; ảnh 960 và 1800 chỉ giữ cho bài đã học, đang mở dở và 3 bài kế tiếp. Thay ảnh của một bức đã phát hành thì tăng số trong `KHO_ANH`.
+- Bản mới chỉ thay khi người học bấm nút cập nhật hoặc tắt hẳn app; không tự tải lại trang giữa chừng.
+- Trình duyệt trong app Claude không chạy được service worker: thử offline bằng bản dựng (`npm run build`) trên Chrome thật, hồ sơ tạm.
 - Trong trang, một ngón luôn cuộn trang. Phóng và kéo chỉ có trong trình xem phủ kín màn hình.
 - Điện thoại 360–430 px trước; vùng chạm ≥ 44 px; có chế độ tối; dùng được với trình đọc màn hình; tôn trọng giảm chuyển động.
 - Commit dùng email ẩn danh của GitHub.

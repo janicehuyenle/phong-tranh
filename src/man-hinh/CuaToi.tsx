@@ -4,6 +4,7 @@ import { docTatCa, thayTatCa, useDuLieu } from '../luu-tru/db.ts'
 import type { TatCa } from '../luu-tru/kieu.ts'
 import { docSaoLuu, taoSaoLuu } from '../luu-tru/sao-luu.ts'
 import { loTrinh, luyenMat, tacPham, truongPhai } from '../noi-dung/index.ts'
+import { giuAnh, tinhTrang, type TinhTrang } from '../ngoai-tuyen/giu-anh.ts'
 import { LuoiTranh } from './HomNay.tsx'
 
 const soBuc = (d: TatCa) => d.tienDo.filter((t) => t.xongLuc && tacPham[t.id]).length
@@ -41,6 +42,7 @@ export function CuaToi() {
           : <p className="mo-nhat">Chạm hình cây bút ở đầu bài học để viết ghi chú.</p>}
       </section>
       <SaoLuu d={d} xong={tai} />
+      <MatMang />
       <ChonNen />
     </div>
   )
@@ -103,6 +105,33 @@ function SaoLuu({ d, xong }: { d: TatCa; xong: () => Promise<void> }) {
         </div>
       )}
       <p role="status" className="tin">{tin}</p>
+    </section>
+  )
+}
+
+const mb = (b: number) => `${(b / 1e6).toLocaleString('vi-VN', { maximumFractionDigits: b < 1e7 ? 1 : 0 })} MB`
+
+function MatMang() {
+  const [t, dat] = useState<TinhTrang>()
+  useEffect(() => {
+    let con = true
+    const tinh = () => tinhTrang().then((x) => { if (con) dat(x) }, () => {})
+    void tinh()
+    void giuAnh().then(tinh)
+    navigator.serviceWorker?.ready.then(tinh, () => {})
+    return () => { con = false }
+  }, [])
+  if (!t) return null
+  const du = t.app && t.hoc[0] === t.hoc[1] && t.ke[0] === t.ke[1]
+  return (
+    <section aria-labelledby="mm">
+      <h2 id="mm">Khi mất mạng</h2>
+      <p role="status">{du ? 'Sẵn sàng. Bạn vẫn học và ôn được khi không có mạng.' : 'Đang tải bài về máy. Hãy giữ app mở thêm một lát khi có mạng.'}</p>
+      <ul className="bang">
+        {t.hoc[1] > 0 && <li><span>Bài đã học</span><span>{t.hoc[0]} trên {t.hoc[1]}</span></li>}
+        {t.ke[1] > 0 && <li><span>Bài kế tiếp</span><span>{t.ke[0]} trên {t.ke[1]}</span></li>}
+        {t.dungLuong !== undefined && <li><span>Đang chiếm</span><span>{mb(t.dungLuong)}</span></li>}
+      </ul>
     </section>
   )
 }

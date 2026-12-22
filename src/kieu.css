@@ -190,3 +190,7 @@ select { width: 100%; min-height: 48px; padding: 6px 10px; border: 1.5px solid v
 .bang-so thead a { display: flex; align-items: center; min-height: 48px; font: 700 1.1875rem/1.2 Alegreya, serif; }
 .bang-so tbody th { padding: 16px 0 4px !important; color: var(--nhat); font-weight: 400; font-size: 1.0625rem; border-top: 1px solid var(--ke); }
 .bang-so tbody td { padding-bottom: 16px !important; }
+
+/* Báo có bản mới. Chừa chỗ cuối trang để nút không che nội dung. */
+.cho-ban-moi { height: 72px; }
+.ban-moi { position: fixed; z-index: 6; inset: auto 0 calc(var(--day-cao) + env(safe-area-inset-bottom) + 10px); margin: auto; width: min(calc(100% - 36px), 420px); min-height: 52px; padding: 8px 16px; border-radius: 10px; background: #ffd3a8; color: #2a0d16; font-weight: 700; box-shadow: 0 4px 18px rgb(0 0 0 / .35); }

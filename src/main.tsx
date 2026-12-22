@@ -18,6 +18,8 @@ import { HomNay } from './man-hinh/HomNay.tsx'
 import { CuaToi } from './man-hinh/CuaToi.tsx'
 import { KhamPha } from './man-hinh/KhamPha.tsx'
 import { OnTap } from './man-hinh/OnTap.tsx'
+import { BanMoi } from './ngoai-tuyen/BanMoi.tsx'
+import { giuAnh } from './ngoai-tuyen/giu-anh.ts'
 import { KhongThay } from './man-hinh/Phu.tsx'
 import { TrangTacPham } from './man-hinh/TacPham.tsx'
 
@@ -26,6 +28,7 @@ const MUC = [['/', 'hom', 'Hôm nay'], ['/kham-pha', 'kham', 'Khám phá'], ['/o
 const Khung = () => (
   <>
     <main><Outlet /></main>
+    <BanMoi />
     <nav className="duoi" aria-label="Chính">
       {MUC.map(([to, h, t]) => <NavLink key={to} to={to} end={to === '/'}><Hinh ten={h} /><span>{t}</span></NavLink>)}
     </nav>
@@ -52,5 +55,12 @@ const router = createHashRouter([{
 
 // Xin trình duyệt đừng tự xóa dữ liệu học khi máy gần đầy.
 navigator.storage?.persist?.().catch(() => {})
+
+// Tải dần ảnh của các bài cần có khi mất mạng: lúc mở app, khi chuyển trang và khi có mạng lại.
+if (import.meta.env.PROD) {
+  setTimeout(giuAnh, 3000)
+  router.subscribe((s) => { if (s.navigation.state === 'idle') void giuAnh() })
+  addEventListener('online', () => void giuAnh())
+}
 
 createRoot(document.getElementById('root')!).render(<StrictMode><RouterProvider router={router} /></StrictMode>)
