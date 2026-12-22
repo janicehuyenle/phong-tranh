@@ -22,7 +22,7 @@ Không còn trường phái nào có từ 2 bức trở xuống. Trường phái
 
 ### Đoạn còn gắn nhãn "cần kiểm tra"
 
-Không còn đoạn nào. Ngày 23/12/2026 đã kiểm chứng cả 13 đoạn: sửa 5 đoạn, chỉnh nhẹ Judith I, thêm nguồn cho tất cả. Bản sửa chưa đưa lên mạng.
+Không còn đoạn nào. Ngày 23/12/2026 đã kiểm chứng cả 13 đoạn: sửa 5 đoạn, chỉnh nhẹ Judith I, thêm nguồn cho tất cả. Bản sửa đã đưa lên mạng cùng ngày.
 
 Còn yếu: câu nhật ký năm 1900 (Tự họa với cành hoa trà) mới thấy ở Obelisk; đường đàn là sừng (Tĩnh vật với khăn bàn kẻ ô) và lời bình ở Ngày Đoan Ngọ mới có blog. Trang bài viết của Met và trang Mauritshuis không đọc tự động được.
 
