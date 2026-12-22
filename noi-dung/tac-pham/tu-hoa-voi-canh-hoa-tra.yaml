@@ -97,9 +97,9 @@ yNghia:
     nguon:
       - obelisk
   - loai: dien-giai
-    chu: Đừng vội đọc đây là lời từ biệt. Khi vẽ, cô không thể biết mình sắp mất. Nụ cười nhẹ kia có thể chỉ là của một người
-      vừa tìm thấy mình.
-    canKiemTra: true
+    chu: "Đây có phải lời từ biệt không? Năm 1900, cô từng viết trong nhật ký rằng mình sẽ không sống lâu, nhưng cô không thấy điều đó buồn. Còn trong tranh, cô như đang mỉm cười nhẹ."
+    nguon:
+      - obelisk
 
 kyThuatTrongTranh:
   but-phap-tu-do: Nhìn nền xanh và mép áo. Nét cọ thô, để lộ, không vuốt nhẵn. Cô còn hay cào lên lớp sơn ướt cho mặt tranh

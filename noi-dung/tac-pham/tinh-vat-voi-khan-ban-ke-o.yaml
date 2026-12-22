@@ -95,11 +95,13 @@ yNghia:
     chu: Có người thấy các món đồ ghép lại thành đầu một con bò tót, con vật gắn với quê hương Tây Ban Nha của ông.
     nguon:
       - wiki
-    canKiemTra: true
+      - art-story
   - loai: dien-giai
     chu: Thử ghép nhé. Cái tách ở dưới là mõm, vòng tròn đen trắng là mắt, chai bia là tai, đường cong của cây đàn bên trái
       là sừng.
-    canKiemTra: true
+    nguon:
+      - art-story
+      - worleygig
   - loai: dien-giai
     chu: Lập thể không phá đồ vật cho vui. Bạn biết cái chai tròn ở miệng và thẳng ở thân, nên họa sĩ cho bạn thấy cả hai
       cùng lúc.
@@ -130,3 +132,9 @@ nguon:
   - id: tate
     ten: "Tate: Cubism"
     url: https://www.tate.org.uk/art/art-terms/c/cubism
+  - id: art-story
+    ten: "The Art Story: Juan Gris"
+    url: https://www.theartstory.org/artist/gris-juan/artworks/
+  - id: worleygig
+    ten: "Blog Worleygig: Still Life with Checked Tablecloth"
+    url: https://worleygig.com/2017/09/11/modern-art-monday-presents-juan-gris-still-life-with-checked-tablecloth/

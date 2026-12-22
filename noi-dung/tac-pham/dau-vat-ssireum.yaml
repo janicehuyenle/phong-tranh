@@ -96,9 +96,9 @@ yNghia:
     nguon:
       - itwiki
   - loai: dien-giai
-    chu: Trong đám đông có người đội mũ rộng vành, có người để đầu trần, có cả trẻ con. Đứng quanh sân vật, ai cũng như
-      ai.
-    canKiemTra: true
+    chu: "Trong đám đông có người đội mũ rộng vành, có người để đầu trần, có cả người trẻ. Mỗi người một vẻ, nhưng cùng ngồi quanh một sân vật."
+    nguon:
+      - ency
 
 kyThuatTrongTranh:
   muc-mau-nhat: Mọi thứ dựng bằng nét mực. Màu chỉ là chút nâu hồng ở da mặt và cái khay. Nền không vẽ gì, nên bạn

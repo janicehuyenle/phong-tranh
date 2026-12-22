@@ -65,14 +65,17 @@ cauChuyen:
   - loai: dien-giai
     chu: Cô vừa ngoái lại, môi hé mở như sắp nói. Vermeer không vẽ đường sống mũi, chỉ để má và mũi hòa
       vào nhau trong ánh sáng.
-    canKiemTra: true
+    nguon:
+      - essential
   - loai: du-kien
     chu: Màu xanh của khăn là ultramarine tự nhiên, làm từ đá lapis lazuli.
     nguon:
       - sac-to
   - loai: du-kien
     chu: Loại đá ấy được chở từ vùng Afghanistan ngày nay và rất đắt đỏ.
-    canKiemTra: true
+    nguon:
+      - pbs
+      - essential
   - loai: du-kien
     chu: Năm 1881, bức tranh được bán đấu giá với giá chỉ hơn hai gulden. Đợt nghiên cứu bắt đầu năm
       2018 phát hiện cô từng có lông mi, và nền đen vốn là màu xanh lục, có lẽ vẽ một tấm rèm.
@@ -120,3 +123,9 @@ nguon:
   - id: wiki-tronie
     ten: "Wikipedia: Tronie"
     url: https://en.wikipedia.org/wiki/Tronie
+  - id: essential
+    ten: "Essential Vermeer: Girl with a Pearl Earring"
+    url: https://www.essentialvermeer.com/catalogue/girl_with_a_pearl_earring.html
+  - id: pbs
+    ten: "PBS NewsHour: nghiên cứu bức tranh năm 2018"
+    url: https://www.pbs.org/newshour/arts/hi-tech-scans-uncover-new-details-of-girl-with-a-pearl-earring-but-not-her-identity

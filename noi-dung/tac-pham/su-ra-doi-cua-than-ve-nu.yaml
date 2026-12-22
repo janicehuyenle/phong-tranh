@@ -68,10 +68,10 @@ cauChuyen:
     nguon:
       - uffizi
   - loai: dien-giai
-    chu: "Sau nhiều thế kỷ mà nghệ thuật châu Âu chủ yếu phục vụ nhà thờ, vẽ một nữ thần ngoại giáo khỏa
-      thân gần bằng người thật là điều táo bạo. Đó cũng là tinh thần Phục Hưng: quay về với thần
-      thoại và vẻ đẹp Hy Lạp, La Mã."
-    canKiemTra: true
+    chu: "Từ sau thời cổ đại, hội họa phương Tây gần như chưa có bức nào lấy một phụ nữ khỏa thân đứng, lớn như vậy, làm trung tâm. Dáng đứng của thần lấy ý từ tượng cổ. Đó cũng là tinh thần Phục Hưng: quay về với Hy Lạp, La Mã."
+    nguon:
+      - uffizi
+      - wiki
   - loai: du-kien
     chu: "Hãy nhìn kỹ dáng đứng: cổ quá dài, vai trái xuôi hẳn xuống, trọng tâm lệch khỏi chân trụ.
       Ngoài đời không ai đứng được như vậy."

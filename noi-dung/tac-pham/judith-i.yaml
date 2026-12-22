@@ -94,9 +94,10 @@ yNghia:
       - klimt-db
       - klimt
   - loai: dien-giai
-    chu: Thử đặt cạnh Judith của Artemisia Gentileschi. Ở đó hai người phụ nữ gồng tay cắt cổ vị tướng. Ở đây mọi thứ đã xong,
-      chỉ còn vẻ đắc thắng.
-    canKiemTra: true
+    chu: "Thử đặt cạnh Judith của Artemisia Gentileschi. Ở đó Judith đang cắt cổ vị tướng, người hầu gồng tay ghì ông xuống. Ở đây mọi thứ đã xong, chỉ còn vẻ đắc thắng."
+    nguon:
+      - wiki
+      - gentileschi
 
 kyThuatTrongTranh:
   vang-la: Vàng nằm ở nền, vòng cổ, vạt áo, rồi tràn cả ra khung. Da mặt vẽ mềm và có khối, còn vàng thì phẳng lì. Hai thứ
@@ -130,3 +131,6 @@ nguon:
   - id: sach
     ten: "Wikipedia: Book of Judith"
     url: https://en.wikipedia.org/wiki/Book_of_Judith
+  - id: gentileschi
+    ten: "Wikipedia: Judith Slaying Holofernes (Artemisia Gentileschi, Naples)"
+    url: https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Naples)

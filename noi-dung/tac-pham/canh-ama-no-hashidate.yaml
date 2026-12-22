@@ -97,9 +97,10 @@ yNghia:
     nguon:
       - bao-tang
   - loai: dien-giai
-    chu: So với Rừng thông của Tōhaku, bức này đầy chi tiết. Một bên kể tên từng ngôi chùa, một bên chỉ để lại cây và sương.
-      Cả hai đều chỉ cần mực.
-    canKiemTra: true
+    chu: "So với Rừng thông của Tōhaku, bức này đầy chi tiết. Một bên ghi cả tên địa điểm, một bên chỉ để lại cây và sương."
+    nguon:
+      - bao-tang
+      - rung-thong
 
 kyThuatTrongTranh:
   thuy-mac: Mực đậm và khô cho cây, nhà và vách đá. Mực loãng và ướt cho núi xa. Cả vịnh hiện ra chỉ nhờ đậm nhạt.
@@ -130,3 +131,6 @@ nguon:
   - id: dia-danh
     ten: "Wikipedia: Amanohashidate"
     url: https://en.wikipedia.org/wiki/Amanohashidate
+  - id: rung-thong
+    ten: "Wikipedia: Shōrin-zu byōbu"
+    url: https://en.wikipedia.org/wiki/Shōrin-zu_byōbu

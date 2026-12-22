@@ -90,12 +90,13 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Nhớ Hoa diên vĩ của Kōrin không? Cũng nền vàng, hoa xanh, lá xanh, cũng không có đất. Nhưng diên vĩ đứng thẳng thành
-      hàng, còn bìm bìm thì xoáy cuộn khắp nơi.
-    canKiemTra: true
+    chu: "Nhớ Hoa diên vĩ của Kōrin không? Cũng nền vàng, hoa xanh, lá xanh, cũng không có đất. Nhưng diên vĩ đứng thẳng thành từng cụm, còn bìm bìm thì xoáy cuộn khắp nơi."
+    nguon:
+      - kiitsu
   - loai: dien-giai
     chu: Một loài hoa mau tàn đặt trên nền vàng, thứ không phai. Cái chóng qua được giữ lại.
-    canKiemTra: true
+    nguon:
+      - hoa
 
 kyThuatTrongTranh:
   vang-la: Vàng lá phủ kín, không có trời hay tường. Trên nền ấy, màu xanh lam gần như bật ra khỏi bình phong.

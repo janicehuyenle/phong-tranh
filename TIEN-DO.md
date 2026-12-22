@@ -14,8 +14,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 
 ## Việc còn lại
 
-1. Kiểm chứng thêm 13 đoạn còn gắn nhãn "cần kiểm tra" (liệt kê bên dưới).
-2. Chưa có đợt nội dung mới nào được lên kế hoạch. Muốn thêm tranh thì soạn danh sách để chủ dự án duyệt trước.
+1. Chưa có đợt nội dung mới nào được lên kế hoạch. Muốn thêm tranh thì soạn danh sách để chủ dự án duyệt trước.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -23,19 +22,9 @@ Không còn trường phái nào có từ 2 bức trở xuống. Trường phái
 
 ### Đoạn còn gắn nhãn "cần kiểm tra"
 
-- **Đám cưới chuột:** Ta không biết ván đầu tiên được khắc năm nào. Gia đình nghệ nhân Nguyễn Hữu Sam kể rằng họ giữ được ván cổ của bức này, và có ván trong nhà đã hơn 400 năm.
-- **Ngày Đoan Ngọ:** Hai chú tiểu đang nhìn trộm, và chúng ta cũng đang nhìn. Họa sĩ như trêu luôn cả người xem tranh.
-- **Sự ra đời của thần Vệ Nữ:** Sau nhiều thế kỷ mà nghệ thuật châu Âu chủ yếu phục vụ nhà thờ, vẽ một nữ thần ngoại giáo khỏa thân gần bằng người thật là điều táo bạo. Đó cũng là tinh thần Phục Hưng: quay về với thần thoại và vẻ đẹp Hy Lạp, La Mã.
-- **Thiếu nữ đeo hoa tai ngọc trai:** Cô vừa ngoái lại, môi hé mở như sắp nói. Vermeer không vẽ đường sống mũi, chỉ để má và mũi hòa vào nhau trong ánh sáng.
-- **Thiếu nữ đeo hoa tai ngọc trai:** Loại đá ấy được chở từ vùng Afghanistan ngày nay và rất đắt đỏ.
-- **Tĩnh vật với khăn bàn kẻ ô:** Có người thấy các món đồ ghép lại thành đầu một con bò tót, con vật gắn với quê hương Tây Ban Nha của ông.
-- **Tĩnh vật với khăn bàn kẻ ô:** Thử ghép nhé. Cái tách ở dưới là mõm, vòng tròn đen trắng là mắt, chai bia là tai, đường cong của cây đàn bên trái là sừng.
-- **Đấu vật Ssireum:** Trong đám đông có người đội mũ rộng vành, có người để đầu trần, có cả trẻ con. Đứng quanh sân vật, ai cũng như ai.
-- **Judith I:** Thử đặt cạnh Judith của Artemisia Gentileschi. Ở đó hai người phụ nữ gồng tay cắt cổ vị tướng. Ở đây mọi thứ đã xong, chỉ còn vẻ đắc thắng.
-- **Cảnh Ama-no-Hashidate:** So với Rừng thông của Tōhaku, bức này đầy chi tiết. Một bên kể tên từng ngôi chùa, một bên chỉ để lại cây và sương. Cả hai đều chỉ cần mực.
-- **Hoa bìm bìm:** Nhớ Hoa diên vĩ của Kōrin không? Cũng nền vàng, hoa xanh, lá xanh, cũng không có đất. Nhưng diên vĩ đứng thẳng thành hàng, còn bìm bìm thì xoáy cuộn khắp nơi.
-- **Hoa bìm bìm:** Một loài hoa mau tàn đặt trên nền vàng, thứ không phai. Cái chóng qua được giữ lại.
-- **Tự họa với cành hoa trà:** Đừng vội đọc đây là lời từ biệt. Khi vẽ, cô không thể biết mình sắp mất. Nụ cười nhẹ kia có thể chỉ là của một người vừa tìm thấy mình.
+Không còn đoạn nào. Ngày 23/12/2026 đã kiểm chứng cả 13 đoạn: sửa 5 đoạn, chỉnh nhẹ Judith I, thêm nguồn cho tất cả. Bản sửa chưa đưa lên mạng.
+
+Còn yếu: câu nhật ký năm 1900 (Tự họa với cành hoa trà) mới thấy ở Obelisk; đường đàn là sừng (Tĩnh vật với khăn bàn kẻ ô) và lời bình ở Ngày Đoan Ngọ mới có blog. Trang bài viết của Met và trang Mauritshuis không đọc tự động được.
 
 ### Ảnh gốc nhỏ
 

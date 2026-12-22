@@ -91,7 +91,8 @@ yNghia:
       - best-of-korea
   - loai: dien-giai
     chu: Hai chú tiểu đang nhìn trộm, và chúng ta cũng đang nhìn. Họa sĩ như trêu luôn cả người xem tranh.
-    canKiemTra: true
+    nguon:
+      - brunch
 
 kyThuatTrongTranh:
   muc-mau-nhat: Nét mực mảnh vẽ người, cây và đá, rồi phủ màu loãng. Chỉ váy đỏ và áo vàng được tô đậm, nên mắt bạn
@@ -124,3 +125,6 @@ nguon:
   - id: best-of-korea
     ten: "Best of Korea: Three Giants of Joseon Art"
     url: https://bestofkorea.com/giants-of-joseon-art-3-korean-artists-you-must-know/
+  - id: brunch
+    ten: "Blog Brunch (tiếng Hàn): bài về Danopungjeong"
+    url: https://brunch.co.kr/@skmikiko/577
