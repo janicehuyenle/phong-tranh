@@ -1,6 +1,6 @@
 # Tiến độ Phòng tranh
 
-Cập nhật ngày 22/12/2026. Mục tiêu và quy tắc đầy đủ nằm ở [CLAUDE.md](CLAUDE.md).
+Cập nhật ngày 23/12/2026. Mục tiêu và quy tắc đầy đủ nằm ở [CLAUDE.md](CLAUDE.md).
 
 App: https://janicehuyenle.github.io/phong-tranh/
 
@@ -14,7 +14,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Việc còn lại
 
 1. Chủ dự án thử đợt 2 và đợt 3 trên iPhone. Đến giờ các bài này mới được xem ở khổ điện thoại trên máy tính.
-2. Đợt 4: danh sách đã soạn (xem mục "Đợt 4" bên dưới), chờ chủ dự án duyệt rồi mới viết bài.
+2. Đợt 4: chủ dự án đã duyệt cả danh sách ngày 23/12/2026 (xem mục "Đợt 4" bên dưới). Việc tiếp theo: viết 10 bài học và 14 tranh luyện mắt.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -63,9 +63,9 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 - Ngựa vằn của Mansur → **Linh dương Nilgai**, cùng họa sĩ: không tìm được ảnh. Đã báo chủ dự án.
 - Rừng thông là một cặp bình phong; bài học dùng cái bên phải.
 
-## Đợt 4: danh sách đề xuất (CHỜ CHỦ DỰ ÁN DUYỆT)
+## Đợt 4: danh sách đã duyệt (CHƯA VIẾT BÀI)
 
-Soạn ngày 22/12/2026. Chưa viết bài nào. Ảnh và giấy phép đã tra trên Commons và The Met, và đã xem ảnh nhỏ của từng bức. Tên tiếng Việt, năm, tác giả và ý ở cột "Vì sao chọn" đều ghi tạm, phải đối chiếu nguồn bảo tàng khi viết bài.
+Soạn ngày 22/12/2026, duyệt ngày 23/12/2026. Chưa viết bài nào. Ảnh và giấy phép đã tra trên Commons và The Met, và đã xem ảnh nhỏ của từng bức. Tên tiếng Việt, năm, tác giả và ý ở cột "Vì sao chọn" đều ghi tạm, phải đối chiếu nguồn bảo tàng khi viết bài.
 
 Cách chọn: có đúng 10 trường phái mới chỉ có 1 bài học. Mỗi trường phái được thêm 1 bài.
 
