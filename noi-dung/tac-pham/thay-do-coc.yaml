@@ -1,0 +1,121 @@
+ten: Thầy đồ Cóc
+tenGoc: Lão oa giảng độc
+ngonNguGoc: vi
+hoaSi: nghe-nhan-dong-ho
+nam:
+  hienThi: không rõ năm khắc ván
+chatLieu: In ván gỗ, màu tự nhiên trên giấy điệp
+noiTrungBay: Tranh in nhiều bản, thuộc dòng tranh làng Đông Hồ, Bắc Ninh
+truongPhai: dan-gian-viet-nam
+
+kyThuat:
+  - khac-go-mau
+
+mauTuong: "#33402c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%E1%BA%BEch_%C4%91i_h%E1%BB%8Dc.JPG
+  tai: https://upload.wikimedia.org/wikipedia/commons/6/67/%E1%BA%BEch_%C4%91i_h%E1%BB%8Dc.JPG
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Tranh in một lớp học toàn cóc. Bên trái, con cóc to nhất ngồi trên sập, trước cái bàn bày bút và
+    nghiên. Bên phải, các con khác đọc sách, giơ roi phạt bạn. Có một cây thông và mấy chữ Hán."
+
+cauMoDau: Một lớp học đủ cả thầy, lớp trưởng và trò bị phạt. Chỉ có điều tất cả đều là cóc.
+
+quanSat:
+  - hoi: Ai là thầy? Bạn dựa vào đâu để đoán?
+    goiY: So kích thước, rồi xem ai có sập để ngồi.
+  - hoi: Mỗi con cóc đang làm một việc. Bạn kể được mấy việc?
+    goiY: Nhìn tay của từng con trước.
+
+chiTiet:
+  - id: thay-do
+    ten: Thầy đồ
+    x: 22
+    y: 45
+    phong: 2.6
+    loi: To nhất tranh, ngồi trên sập, bụng tròn, miệng trễ. Trước mặt là bàn bày đồ dạy học.
+  - id: tro-pha-nuoc
+    ten: Trò pha nước
+    x: 50
+    y: 28
+    phong: 3
+    loi: Một trò đứng bên kia bàn, tay xách ấm. Cậu đang lo nước cho thầy.
+  - id: truong-trang
+    ten: Lớp trưởng
+    x: 79
+    y: 25
+    phong: 2.6
+    loi: Chữ Hán ở góc này là "trưởng". Đây là nhóm của lớp trưởng, xưa gọi là trưởng tràng, đang giảng bài cho
+      trò nhỏ.
+  - id: phat-roi
+    ten: Trò bị phạt
+    x: 82
+    y: 70
+    phong: 2.6
+    loi: Một trò bị đè xuống, một trò vung roi. Chữ "cán" ở trên chỉ lớp phó, người lo việc phạt.
+  - id: tro-nho
+    ten: Hai trò tí hon
+    x: 27
+    y: 83
+    phong: 3.6
+    loi: Nhỏ xíu, lấp ló dưới gầm sập và gầm bàn. Như vừa rụng đuôi nòng nọc đã đòi vào lớp.
+
+cauChuyen:
+  - loai: du-kien
+    chu: 'Dòng chữ Hán phía trên đọc từ phải sang trái: "Lão oa giảng độc", nghĩa là ếch già dạy học. Vậy
+      đúng ra đây là thầy ếch. Nhưng dân gian quen gọi là cóc, lâu dần thành tên.'
+    nguon:
+      - plo
+      - vnvn
+  - loai: du-kien
+    chu: 'Ba chữ Hán nhỏ chỉ ba chức trong lớp. "Trưởng" là lớp trưởng, "cán" là lớp phó, "giám" là trò
+      ngồi trông chừng.'
+    nguon:
+      - plo
+  - loai: giai-thoai
+    chu: 'Vì sao lại là cóc? Một nghệ nhân cao tuổi ở Đông Hồ kể: sau cơn mưa, ếch nhái ngoài ao kêu râm ran,
+      người quê gọi đó là "ếch học bài".'
+    nguon:
+      - plo
+
+yNghia:
+  - loai: dien-giai
+    chu: Tranh vừa yêu vừa trêu lớp học ngày xưa. Có người viết rằng nghề dạy học cao quý, nhưng thầy không
+      ra thầy thì cũng đáng bị cười.
+    nguon:
+      - plo
+  - loai: dien-giai
+    chu: Có người lại đọc tranh theo hướng khác. Cóc đẻ ra nòng nọc, nên tranh nhắc tới "chữ nòng nọc", lối
+      chữ mà họ tin là của người Việt cổ. Đây là một cách hiểu, không phải điều đã được chứng minh.
+    nguon:
+      - vnvn
+      - monpays
+
+kyThuatTrongTranh:
+  khac-go-mau: "Tranh chỉ có vài màu: lục, nâu, đen, trắng, trên nền vàng của giấy. Mỗi màu in bằng một ván.
+    Hãy tìm chỗ màu lem ra ngoài nét đen, dấu vết của việc in tay."
+
+cauHoiNhanh:
+  hoi: Dòng chữ "Lão oa giảng độc" trên tranh nghĩa là gì?
+  dung: Ếch già dạy học
+  sai:
+    - Cóc kiện ông Trời
+    - Học trò đi thi
+    - Mừng thầy năm mới
+  giaiThich: '"Oa" là ếch. Dân gian quen gọi là cóc, nên tranh mang tên Thầy đồ Cóc.'
+
+nguon:
+  - id: plo
+    ten: "Báo Pháp Luật TP.HCM: Thầy đồ trong hội họa"
+    url: https://plo.vn/thay-do-trong-hoi-hoa-post106644.html
+  - id: vnvn
+    ten: "Vietnam.vn: Tranh Thầy đồ cóc"
+    url: https://www.vietnam.vn/tranh-thay-do-coc
+  - id: monpays
+    ten: "Vietnam mon pays natal: Con cóc"
+    url: https://www.vietnammonpaysnatal.fr/le-crapaud-con-coc/
+  - id: wiki-vi
+    ten: "Wikipedia tiếng Việt: Tranh Đông Hồ"
+    url: https://vi.wikipedia.org/wiki/Tranh_Đông_Hồ
