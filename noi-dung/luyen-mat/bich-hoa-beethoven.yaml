@@ -1,0 +1,25 @@
+ten: "Bích họa Beethoven (tường giữa)"
+tacGia: "Gustav Klimt"
+nam: "1902"
+truongPhai: ly-khai
+
+viSao:
+  - "Hình phẳng, xếp thành dải trang trí trên tường."
+  - "Hoa văn và vàng lá phủ kín từng mảng."
+  - "Đường cong dài chạy ngang tranh."
+luuY: "Klimt vẽ tác phẩm này cho triển lãm thứ 14 của nhóm Ly khai, dành để tôn vinh Beethoven."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Klimt_-_Beethovenfries_-_Mittelwand.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Klimt_-_Beethovenfries_-_Mittelwand.jpg/3840px-Klimt_-_Beethovenfries_-_Mittelwand.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Dải tranh ngang có con quái vật giống khỉ, quanh nó là các phụ nữ, bên phải là những mảng hoa văn lớn."
+
+nguon:
+  - id: secession
+    ten: "Secession, Vienna"
+    url: https://secession.at/en/beethovenfrieze
+  - id: wiki
+    ten: "Wikipedia: Beethoven Frieze"
+    url: https://en.wikipedia.org/wiki/Beethoven_Frieze

@@ -1,0 +1,25 @@
+ten: "Diễn viên Ōtani Oniji"
+tacGia: "Tōshūsai Sharaku"
+nam: "1794"
+truongPhai: ukiyo-e
+
+viSao:
+  - "Chân dung diễn viên kabuki, một đề tài quen thuộc của dòng tranh này."
+  - "Nét mặt và đôi tay được cường điệu."
+  - "Viền rõ trên nền phẳng một màu."
+luuY: "Nền tranh rắc bột mica, một loại khoáng lấp lánh."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_actor_Otani_Oniji_II_as_Yakko_Edobei_-_Sharaku_-_TNM.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/The_actor_Otani_Oniji_II_as_Yakko_Edobei_-_Sharaku_-_TNM.jpg/3840px-The_actor_Otani_Oniji_II_as_Yakko_Edobei_-_Sharaku_-_TNM.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một người đàn ông mắt xếch, miệng mím, hai bàn tay xòe trước ngực, áo kẻ sọc."
+
+nguon:
+  - id: met
+    ten: "The Metropolitan Museum of Art"
+    url: https://www.metmuseum.org/art/collection/search/37358
+  - id: wiki
+    ten: "Wikipedia: Sharaku"
+    url: https://en.wikipedia.org/wiki/Sharaku

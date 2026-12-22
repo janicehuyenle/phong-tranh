@@ -1,0 +1,25 @@
+ten: "Lễ rửa tội của Chúa"
+tacGia: "Piero della Francesca"
+nam: "khoảng 1440–1460"
+truongPhai: phuc-hung
+
+viSao:
+  - "Mọi thứ xếp quanh một trục thẳng ở giữa: chim bồ câu, cái bát, Chúa Jesus."
+  - "Người đứng tĩnh như tượng, có khối rõ."
+  - "Cảnh vật lùi xa dần, có chiều sâu."
+luuY: "Giới nghiên cứu chưa thống nhất năm vẽ. Có ý kiến cho là 1439, có ý kiến cho là khoảng 1460."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Piero_della_Francesca_-_Baptism_of_Christ_-_WGA17595.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/5/5a/Piero_della_Francesca_-_Baptism_of_Christ_-_WGA17595.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một người đàn ông chắp tay đứng giữa dòng suối, người bên cạnh đổ nước lên đầu ông. Bên trái có cây lớn và ba thiên thần."
+
+nguon:
+  - id: ng
+    ten: "National Gallery, London"
+    url: https://www.nationalgallery.org.uk/paintings/piero-della-francesca-the-baptism-of-christ
+  - id: wiki
+    ten: "Wikipedia: The Baptism of Christ (Piero della Francesca)"
+    url: https://en.wikipedia.org/wiki/The_Baptism_of_Christ_(Piero_della_Francesca)

@@ -10,8 +10,10 @@ const V = {
   cong: 'M12 5v14M5 12h14',
   tru: 'M5 12h14',
   het: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',
+  tim: 'M12 20C6 15.5 3.5 12.3 3.5 9A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8.5 2c0 3.3-2.5 6.5-8.5 11z',
+  but: 'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3',
   denTrang: 'M12 4a8 8 0 1 0 0 16zM12 4a8 8 0 0 1 0 16',
 }
-export const Hinh = ({ ten }: { ten: keyof typeof V }) => (
-  <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={V[ten]} /></svg>
+export const Hinh = ({ ten, day }: { ten: keyof typeof V; day?: boolean }) => (
+  <svg viewBox="0 0 24 24" width="24" height="24" fill={day ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={V[ten]} /></svg>
 )

@@ -1,16 +1,16 @@
 import { z } from 'zod'
-import { HoaSi, KyThuat, TacPham, TruongPhai, type NoiDung } from './schema.ts'
+import { HoaSi, KyThuat, LuyenMat, TacPham, TruongPhai, type NoiDung } from './schema.ts'
 
 export type DuLieuTho = { [K in keyof Omit<NoiDung, 'loTrinh'>]: Record<string, unknown> } & { loTrinh: unknown }
 
-const THU_MUC = { tacPham: 'tac-pham', hoaSi: 'hoa-si', truongPhai: 'truong-phai', kyThuat: 'ky-thuat' } as const
-const SCHEMA = { tacPham: TacPham, hoaSi: HoaSi, truongPhai: TruongPhai, kyThuat: KyThuat }
+const THU_MUC = { tacPham: 'tac-pham', hoaSi: 'hoa-si', truongPhai: 'truong-phai', kyThuat: 'ky-thuat', luyenMat: 'luyen-mat' } as const
+const SCHEMA = { tacPham: TacPham, hoaSi: HoaSi, truongPhai: TruongPhai, kyThuat: KyThuat, luyenMat: LuyenMat }
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/
 
 /** Kiểm tra toàn bộ nội dung. Trả về mọi lỗi cùng lúc để sửa một lượt. */
 export function kiemTra(tho: DuLieuTho, coAnh: (id: string) => boolean = () => true) {
   const loi: string[] = []
-  const nd = { tacPham: {}, hoaSi: {}, truongPhai: {}, kyThuat: {}, loTrinh: [] } as NoiDung
+  const nd = { tacPham: {}, hoaSi: {}, truongPhai: {}, kyThuat: {}, luyenMat: {}, loTrinh: [] } as NoiDung
 
   for (const loai of Object.keys(SCHEMA) as (keyof typeof SCHEMA)[]) {
     for (const [id, x] of Object.entries(tho[loai])) {
@@ -31,10 +31,19 @@ export function kiemTra(tho: DuLieuTho, coAnh: (id: string) => boolean = () => t
       if (!t.kyThuatTrongTranh[k]) loi.push(`${file}: kyThuatTrongTranh thiếu lời cho "${k}"`)
     }
     for (const k of Object.keys(t.kyThuatTrongTranh)) if (!t.kyThuat.includes(k)) loi.push(`${file}: "${k}" có lời nhưng không nằm trong kyThuat`)
+    for (const k of t.kyThuatGanDung) if (!(k in tho.kyThuat)) loi.push(`${file}: kyThuatGanDung có "${k}" chưa có trong ky-thuat/`)
     trung(t.chiTiet.map((c) => c.id)).forEach((c) => loi.push(`${file}: hai chi tiết trùng id "${c}"`))
     const pa = [t.cauHoiNhanh.dung, ...t.cauHoiNhanh.sai]
     if (new Set(pa).size < pa.length) loi.push(`${file}: cauHoiNhanh có phương án trùng nhau`)
     kiemNguon(file, t.nguon, [...t.cauChuyen, ...t.yNghia], loi)
+    if (!coAnh(id)) loi.push(`${file}: chưa có ảnh trong public/anh/. Chạy "npm run anh"`)
+  }
+  for (const [id, t] of Object.entries(nd.luyenMat)) {
+    const file = `luyen-mat/${id}.yaml`
+    if (id in tho.tacPham) loi.push(`${file}: trùng tên với một file trong tac-pham/`)
+    for (const p of [t.truongPhai, ...t.truongPhaiGanDung]) if (!(p in tho.truongPhai)) loi.push(`${file}: chưa có trường phái "${p}" trong truong-phai/`)
+    if (t.truongPhaiGanDung.includes(t.truongPhai)) loi.push(`${file}: truongPhaiGanDung không được chứa chính đáp án`)
+    kiemNguon(file, t.nguon, [], loi)
     if (!coAnh(id)) loi.push(`${file}: chưa có ảnh trong public/anh/. Chạy "npm run anh"`)
   }
   for (const [id, h] of Object.entries(nd.hoaSi)) kiemNguon(`hoa-si/${id}.yaml`, h.nguon, h.tieuSu, loi)

@@ -14,7 +14,9 @@ import { createHashRouter, NavLink, Outlet, ScrollRestoration } from 'react-rout
 import { RouterProvider } from 'react-router/dom'
 import { Hinh } from './Hinh.tsx'
 import { HomNay } from './man-hinh/HomNay.tsx'
-import { CuaToi, KhongThay, SapCo } from './man-hinh/Phu.tsx'
+import { CuaToi } from './man-hinh/CuaToi.tsx'
+import { OnTap } from './man-hinh/OnTap.tsx'
+import { KhongThay, SapCo } from './man-hinh/Phu.tsx'
 import { TrangTacPham } from './man-hinh/TacPham.tsx'
 
 const MUC = [['/', 'hom', 'Hôm nay'], ['/kham-pha', 'kham', 'Khám phá'], ['/on-tap', 'on', 'Ôn tập'], ['/cua-toi', 'toi', 'Của tôi']] as const
@@ -36,10 +38,13 @@ const router = createHashRouter([{
     { path: '/', element: <HomNay /> },
     { path: '/tranh/:id', element: <TrangTacPham /> },
     { path: '/kham-pha', element: <SapCo ten="Khám phá" loi="Lọc tranh theo trường phái, kỹ thuật, họa sĩ và thời kỳ. Trong lúc chờ, bạn xem cả 10 bức ở mục Hôm nay." /> },
-    { path: '/on-tap', element: <SapCo ten="Ôn tập" loi="Các câu hỏi ngắn, hiện lại đúng lúc bạn sắp quên." /> },
+    { path: '/on-tap', element: <OnTap /> },
     { path: '/cua-toi', element: <CuaToi /> },
     { path: '*', element: <KhongThay /> },
   ],
 }])
+
+// Xin trình duyệt đừng tự xóa dữ liệu học khi máy gần đầy.
+navigator.storage?.persist?.().catch(() => {})
 
 createRoot(document.getElementById('root')!).render(<StrictMode><RouterProvider router={router} /></StrictMode>)

@@ -1,0 +1,24 @@
+ten: "Cối xay gió ở Wijk bij Duurstede"
+tacGia: "Jacob van Ruisdael"
+nam: "khoảng 1668–1670"
+truongPhai: ha-lan
+
+viSao:
+  - "Đất thấp, nước và bầu trời rộng: phong cảnh đặc trưng của Hà Lan."
+  - "Mây chiếm hơn nửa tranh."
+  - "Vệt nắng xen mây tối làm cối xay nổi bật."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Mill.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/d/df/The_Mill.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Cối xay gió lớn bên bờ sông, dưới bầu trời đầy mây xám. Bên trái có thuyền buồm."
+
+nguon:
+  - id: rijks
+    ten: "Rijksmuseum, Amsterdam"
+    url: https://www.rijksmuseum.nl/en/collection/SK-C-211
+  - id: wiki
+    ten: "Wikipedia: Windmill at Wijk bij Duurstede"
+    url: https://en.wikipedia.org/wiki/Windmill_at_Wijk_bij_Duurstede

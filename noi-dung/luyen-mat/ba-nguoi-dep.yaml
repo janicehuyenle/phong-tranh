@@ -1,0 +1,24 @@
+ten: "Ba người đẹp đương thời"
+tacGia: "Kitagawa Utamaro"
+nam: "khoảng 1792–1793"
+truongPhai: ukiyo-e
+
+viSao:
+  - "Viền mảnh và rõ, gần như không có bóng."
+  - "Màu phẳng, nền trơn."
+  - "Đề tài là người nổi tiếng trong thành phố."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Kitagawa_Utamaro_-_Toji_san_bijin_(Three_Beauties_of_the_Present_Day)From_Bijin-ga_(Pictures_of_Beautiful_Women),_published_by_Tsutaya_Juzaburo_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Kitagawa_Utamaro_-_Toji_san_bijin_%28Three_Beauties_of_the_Present_Day%29From_Bijin-ga_%28Pictures_of_Beautiful_Women%29%2C_published_by_Tsutaya_Juzaburo_-_Google_Art_Project.jpg/3840px-thumbnail.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Ba phụ nữ tóc búi cao, mặc kimono, xếp thành hình tam giác trên nền nhạt."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Three Beauties of the Present Day"
+    url: https://en.wikipedia.org/wiki/Three_Beauties_of_the_Present_Day
+  - id: truong-phai
+    ten: "Wikipedia: Ukiyo-e"
+    url: https://en.wikipedia.org/wiki/Ukiyo-e

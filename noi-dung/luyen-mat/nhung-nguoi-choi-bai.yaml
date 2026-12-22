@@ -1,0 +1,25 @@
+ten: "Những người chơi bài"
+tacGia: "Paul Cézanne"
+nam: "đầu thập niên 1890"
+truongPhai: hau-an-tuong
+
+viSao:
+  - "Người và bàn dựng bằng những mảng màu chắc, như khối đất."
+  - "Bố cục vững: hai người đối diện nhau, cái chai ở giữa."
+  - "Không kể chuyện, chỉ chú ý tới hình khối."
+luuY: "Cézanne vẽ năm bức cùng đề tài này."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Les_Joueurs_de_cartes,_par_Paul_C%C3%A9zanne.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg/3840px-Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Hai người đàn ông đội mũ ngồi đối diện, chăm chú nhìn bài trên tay. Giữa bàn có một chai rượu."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Card Players"
+    url: https://en.wikipedia.org/wiki/The_Card_Players
+  - id: truong-phai
+    ten: "National Gallery, London: Post-Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/post-impressionism

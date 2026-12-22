@@ -1,0 +1,24 @@
+ten: "Sân nhà ở Delft"
+tacGia: "Pieter de Hooch"
+nam: "1658"
+truongPhai: ha-lan
+
+viSao:
+  - "Đề tài là việc nhà hằng ngày, không có thánh thần hay vua chúa."
+  - "Gạch tường và gạch sân được tả rất kỹ."
+  - "Lối đi bên trái mở ra một không gian khác, tạo chiều sâu."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Courtyard_of_a_House_in_Delft.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/The_Courtyard_of_a_House_in_Delft.jpg/3840px-The_Courtyard_of_a_House_in_Delft.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một sân gạch nhỏ. Người phụ nữ dắt tay bé gái, bên trái là lối đi dưới vòm gạch có người đứng quay lưng."
+
+nguon:
+  - id: ng
+    ten: "National Gallery, London"
+    url: https://www.nationalgallery.org.uk/paintings/pieter-de-hooch-the-courtyard-of-a-house-in-delft
+  - id: wiki
+    ten: "Wikipedia: The Courtyard of a House in Delft"
+    url: https://en.wikipedia.org/wiki/The_Courtyard_of_a_House_in_Delft

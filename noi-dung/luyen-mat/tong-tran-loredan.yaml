@@ -1,0 +1,24 @@
+ten: "Tổng trấn Leonardo Loredan"
+tacGia: "Giovanni Bellini"
+nam: "khoảng 1501–1502"
+truongPhai: phuc-hung
+
+viSao:
+  - "Dáng nửa người, đặt sau bệ đá, gợi tượng bán thân thời La Mã."
+  - "Ánh sáng từ một phía tạo khối cho khuôn mặt."
+  - "Bố cục ngay ngắn, tĩnh và cân đối."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Giovanni_Bellini,_portrait_of_Doge_Leonardo_Loredan.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Giovanni_Bellini%2C_portrait_of_Doge_Leonardo_Loredan.jpg/3840px-Giovanni_Bellini%2C_portrait_of_Doge_Leonardo_Loredan.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Chân dung nửa người của một ông lớn tuổi đội mũ nhọn, áo choàng trắng dệt kim tuyến, nền xanh lam."
+
+nguon:
+  - id: ng
+    ten: "National Gallery, London"
+    url: https://www.nationalgallery.org.uk/paintings/giovanni-bellini-doge-leonardo-loredan
+  - id: wiki
+    ten: "Wikipedia: Portrait of Doge Leonardo Loredan"
+    url: https://en.wikipedia.org/wiki/Portrait_of_Doge_Leonardo_Loredan

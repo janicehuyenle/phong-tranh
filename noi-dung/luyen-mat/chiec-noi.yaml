@@ -1,0 +1,25 @@
+ten: "Chiếc nôi"
+tacGia: "Berthe Morisot"
+nam: "1872"
+truongPhai: an-tuong
+
+viSao:
+  - "Tấm màn mỏng tả bằng những nét cọ nhẹ và lỏng."
+  - "Ít màu, chủ yếu là trắng và xanh, nhưng vẫn sáng."
+  - "Một phút riêng tư trong nhà, không có câu chuyện lớn."
+luuY: "Tranh có mặt trong triển lãm Ấn tượng đầu tiên, năm 1874."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Berthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Berthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg/3840px-Berthe_Morisot_-_The_Cradle_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một phụ nữ chống tay lên má, ngắm em bé ngủ trong nôi phủ màn trắng mỏng."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Cradle (Morisot)"
+    url: https://en.wikipedia.org/wiki/The_Cradle_(Morisot)
+  - id: truong-phai
+    ten: "National Gallery, London: Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/impressionism

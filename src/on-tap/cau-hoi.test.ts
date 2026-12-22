@@ -1,0 +1,54 @@
+import { describe, expect, it } from 'vitest'
+import type { LanOn, The } from '../luu-tru/kieu.ts'
+import * as kho from '../noi-dung/index.ts'
+import { chonTranhLa, taoCauHoi } from './cau-hoi.ts'
+import { theConThieu } from './lich.ts'
+
+const the = theConThieu(Object.keys(kho.tacPham).map((id) => ({ id, xongLuc: 1e12 })), [], kho.tacPham)
+const gap = (tranh: string, luc: number): LanOn => ({ id: tranh, the: 'x', luc, diem: 3, dung: true, tranh })
+
+describe('câu hỏi', () => {
+  it('mọi thẻ: 4 phương án khác nhau, có đáp án đúng', () => {
+    for (const t of the) for (let i = 0; i < 30; i++) {
+      const c = taoCauHoi(t, kho, [], new Set())
+      expect(new Set(c.phuongAn.map((p) => p.ten)).size, t.id).toBe(4)
+      expect(c.phuongAn.map((p) => p.id), t.id).toContain(c.dung)
+    }
+  })
+  it('kỹ thuật cũng đúng một phần thì không đưa ra làm phương án sai', () => {
+    for (const t of the.filter((x) => x.loai === 'ky-thuat')) for (let i = 0; i < 40; i++) {
+      const c = taoCauHoi(t, kho, [], new Set()), p = kho.tacPham[t.muc]
+      for (const a of c.phuongAn) if (a.id !== c.dung) expect([...p.kyThuat, ...p.kyThuatGanDung]).not.toContain(a.id)
+    }
+  })
+  it('trường phái gần đúng cũng vậy', () => {
+    for (const t of the.filter((x) => x.loai === 'truong-phai')) for (let i = 0; i < 60; i++) {
+      const c = taoCauHoi(t, kho, [], new Set())
+      for (const g of kho.luyenMat[c.tranh].truongPhaiGanDung) expect(c.phuongAn.map((a) => a.id)).not.toContain(g)
+    }
+  })
+  it('phương án sai ưu tiên những gì đã học', () => {
+    const t = the.find((x) => x.id === 'tac-gia:mona-lisa') as The
+    const c = taoCauHoi(t, kho, [], new Set(['mona-lisa', 'dem-day-sao', 'tuan-dem', 'nu-hon']))
+    expect(c.phuongAn.map((p) => p.id).sort()).toEqual(['klimt', 'leonardo-da-vinci', 'rembrandt', 'van-gogh'])
+  })
+})
+
+describe('tranh lạ', () => {
+  it('trường phái nào cũng có ít nhất 4 bức', () => {
+    for (const p of Object.keys(kho.truongPhai)) expect(Object.values(kho.luyenMat).filter((l) => l.truongPhai === p).length, p).toBeGreaterThanOrEqual(4)
+  })
+  it('chỉ đưa ra bức chưa từng gặp, hết mới dùng lại bức gặp lâu nhất và nói rõ', () => {
+    const lan: LanOn[] = [], n = Object.values(kho.luyenMat).filter((l) => l.truongPhai === 'an-tuong').length
+    for (let i = 0; i < n; i++) {
+      const c = chonTranhLa('an-tuong', kho, lan, Math.random)
+      expect(c.gapLai).toBe(false)
+      expect(lan.map((l) => l.tranh)).not.toContain(c.tranh)
+      expect(kho.luyenMat[c.tranh].truongPhai).toBe('an-tuong')
+      lan.push(gap(c.tranh, 1000 + i))
+    }
+    expect(chonTranhLa('an-tuong', kho, lan, Math.random)).toEqual({ tranh: lan[0].tranh, gapLai: true })
+    lan.push(gap(lan[0].tranh!, 9000))
+    expect(chonTranhLa('an-tuong', kho, lan, Math.random).tranh).toBe(lan[1].tranh)
+  })
+})

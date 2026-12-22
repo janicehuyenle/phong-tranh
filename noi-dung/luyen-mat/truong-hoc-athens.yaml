@@ -1,0 +1,24 @@
+ten: "Trường học Athens"
+tacGia: "Raphael"
+nam: "1509–1511"
+truongPhai: phuc-hung
+
+viSao:
+  - "Các đường kiến trúc cùng dồn về một điểm ở giữa, tạo chiều sâu rất rõ."
+  - "Hai triết gia đứng ngay chính giữa, đám đông chia đều hai bên."
+  - "Đề tài là các nhà tư tưởng Hy Lạp cổ đại."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Rất đông người mặc áo choàng đứng ngồi trên bậc thềm, dưới những mái vòm lớn nối nhau."
+
+nguon:
+  - id: vatican
+    ten: "Bảo tàng Vatican"
+    url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html
+  - id: wiki
+    ten: "Wikipedia: The School of Athens"
+    url: https://en.wikipedia.org/wiki/The_School_of_Athens

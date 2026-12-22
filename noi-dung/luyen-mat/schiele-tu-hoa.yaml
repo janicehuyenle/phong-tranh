@@ -1,0 +1,26 @@
+ten: "Tự họa với cây thù lù"
+tacGia: "Egon Schiele"
+nam: "1912"
+truongPhai: bieu-hien
+truongPhaiGanDung: [ly-khai]
+
+viSao:
+  - "Nét gầy và góc cạnh, dáng vặn."
+  - "Da loang đỏ và xanh, không giống da thật."
+  - "Nền trống làm người trong tranh càng cô độc."
+luuY: "Schiele sống ở Vienna và được Klimt dìu dắt. Nhưng ông bỏ lối trang trí để đi vào nội tâm."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/b/b8/Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Chân dung một chàng trai tóc dựng, áo đen, nghiêng đầu nhìn xuống người xem. Bên trái là cành cây quả đỏ."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Egon Schiele"
+    url: https://en.wikipedia.org/wiki/Egon_Schiele
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Self-Portrait_with_Physalis_-_Google_Art_Project.jpg

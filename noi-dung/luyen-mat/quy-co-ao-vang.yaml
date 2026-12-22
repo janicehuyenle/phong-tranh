@@ -1,0 +1,26 @@
+ten: "Quý cô áo vàng"
+tacGia: "Max Kurzweil"
+nam: "1899"
+truongPhai: ly-khai
+truongPhaiGanDung: [an-tuong, hau-an-tuong]
+
+viSao:
+  - "Chiếc váy xòe thành một mảng trang trí lớn."
+  - "Đường cong của váy và hai cánh tay tạo dáng gần như đối xứng."
+  - "Hoa văn trên ghế cũng quan trọng như người."
+luuY: "Kurzweil là một trong những người sáng lập nhóm Ly khai Vienna."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Dame_in_Gelb_Max_Kurzweil_1907.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/aa/Dame_in_Gelb_Max_Kurzweil_1907.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một phụ nữ váy vàng xòe rộng ngồi giữa ghế dài xanh có hoa văn, hai tay dang trên lưng ghế."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Max Kurzweil"
+    url: https://en.wikipedia.org/wiki/Max_Kurzweil
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Dame_in_Gelb_Max_Kurzweil_1907.jpg

@@ -1,0 +1,26 @@
+ten: "Quán cà phê đêm"
+tacGia: "Vincent van Gogh"
+nam: "1888"
+truongPhai: hau-an-tuong
+truongPhaiGanDung: [bieu-hien]
+
+viSao:
+  - "Đỏ và xanh lá chọi nhau để gây cảm giác bức bối."
+  - "Sơn đắp dày, quầng sáng quanh đèn vẽ thành từng nét."
+  - "Sàn nhà dốc lên, phối cảnh hơi méo."
+luuY: "Van Gogh viết rằng ông muốn dùng đỏ và xanh lá để nói về những đam mê khủng khiếp của con người."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_The_Night_Caf%C3%A9_(1888).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg/3840px-Van_Gogh_-_The_Night_Caf%C3%A9_%281888%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Quán cà phê tường đỏ trần xanh, bàn bi-a ở giữa, vài người gục bên bàn dưới ánh đèn vàng."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Night Café"
+    url: https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9
+  - id: truong-phai
+    ten: "National Gallery, London: Post-Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/post-impressionism

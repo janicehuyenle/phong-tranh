@@ -1,0 +1,26 @@
+ten: "Vũ nữ váy lượn"
+tacGia: "Koloman Moser"
+nam: "khoảng 1902"
+truongPhai: ly-khai
+truongPhaiGanDung: [ukiyo-e]
+
+viSao:
+  - "Tà váy hóa thành một đường cong uốn lượn."
+  - "Hình phẳng trên nền đen, gần với đồ họa."
+  - "Hội họa và thiết kế hòa làm một: đây là phác thảo cho áp phích."
+luuY: "Người trong tranh là Loïe Fuller, vũ công nổi tiếng với điệu múa dùng những dải lụa dài."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Kolo_Moser_-_Serpentinent%C3%A4nzerin_-_ca1902.jpeg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Kolo_Moser_-_Serpentinent%C3%A4nzerin_-_ca1902.jpeg/3840px-Kolo_Moser_-_Serpentinent%C3%A4nzerin_-_ca1902.jpeg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Trên nền đen, một vũ nữ nhỏ xíu với tà váy vàng vút lên hai bên như đôi cánh."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Koloman Moser"
+    url: https://en.wikipedia.org/wiki/Koloman_Moser
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Kolo_Moser_-_Serpentinent%C3%A4nzerin_-_ca1902.jpeg

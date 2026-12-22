@@ -1,0 +1,26 @@
+ten: "Thị kiến sau bài giảng"
+tacGia: "Paul Gauguin"
+nam: "1888"
+truongPhai: hau-an-tuong
+truongPhaiGanDung: [bieu-hien]
+
+viSao:
+  - "Mặt đất đỏ rực: màu theo tưởng tượng, không theo cảnh thật."
+  - "Mảng màu phẳng, viền đậm."
+  - "Thân cây chéo chia đôi người xem và điều họ thấy."
+luuY: "Gauguin học cách dùng mảng phẳng từ tranh khắc gỗ Nhật Bản."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:La_vision_apr%C3%A8s_le_sermon_(Paul_Gauguin).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/La_vision_apr%C3%A8s_le_sermon_%28Paul_Gauguin%29.jpg/3840px-La_vision_apr%C3%A8s_le_sermon_%28Paul_Gauguin%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Các phụ nữ đội khăn trắng nhìn hai người vật nhau trên nền đất đỏ. Một thân cây cắt chéo giữa tranh."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Vision After the Sermon"
+    url: https://en.wikipedia.org/wiki/Vision_After_the_Sermon
+  - id: truong-phai
+    ten: "National Gallery, London: Post-Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/post-impressionism

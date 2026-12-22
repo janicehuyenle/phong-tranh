@@ -1,0 +1,26 @@
+ten: "Dạo chơi"
+tacGia: "August Macke"
+nam: "1913"
+truongPhai: bieu-hien
+truongPhaiGanDung: [hau-an-tuong, an-tuong]
+
+viSao:
+  - "Người không rõ mặt, chỉ còn dáng và màu."
+  - "Cây lá thành những mảng cong tươi, mạnh hơn đời thật."
+  - "Hình được giản lược để gợi tâm trạng."
+luuY: "Macke tươi sáng hơn phần lớn họa sĩ Biểu hiện. Ông chịu ảnh hưởng cả Ấn tượng lẫn Hậu Ấn tượng."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Macke,_August_-_Promenade_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Macke%2C_August_-_Promenade_-_Google_Art_Project.jpg/3840px-Macke%2C_August_-_Promenade_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Nam nữ ăn mặc lịch sự đi dạo trong công viên nhiều cây xanh, một người che ô trắng."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: August Macke"
+    url: https://en.wikipedia.org/wiki/August_Macke
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Macke,_August_-_Promenade_-_Google_Art_Project.jpg

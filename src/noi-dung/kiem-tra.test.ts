@@ -35,6 +35,14 @@ describe('bắt lỗi nội dung', () => {
     ['năm ngược', (t) => { t.nam.tu = 1600 }, /năm bắt đầu/],
   ])('%s', (_, f, mong) => expect(mona(f)).toMatch(mong))
 
+  it.each<[string, (t: any) => void, RegExp]>([
+    ['dưới 2 nguồn', (t) => { t.nguon.pop(); t.nguon.length = 1 }, /cần ít nhất 2 nguồn/],
+    ['trường phái lạ', (t) => { t.truongPhai = 'khong-co' }, /chưa có trường phái/],
+    ['gần đúng chứa đáp án', (t) => { t.truongPhaiGanDung = [t.truongPhai] }, /chính đáp án/],
+    ['thiếu dấu hiệu', (t) => { t.viSao = ['một'] }, /cần 2–3 dấu hiệu/],
+  ])('luyện mắt: %s', (_, f, mong) => expect(sua((d) => f(d.luyenMat['truong-hoc-athens']))).toMatch(mong))
+  it('luyện mắt trùng tên tác phẩm', () => expect(sua((d) => { d.luyenMat['mona-lisa'] = d.luyenMat['truong-hoc-athens'] })).toMatch(/trùng tên/))
+
   it('thiếu ảnh', () => expect(kiemTra(that, (i) => i !== 'mona-lisa').loi.join()).toMatch(/chưa có ảnh/))
   it('lộ trình thiếu tác phẩm', () => expect(sua((d) => d.loTrinh.pop())).toMatch(/lo-trinh\.yaml: thiếu tác phẩm/))
 })

@@ -17,7 +17,7 @@ function noiDung(): Plugin {
       const { loi, noiDung: nd } = kiemTra(docNoiDung('noi-dung'), (i) => existsSync(`public/anh/${i}/480.webp`))
       if (loi.length) this.error('Nội dung có lỗi:\n' + loi.join('\n'))
       const tiLe: Record<string, number> = {}
-      for (const i of Object.keys(nd.tacPham)) {
+      for (const i of [...Object.keys(nd.tacPham), ...Object.keys(nd.luyenMat)]) {
         const m = await sharp(`public/anh/${i}/960.webp`).metadata()
         tiLe[i] = m.width / m.height
       }

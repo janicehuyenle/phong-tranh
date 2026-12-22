@@ -16,5 +16,6 @@ export const docNoiDung = (goc: string): DuLieuTho => ({
   hoaSi: docThuMuc(join(goc, 'hoa-si')),
   truongPhai: docThuMuc(join(goc, 'truong-phai')),
   kyThuat: docThuMuc(join(goc, 'ky-thuat')),
+  luyenMat: docThuMuc(join(goc, 'luyen-mat')),
   loTrinh: doc(join(goc, 'lo-trinh.yaml')),
 })

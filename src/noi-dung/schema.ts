@@ -50,6 +50,8 @@ export const TacPham = z.strictObject({
   cauChuyen: z.array(doan).min(1),
   yNghia: z.array(doan).min(1),
   kyThuatTrongTranh: z.record(id, chu),
+  /** Kỹ thuật khác cũng có phần đúng với bức này, nên không đưa ra làm phương án sai khi ôn. */
+  kyThuatGanDung: z.array(id).default([]),
   cauHoiNhanh: z.strictObject({ hoi: chu, dung: chu, sai: z.array(chu).length(3, 'cần đúng 3 phương án sai'), giaiThich: chu }),
   nguon: dsNguon(2),
 })
@@ -79,10 +81,25 @@ export const KyThuat = z.strictObject({
   nguon: dsNguon(1),
 })
 
+/** Tranh lạ để luyện đoán trường phái. Không có bài học. */
+export const LuyenMat = z.strictObject({
+  ten: chu,
+  tacGia: chu,
+  nam: chu,
+  truongPhai: id,
+  /** Trường phái khác cũng nghe có lý với bức này, nên không đưa ra làm phương án sai. */
+  truongPhaiGanDung: z.array(id).default([]),
+  viSao: z.array(chu).min(2, 'cần 2–3 dấu hiệu').max(3, 'cần 2–3 dấu hiệu'),
+  luuY: chu.optional(),
+  anh,
+  nguon: dsNguon(2),
+})
+
 export type TacPham = z.infer<typeof TacPham>
 export type HoaSi = z.infer<typeof HoaSi>
 export type TruongPhai = z.infer<typeof TruongPhai>
 export type KyThuat = z.infer<typeof KyThuat>
+export type LuyenMat = z.infer<typeof LuyenMat>
 export type Doan = TacPham['cauChuyen'][number]
 
 export type Bang<T> = Record<string, T>
@@ -91,5 +108,6 @@ export interface NoiDung {
   hoaSi: Bang<HoaSi>
   truongPhai: Bang<TruongPhai>
   kyThuat: Bang<KyThuat>
+  luyenMat: Bang<LuyenMat>
   loTrinh: string[]
 }

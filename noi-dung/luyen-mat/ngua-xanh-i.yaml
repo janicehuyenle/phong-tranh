@@ -1,0 +1,26 @@
+ten: "Ngựa xanh I"
+tacGia: "Franz Marc"
+nam: "1911"
+truongPhai: bieu-hien
+truongPhaiGanDung: [hau-an-tuong]
+
+viSao:
+  - "Màu theo ý nghĩa, không theo đời thật: với Marc, xanh lam là tinh thần."
+  - "Đồi núi giản lược thành những mảng cong rực rỡ."
+  - "Con ngựa cúi đầu như đang nghĩ ngợi."
+luuY: "Biểu hiện không phải lúc nào cũng lo âu. Điểm chung là vẽ cảm xúc bên trong."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Marc,_Franz_-_Blue_Horse_I_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Marc%2C_Franz_-_Blue_Horse_I_-_Google_Art_Project.jpg/3840px-Marc%2C_Franz_-_Blue_Horse_I_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một chú ngựa non màu xanh lam đứng nghiêng đầu trước những quả đồi đỏ, tím, vàng."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Blue Horse I"
+    url: https://en.wikipedia.org/wiki/Blue_Horse_I
+  - id: truong-phai
+    ten: "Wikipedia: Expressionism"
+    url: https://en.wikipedia.org/wiki/Expressionism

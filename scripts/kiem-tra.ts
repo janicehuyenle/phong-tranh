@@ -8,5 +8,5 @@ if (loi.length) {
   process.exit(1)
 }
 const can = Object.entries(noiDung.tacPham).flatMap(([id, t]) => [...t.cauChuyen, ...t.yNghia].filter((d) => d.canKiemTra).map((d) => `${id}: ${d.chu.slice(0, 70)}…`))
-console.log(`Nội dung hợp lệ: ${Object.keys(noiDung.tacPham).length} tác phẩm.`)
+console.log(`Nội dung hợp lệ: ${Object.keys(noiDung.tacPham).length} tác phẩm, ${Object.keys(noiDung.luyenMat).length} tranh luyện mắt.`)
 if (can.length) console.log(`Còn ${can.length} đoạn "cần kiểm tra":\n` + can.map((c) => `  • ${c}`).join('\n'))

@@ -1,0 +1,25 @@
+ten: "Chân dung tự họa"
+tacGia: "Judith Leyster"
+nam: "khoảng 1630"
+truongPhai: ha-lan
+
+viSao:
+  - "Khoảnh khắc đời thường: cô ngả người quay lại như sắp nói chuyện."
+  - "Người và đồ vật ở rất gần ta, tay và cọ như chìa ra ngoài."
+  - "Ánh sáng từ một phía rọi lên mặt và cổ áo."
+luuY: "Suốt nhiều thế kỷ, tranh bị coi là của Frans Hals. Tên tác giả thật chỉ được trả lại năm 1949."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Self-portrait_by_Judith_Leyster.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Self-portrait_by_Judith_Leyster.jpg/3840px-Self-portrait_by_Judith_Leyster.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một phụ nữ cổ áo xếp lớn ngồi trước giá vẽ, tay cầm cọ, quay lại nhìn người xem. Trên giá là hình người kéo đàn."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Self-portrait by Judith Leyster"
+    url: https://en.wikipedia.org/wiki/Self-portrait_by_Judith_Leyster
+  - id: truong-phai
+    ten: "National Gallery, London: Baroque"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/baroque

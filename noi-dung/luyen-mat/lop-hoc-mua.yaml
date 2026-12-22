@@ -1,0 +1,25 @@
+ten: "Lớp học múa"
+tacGia: "Edgar Degas"
+nam: "1874"
+truongPhai: an-tuong
+
+viSao:
+  - "Góc nhìn lệch, người bị cắt ở mép tranh như ảnh chụp vội."
+  - "Đề tài là đời sống Paris đương thời."
+  - "Váy múa tả bằng những nét cọ nhẹ và lỏng."
+luuY: "Degas ít vẽ ngoài trời như Monet. Cảnh này do ông tưởng tượng ra."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Edgar_Degas_The_Dance_Class.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/b/b7/Edgar_Degas_The_Dance_Class.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Các cô gái váy trắng tập múa trong căn phòng tường xanh. Thầy giáo già chống gậy đứng bên phải."
+
+nguon:
+  - id: met
+    ten: "The Metropolitan Museum of Art"
+    url: https://www.metmuseum.org/art/collection/search/438817
+  - id: wiki
+    ten: "Wikipedia: The Dance Class (Degas, Metropolitan Museum of Art)"
+    url: https://en.wikipedia.org/wiki/The_Dance_Class_(Degas,_Metropolitan_Museum_of_Art)

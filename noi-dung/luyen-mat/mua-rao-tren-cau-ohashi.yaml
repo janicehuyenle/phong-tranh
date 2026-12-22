@@ -1,0 +1,25 @@
+ten: "Mưa rào trên cầu Ōhashi"
+tacGia: "Utagawa Hiroshige"
+nam: "1857"
+truongPhai: ukiyo-e
+
+viSao:
+  - "Mưa là những nét kẻ mảnh và thẳng."
+  - "Màu thành từng mảng phẳng, có khung chữ và dấu đỏ."
+  - "Nhìn từ trên cao, cây cầu bị cắt ở mép tranh."
+luuY: "Van Gogh từng chép lại bức này bằng sơn dầu."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Utagawa_Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Utagawa_Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg/3840px-Utagawa_Hiroshige_-_Evening_Shower_at_Atake_and_the_Great_Bridge.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Mưa xối xuống cây cầu gỗ cong. Vài người che ô, che nón chạy qua, xa xa có người chống bè."
+
+nguon:
+  - id: met
+    ten: "The Metropolitan Museum of Art"
+    url: https://www.metmuseum.org/art/collection/search/36461
+  - id: wiki
+    ten: "Wikipedia: Sudden Shower over Shin-Ōhashi Bridge and Atake"
+    url: https://en.wikipedia.org/wiki/Sudden_Shower_over_Shin-%C5%8Chashi_Bridge_and_Atake

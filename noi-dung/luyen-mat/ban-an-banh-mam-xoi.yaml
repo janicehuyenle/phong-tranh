@@ -1,0 +1,24 @@
+ten: "Bàn ăn với bánh mâm xôi"
+tacGia: "Willem Claesz. Heda"
+nam: "1631"
+truongPhai: ha-lan
+
+viSao:
+  - "Tranh tĩnh vật, tức là chỉ vẽ đồ vật: bàn ăn dở dang."
+  - "Gần như chỉ có xám, nâu và xanh ô liu."
+  - "Ánh sáng phản chiếu trên bạc và thủy tinh được tả rất thật."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Willem_Clasz._Heda_-_Breakfast_Table_with_Blackberry_Pie_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Willem_Clasz._Heda_-_Breakfast_Table_with_Blackberry_Pie_-_Google_Art_Project.jpg/3840px-Willem_Clasz._Heda_-_Breakfast_Table_with_Blackberry_Pie_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Bàn phủ khăn trắng, trên có bánh ăn dở, ly rượu lớn, cốc đổ và chiếc bình bạc nằm nghiêng."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Willem Claesz. Heda"
+    url: https://en.wikipedia.org/wiki/Willem_Claesz._Heda
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Willem_Clasz._Heda_-_Breakfast_Table_with_Blackberry_Pie_-_Google_Art_Project.jpg

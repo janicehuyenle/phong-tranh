@@ -9,14 +9,16 @@ const useGesture = createUseGesture([dragAction, pinchAction, wheelAction])
 
 interface Props {
   id: string
-  t: TacPham
+  t: Pick<TacPham, 'ten' | 'chiTiet' | 'xemDenTrang'> & { anh: { moTa: string } }
+  /** Có bản ảnh lớn nhất để phóng sâu không. */
+  coBanLon?: boolean
   /** Vị trí chi tiết đang xem, -1 là toàn cảnh. */
   chon: number
   doiChon: (i: number) => void
   dong: () => void
 }
 
-export function TrinhXem({ id, t, chon, doiChon, dong }: Props) {
+export function TrinhXem({ id, t, chon, doiChon, dong, coBanLon = true }: Props) {
   const hop = useRef<HTMLDialogElement>(null)
   const khung = useRef<HTMLDivElement>(null)
   const img = useRef<HTMLImageElement>(null)
@@ -44,7 +46,7 @@ export function TrinhXem({ id, t, chon, doiChon, dong }: Props) {
     e.style.transform = `translate(-50%,-50%) translate(${m.x}px,${m.y}px) scale(${m.s})`
     datPhongTo(m.s > 1.01)
     const { tranh } = doKhung()
-    if (tranh.w * m.s * devicePixelRatio > 1800 && banLon.current === 'chua') taiBanLon()
+    if (tranh.w * m.s * devicePixelRatio > 1800 && coBanLon && banLon.current === 'chua') taiBanLon()
   }
   const chot = (m: The, muot = true) => { const { k, tranh } = doKhung(); ve(gioiHan(m, k, tranh), muot) }
 
@@ -170,12 +172,12 @@ export function TrinhXem({ id, t, chon, doiChon, dong }: Props) {
           </div>
         )}
         <div className="xem-nut">
-          <button className="nut-tron" onClick={() => chuyen(-1)} aria-label="Chi tiết trước"><Hinh ten="lui" /></button>
+          {n > 0 && <button className="nut-tron" onClick={() => chuyen(-1)} aria-label="Chi tiết trước"><Hinh ten="lui" /></button>}
           <button className="nut-tron" onClick={() => phongTaiDiem(the.current.s / 1.6)} disabled={!phongTo} aria-label="Thu nhỏ"><Hinh ten="tru" /></button>
           <button className="nut-chu" onClick={() => datHienChu(!hienChu)} aria-expanded={hienChu}>{hienChu ? 'Ẩn chữ' : 'Hiện chữ'}</button>
           {t.xemDenTrang && <button className="nut-tron" onClick={() => datDenTrang(!denTrang)} aria-pressed={denTrang} aria-label="Xem đen trắng"><Hinh ten="denTrang" /></button>}
           <button className="nut-tron" onClick={() => phongTaiDiem(the.current.s * 1.6)} aria-label="Phóng to"><Hinh ten="cong" /></button>
-          <button className="nut-tron" onClick={() => chuyen(1)} aria-label="Chi tiết tiếp theo"><Hinh ten="toiSau" /></button>
+          {n > 0 && <button className="nut-tron" onClick={() => chuyen(1)} aria-label="Chi tiết tiếp theo"><Hinh ten="toiSau" /></button>}
         </div>
       </div>
     </dialog>

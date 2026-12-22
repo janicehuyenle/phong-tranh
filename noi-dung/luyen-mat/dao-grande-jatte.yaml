@@ -1,0 +1,25 @@
+ten: "Chiều chủ nhật trên đảo Grande Jatte"
+tacGia: "Georges Seurat"
+nam: "1884–1886"
+truongPhai: hau-an-tuong
+
+viSao:
+  - "Lại gần, tranh là vô số chấm màu nhỏ đặt cạnh nhau."
+  - "Dáng người cứng và tĩnh, xếp rất có tính toán."
+  - "Màu được chọn theo lý thuyết quang học, không bắt vội như Ấn tượng."
+luuY: "Lối vẽ này gọi là pointillism, nghĩa là vẽ bằng chấm."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:A_Sunday_on_La_Grande_Jatte,_Georges_Seurat,_1884.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg/3840px-A_Sunday_on_La_Grande_Jatte%2C_Georges_Seurat%2C_1884.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Nhiều người đi dạo và ngồi trên bãi cỏ ven sông. Bên phải là cặp đôi lớn che ô, dắt một con khỉ."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: A Sunday Afternoon on the Island of La Grande Jatte"
+    url: https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte
+  - id: truong-phai
+    ten: "National Gallery, London: Post-Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/post-impressionism

@@ -1,0 +1,24 @@
+ten: "Phù thủy Takiyasha và bộ xương"
+tacGia: "Utagawa Kuniyoshi"
+nam: "khoảng 1844"
+truongPhai: ukiyo-e
+
+viSao:
+  - "Ba tờ in ghép thành một cảnh."
+  - "Viền rõ, màu phẳng, có khung chữ."
+  - "Bộ xương bị mép tranh cắt ngang, nên trông càng khổng lồ."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Takiyasha_the_Witch_and_the_Skeleton_Spectre,_by_Utagawa_Kuniyoshi.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Takiyasha_the_Witch_and_the_Skeleton_Spectre%2C_by_Utagawa_Kuniyoshi.jpg/3840px-Takiyasha_the_Witch_and_the_Skeleton_Spectre%2C_by_Utagawa_Kuniyoshi.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Bộ xương khổng lồ vươn vào từ bên phải, hướng tới hai chiến binh. Bên trái, một phụ nữ cầm cuộn giấy."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Takiyasha the Witch and the Skeleton Spectre"
+    url: https://en.wikipedia.org/wiki/Takiyasha_the_Witch_and_the_Skeleton_Spectre
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Takiyasha_the_Witch_and_the_Skeleton_Spectre,_by_Utagawa_Kuniyoshi.jpg

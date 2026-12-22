@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router'
 import { Hinh } from '../Hinh.tsx'
-import { docTienDo, ghiTienDo } from '../luu-tru/db.ts'
+import { datYeuThich, ghiGhiChu, ghiTienDo, useDuLieu } from '../luu-tru/db.ts'
 import { anh, hoaSi, kyThuat, loTrinh, srcSet, tacPham, tiLe, truongPhai } from '../noi-dung/index.ts'
 import type { Doan, TacPham as Kieu } from '../noi-dung/schema.ts'
 import { catO } from '../trinh-xem/phep-tinh.ts'
@@ -16,16 +16,23 @@ export function TrangTacPham() {
 }
 
 function Trang({ id, t }: { id: string; t: Kieu }) {
-  const [mo, datMo] = useState<boolean>() // undefined: đang đọc tiến độ
+  const [d] = useDuLieu()
+  const [vuaMo, datMo] = useState(false), [thichMoi, datThich] = useState<boolean>()
+  const mo = vuaMo || (d && !!d.tienDo.find((x) => x.id === id)?.moLuc) // undefined: đang đọc tiến độ
+  const thich = thichMoi ?? !!d?.yeuThich.some((x) => x.id === id)
   const [q] = useSearchParams()
   const di = useNavigate(), noi = useLocation()
   const dau = useRef<HTMLHeadingElement>(null)
   const h = hoaSi[t.hoaSi], tp = truongPhai[t.truongPhai]
 
-  useEffect(() => {
-    document.title = `${t.ten} · Phòng tranh`
-    docTienDo(id).then((d) => datMo(!!d?.moLuc), () => datMo(false))
-  }, [id])
+  useEffect(() => { document.title = `${t.ten} · Phòng tranh` }, [t])
+
+  const doiThich = () => { datThich(!thich); datYeuThich(id, !thich).catch(() => datThich(thich)) }
+  const toiGhiChu = () => {
+    const o = document.getElementById('o-ghi-chu')
+    o?.focus({ preventScroll: true })
+    o?.scrollIntoView({ block: 'center' })
+  }
 
   // Trình xem nằm trong địa chỉ trang, nên vuốt lùi trên điện thoại sẽ đóng nó thay vì rời bài.
   const xem = q.get('xem'), chon = xem === null ? null : t.chiTiet.findIndex((c) => c.id === xem)
@@ -41,9 +48,13 @@ function Trang({ id, t }: { id: string; t: Kieu }) {
   const sau = tacPham[loTrinh[loTrinh.indexOf(id) + 1]]
 
   return (
-    <article>
-      <header className="tuong" style={{ '--tuong': t.mauTuong } as React.CSSProperties}>
-        <div className="dau-trang"><Link to="/" className="nut-tron" aria-label="Về Hôm nay"><Hinh ten="lui" /></Link></div>
+    <article style={{ '--tuong': t.mauTuong } as React.CSSProperties}>
+      <div className="tuong dau-trang">
+        <Link to="/" className="nut-tron" aria-label="Về Hôm nay"><Hinh ten="lui" /></Link>
+        <button className="nut-tron" disabled={!d} onClick={doiThich} aria-pressed={thich} aria-label="Yêu thích"><Hinh ten="tim" day={thich} /></button>
+        <button className="nut-tron" disabled={!d} onClick={toiGhiChu} aria-label="Viết ghi chú"><Hinh ten="but" /></button>
+      </div>
+      <header className="tuong">
         <button className="tranh" onClick={() => moXem(-1)} aria-label={`Phóng to tranh ${t.ten}`} style={{ '--r': tiLe[id] } as React.CSSProperties}>
           <img src={anh(id, 960)} srcSet={srcSet(id)} sizes="(min-width: 760px) 720px, 100vw" alt={t.anh.moTa} fetchPriority="high" />
         </button>
@@ -119,6 +130,11 @@ function Trang({ id, t }: { id: string; t: Kieu }) {
           </section>
 
           <CauHoiNhanh id={id} c={t.cauHoiNhanh} />
+        </>}
+
+        {d && <GhiChu id={id} dau={d.ghiChu.find((g) => g.id === id)?.chu ?? ''} />}
+
+        {mo && <>
 
           <section aria-labelledby="tt">
             <h2 id="tt">Thông tin và nguồn</h2>
@@ -136,6 +152,21 @@ function Trang({ id, t }: { id: string; t: Kieu }) {
       </div>
       {chon !== null && <TrinhXem id={id} t={t} chon={chon} doiChon={(i) => moXem(i, true)} dong={dongXem} />}
     </article>
+  )
+}
+
+function GhiChu({ id, dau }: { id: string; dau: string }) {
+  const [chu, datChu] = useState(dau), [tin, datTin] = useState('')
+  const luu = (c: string) => {
+    datChu(c)
+    ghiGhiChu(id, c).then(() => datTin('Đã lưu trên máy này.'), () => datTin('Chưa lưu được. Bộ nhớ có thể đã đầy.'))
+  }
+  return (
+    <section className="ghi-chu" aria-labelledby="gc">
+      <h2 id="gc">Ghi chú của bạn</h2>
+      <textarea id="o-ghi-chu" aria-labelledby="gc" rows={3} value={chu} onChange={(e) => luu(e.target.value)} placeholder="Điều bạn muốn nhớ về bức này" />
+      <p role="status" className="mo-nhat">{tin}</p>
+    </section>
   )
 }
 

@@ -1,0 +1,26 @@
+ten: "Đại lộ Montmartre, sáng mùa xuân"
+tacGia: "Camille Pissarro"
+nam: "1897"
+truongPhai: an-tuong
+truongPhaiGanDung: [hau-an-tuong]
+
+viSao:
+  - "Người và xe chỉ là vài chấm cọ."
+  - "Cảnh phố hiện đại, vẽ đúng ánh sáng của một buổi sáng."
+  - "Nét cọ ngắn, để lộ rõ."
+luuY: "Pissarro vẽ 14 bức về đại lộ này từ cửa sổ phòng khách sạn, mỗi bức một thời tiết hay thời điểm khác."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Camille_Pissarro_-_Boulevard_Montmartre,_Spring_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/ff/Camille_Pissarro_-_Boulevard_Montmartre%2C_Spring_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Đại lộ nhìn từ trên cao, đông xe ngựa và người, hai hàng cây mới ra lá."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Le Boulevard de Montmartre, matinée de printemps"
+    url: https://en.wikipedia.org/wiki/Le_Boulevard_de_Montmartre,_matin%C3%A9e_de_printemps
+  - id: truong-phai
+    ten: "National Gallery, London: Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/impressionism

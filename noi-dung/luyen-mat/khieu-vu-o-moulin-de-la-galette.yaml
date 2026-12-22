@@ -1,0 +1,24 @@
+ten: "Khiêu vũ ở Moulin de la Galette"
+tacGia: "Pierre-Auguste Renoir"
+nam: "1876"
+truongPhai: an-tuong
+
+viSao:
+  - "Đốm nắng lọt qua lá, rơi lên áo và mặt đất."
+  - "Nét cọ mềm, viền người tan vào nhau."
+  - "Một chiều chủ nhật bình thường, như ảnh chụp vội."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Renoir,_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette,_1876.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg/3840px-Renoir%2C_Pierre-Auguste_-_Dance_at_Le_Moulin_de_la_Galette%2C_1876.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Đám đông khiêu vũ và trò chuyện ngoài trời dưới tán cây. Phía trước là nhóm người quanh bàn."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Bal du moulin de la Galette"
+    url: https://en.wikipedia.org/wiki/Bal_du_moulin_de_la_Galette
+  - id: truong-phai
+    ten: "National Gallery, London: Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/impressionism

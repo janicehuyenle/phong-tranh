@@ -1,0 +1,26 @@
+ten: "Bacchus và Ariadne"
+tacGia: "Titian"
+nam: "1520–1523"
+truongPhai: phuc-hung
+truongPhaiGanDung: [ha-lan]
+
+viSao:
+  - "Đề tài thần thoại cổ đại, được vẽ lớn và trang trọng."
+  - "Cơ thể có khối, có cơ bắp, được bắt đúng lúc đang nhảy."
+  - "Màu rực và nguyên chất, nhất là mảng trời xanh lam."
+luuY: "Chuyển động mạnh theo đường chéo dễ gợi tới Baroque, nhưng tranh ra đời trước đó khá lâu."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Titian_Bacchus_and_Ariadne.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Titian_Bacchus_and_Ariadne.jpg/3840px-Titian_Bacchus_and_Ariadne.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một chàng trai khoác vải hồng nhảy khỏi cỗ xe về phía cô gái áo xanh. Phía sau là đoàn người và thú dưới tán cây."
+
+nguon:
+  - id: ng
+    ten: "National Gallery, London"
+    url: https://www.nationalgallery.org.uk/paintings/titian-bacchus-and-ariadne
+  - id: wiki
+    ten: "Wikipedia: Bacchus and Ariadne"
+    url: https://en.wikipedia.org/wiki/Bacchus_and_Ariadne

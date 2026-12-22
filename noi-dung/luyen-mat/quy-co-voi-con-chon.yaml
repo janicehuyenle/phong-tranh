@@ -1,0 +1,26 @@
+ten: "Quý cô với con chồn"
+tacGia: "Leonardo da Vinci"
+nam: "khoảng 1489–1491"
+truongPhai: phuc-hung
+truongPhaiGanDung: [ha-lan]
+
+viSao:
+  - "Sáng chuyển sang tối rất êm, nên khuôn mặt có khối như thật."
+  - "Người xoay một hướng, mặt nhìn hướng khác, dáng rất sống động."
+  - "Bàn tay được vẽ kỹ tới từng khớp xương."
+luuY: "Nền đen dễ làm bạn nghĩ tới Hà Lan thế kỷ 17. Thật ra nền này được người đời sau sơn đè lên."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Lady_with_an_Ermine_-_Leonardo_da_Vinci_(adjusted_levels).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lady_with_an_Ermine_-_Leonardo_da_Vinci_%28adjusted_levels%29.jpg/3840px-Lady_with_an_Ermine_-_Leonardo_da_Vinci_%28adjusted_levels%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Chân dung một phụ nữ trẻ tóc nâu, quay mặt sang bên, ôm một con chồn trắng trên nền đen."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Lady with an Ermine"
+    url: https://en.wikipedia.org/wiki/Lady_with_an_Ermine
+  - id: truong-phai
+    ten: "National Gallery, London: Renaissance"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/renaissance

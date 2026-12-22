@@ -1,0 +1,25 @@
+ten: "Chàng kỵ sĩ cười"
+tacGia: "Frans Hals"
+nam: "1624"
+truongPhai: ha-lan
+
+viSao:
+  - "Vẻ mặt như vừa bắt gặp, không trang nghiêm như chân dung vua chúa."
+  - "Ánh sáng đến từ một phía, nền trơn."
+  - "Lại gần, bộ áo cầu kỳ hiện ra những nét cọ dài và nhanh."
+luuY: "Tên tranh do công chúng Anh đặt vào thế kỷ 19. Người trong tranh thật ra chỉ hơi mỉm cười."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Cavalier_soldier_Hals-1624x.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Cavalier_soldier_Hals-1624x.jpg/3840px-Cavalier_soldier_Hals-1624x.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Chân dung một người đàn ông ria vểnh, đội mũ đen rộng vành, cổ áo ren, tay áo thêu dày."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Laughing Cavalier"
+    url: https://en.wikipedia.org/wiki/Laughing_Cavalier
+  - id: truong-phai
+    ten: "National Gallery, London: Baroque"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/baroque

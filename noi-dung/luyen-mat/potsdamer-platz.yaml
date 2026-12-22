@@ -1,0 +1,24 @@
+ten: "Potsdamer Platz"
+tacGia: "Ernst Ludwig Kirchner"
+nam: "1914"
+truongPhai: bieu-hien
+
+viSao:
+  - "Hình nhọn và kéo dài, mặt người như mặt nạ."
+  - "Màu gắt, đường phố xanh lá."
+  - "Phố nghiêng ngả, gây cảm giác bất an."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_-_Potsdamer_Platz_(1914).jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/44/Ernst_Ludwig_Kirchner_-_Potsdamer_Platz_%281914%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Hai phụ nữ đội mũ lông đứng trên vỉa hè tròn giữa quảng trường. Sau lưng là đàn ông áo đen và nhà ga đỏ."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ernst Ludwig Kirchner"
+    url: https://en.wikipedia.org/wiki/Ernst_Ludwig_Kirchner
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Ernst_Ludwig_Kirchner_-_Potsdamer_Platz_(1914).jpg

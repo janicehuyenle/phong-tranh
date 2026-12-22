@@ -5,7 +5,8 @@ import { docNoiDung } from '../src/noi-dung/doc-file.ts'
 
 const CO = [480, 960, 1800]
 const CANH_DAI = 3400 // bản lớn nhất, chỉ tải khi phóng to; giới hạn để điện thoại không bị quá tải bộ nhớ
-const tp = docNoiDung('noi-dung').tacPham as Record<string, { anh: { tai: string } }>
+const nd = docNoiDung('noi-dung')
+const tp = { ...nd.tacPham, ...nd.luyenMat } as Record<string, { anh: { tai: string } }>
 mkdirSync('anh-goc', { recursive: true })
 
 for (const [id, t] of Object.entries(tp)) {
@@ -21,7 +22,8 @@ for (const [id, t] of Object.entries(tp)) {
   mkdirSync(ra, { recursive: true })
   const cac = [
     ...CO.map((w) => ({ ten: `${w}`, chatLuong: w >= 1800 ? 76 : 80, co: { width: w } })),
-    { ten: 'lon', chatLuong: 72, co: { width: CANH_DAI, height: CANH_DAI, fit: 'inside' as const } },
+    // Tranh luyện mắt không cần bản lớn nhất: 1800 px đủ để nhìn nét cọ.
+    ...(id in nd.luyenMat ? [] : [{ ten: 'lon', chatLuong: 72, co: { width: CANH_DAI, height: CANH_DAI, fit: 'inside' as const } }]),
   ]
   await Promise.all(cac.map(async ({ ten, chatLuong, co }) => {
     const i = await sharp(goc).resize({ ...co, withoutEnlargement: true }).toColourspace('srgb').webp({ quality: chatLuong }).toFile(`${ra}/${ten}.webp`)

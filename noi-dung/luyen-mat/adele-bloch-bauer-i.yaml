@@ -1,0 +1,25 @@
+ten: "Chân dung Adele Bloch-Bauer I"
+tacGia: "Gustav Klimt"
+nam: "1903–1907"
+truongPhai: ly-khai
+
+viSao:
+  - "Vàng lá phủ gần kín tranh."
+  - "Váy và ghế tan vào hoa văn phẳng, chỉ mặt và tay là có khối."
+  - "Hoa văn hình mắt, ô vuông, xoắn ốc lặp lại như đồ trang sức."
+luuY: "Klimt từng tới Ravenna, Ý, và mê những bức tranh ghép mảnh nền vàng ở đó."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Gustav_Klimt,_1907,_Adele_Bloch-Bauer_I,_Neue_Galerie_New_York.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/1/18/Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một phụ nữ tóc đen chắp tay, váy và nền phủ kín hoa văn vàng."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Portrait of Adele Bloch-Bauer I"
+    url: https://en.wikipedia.org/wiki/Portrait_of_Adele_Bloch-Bauer_I
+  - id: truong-phai
+    ten: "Wikipedia: Vienna Secession"
+    url: https://en.wikipedia.org/wiki/Vienna_Secession

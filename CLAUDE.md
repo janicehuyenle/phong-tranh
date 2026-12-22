@@ -26,7 +26,9 @@ Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong a
 - Nội dung ở `noi-dung/`, mỗi mục một file YAML; tên file là id. Schema: `src/noi-dung/schema.ts`. Thêm một bức mới không phải sửa code.
 - Ảnh gốc ở `anh-goc/` (không vào git). `npm run anh` tải về và tạo WebP trong `public/anh/`.
 - Dữ liệu học lưu trong IndexedDB, có số phiên bản. Không bao giờ đổi cấu trúc mà thiếu bước chuyển dữ liệu cũ. Không đổi id nội dung đã phát hành.
-- Lịch ôn dùng `ts-fsrs`, không tự viết thuật toán.
+- Lịch ôn dùng `ts-fsrs`, không tự viết thuật toán. Ngày học bắt đầu lúc 4 giờ sáng, tối đa 15 thẻ mỗi ngày (`src/on-tap/lich.ts`).
+- Tranh "luyện mắt" ở `noi-dung/luyen-mat/`: chỉ để đoán trường phái, không có bài học. `truongPhaiGanDung` và `kyThuatGanDung` là những đáp án cũng nghe có lý, app sẽ không đưa ra làm phương án sai.
+- Đổi cấu trúc dữ liệu học thì sửa cả `src/luu-tru/db.ts` (PHIEN_BAN) và `sao-luu.ts` (PHIEN_BAN_FILE).
 - Trong trang, một ngón luôn cuộn trang. Phóng và kéo chỉ có trong trình xem phủ kín màn hình.
 - Điện thoại 360–430 px trước; vùng chạm ≥ 44 px; có chế độ tối; dùng được với trình đọc màn hình; tôn trọng giảm chuyển động.
 - Commit dùng email ẩn danh của GitHub.
