@@ -14,7 +14,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Việc còn lại
 
 1. Chủ dự án thử đợt 2 và đợt 3 trên iPhone. Đến giờ các bài này mới được xem ở khổ điện thoại trên máy tính.
-2. Đợt 4, để tới khoảng 50 bài: soạn danh sách, chờ chủ dự án duyệt, rồi mới viết.
+2. Đợt 4: danh sách đã soạn (xem mục "Đợt 4" bên dưới), chờ chủ dự án duyệt rồi mới viết bài.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -62,6 +62,59 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 - Ngũ Hổ (Hàng Trống) → **Thầy đồ Cóc** (Đông Hồ): không tìm được ảnh công cộng đủ nét. Chủ dự án đã chọn bức thay.
 - Ngựa vằn của Mansur → **Linh dương Nilgai**, cùng họa sĩ: không tìm được ảnh. Đã báo chủ dự án.
 - Rừng thông là một cặp bình phong; bài học dùng cái bên phải.
+
+## Đợt 4: danh sách đề xuất (CHỜ CHỦ DỰ ÁN DUYỆT)
+
+Soạn ngày 22/12/2026. Chưa viết bài nào. Ảnh và giấy phép đã tra trên Commons và The Met, và đã xem ảnh nhỏ của từng bức. Tên tiếng Việt, năm, tác giả và ý ở cột "Vì sao chọn" đều ghi tạm, phải đối chiếu nguồn bảo tàng khi viết bài.
+
+Cách chọn: có đúng 10 trường phái mới chỉ có 1 bài học. Mỗi trường phái được thêm 1 bài.
+
+### Bài học (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép | Vì sao chọn |
+|---|---|---|---|---|---|---|---|
+| 1 | Đấu vật Ssireum | Kim Hong-do | cuối thế kỷ 18 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Danwon_Ssireum.jpg) | Public domain | Người xem ngồi thành vòng, hai đô vật ở giữa. So được với Đấu vật của Đông Hồ đã có trong app. |
+| 2 | Chân dung Pablo Picasso | Juan Gris | 1912 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg) | Public domain | Kể được chuyện Picasso và Lập thể, dù tranh của Picasso còn bản quyền nên app không dùng được. |
+| 3 | Pierrot | Antoine Watteau | khoảng 1718–1719 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Pierrot_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1121_-_apr%C3%A8s_restauration_2024.jpg) | Public domain | Mặt trầm lặng của Rococo, đối lại với Chiếc xích đu. |
+| 4 | Cảnh Ama-no-Hashidate | Sesshū Tōyō | khoảng 1501–1506 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:Sesshu_-_View_of_Ama-no-Hashidate.jpg) | Public domain | Thắng cảnh có thật của Nhật, vẽ bằng mực. So được với Rừng thông. |
+| 5 | Những người kéo thuyền trên sông Volga | Ilya Repin | 1870–1873 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg) | Public domain | Cảnh lao động nặng nhọc, mỗi người kéo thuyền một nét mặt. |
+| 6 | Lễ hội Sada | được cho là của Sultan Muhammad | khoảng 1525 | Tiểu họa Ba Tư | [The Met](https://www.metmuseum.org/art/collection/search/452111) | CC0 | Chuyện con người tìm ra lửa, từ cuốn Sách của các vua. |
+| 7 | Chân dung Madeleine | Marie-Guillemine Benoist | 1800 | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:Portrait_d'une_femme_noire_-_Marie-Guillemine_Benoist_Mus%C3%A9e_du_Louvre_Peintures_INV_2508.jpg) | Public domain | Nữ họa sĩ vẽ một phụ nữ da đen, sáu năm sau khi Pháp bãi bỏ chế độ nô lệ lần đầu. |
+| 8 | Hoa bìm bìm | Suzuki Kiitsu | đầu thế kỷ 19 | Rinpa | [The Met](https://www.metmuseum.org/art/collection/search/48982) | CC0 | Hoa xanh trên nền vàng. So được với Hoa diên vĩ của Kōrin. |
+| 9 | Judith I | Gustav Klimt | 1901 | Ly khai Vienna | [Commons](https://commons.wikimedia.org/wiki/File:Judith_1_%28cropped%29.jpg) | Public domain | Cùng câu chuyện với bức Judith của Artemisia Gentileschi, nhưng kể khác hẳn. |
+| 10 | Tự họa với cành hoa trà | Paula Modersohn-Becker | 1906–1907 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Paula_Modersohn-Becker_-_Selbstbildnis_mit_Kamelienzweig_%28ca._1907%29.jpg) | Public domain | Mặt tĩnh của Biểu hiện, đối lại với Tiếng thét. Thêm một nữ họa sĩ. |
+
+### Tranh luyện mắt (14 bức)
+
+Joseon và Lập thể tăng từ 2 lên 6 bức. Sáu trường phái đang có 3 bức được thêm mỗi nơi 1 bức.
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Chú bé múa | Kim Hong-do | cuối thế kỷ 18 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Danwon_Mudong.jpg) | Public domain |
+| 2 | Múa kiếm | Shin Yun-bok | cuối thế kỷ 18 – đầu thế kỷ 19 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Hyewon-Ssanggeomdaemu.jpg) | Public domain |
+| 3 | Toàn cảnh núi Kim Cương | Jeong Seon | 1734 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Geumgangjeondo.jpg) | Public domain |
+| 4 | Người đẹp (Miindo) | Shin Yun-bok | cần tra | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Miindo_%28Standing_Beauty%29.jpg) | Public domain |
+| 5 | Thành phố Paris | Robert Delaunay | 1912 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Robert_Delaunay,_1912,_La_Ville_de_Paris,_oil_on_canvas,_267_%C3%97_406_cm,_Mus%C3%A9e_National_d'Art_Moderne.jpg) | Public domain |
+| 6 | Đời sống vợ chồng | Roger de La Fresnaye | 1913 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Roger_de_La_Fresnaye_-_Married_Life_%28La_Vie_conjugale%29_-_BF971_-_Barnes_Foundation.jpg) | Public domain |
+| 7 | Các cầu thủ bóng bầu dục | Albert Gleizes | 1912–1913 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Albert_Gleizes,_1912-13,_Les_Joueurs_de_football_%28Football_Players%29,_oil_on_canvas,_225.4_x_183_cm,_National_Gallery_of_Art.jpg) | Public domain |
+| 8 | Người lính hút tẩu | Fernand Léger | 1916 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Fernand_L%C3%A9ger,_1916,_Soldier_with_a_pipe_%28Le_Soldat_%C3%A0_la_Pipe%29,_oil_on_canvas,_130_x_97_cm,_Kunstsammlung_Nordrhein-Westfalen,_D%C3%B9sseldorf.jpg) | Public domain |
+| 9 | Đám tang ở Ornans | Gustave Courbet | 1849–1850 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg) | Public domain |
+| 10 | Xe chở cỏ qua suối (The Hay Wain) | John Constable | 1821 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_%281821%29.jpg) | Public domain |
+| 11 | Tháp Babel | Pieter Bruegel Cha | 1563 | Phục Hưng Bắc Âu | [Commons](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg) | Public domain |
+| 12 | Sóng ở Matsushima | Tawaraya Sōtatsu | thế kỷ 17 | Rinpa | [Commons](https://commons.wikimedia.org/wiki/File:SotatsuScreen1.jpg) | Public domain |
+| 13 | Gió thông muôn khe | Lý Đường (Li Tang) | 1124 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg) | Public domain |
+| 14 | Laila và Majnun ở trường học | Shaikh Zada | 1524–1525 | Tiểu họa Ba Tư | [The Met](https://www.metmuseum.org/art/collection/search/446603) | CC0 |
+
+### Khi làm đợt này
+
+- Không có trường phái mới, nên không bắt buộc thêm cặp so sánh.
+- Có hình khỏa thân hoặc hở ngực: Chân dung Madeleine, Judith I, Thành phố Paris, Đời sống vợ chồng.
+- Ảnh nhỏ: Người đẹp (Miindo) chỉ rộng 820 điểm. Các ảnh khác đều rộng trên 1.600 điểm.
+- Cần cắt viền: Hoa bìm bìm (khung đen), Lễ hội Sada và Laila và Majnun (lề giấy).
+- Hoa bìm bìm và Sóng ở Matsushima là cặp bình phong; mỗi ảnh chỉ có một cái.
+- Xem lại `truongPhaiGanDung` và `kyThuatGanDung` của tranh cũ cùng trường phái.
+- Đã loại vì giấy phép CC BY-SA: ảnh nét của Con bò vàng (Franz Marc) và Trở về nhà (Kim Deuk-sin).
+- Tra ảnh Commons: đừng dùng ô tìm kiếm. Hỏi theo tiền tố tên file (`list=allimages`), nghỉ 4–5 giây giữa các lần, và gộp nhiều file vào một yêu cầu `imageinfo`.
 
 ## Quy ước viết bài
 
