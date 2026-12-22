@@ -1,0 +1,21 @@
+ten: Rococo
+thoiGian: Khoảng 1715–1780, Pháp
+nam:
+  tu: 1715
+  den: 1780
+giaiThich: "Tranh cho phòng riêng của giới quý tộc, không phải cho nhà thờ. Nhẹ nhàng, tình tứ, vui
+  chơi. Cái tên này lúc đầu là lời chê: người đời sau thấy nó rườm rà."
+
+dauHieu:
+  - "Màu phấn: hồng, kem, xanh nhạt"
+  - Đường cong uốn lượn, bố cục lệch
+  - Người giàu vui chơi, hẹn hò trong vườn
+  - Có tượng thần tình yêu nhỏ
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Rococo"
+    url: https://en.wikipedia.org/wiki/Rococo
+  - id: ng-rococo
+    ten: "National Gallery, London: Rococo"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/rococo

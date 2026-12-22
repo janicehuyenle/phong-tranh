@@ -3,6 +3,9 @@ tacGia: Phạm Khoan (Fan Kuan)
 nam: khoảng năm 1000
 truongPhai: son-thuy
 
+truongPhaiGanDung:
+  - thuy-mac-nhat-ban
+
 viSao:
   - Vách núi khổng lồ chiếm gần hết tranh.
   - Dưới chân núi có đoàn ngựa thồ bé xíu, phải tìm mới thấy.

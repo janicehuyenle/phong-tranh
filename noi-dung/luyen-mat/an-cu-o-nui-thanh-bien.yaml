@@ -1,0 +1,29 @@
+ten: Ẩn cư ở núi Thanh Biện
+tacGia: Vương Mông (Wang Meng)
+nam: "1366"
+truongPhai: son-thuy
+truongPhaiGanDung:
+  - thuy-mac-nhat-ban
+
+viSao:
+  - Núi chồng núi, đầy kín bức tranh.
+  - Nét mực xoắn như dây thừng, chồng nhiều lớp.
+  - Trục treo cao, có chữ và con dấu.
+luuY: Ông là một trong "Tứ đại gia" thời Nguyên. Tranh của ba người kia thường thưa, tranh ông thì
+  dày đặc.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%8D%9E%E9%9A%90%E5%B1%85%E5%9B%BE.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/ad/%E9%9D%92%E5%8D%9E%E9%9A%90%E5%B1%85%E5%9B%BE.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Trục tranh dọc rất cao: núi đá uốn lượn chất từ chân tới đỉnh, cây rậm ở dưới, một mái nhà
+    nhỏ nép trong khe bên trái."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Wang Meng (painter)"
+    url: https://en.wikipedia.org/wiki/Wang_Meng_(painter)
+  - id: truong-phai
+    ten: "Wikipedia: Shan shui"
+    url: https://en.wikipedia.org/wiki/Shan_shui

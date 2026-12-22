@@ -1,0 +1,28 @@
+ten: Linh dương Nilgai
+tacGia: Mansur
+nam: khoảng 1620
+truongPhai: mughal
+truongPhaiGanDung:
+  - tieu-hoa-ba-tu
+
+viSao:
+  - Con vật được quan sát như trong sách khoa học.
+  - Nền gần như trống, dồn hết chú ý vào con vật.
+  - Viền hoa lá mạ vàng rất cầu kỳ.
+luuY: Vua Jahangir mê thiên nhiên. Mỗi khi có con vật lạ, ông hay sai Mansur vẽ lại.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%22Study_of_a_Nilgai_(Blue_Bull)%22,_Folio_from_the_Shah_Jahan_Album_MET_DT4808.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/1/11/%22Study_of_a_Nilgai_%28Blue_Bull%29%22%2C_Folio_from_the_Shah_Jahan_Album_MET_DT4808.jpg
+  giayPhep: CC0
+  ghiCong: Wikimedia Commons
+  moTa: Con linh dương lông xám đen đứng nghiêng trên nền đất hồng và nâu. Quanh tranh là viền rộng vẽ
+    hoa và lá.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ustad Mansur"
+    url: https://en.wikipedia.org/wiki/Ustad_Mansur
+  - id: truong-phai
+    ten: "Wikipedia: Mughal painting"
+    url: https://en.wikipedia.org/wiki/Mughal_painting

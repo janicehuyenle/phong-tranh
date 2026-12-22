@@ -1,0 +1,125 @@
+ten: Cái chết của Marat
+tenGoc: La Mort de Marat
+ngonNguGoc: fr
+hoaSi: david
+nam:
+  hienThi: "1793"
+  tu: 1793
+  den: 1793
+
+kichThuoc:
+  cao: 162
+  rong: 128
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Mỹ thuật Hoàng gia Bỉ, Brussels
+truongPhai: tan-co-dien
+
+kyThuat:
+  - chiaroscuro
+
+mauTuong: "#2e2a1c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Death_of_Marat_by_David.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Death_of_Marat_by_David.jpg/3840px-Death_of_Marat_by_David.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người đàn ông quấn khăn trắng trên đầu nằm chết trong bồn tắm phủ vải, tay cầm lá thư, tay
+    kia buông xuống sàn còn cầm bút lông. Cạnh bồn là thùng gỗ đề chữ "À Marat, David". Nửa trên bức
+    tranh trống và tối.
+
+cauMoDau: Một vụ ám sát có thật, vẽ bởi bạn của người chết.
+
+quanSat:
+  - hoi: Nửa trên bức tranh có gì?
+    goiY: Gần như không có gì. Thử lấy tay che nó đi xem.
+  - hoi: Nhìn gương mặt. Đau đớn hay bình yên?
+    goiY: So với vết thương ở ngực.
+
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt
+    x: 17
+    y: 49
+    phong: 3.8
+    loi: Đầu ngả sang bên, môi như hơi mỉm. Vết thương được vẽ rất nhỏ.
+  - id: la-thu
+    ten: Lá thư
+    x: 76
+    y: 57
+    phong: 4.5
+    loi: Thư đề ngày 13 tháng 7 năm 1793 và tên Charlotte Corday, người đã giết ông. Nhưng câu chữ trong
+      thư là do David tự nghĩ ra.
+  - id: canh-tay
+    ten: Cánh tay buông
+    x: 46
+    y: 91
+    phong: 4.5
+    loi: Tay vẫn cầm bút lông. Dáng tay này hay được so với tay Chúa trong tượng Pietà của Michelangelo.
+  - id: thung-go
+    ten: Thùng gỗ
+    x: 73
+    y: 92.5
+    phong: 3.5
+    loi: '"Tặng Marat, David." Chiếc thùng làm bàn viết, mà trông như một tấm bia mộ.'
+  - id: con-dao
+    ten: Con dao
+    x: 18
+    y: 97
+    phong: 5
+    loi: Hung khí nằm trên sàn, cán trắng dính máu. Kẻ giết người thì không có trong tranh.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Jean-Paul Marat là nhà báo và thủ lĩnh cấp tiến thời Cách mạng Pháp. Ông bị bệnh ngoài da nên
+      hay ngâm mình trong bồn và làm việc luôn ở đó.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Ngày 13 tháng 7 năm 1793, Charlotte Corday, người thuộc phe đối lập, xin gặp ông rồi đâm chết
+      ông. Cô không bỏ chạy. Cô bị xét xử và xử tử.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Khi thời cuộc đổi, bức tranh bị giấu đi nhiều năm. Gia đình David từng rao bán mà không ai mua.
+      Cuối thế kỷ 19, con cháu ông tặng nó cho Brussels.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: "David vẽ một chính khách như vẽ một vị thánh tử đạo: ánh sáng dịu, cánh tay buông, gương mặt
+      thanh thản. Ông muốn trao cho nền cộng hòa sự thiêng liêng vốn của nhà thờ và nhà vua."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Vì thế, đây vừa là lời tiếc thương, vừa là tranh tuyên truyền. Nó đẹp, nhưng chỉ kể một phía.
+    nguon:
+      - wiki
+      - david
+
+kyThuatTrongTranh:
+  chiaroscuro: Ánh sáng dịu chiếu lên mặt và cánh tay, còn nửa trên bức tranh chìm trong bóng tối.
+    Chiaroscuro nghĩa là dùng sáng tối để tạo khối.
+
+kyThuatGanDung:
+  - tenebrism
+  - men-son-dau
+  - khoang-trong
+
+cauHoiNhanh:
+  hoi: Vì sao Marat lại ở trong bồn tắm?
+  dung: Ông bị bệnh ngoài da và thường làm việc trong bồn
+  sai:
+    - Ông đang trốn cảnh sát
+    - Ông vừa đi bơi về
+    - Đó là chi tiết David tự nghĩ ra
+  giaiThich: Bồn tắm là chỗ làm việc của ông. Chuyện này có thật.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Death of Marat"
+    url: https://en.wikipedia.org/wiki/The_Death_of_Marat
+  - id: david
+    ten: "Wikipedia: Jacques-Louis David"
+    url: https://en.wikipedia.org/wiki/Jacques-Louis_David

@@ -1,0 +1,24 @@
+ten: Thủy mặc Nhật Bản
+thoiGian: Từ thế kỷ 14, Nhật Bản
+nam:
+  tu: 1400
+  den: 1850
+giaiThich: Người Nhật học vẽ mực từ Trung Quốc, phần nhiều qua các thiền sư. Rồi họ bớt dần cảnh
+  vật, để lại nhiều khoảng trống hơn.
+
+dauHieu:
+  - Mực đen, gần như không màu
+  - Rất ít hình, rất nhiều chỗ trống
+  - Nét cọ nhanh, có khi chỉ gợi chứ không tả
+  - Hay vẽ trên bình phong gấp
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ink wash painting"
+    url: https://en.wikipedia.org/wiki/Ink_wash_painting
+  - id: sesshu
+    ten: "Wikipedia: Sesshū Tōyō"
+    url: https://en.wikipedia.org/wiki/Sesshū_Tōyō
+  - id: tohaku
+    ten: "Wikipedia: Hasegawa Tōhaku"
+    url: https://en.wikipedia.org/wiki/Hasegawa_Tōhaku

@@ -1,0 +1,29 @@
+haiBen:
+  - tieu-hoa-ba-tu
+  - mughal
+tranh:
+  - hoi-dong-chim
+  - vua-jahangir-va-vi-thanh-sufi
+viSaoNham: "Tranh Mughal bắt nguồn từ tranh Ba Tư: cùng khổ nhỏ, cùng màu tươi, cùng có chữ và viền
+  trang trí."
+
+tieuChi:
+  - ten: Nhân vật
+    trai: Mặt na ná nhau, theo một kiểu đẹp
+    phai: Chân dung, nhận ra được từng người
+  - ten: Đề tài hay gặp
+    trai: Thơ và truyện cổ
+    phai: Vua, triều đình, chim thú có thật
+  - ten: Dấu vết châu Âu
+    trai: Ít gặp
+    phai: Có khi có thiên sứ, bóng đổ
+
+meo: "Hỏi: người này có phải một người có thật không? Nếu mặt có nét riêng, nghĩ tới Mughal."
+
+nguon:
+  - id: wiki-mughal
+    ten: "Wikipedia: Mughal painting"
+    url: https://en.wikipedia.org/wiki/Mughal_painting
+  - id: wiki-ba-tu
+    ten: "Wikipedia: Persian miniature"
+    url: https://en.wikipedia.org/wiki/Persian_miniature

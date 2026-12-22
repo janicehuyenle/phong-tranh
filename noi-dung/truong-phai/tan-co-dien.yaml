@@ -1,0 +1,21 @@
+ten: Tân cổ điển
+thoiGian: Khoảng 1760–1850, Pháp và châu Âu
+nam:
+  tu: 1760
+  den: 1850
+giaiThich: Họa sĩ quay về học tượng Hy Lạp, La Mã cổ. Hình rõ, bố cục gọn, đề tài nghiêm trang. Đây
+  là lời đáp lại sự bay bướm của Rococo.
+
+dauHieu:
+  - Đường viền rõ, bề mặt nhẵn
+  - Bố cục đơn giản, cân đối
+  - Thân người như tạc tượng
+  - Đề tài về bổn phận, hy sinh, chuyện La Mã
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Neoclassicism"
+    url: https://en.wikipedia.org/wiki/Neoclassicism
+  - id: david
+    ten: "Wikipedia: Jacques-Louis David"
+    url: https://en.wikipedia.org/wiki/Jacques-Louis_David

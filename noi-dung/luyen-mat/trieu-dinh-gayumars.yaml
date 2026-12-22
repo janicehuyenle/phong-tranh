@@ -1,0 +1,29 @@
+ten: Triều đình Gayumars
+tacGia: được cho là của Sultan Muhammad
+nam: thập niên 1520
+truongPhai: tieu-hoa-ba-tu
+truongPhaiGanDung:
+  - mughal
+
+viSao:
+  - Màu tươi như đá quý, không có bóng đổ.
+  - Người và đá tràn ra ngoài khung.
+  - Có thơ viết ngay trên trang tranh.
+luuY: Trang này nằm trong cuốn "Sách của các vua" làm cho vua Tahmasp. Nhiều họa sĩ giỏi nhất triều
+  đình cùng làm cuốn sách ấy.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Court_of_Gayumars_Persian_miniature.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Court_of_Gayumars_Persian_miniature.jpg/3840px-Court_of_Gayumars_Persian_miniature.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Vị vua đầu tiên mặc da báo ngồi trên cao giữa núi đá nhiều màu. Triều thần cũng mặc da báo,
+    đứng thành vòng hai bên. Quanh tranh là lề giấy rắc vàng.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Shahnameh of Shah Tahmasp"
+    url: https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp
+  - id: truong-phai
+    ten: "Wikipedia: Persian miniature"
+    url: https://en.wikipedia.org/wiki/Persian_miniature

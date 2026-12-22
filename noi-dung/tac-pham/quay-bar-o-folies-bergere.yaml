@@ -1,0 +1,132 @@
+ten: Quầy bar ở Folies-Bergère
+tenGoc: Un bar aux Folies Bergère
+ngonNguGoc: fr
+hoaSi: manet
+nam:
+  hienThi: "1882"
+  tu: 1882
+  den: 1882
+
+kichThuoc:
+  cao: 96
+  rong: 130
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Courtauld Gallery, London, Anh
+truongPhai: an-tuong
+
+kyThuat:
+  - but-phap-tu-do
+
+mauTuong: "#24303c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_(1882).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg/3840px-%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một cô phục vụ tóc vàng, áo đen, đứng sau quầy đá hoa cương đầy chai rượu, bình hoa và đĩa
+    cam. Sau lưng cô là tấm gương lớn, trong đó có đám đông, đèn chùm, lưng cô và một người đàn ông
+    đội mũ cao.
+
+cauMoDau: Tấm gương sau lưng cô không nói thật.
+
+quanSat:
+  - hoi: Cô gái nhìn thẳng ra. Vậy bóng lưng cô trong gương phải ở đâu?
+    goiY: So với chỗ Manet vẽ nó.
+  - hoi: Nét mặt cô thế nào, giữa một nơi vui chơi ồn ào?
+    goiY: Che đám đông đi rồi nhìn lại.
+
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt
+    x: 49
+    y: 17
+    phong: 3.6
+    loi: Cô tên là Suzon, làm việc ở Folies-Bergère thật. Giữa ồn ào, mắt cô như ở nơi khác.
+  - id: bong-guong
+    ten: Bóng trong gương
+    x: 87
+    y: 25
+    phong: 2.8
+    loi: Bóng lưng cô lệch hẳn sang phải, và có một người đàn ông đứng sát. Nhưng trước quầy, nơi bạn
+      đứng, thì không thấy ai.
+  - id: doi-giay-xanh
+    ten: Đôi giày xanh
+    x: 4.7
+    y: 4
+    phong: 7.5
+    loi: "Ở góc trên có đôi chân đi giày xanh: một nghệ sĩ đu dây đang diễn trên đầu mọi người."
+  - id: chai-bia
+    ten: Chai bia tam giác đỏ
+    x: 92
+    y: 85
+    phong: 5
+    loi: Nhãn tam giác đỏ là bia Bass của Anh. Đồ trên quầy vẽ như một bức tĩnh vật.
+  - id: chu-ky
+    ten: Chữ ký trên nhãn chai
+    x: 4.5
+    y: 87.5
+    phong: 7
+    loi: Manet ký tên và năm 1882 ngay trên nhãn chai rượu.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Folies-Bergère là nơi xem ca nhạc, xiếc và uống rượu nổi tiếng ở Paris. Manet hay tới đó phác
+      thảo, nhưng bức tranh thì vẽ trong xưởng. Suzon tới đó đứng mẫu.
+    nguon:
+      - courtauld
+      - wiki
+  - loai: du-kien
+    chu: Đây là bức lớn cuối cùng của ông. Ông mất một năm sau đó.
+    nguon:
+      - courtauld
+  - loai: du-kien
+    chu: Từ ngày đầu, người ta cãi nhau về tấm gương, có người chê Manet không biết phối cảnh. Năm 2000,
+      một nhà nghiên cứu dựng lại cảnh và cho thấy góc nhìn này có thể có thật, nếu bạn đứng lệch
+      sang bên.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Phía trước, cô là một người lặng lẽ. Trong gương, cô là người bán hàng đang tiếp khách. Có thể
+      Manet muốn đặt hai con người đó cạnh nhau.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Cô đứng giữa rượu, hoa và cam, như thể cũng là một món được bày ra. Vài nhà nghiên cứu cho rằng
+      tranh nói về việc mọi thứ ở thành phố hiện đại đều có thể mua.
+    nguon:
+      - wiki
+      - courtauld
+  - loai: dien-giai
+    chu: "Gương, người xem, ai đang nhìn ai: trò chơi này nối với Những cung nữ của Velázquez, họa sĩ mà
+      Manet rất ngưỡng mộ."
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  but-phap-tu-do: So cô gái với đám đông phía sau. Cô được vẽ kỹ, còn đám đông chỉ là những vệt cọ vội.
+
+kyThuatGanDung:
+  - net-co-roi
+  - impasto
+  - chiaroscuro
+  - phoi-canh-tuyen-tinh
+
+cauHoiNhanh:
+  hoi: Điều gì làm người xem bối rối ở bức này?
+  dung: Bóng cô gái trong gương lệch sang phải
+  sai:
+    - Cô gái có ba bàn tay
+    - Trong gương không có ai
+    - Các chai rượu lơ lửng
+  giaiThich: Manet dời bóng của cô sang bên, khiến ta không chắc mình đang đứng ở đâu.
+
+nguon:
+  - id: courtauld
+    ten: "Courtauld Gallery, London: A Bar at the Folies-Bergère"
+    url: https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/
+  - id: wiki
+    ten: "Wikipedia: A Bar at the Folies-Bergère"
+    url: https://en.wikipedia.org/wiki/A_Bar_at_the_Folies-Bergère

@@ -1,0 +1,22 @@
+ten: Jacques-Louis David
+nam:
+  sinh: 1748
+  mat: 1825
+sinhTai: Paris, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông vừa vẽ vừa làm chính trị. Thời Cách mạng Pháp, ông bỏ phiếu tán thành xử tử vua Louis XVI,
+      rồi bị bỏ tù khi phe mình thất thế. Sau đó ông vẽ cho Napoleon. Khi Napoleon sụp đổ, ông sang
+      Brussels sống tới cuối đời.
+    nguon:
+      - wiki
+      - marat
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Jacques-Louis David"
+    url: https://en.wikipedia.org/wiki/Jacques-Louis_David
+  - id: marat
+    ten: "Wikipedia: The Death of Marat"
+    url: https://en.wikipedia.org/wiki/The_Death_of_Marat

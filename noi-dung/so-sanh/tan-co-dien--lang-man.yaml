@@ -1,0 +1,34 @@
+haiBen:
+  - tan-co-dien
+  - lang-man
+tranh:
+  - cai-chet-cua-marat
+  - ngay-3-thang-5-nam-1808
+viSaoNham: Cùng thời, cùng vẽ chuyện chính trị nóng hổi và cái chết. Có họa sĩ mang cả hai nét.
+
+tieuChi:
+  - ten: Cái chết
+    trai: Yên lặng, đẹp như tượng
+    phai: Dữ dội, không tô đẹp
+  - ten: Nét cọ
+    trai: Nhẵn, gần như giấu đi
+    phai: Mạnh, thấy rõ
+  - ten: Cảm xúc
+    trai: Nén lại
+    phai: Bật ra
+  - ten: Bố cục
+    trai: Gọn, ít nhân vật
+    phai: Đông, xô lệch, chọi nhau
+
+meo: Nhìn bề mặt. Nhẵn và tĩnh thì nghĩ tới Tân cổ điển. Thô ráp và sôi sục thì nghĩ tới Lãng mạn.
+
+nguon:
+  - id: wiki-tan-co-dien
+    ten: "Wikipedia: Neoclassicism"
+    url: https://en.wikipedia.org/wiki/Neoclassicism
+  - id: wiki-lang-man
+    ten: "Wikipedia: Romanticism"
+    url: https://en.wikipedia.org/wiki/Romanticism
+  - id: goya
+    ten: "Wikipedia: The Third of May 1808"
+    url: https://en.wikipedia.org/wiki/The_Third_of_May_1808

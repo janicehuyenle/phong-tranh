@@ -1,0 +1,32 @@
+haiBen:
+  - bieu-hien
+  - truu-tuong
+tranh:
+  - tieng-thet
+  - composition-viii
+viSaoNham: Cả hai dùng màu mạnh và không vẽ đúng như mắt thấy. Kandinsky từng đi từ lối này sang lối kia.
+
+tieuChi:
+  - ten: Có vật gì nhận ra được không
+    trai: Có, dù bị bóp méo
+    phai: Không
+  - ten: Màu dùng để
+    trai: Nói tâm trạng của người trong tranh
+    phai: Tự nó tạo cảm giác
+  - ten: Hình
+    trai: Méo, run rẩy
+    phai: Tròn, vuông, đường thẳng, hoặc mảng màu
+
+meo: Thử gọi tên một thứ trong tranh. Gọi được thì nghĩ tới Biểu hiện. Không gọi được thì nghĩ tới
+  Trừu tượng.
+
+nguon:
+  - id: wiki-truu-tuong
+    ten: "Wikipedia: Abstract art"
+    url: https://en.wikipedia.org/wiki/Abstract_art
+  - id: wiki-bieu-hien
+    ten: "Wikipedia: Expressionism"
+    url: https://en.wikipedia.org/wiki/Expressionism
+  - id: kandinsky
+    ten: "Wikipedia: Wassily Kandinsky"
+    url: https://en.wikipedia.org/wiki/Wassily_Kandinsky

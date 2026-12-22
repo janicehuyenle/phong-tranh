@@ -83,7 +83,7 @@ describe('thẻ hôm nay', () => {
     expect(chon.map((t) => t.id)).toContain(yeu.id)
   })
   it('khi quá nhiều thẻ cùng đến hạn, vẫn giữ các câu đoán tranh lạ', () => {
-    const phai = Object.keys(kho.truongPhai).length
+    const phai = Math.min(TOI_DA, Object.keys(kho.truongPhai).length)
     expect(theHomNay(nhieu, [], nay).filter((t) => t.loai === 'truong-phai')).toHaveLength(phai)
   })
   it('câu chi tiết của một bức luôn hỏi trước câu tác giả và kỹ thuật', () => {

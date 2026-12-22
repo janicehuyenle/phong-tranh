@@ -1,0 +1,15 @@
+ten: Bố cục hình học
+giaiThich: Dựng cả bức tranh bằng hình tròn, tam giác, hình vuông và đường thẳng, không cần chúng
+  giống vật gì.
+
+dauHieu:
+  - Hình có cạnh rõ, như vẽ bằng thước và compa
+  - Không có chiều sâu như cảnh thật
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Geometric abstraction"
+    url: https://en.wikipedia.org/wiki/Geometric_abstraction
+  - id: kandinsky
+    ten: "Wikipedia: Wassily Kandinsky"
+    url: https://en.wikipedia.org/wiki/Wassily_Kandinsky

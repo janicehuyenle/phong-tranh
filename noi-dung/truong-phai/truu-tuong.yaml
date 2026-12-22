@@ -1,0 +1,23 @@
+ten: Trừu tượng
+thoiGian: Từ thập niên 1910, châu Âu
+nam:
+  tu: 1910
+  den: 1945
+giaiThich: Tranh không vẽ người hay vật nào cả. Chỉ có hình, đường và màu, và chúng tự nói lên điều
+  gì đó, như âm nhạc không cần lời.
+
+dauHieu:
+  - Không tìm ra vật gì quen thuộc
+  - Hình, đường, màu là nhân vật chính
+  - Thường có hình vuông, tròn, tam giác
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Abstract art"
+    url: https://en.wikipedia.org/wiki/Abstract_art
+  - id: kandinsky
+    ten: "Wikipedia: Wassily Kandinsky"
+    url: https://en.wikipedia.org/wiki/Wassily_Kandinsky
+  - id: mondrian
+    ten: "Wikipedia: Piet Mondrian"
+    url: https://en.wikipedia.org/wiki/Piet_Mondrian

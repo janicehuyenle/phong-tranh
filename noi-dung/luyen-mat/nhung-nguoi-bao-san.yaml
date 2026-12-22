@@ -1,0 +1,29 @@
+ten: Những người bào sàn
+tacGia: Gustave Caillebotte
+nam: "1875"
+truongPhai: hien-thuc
+truongPhaiGanDung:
+  - an-tuong
+
+viSao:
+  - Người lao động đang làm việc, không tô đẹp.
+  - Màu nâu, xám trầm.
+  - Hình vẽ chắc và kỹ, không phải nét cọ vụn.
+luuY: Triển lãm chính thức từ chối bức này vì đề tài "tầm thường". Caillebotte đem nó bày cùng nhóm
+  Ấn tượng, nên có sách xếp nó vào Ấn tượng.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg/3840px-Gustave_Caillebotte_-_The_Floor_Planers_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ba người thợ cởi trần quỳ bào sàn gỗ trong căn phòng trống. Ánh sáng từ cửa sổ phía sau hắt
+    lên sàn. Dăm gỗ xoăn vương vãi.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Les raboteurs de parquet"
+    url: https://en.wikipedia.org/wiki/Les_raboteurs_de_parquet
+  - id: truong-phai
+    ten: "Wikipedia: Realism (art movement)"
+    url: https://en.wikipedia.org/wiki/Realism_(art_movement)

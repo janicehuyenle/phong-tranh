@@ -1,0 +1,18 @@
+ten: Édouard Manet
+nam:
+  sinh: 1832
+  mat: 1883
+sinhTai: Paris, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: Cha muốn ông học luật. Ông thi vào hải quân, trượt hai lần, rồi mới được cho đi học vẽ. Ông là
+      một trong những người đầu tiên vẽ đời sống hiện đại, và là nhịp cầu từ Hiện thực sang Ấn
+      tượng.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Édouard Manet"
+    url: https://en.wikipedia.org/wiki/Édouard_Manet

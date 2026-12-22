@@ -1,0 +1,29 @@
+ten: Phong cảnh vẩy mực
+tacGia: Sesshū Tōyō
+nam: "1495"
+truongPhai: thuy-mac-nhat-ban
+truongPhaiGanDung:
+  - son-thuy
+
+viSao:
+  - Chỉ vài vệt mực mà thành núi, cây và mái nhà.
+  - Phần lớn mặt giấy để trống.
+  - Nét rất nhanh, không có viền.
+luuY: Lối vẽ này có gốc từ Trung Quốc. Sesshū đã sang đó học trong ba năm. Tìm thử chiếc thuyền nhỏ
+  sát mép phải.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Sesshu_-_Haboku-Sansui.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Sesshu_-_Haboku-Sansui.jpg/3840px-Sesshu_-_Haboku-Sansui.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Vài vệt mực đậm và loang gợi ra mỏm đá có cây, mái nhà nhỏ bên dưới, chiếc thuyền trên nước.
+    Núi xa chỉ là bóng mờ.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Sesshū Tōyō"
+    url: https://en.wikipedia.org/wiki/Sesshū_Tōyō
+  - id: vay-muc
+    ten: "Wikipedia: Haboku"
+    url: https://en.wikipedia.org/wiki/Haboku

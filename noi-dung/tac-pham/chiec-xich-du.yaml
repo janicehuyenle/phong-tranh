@@ -1,0 +1,127 @@
+ten: Chiếc xích đu
+tenGoc: Les Hasards heureux de l'escarpolette
+ngonNguGoc: fr
+hoaSi: fragonard
+nam:
+  hienThi: khoảng 1767–1768
+  tu: 1767
+  den: 1768
+
+kichThuoc:
+  cao: 81
+  rong: 64.2
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Wallace Collection, London, Anh
+truongPhai: rococo
+
+kyThuat:
+  - but-phap-tu-do
+
+mauTuong: "#1f3a36"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Fragonard,_The_Swing.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Fragonard%2C_The_Swing.jpg/3840px-Fragonard%2C_The_Swing.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một cô gái váy hồng ngồi trên xích đu giữa khu vườn rậm, chiếc giày đang văng khỏi chân. Phía
+    dưới bên trái, một chàng trai nằm trong bụi hoa nhìn lên. Phía sau bên phải, một người đàn ông
+    lớn tuổi kéo dây đu trong bóng tối.
+
+cauMoDau: Trong vườn có ba người. Một người không biết hết mọi chuyện.
+
+quanSat:
+  - hoi: "Lần theo ánh mắt: ai đang nhìn ai?"
+    goiY: Bắt đầu từ chàng trai trong bụi hoa.
+  - hoi: Tìm chiếc giày.
+    goiY: Nó không còn ở trên chân cô gái.
+
+chiTiet:
+  - id: chiec-giay
+    ten: Chiếc giày bay
+    x: 23.5
+    y: 54
+    phong: 6
+    loi: Cô hất chân, giày văng lên không. Khoảnh khắc này chỉ kéo dài chưa tới một giây.
+  - id: chang-trai
+    ten: Chàng trai trong bụi
+    x: 15
+    y: 80
+    phong: 3.5
+    loi: Anh nằm giữa bụi hồng, tay cầm mũ giơ về phía váy cô.
+  - id: than-tinh-yeu
+    ten: Tượng thần tình yêu
+    x: 6
+    y: 49
+    phong: 4.5
+    loi: 'Bức tượng đặt ngón tay lên môi: "Suỵt!"'
+  - id: nguoi-day
+    ten: Người kéo dây
+    x: 84
+    y: 75
+    phong: 4
+    loi: Ông ở trong bóng tối, vui vẻ kéo dây. Có lẽ ông không biết ai đang nấp phía trước.
+  - id: con-cho
+    ten: Con chó nhỏ
+    x: 77
+    y: 92.5
+    phong: 6
+    loi: Nó đang sủa. Trong vườn chỉ có nó muốn báo động.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Theo hồi ký của nhà viết kịch Charles Collé, một vị quan đặt vẽ nhân tình của mình trên xích
+      đu, do một giám mục đẩy. Họa sĩ được hỏi đầu tiên đã từ chối.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Fragonard nhận lời, nhưng đổi vị giám mục thành một người thường.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Người chủ đầu tiên biết chắc của bức tranh là một viên thu thuế. Năm 1794, thời Cách mạng, ông
+      lên máy chém. Năm 2021 tranh được lau sạch lớp dầu bóng ố vàng, màu mới tươi trở lại.
+    nguon:
+      - wiki
+      - wallace
+
+yNghia:
+  - loai: dien-giai
+    chu: "Chiếc giày rơi, bức tượng ra dấu im lặng, con chó sủa: chi tiết nào cũng nháy mắt với người
+      xem rằng đây là chuyện vụng trộm."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Các nhà tư tưởng thời đó chê loại tranh này phù phiếm, và đòi một nghệ thuật nghiêm túc hơn.
+      Lời đáp là Tân cổ điển, như bức Cái chết của Marat.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  but-phap-tu-do: Nhìn thật gần vào váy và lá cây. Đó là những nét cọ nhanh, cong, chồng lên nhau, không vuốt nhẵn.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - net-co-roi
+  - men-son-dau
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Bức tượng bên trái đang làm gì?
+  dung: Đặt ngón tay lên môi, ra dấu giữ bí mật
+  sai:
+    - Giương cung bắn cô gái
+    - Che mắt vì xấu hổ
+    - Chỉ tay vào chiếc giày
+  giaiThich: Tượng thần tình yêu là kẻ đồng lõa của chàng trai trong bụi.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Swing (Fragonard)"
+    url: https://en.wikipedia.org/wiki/The_Swing_(Fragonard)
+  - id: wallace
+    ten: "Wallace Collection, London: The Swing"
+    url: https://www.wallacecollection.org/explore/explore-in-depth/fragonards-the-swing/
+  - id: fragonard
+    ten: "Wikipedia: Jean-Honoré Fragonard"
+    url: https://en.wikipedia.org/wiki/Jean-Honoré_Fragonard

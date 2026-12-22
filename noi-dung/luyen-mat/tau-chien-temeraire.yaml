@@ -1,0 +1,29 @@
+ten: Tàu chiến Temeraire
+tacGia: J. M. W. Turner
+nam: "1838"
+truongPhai: lang-man
+truongPhaiGanDung:
+  - an-tuong
+
+viSao:
+  - Hoàng hôn rực lửa chiếm gần hết bức tranh.
+  - Con tàu già nhợt nhạt như bóng ma.
+  - Cảm xúc quan trọng hơn sự chính xác.
+luuY: Con tàu buồm từng thắng trận Trafalgar, giờ bị một chiếc tàu hơi nước nhỏ kéo đi phá dỡ. Một
+  thời đại đang tắt.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg/3840px-The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Chiếc tàu hơi nước nhỏ sẫm màu, phun khói, kéo một tàu buồm lớn nhợt màu trên mặt sông lặng.
+    Mặt trời lặn đỏ vàng ở bên phải.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Fighting Temeraire"
+    url: https://en.wikipedia.org/wiki/The_Fighting_Temeraire
+  - id: ng
+    ten: "National Gallery, London: The Fighting Temeraire"
+    url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire

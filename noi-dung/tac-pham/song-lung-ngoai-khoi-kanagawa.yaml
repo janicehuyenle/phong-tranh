@@ -91,7 +91,7 @@ yNghia:
 kyThuatTrongTranh:
   khac-go-mau: Đường viền xanh rõ nét và các mảng màu phẳng là dấu vết của ván khắc. Mỗi màu cần một lượt in.
 
-kyThuatGanDung: [phoi-canh-khong-khi]
+kyThuatGanDung: [phoi-canh-khong-khi, bokashi, khoang-trong]
 
 cauHoiNhanh:
   hoi: Bức tranh thuộc bộ nào?

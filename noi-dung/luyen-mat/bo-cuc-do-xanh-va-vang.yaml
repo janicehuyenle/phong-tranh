@@ -1,0 +1,26 @@
+ten: Bố cục đỏ, xanh và vàng
+tacGia: Piet Mondrian
+nam: "1930"
+truongPhai: truu-tuong
+
+viSao:
+  - Chỉ có đường ngang và đường dọc.
+  - Chỉ có đỏ, xanh, vàng cùng trắng và đen.
+  - Các ô không đều nhau mà vẫn cân bằng.
+luuY: Trước đó, Mondrian vẽ cảnh vật như mọi người. Ông bỏ dần từng thứ cho tới khi chỉ còn thế này.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg/3840px-Piet_Mondriaan%2C_1930_-_Mondrian_Composition_II_in_Red%2C_Blue%2C_and_Yellow.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Những đường đen dày chia mặt tranh thành ô. Ô đỏ rất lớn ở góc trên phải, ô xanh nhỏ góc dưới
+    trái, ô vàng nhỏ góc dưới phải, còn lại trắng.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Piet Mondrian"
+    url: https://en.wikipedia.org/wiki/Piet_Mondrian
+  - id: truong-phai
+    ten: "Wikipedia: Abstract art"
+    url: https://en.wikipedia.org/wiki/Abstract_art

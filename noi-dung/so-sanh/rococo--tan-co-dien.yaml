@@ -1,0 +1,31 @@
+haiBen:
+  - rococo
+  - tan-co-dien
+tranh:
+  - chiec-xich-du
+  - cai-chet-cua-marat
+viSaoNham: Hai lối vẽ nối nhau ở Pháp chỉ cách một thế hệ, và nét vẽ đều rất khéo.
+
+tieuChi:
+  - ten: Tinh thần
+    trai: Vui chơi
+    phai: Nghiêm trang, bổn phận
+  - ten: Đường nét
+    trai: Uốn lượn, rối rít
+    phai: Thẳng, gọn, rõ
+  - ten: Nền
+    trai: Vườn cây rậm rạp
+    phai: Trống hoặc kiến trúc đơn giản
+  - ten: Màu
+    trai: Hồng, kem, xanh nhạt
+    phai: Trầm, vài màu
+
+meo: Đếm đồ vật và nếp gấp. Nhiều đến rối mắt là Rococo. Ít và ngay ngắn là Tân cổ điển.
+
+nguon:
+  - id: wiki-rococo
+    ten: "Wikipedia: Rococo"
+    url: https://en.wikipedia.org/wiki/Rococo
+  - id: wiki-tan-co-dien
+    ten: "Wikipedia: Neoclassicism"
+    url: https://en.wikipedia.org/wiki/Neoclassicism

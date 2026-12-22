@@ -1,0 +1,118 @@
+ten: Composition VIII
+tenGoc: Komposition VIII
+ngonNguGoc: de
+hoaSi: kandinsky
+nam:
+  hienThi: "1923"
+  tu: 1923
+  den: 1923
+
+kichThuoc:
+  cao: 140
+  rong: 201
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Solomon R. Guggenheim, New York, Mỹ
+truongPhai: truu-tuong
+
+kyThuat:
+  - hinh-hoc
+
+mauTuong: "#3b3340"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_Composition_VIII.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/ad/Wassily_Kandinsky_Composition_VIII.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Nền sáng màu kem ngả xanh. Góc trên bên trái có vòng tròn đen lõi tím, quầng hồng. Rải khắp
+    tranh là vòng tròn nhỏ, tam giác, nửa vòng tròn, lưới ô bàn cờ và nhiều đường thẳng cắt nhau.
+
+cauMoDau: Đừng hỏi nó vẽ cái gì. Hãy hỏi nó kêu thế nào.
+
+quanSat:
+  - hoi: Mắt bạn dừng ở đâu đầu tiên? Rồi đi tiếp tới đâu?
+    goiY: Mỗi người một đường, không sai.
+  - hoi: Nếu vòng tròn đen là một nốt nhạc, nó trầm hay cao? Còn những đường mảnh thì sao?
+    goiY: Thử ngân nga xem.
+
+chiTiet:
+  - id: vong-tron-den
+    ten: Vòng tròn đen
+    x: 12.5
+    y: 20
+    phong: 3
+    loi: Hình nặng nhất tranh, đặt ở góc. Quầng hồng quanh nó làm nó như đang rung.
+  - id: tam-giac
+    ten: Hai tam giác lớn
+    x: 52
+    y: 30
+    phong: 1.8
+    loi: Một cái xanh, một cái trắng, cùng nhọn lên. Chúng giữ cho cả bức khỏi rơi rụng.
+  - id: ban-co
+    ten: Ô bàn cờ
+    x: 34
+    y: 60
+    phong: 3
+    loi: Những ô đen trắng xen màu chạy chéo lên, như một nhịp trống nhanh.
+  - id: nua-vong-tron
+    ten: Bốn nửa vòng tròn
+    x: 60
+    y: 64.5
+    phong: 3
+    loi: Bốn nhịp đều nhau trên một đường thẳng. Mắt bạn tự đếm một, hai, ba, bốn.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Kandinsky vẽ bức này khi dạy ở Bauhaus, trường nghệ thuật và thiết kế nổi tiếng của Đức. Ông
+      coi đây là đỉnh cao của mình sau Thế chiến thứ nhất.
+    nguon:
+      - wiki-fr
+  - loai: du-kien
+    chu: Ông chỉ đặt tên "Composition", nghĩa là "sáng tác" như trong âm nhạc, cho mười bức mà ông suy
+      nghĩ kỹ nhất.
+    nguon:
+      - wiki-fr
+  - loai: du-kien
+    chu: Đây là bức Kandinsky đầu tiên mà nhà sưu tập Solomon Guggenheim mua, năm 1929. Ngày nay bảo
+      tàng mang tên ông giữ bức tranh.
+    nguon:
+      - wiki-fr
+
+yNghia:
+  - loai: dien-giai
+    chu: Ông tin mỗi hình và mỗi màu có một "âm thanh" riêng. Vòng tròn là hình bình yên nhất. Màu vàng
+      gắt hơn khi nằm trong tam giác nhọn, màu xanh sâu hơn khi nằm trong hình tròn.
+    nguon:
+      - kandinsky
+      - wiki-it
+  - loai: dien-giai
+    chu: Vì vậy tranh không giấu câu đố nào. Bạn không cần giải nó, chỉ cần nhìn xem các hình đẩy, kéo
+      và giữ thăng bằng với nhau ra sao.
+    nguon:
+      - kandinsky
+
+kyThuatTrongTranh:
+  hinh-hoc: Tròn, tam giác, nửa vòng tròn, lưới ô vuông, đường thẳng. Cả bức tranh chỉ dùng những thứ đó.
+
+kyThuatGanDung:
+  - khoang-trong
+
+cauHoiNhanh:
+  hoi: Kandinsky hay ví hội họa với gì?
+  dung: Âm nhạc
+  sai:
+    - Nấu ăn
+    - Xây nhà
+    - Đánh cờ
+  giaiThich: Ông gọi những bức quan trọng nhất của mình là "Composition", như người ta gọi một bản nhạc.
+
+nguon:
+  - id: wiki-fr
+    ten: "Wikipedia tiếng Pháp: Composition VIII"
+    url: https://fr.wikipedia.org/wiki/Composition_VIII
+  - id: wiki-it
+    ten: "Wikipedia tiếng Ý: Composizione VIII"
+    url: https://it.wikipedia.org/wiki/Composizione_VIII
+  - id: kandinsky
+    ten: "Wikipedia: Wassily Kandinsky"
+    url: https://en.wikipedia.org/wiki/Wassily_Kandinsky

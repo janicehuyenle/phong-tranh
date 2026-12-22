@@ -1,0 +1,18 @@
+ten: Francisco Goya
+nam:
+  sinh: 1746
+  mat: 1828
+sinhTai: Fuendetodos, Tây Ban Nha
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông là họa sĩ hàng đầu của triều đình Tây Ban Nha. Năm 1793 ông mắc một trận bệnh nặng không rõ
+      là gì và bị điếc. Từ đó tranh ông tối dần. Người ta gọi ông là bậc thầy cổ điển cuối cùng, và
+      cũng là người hiện đại đầu tiên.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Francisco Goya"
+    url: https://en.wikipedia.org/wiki/Francisco_Goya

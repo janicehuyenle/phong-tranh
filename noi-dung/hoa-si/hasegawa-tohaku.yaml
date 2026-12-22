@@ -1,0 +1,18 @@
+ten: Hasegawa Tōhaku
+nam:
+  sinh: 1539
+  mat: 1610
+sinhTai: Nanao, Nhật Bản
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông lớn lên trong một gia đình làm nghề nhuộm vải ở vùng biển Noto, khởi đầu bằng tranh Phật.
+      Sau ông lên Kyoto, học tranh mực của Mục Khê và Sesshū. Ông mê Sesshū tới mức xin được công
+      nhận là truyền nhân đời thứ năm, và thua kiện.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Hasegawa Tōhaku"
+    url: https://en.wikipedia.org/wiki/Hasegawa_Tōhaku

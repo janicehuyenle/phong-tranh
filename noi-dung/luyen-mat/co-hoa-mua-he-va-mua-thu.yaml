@@ -1,0 +1,27 @@
+ten: Cỏ hoa mùa hè và mùa thu
+tacGia: Sakai Hōitsu
+nam: đầu thế kỷ 19
+truongPhai: rinpa
+
+viSao:
+  - Nền bạc phẳng, chỉ có cỏ hoa.
+  - Lá cỏ cong lặp lại như hoa văn.
+  - Dòng nước xanh cách điệu, uốn như dải lụa.
+luuY: Hōitsu sống sau Kōrin khoảng một trăm năm và làm phong cách này sống lại. Ông vẽ trên nền bạc,
+  bạc nay đã xỉn.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Summer_and_Autumn_Flower_Plants_(right).jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/fc/Summer_and_Autumn_Flower_Plants_%28right%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Hai cánh bình phong nền bạc xỉn. Cỏ xanh và hoa trắng rạp xuống, ở góc trên là dòng nước xanh
+    đậm uốn lượn.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Sakai Hōitsu"
+    url: https://en.wikipedia.org/wiki/Sakai_Hōitsu
+  - id: truong-phai
+    ten: "Wikipedia: Rinpa school"
+    url: https://en.wikipedia.org/wiki/Rinpa_school

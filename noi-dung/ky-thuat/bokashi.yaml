@@ -1,0 +1,16 @@
+ten: Bokashi
+nghiaTen: Chuyển màu đậm nhạt (tiếng Nhật)
+giaiThich: Khi in tranh khắc gỗ, người thợ quét mực đậm dần hoặc nhạt dần bằng tay lên ván ướt. Mỗi
+  tờ in lại phải quét một lần, nên không tờ nào giống hẳn tờ nào.
+
+dauHieu:
+  - Bầu trời hay mặt nước chuyển màu mềm mại
+  - Mảng chuyển màu nằm cạnh những mảng phẳng
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Bokashi (printing)"
+    url: https://en.wikipedia.org/wiki/Bokashi_(printing)
+  - id: hiroshige
+    ten: "Wikipedia: Hiroshige"
+    url: https://en.wikipedia.org/wiki/Hiroshige

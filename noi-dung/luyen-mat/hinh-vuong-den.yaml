@@ -1,0 +1,25 @@
+ten: Hình vuông đen
+tacGia: Kazimir Malevich
+nam: "1915"
+truongPhai: truu-tuong
+
+viSao:
+  - Chỉ một hình vuông đen trên nền trắng.
+  - Không có vật gì để nhận ra.
+  - Hình học ở mức đơn giản nhất.
+luuY: Malevich gọi đây là "điểm không" của hội họa. Các vết nứt là do sơn cũ đi theo thời gian.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Kazimir_Malevich,_1915,_Black_Suprematic_Square,_oil_on_linen_canvas,_79.5_x_79.5_cm,_Tretyakov_Gallery,_Moscow.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/d/dc/Kazimir_Malevich%2C_1915%2C_Black_Suprematic_Square%2C_oil_on_linen_canvas%2C_79.5_x_79.5_cm%2C_Tretyakov_Gallery%2C_Moscow.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một hình vuông đen lớn, nứt nhiều chỗ, nằm giữa nền trắng ngà.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Black Square"
+    url: https://en.wikipedia.org/wiki/Black_Square
+  - id: suprematism
+    ten: "Wikipedia: Suprematism"
+    url: https://en.wikipedia.org/wiki/Suprematism

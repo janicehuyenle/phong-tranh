@@ -1,0 +1,34 @@
+haiBen:
+  - son-thuy
+  - thuy-mac-nhat-ban
+tranh:
+  - dau-xuan
+  - rung-thong
+viSaoNham: Nhật Bản học vẽ mực từ Trung Quốc, nên bút, mực và đề tài đều giống nhau.
+
+tieuChi:
+  - ten: Lượng cảnh vật
+    trai: Núi lớp lớp, nhiều thứ để tìm
+    phai: Vài cụm hình, còn lại để trống
+  - ten: Khoảng trống
+    trai: Sương chen giữa núi
+    phai: Chiếm gần cả bức tranh
+  - ten: Khổ tranh
+    trai: Hay gặp trục treo dọc
+    phai: Hay gặp cả bình phong gấp
+  - ten: Bạn làm gì
+    trai: Đi dạo bằng mắt
+    phai: Đứng yên và cảm
+
+meo: Nhìn chỗ không vẽ. Trống tới mức bạn thấy im lặng thì nghĩ tới Nhật Bản.
+
+nguon:
+  - id: wiki-son-thuy
+    ten: "Wikipedia: Shan shui"
+    url: https://en.wikipedia.org/wiki/Shan_shui
+  - id: wiki-thuy-mac
+    ten: "Wikipedia: Ink wash painting"
+    url: https://en.wikipedia.org/wiki/Ink_wash_painting
+  - id: tohaku
+    ten: "Wikipedia: Hasegawa Tōhaku"
+    url: https://en.wikipedia.org/wiki/Hasegawa_Tōhaku

@@ -1,0 +1,32 @@
+haiBen:
+  - baroque
+  - rococo
+tranh:
+  - thanh-matthew-duoc-goi
+  - chiec-xich-du
+viSaoNham: Rococo lớn lên từ Baroque, có khi còn được gọi là Baroque muộn. Cả hai đều thích đường
+  cong và sự bay bướm.
+
+tieuChi:
+  - ten: Ánh sáng
+    trai: Tối và sáng chọi nhau gắt
+    phai: Dịu, màu phấn
+  - ten: Không khí
+    trai: Trang nghiêm, kịch tính
+    phai: Nhẹ nhõm, tình tứ
+  - ten: Đề tài
+    trai: Chuyện Kinh Thánh, vua chúa
+    phai: Hẹn hò, dạo vườn, vui chơi
+  - ten: Treo ở đâu
+    trai: Nhà thờ, cung điện
+    phai: Phòng riêng
+
+meo: Tranh làm bạn nín thở thì nghĩ tới Baroque. Tranh làm bạn mỉm cười thì nghĩ tới Rococo.
+
+nguon:
+  - id: wiki-rococo
+    ten: "Wikipedia: Rococo"
+    url: https://en.wikipedia.org/wiki/Rococo
+  - id: wiki-baroque
+    ten: "Wikipedia: Baroque painting"
+    url: https://en.wikipedia.org/wiki/Baroque_painting

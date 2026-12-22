@@ -1,0 +1,114 @@
+ten: Vườn mận ở Kameido
+tenGoc: 亀戸梅屋舗
+ngonNguGoc: ja
+hoaSi: hiroshige
+nam:
+  hienThi: "1857"
+  tu: 1857
+  den: 1857
+
+kichThuoc:
+  cao: 37
+  rong: 25
+chatLieu: Tranh khắc gỗ in màu
+noiTrungBay: Nhiều bảo tàng có bản in. Ảnh này là bản của Rijksmuseum, Amsterdam
+truongPhai: ukiyo-e
+
+kyThuat:
+  - khac-go-mau
+  - bokashi
+
+mauTuong: "#1f3f40"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:De_pruimenboomgaard_te_Kameido-Rijksmuseum_RP-P-1956-743.jpeg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/a8/De_pruimenboomgaard_te_Kameido-Rijksmuseum_RP-P-1956-743.jpeg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một cành mận to, sẫm màu, chắn ngang gần hết tranh ngay trước mắt. Hoa trắng nở trên cành.
+    Phía sau, sau hàng rào thấp, những người nhỏ xíu đứng ngắm hoa trong vườn. Trời đỏ chuyển sang
+    hồng.
+
+cauMoDau: Cái cây đứng chắn ngay trước mặt bạn. Cố tình đấy.
+
+quanSat:
+  - hoi: Thứ gì gần bạn nhất? Nó chiếm bao nhiêu phần bức tranh?
+    goiY: Nó bị cắt ở cả hai mép.
+  - hoi: Trời lúc hoàng hôn có đỏ thế này không? Thử tưởng tượng trời xanh.
+    goiY: Màu ở đây không cần đúng.
+
+chiTiet:
+  - id: nhanh-can
+    ten: Cành cây chắn ngang
+    x: 45
+    y: 68
+    phong: 1.8
+    loi: Cành to và gần tới mức như dí vào mắt. Nhờ thế, khu vườn phía sau lùi ra thật xa.
+  - id: nguoi-ngam-hoa
+    ten: Người ngắm hoa
+    x: 28
+    y: 60.5
+    phong: 5
+    loi: Họ chỉ nhỏ bằng vài bông hoa. Khoảng cách được tạo ra bằng sự chênh lệch ấy.
+  - id: hoa-man
+    ten: Hoa mận
+    x: 56
+    y: 12
+    phong: 5.5
+    loi: "Vài nét là xong một bông: cánh trắng để nguyên màu giấy, nhụy vàng."
+  - id: chu-ky
+    ten: Tên họa sĩ
+    x: 8.5
+    y: 74
+    phong: 4.5
+    loi: Trong ô đỏ là chữ "Hiroshige vẽ". Hai ô góc trên bên phải ghi tên bộ tranh và tên bức này.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là cây mận nổi tiếng nhất Edo, tức Tokyo ngày nay. Người ta gọi nó là "Mận Rồng Nằm", vì
+      cành uốn xuống đất rồi mọc lên thành thân mới, như con rồng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tranh nằm trong bộ "Một trăm cảnh đẹp ở Edo", in trong các năm 1856–1859. Edo vừa bị động đất
+      năm 1855, và nhiều cảnh trong bộ là nơi mới dựng lại. Hiroshige mất khi bộ tranh chưa xong.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Năm 1887, Van Gogh vẽ lại bức này bằng sơn dầu. Ông giữ bố cục, nhưng thân cây xám đen thành đỏ
+      và xanh, rồi thêm hai dải viền cam có chữ Nhật.
+    nguon:
+      - vgm
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: "Đặt một vật thật gần rồi để mắt tìm lối nhìn qua: cách này ngày nay ta gặp hoài trong ảnh chụp
+      và phim. Với họa sĩ châu Âu thế kỷ 19, nó rất mới lạ."
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  khac-go-mau: Viền rõ, mảng màu phẳng, mỗi màu in riêng một lượt.
+  bokashi: Trời đỏ thẫm ở trên, nhạt dần thành hồng rồi gần trắng. Thợ in phải quét màu bằng tay cho
+    từng tờ.
+
+cauHoiNhanh:
+  hoi: Họa sĩ châu Âu nào đã vẽ lại bức này bằng sơn dầu?
+  dung: Vincent van Gogh
+  sai:
+    - Claude Monet
+    - Gustav Klimt
+    - Francisco Goya
+  giaiThich: Ông sưu tầm tranh Nhật và chép lại để học bố cục và màu.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Plum Park in Kameido"
+    url: https://en.wikipedia.org/wiki/Plum_Park_in_Kameido
+  - id: vgm
+    ten: "Bảo tàng Van Gogh, Amsterdam: Flowering Plum Orchard (after Hiroshige)"
+    url: https://www.vangoghmuseum.nl/en/collection/s0115V1962
+  - id: bokashi
+    ten: "Wikipedia: Bokashi (printing)"
+    url: https://en.wikipedia.org/wiki/Bokashi_(printing)

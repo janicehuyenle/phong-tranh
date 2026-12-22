@@ -1,0 +1,25 @@
+ten: Đàn lợn
+tacGia: Nghệ nhân làng Đông Hồ
+nam: không rõ năm
+truongPhai: dan-gian-viet-nam
+
+viSao:
+  - Viền đậm, vài màu phẳng.
+  - Khoáy tròn âm dương trên mình lợn.
+  - Con vật quen thuộc của làng quê.
+luuY: Tranh lợn âm dương thuộc loại tranh chúc phúc, treo dịp Tết.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:L%E1%BB%A3n_%C3%A2m_d%C6%B0%C6%A1ng.JPG
+  tai: https://upload.wikimedia.org/wikipedia/commons/5/55/L%E1%BB%A3n_%C3%A2m_d%C6%B0%C6%A1ng.JPG
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một con lợn nái lớn màu tím và năm lợn con nhiều màu quanh khóm lá. Trên mình lợn có khoáy tròn.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Đông Hồ painting"
+    url: https://en.wikipedia.org/wiki/Đông_Hồ_painting
+  - id: commons
+    ten: "Wikimedia Commons: trang hồ sơ ảnh"
+    url: https://commons.wikimedia.org/wiki/File:L%E1%BB%A3n_%C3%A2m_d%C6%B0%C6%A1ng.JPG

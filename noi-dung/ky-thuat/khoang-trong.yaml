@@ -1,0 +1,14 @@
+ten: Khoảng trống
+nghiaTen: 'Tiếng Nhật gọi là "ma": khoảng, quãng nghỉ'
+giaiThich: "Chừa trống một phần lớn bức tranh, và coi chỗ trống quan trọng ngang với chỗ có vẽ. Mắt
+  người xem sẽ tự điền vào: sương, nước, hay sự im lặng."
+
+dauHieu:
+  - Phần lớn mặt tranh không vẽ gì
+  - Hình dồn về một bên hoặc vài cụm nhỏ
+  - Chỗ trống đọc ra được thành sương, trời, nước
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ma (negative space)"
+    url: https://en.wikipedia.org/wiki/Ma_(negative_space)

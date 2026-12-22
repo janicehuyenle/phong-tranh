@@ -3,6 +3,9 @@ tacGia: Mã Viễn (Ma Yuan)
 nam: khoảng năm 1200
 truongPhai: son-thuy
 
+truongPhaiGanDung:
+  - thuy-mac-nhat-ban
+
 viSao:
   - Hình dồn về một góc, phần còn lại để trống.
   - Nét mực mảnh, cành liễu như viết bằng bút lông.

@@ -1,0 +1,30 @@
+ten: Đại cung nữ
+tacGia: Jean-Auguste-Dominique Ingres
+nam: "1814"
+truongPhai: tan-co-dien
+truongPhaiGanDung:
+  - lang-man
+  - phuc-hung
+
+viSao:
+  - Đường viền dài, mềm và rất rõ.
+  - Da nhẵn như sứ, không thấy nét cọ.
+  - Dáng nằm học theo tranh Phục Hưng Ý.
+luuY: Lưng cô dài quá mức. Có người đếm ra thừa vài đốt sống. Ingres cố ý kéo dài cho đường cong
+  đẹp. Đề tài phương Đông thì lại nghiêng về Lãng mạn.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg/3840px-La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ khỏa thân nằm nghiêng, quay lưng, ngoái đầu nhìn lại. Quanh cô là rèm xanh, gối lụa
+    và chiếc quạt lông công.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Grande Odalisque"
+    url: https://en.wikipedia.org/wiki/Grande_Odalisque
+  - id: truong-phai
+    ten: "Wikipedia: Neoclassicism"
+    url: https://en.wikipedia.org/wiki/Neoclassicism

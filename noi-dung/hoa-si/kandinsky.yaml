@@ -1,0 +1,18 @@
+ten: Wassily Kandinsky
+nam:
+  sinh: 1866
+  mat: 1944
+sinhTai: Moscow, Nga
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông học luật và kinh tế, tới 30 tuổi mới học vẽ. Ông biết chơi piano và cello, và hay ví màu
+      sắc với âm thanh. Ông dạy ở trường Bauhaus của Đức từ 1922, cho tới khi trường bị Đức Quốc xã
+      đóng cửa năm 1933.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Wassily Kandinsky"
+    url: https://en.wikipedia.org/wiki/Wassily_Kandinsky

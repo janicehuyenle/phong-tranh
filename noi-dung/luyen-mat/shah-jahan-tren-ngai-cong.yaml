@@ -1,0 +1,29 @@
+ten: Shah Jahan trên ngai Công
+tacGia: có lẽ là Govardhan
+nam: khoảng 1635
+truongPhai: mughal
+truongPhaiGanDung:
+  - tieu-hoa-ba-tu
+
+viSao:
+  - Mặt nhà vua nhìn nghiêng hẳn, có nét riêng.
+  - Vầng hào quang sau đầu.
+  - Vàng, ngọc và hoa văn tỉ mỉ tới từng hạt.
+luuY: "Shah Jahan là người xây Taj Mahal. Không chắc đây đúng là chiếc ngai Công nổi tiếng: chưa bức
+  tranh nào khớp hẳn với lời tả xưa."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Shah_Jahan_op_de_pauwentroon.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/d/da/Shah_Jahan_op_de_pauwentroon.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Nhà vua râu đen, đeo ngọc trai, ngồi nghiêng trên chiếc ngai vàng có mái che. Trên mái có hai
+    con công.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Peacock Throne"
+    url: https://en.wikipedia.org/wiki/Peacock_Throne
+  - id: truong-phai
+    ten: "Wikipedia: Mughal painting"
+    url: https://en.wikipedia.org/wiki/Mughal_painting

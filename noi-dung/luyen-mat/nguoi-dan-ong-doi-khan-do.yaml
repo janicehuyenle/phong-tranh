@@ -1,0 +1,30 @@
+ten: Người đàn ông đội khăn đỏ
+tacGia: Jan van Eyck
+nam: "1433"
+truongPhai: phuc-hung-bac-au
+truongPhaiGanDung:
+  - phuc-hung
+  - ha-lan
+  - baroque
+
+viSao:
+  - Từng nếp khăn, từng sợi râu lún phún đều hiện ra.
+  - Màu đỏ sâu và trong của sơn dầu.
+  - Nếp nhăn được vẽ thật, không tô đẹp.
+luuY: 'Có thể đây là chân dung tự họa. Trên khung gốc có câu châm ngôn của ông: "Như tôi có thể".'
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Jan_van_Eyck_-_Portrait_of_a_Man_(Self_Portrait%3F)_1433.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg/3840px-Jan_van_Eyck_-_Portrait_of_a_Man_%28Self_Portrait%3F%29_1433.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Chân dung một người đàn ông trung niên trên nền đen, đầu quấn khăn đỏ nhiều nếp, mắt nhìn
+    thẳng ra ngoài.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Portrait of a Man (Self Portrait?)"
+    url: https://en.wikipedia.org/wiki/Portrait_of_a_Man_(Self_Portrait?)
+  - id: ng
+    ten: "National Gallery, London: Portrait of a Man"
+    url: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-portrait-of-a-man-self-portrait

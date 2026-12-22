@@ -1,0 +1,17 @@
+ten: Utagawa Hiroshige
+nam:
+  sinh: 1797
+  mat: 1858
+sinhTai: Edo, nay là Tokyo, Nhật Bản
+
+tieuSu:
+  - loai: du-kien
+    chu: "Năm 12 tuổi, ông mồ côi cả cha lẫn mẹ và nối nghề cha: trông lửa cho thành Edo. Việc nhàn, nên
+      ông có thì giờ học vẽ. Ông được coi là bậc thầy lớn cuối cùng của ukiyo-e."
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Hiroshige"
+    url: https://en.wikipedia.org/wiki/Hiroshige

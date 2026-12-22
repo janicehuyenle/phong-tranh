@@ -1,0 +1,25 @@
+ten: David với đầu Goliath
+tacGia: Caravaggio
+nam: khoảng 1605–1610
+truongPhai: baroque
+
+viSao:
+  - Nền đen đặc, ánh sáng gắt từ một bên.
+  - Nhân vật Kinh Thánh trông như một cậu bé ngoài phố.
+  - Ngay sau khoảnh khắc dữ dội nhất.
+luuY: Gương mặt Goliath là chân dung tự họa của Caravaggio. David thắng mà nhìn buồn chứ không vui.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:David_with_the_Head_of_Goliath-Caravaggio_(1610).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/David_with_the_Head_of_Goliath-Caravaggio_%281610%29.jpg/3840px-David_with_the_Head_of_Goliath-Caravaggio_%281610%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Trên nền đen, một thiếu niên hở vai cầm gươm, giơ cái đầu bị chém của Goliath ra phía trước.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: David with the Head of Goliath (Caravaggio, Rome)"
+    url: https://en.wikipedia.org/wiki/David_with_the_Head_of_Goliath_(Caravaggio,_Rome)
+  - id: truong-phai
+    ten: "Wikipedia: Baroque painting"
+    url: https://en.wikipedia.org/wiki/Baroque_painting

@@ -1,0 +1,123 @@
+ten: Ngày 3 tháng 5 năm 1808
+tenGoc: El tres de mayo de 1808 en Madrid
+ngonNguGoc: es
+hoaSi: goya
+nam:
+  hienThi: "1814"
+  tu: 1814
+  den: 1814
+
+kichThuoc:
+  cao: 268
+  rong: 347
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Prado, Madrid, Tây Ban Nha
+truongPhai: lang-man
+
+kyThuat:
+  - chiaroscuro
+
+mauTuong: "#2b2417"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_thin_black_margin.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg/3840px-El_Tres_de_Mayo%2C_by_Francisco_de_Goya%2C_from_Prado_thin_black_margin.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Đêm tối. Một người áo trắng quỳ, giơ hai tay trước hàng súng. Quanh anh, người che mặt, người
+    cầu nguyện, xác người nằm trong máu. Bên phải, hàng lính quay lưng chĩa súng. Giữa hai bên là
+    chiếc đèn lồng sáng.
+
+cauMoDau: Người lính không có mặt. Người sắp chết thì có.
+
+quanSat:
+  - hoi: Nhìn hàng lính. Bạn thấy được gương mặt nào không?
+    goiY: Rồi nhìn sang nhóm người bên trái.
+  - hoi: Ánh sáng trong tranh từ đâu tới?
+    goiY: Tìm vật màu vàng trên mặt đất.
+
+chiTiet:
+  - id: nguoi-ao-trang
+    ten: Người áo trắng
+    x: 33
+    y: 47
+    phong: 3.2
+    loi: Hai tay giơ cao, mắt mở to. Anh đang quỳ. Nếu đứng lên, anh sẽ cao hơn tất cả.
+  - id: ban-tay
+    ten: Bàn tay phải
+    x: 22.3
+    y: 40
+    phong: 7
+    loi: Lòng bàn tay có một vết như dấu đinh. Nhiều người nghĩ tới Chúa trên thập giá.
+  - id: den-long
+    ten: Chiếc đèn lồng
+    x: 59.5
+    y: 73
+    phong: 4
+    loi: Trong tranh tôn giáo, ánh sáng thường là Chúa. Ở đây, nó chỉ giúp lính ngắm bắn.
+  - id: hang-sung
+    ten: Hàng súng
+    x: 56
+    y: 51
+    phong: 3.5
+    loi: Những nòng súng song song, thẳng tắp như một cỗ máy.
+  - id: nguoi-che-mat
+    ten: Người che mặt
+    x: 12
+    y: 45
+    phong: 5
+    loi: Anh không dám nhìn. Anh sẽ là người kế tiếp.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Ngày 2 tháng 5 năm 1808, dân Madrid nổi dậy chống quân của Napoleon. Trước bình minh hôm sau,
+      lính Pháp bắn hàng trăm người ở nhiều nơi trong thành phố.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Sáu năm sau, khi quân Pháp đã rút, Goya xin chính phủ cho vẽ lại chuyện này. Không ai biết ông
+      có tận mắt chứng kiến hay không.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Bức tranh ít được nhắc tới trong nhiều chục năm. Về sau, Manet và Picasso đều mượn bố cục của
+      nó để vẽ những cuộc hành quyết khác.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Tranh chiến trận trước đó thường có anh hùng và vinh quang. Ở đây chỉ có người sợ hãi và một cỗ
+      máy giết người. Vì vậy nhiều người coi đây là một trong những bức tranh hiện đại đầu tiên.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: "Dáng giơ tay giống Chúa chịu nạn. Nhưng không có phép màu nào: người đã chết nằm ngay cạnh, và
+      hàng người chờ tới lượt vẫn còn dài."
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  chiaroscuro: Cả cảnh chỉ có một chiếc đèn lồng. Nó rọi vào người sắp chết và để những người lính
+    trong bóng tối.
+
+kyThuatGanDung:
+  - tenebrism
+  - but-phap-tu-do
+
+cauHoiNhanh:
+  hoi: Vì sao Goya giấu mặt những người lính?
+  dung: Để họ thành một khối vô danh, như cỗ máy
+  sai:
+    - Vì ông không biết vẽ mặt người
+    - Vì lính Pháp yêu cầu như vậy
+    - Vì phần đó của tranh bị hỏng
+  giaiThich: Một bên là những con người, một bên là cỗ máy. Sự đối lập ấy làm nên sức nặng của tranh.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Third of May 1808"
+    url: https://en.wikipedia.org/wiki/The_Third_of_May_1808
+  - id: goya
+    ten: "Wikipedia: Francisco Goya"
+    url: https://en.wikipedia.org/wiki/Francisco_Goya

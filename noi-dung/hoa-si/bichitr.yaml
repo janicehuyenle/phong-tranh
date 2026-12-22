@@ -1,0 +1,15 @@
+ten: Bichitr
+namChu: hoạt động khoảng 1615 đến thập niên 1640
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông vẽ cho hai đời vua Mughal là Jahangir và Shah Jahan, nổi tiếng nhất về chân dung. Người ta
+      biết rất ít về đời ông. Từ quần áo ông tự vẽ cho mình, các nhà nghiên cứu cho rằng ông theo
+      đạo Hindu.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Bichitr"
+    url: https://en.wikipedia.org/wiki/Bichitr

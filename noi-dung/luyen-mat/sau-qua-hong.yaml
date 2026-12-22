@@ -1,0 +1,29 @@
+ten: Sáu quả hồng
+tacGia: Hara Zaichū
+nam: đầu thế kỷ 19
+truongPhai: thuy-mac-nhat-ban
+truongPhaiGanDung:
+  - son-thuy
+
+viSao:
+  - Sáu quả hồng và không gì khác.
+  - Mỗi quả một độ mực, từ gần trắng tới đen.
+  - "Không bàn, không bóng: chúng trôi giữa khoảng trống."
+luuY: Đây là bản chép của một họa sĩ Nhật, theo bức nổi tiếng của thiền sư Trung Quốc Mục Khê, thế
+  kỷ 13. Bản gốc được giữ ở một ngôi chùa tại Kyoto.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Six_Persimmons_by_Hara_Zaich%C5%AB,_early_19th_century,_Honolulu_Museum_of_Art.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/9/9d/Six_Persimmons_by_Hara_Zaich%C5%AB%2C_early_19th_century%2C_Honolulu_Museum_of_Art.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Sáu quả hồng vẽ mực xếp gần thành hàng, một quả nằm thấp hơn. Phía trên để trống. Bên phải là
+    ảnh phóng to của chữ ký và con dấu.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Six Persimmons"
+    url: https://en.wikipedia.org/wiki/Six_Persimmons
+  - id: hoa-si
+    ten: "Wikipedia: Hara Zaichū"
+    url: https://en.wikipedia.org/wiki/Hara_school_of_painters

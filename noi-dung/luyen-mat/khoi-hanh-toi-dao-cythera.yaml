@@ -1,0 +1,29 @@
+ten: Khởi hành tới đảo Cythera
+tacGia: Jean-Antoine Watteau
+nam: "1717"
+truongPhai: rococo
+truongPhaiGanDung:
+  - baroque
+
+viSao:
+  - Các đôi tình nhân quý tộc dạo chơi ngoài trời.
+  - Màu phấn, cảnh xa mờ như mơ.
+  - Thiên thần tình yêu nhỏ bay khắp nơi.
+luuY: Cythera là đảo của nữ thần tình yêu. Tên tranh nói họ đang đi tới đó, nhưng nhiều người thấy
+  họ như đang rời đi.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:L%27Embarquement_pour_Cyth%C3%A8re,_by_Antoine_Watteau,_from_C2RMF_retouched.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg/3840px-L%27Embarquement_pour_Cyth%C3%A8re%2C_by_Antoine_Watteau%2C_from_C2RMF_retouched.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Những đôi nam nữ áo lụa đi xuống đồi, về phía một con thuyền vàng. Các thần tình yêu nhỏ bay
+    trên trời. Bên phải có tượng thần Vệ Nữ.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Embarkation for Cythera"
+    url: https://en.wikipedia.org/wiki/The_Embarkation_for_Cythera
+  - id: truong-phai
+    ten: "Wikipedia: Rococo"
+    url: https://en.wikipedia.org/wiki/Rococo

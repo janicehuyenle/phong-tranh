@@ -1,0 +1,118 @@
+ten: Rừng thông
+tenGoc: 松林図屏風
+ngonNguGoc: ja
+hoaSi: hasegawa-tohaku
+nam:
+  hienThi: khoảng 1593–1595
+  tu: 1593
+  den: 1595
+
+kichThuoc:
+  cao: 156.8
+  rong: 356
+chatLieu: Mực trên giấy, bình phong gấp sáu cánh
+noiTrungBay: Bảo tàng Quốc gia Tokyo, Nhật Bản
+truongPhai: thuy-mac-nhat-ban
+
+kyThuat:
+  - thuy-mac
+  - khoang-trong
+
+mauTuong: "#4a4334"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Hasegawa_Tohaku_-_Pine_Trees_(Sh%C5%8Drin-zu_by%C5%8Dbu)_-_right_hand_screen.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Hasegawa_Tohaku_-_Pine_Trees_%28Sh%C5%8Drin-zu_by%C5%8Dbu%29_-_right_hand_screen.jpg/3840px-Hasegawa_Tohaku_-_Pine_Trees_%28Sh%C5%8Drin-zu_by%C5%8Dbu%29_-_right_hand_screen.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Bình phong giấy ngả vàng, sáu cánh. Vài cụm thông vẽ bằng mực đen hiện ra trong sương, cây gần
+    đậm, cây xa mờ gần như tan biến. Phần còn lại để trống.
+
+cauMoDau: Họa sĩ không vẽ sương. Ông chỉ thôi không vẽ cây nữa.
+
+quanSat:
+  - hoi: Đếm số cây thông. Bạn có chắc con số đó không?
+    goiY: Có cây mờ tới mức gần như không có.
+  - hoi: Nếu bức tranh này có tiếng động, đó là tiếng gì?
+    goiY: Không có đáp án đúng.
+
+chiTiet:
+  - id: cay-dam
+    ten: Cụm thông đậm
+    x: 39
+    y: 32
+    phong: 3
+    loi: Nét mực khô, nhanh và gắt. Đứng sát thì chỉ thấy những vệt quẹt.
+  - id: cay-mo
+    ten: Những cây trong sương
+    x: 20
+    y: 32
+    phong: 3.2
+    loi: Cũng là thông, nhưng mực loãng gần như nước. Chỉ khác độ đậm mà thành xa hẳn.
+  - id: goc-cay
+    ten: Gốc cây
+    x: 37.5
+    y: 82
+    phong: 4
+    loi: Rễ và gốc chỉ là vài nét. Mặt đất thì không có.
+  - id: cay-nghieng
+    ten: Cây thông nghiêng
+    x: 89
+    y: 48
+    phong: 2.8
+    loi: Thân cây ngả hẳn sang một bên, như đứng trước gió biển.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là một nửa tác phẩm. Bộ đầy đủ gồm hai bình phong, mỗi cái sáu cánh. Bạn đang xem cái bên
+      phải. Bộ này là quốc bảo của Nhật Bản.
+    nguon:
+      - wiki-ja
+      - wiki
+  - loai: giai-thoai
+    chu: Năm 1593, con trai ông là Kyūzō mất khi mới 26 tuổi. Người ta kể rằng ông vẽ bức này cho chính
+      mình, trong nỗi buồn ấy, chứ không do ai đặt.
+    nguon:
+      - wiki-ja
+  - loai: du-kien
+    chu: Giấy vẽ mỏng và thô, các mép giấy nối bị lệch, có cả giọt mực văng. Vì vậy có người cho rằng
+      đây vốn là bản phác cho một bức lớn hơn, về sau mới được dựng thành bình phong.
+    nguon:
+      - wiki-ja
+
+yNghia:
+  - loai: dien-giai
+    chu: Vùng biển Noto quê ông có những rừng thông như thế. Có thể ông vẽ lại ký ức, bằng lối vẽ mực
+      học từ Trung Quốc.
+    nguon:
+      - wiki-ja
+  - loai: dien-giai
+    chu: 'Tōhaku quý những bức tranh "yên tĩnh": mưa đêm, tuyết, sương khói. Rừng thông có lẽ là bức gần
+      nhất với điều ông tìm.'
+    nguon:
+      - wiki-ja
+
+kyThuatTrongTranh:
+  thuy-mac: Cây gần vẽ mực đậm, nét khô và gắt. Cây xa chỉ còn mực loãng như hơi nước.
+  khoang-trong: Hơn nửa bức tranh không vẽ gì. Nhưng bạn thấy sương ở đó.
+
+kyThuatGanDung:
+  - but-phap-tu-do
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Tōhaku làm thế nào để có sương trong tranh?
+  dung: Để trống giấy và vẽ cây xa bằng mực thật loãng
+  sai:
+    - Phủ một lớp màu trắng lên trên
+    - Rắc bột bạc lên giấy
+    - Vẽ từng giọt nước nhỏ
+  giaiThich: Sương là phần không vẽ. Mắt bạn tự điền vào.
+
+nguon:
+  - id: wiki-ja
+    ten: "Wikipedia tiếng Nhật: 松林図屏風"
+    url: https://ja.wikipedia.org/wiki/松林図屏風
+  - id: wiki
+    ten: "Wikipedia: Hasegawa Tōhaku"
+    url: https://en.wikipedia.org/wiki/Hasegawa_Tōhaku

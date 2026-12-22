@@ -1,0 +1,16 @@
+ten: Hieronymus Bosch
+namChu: khoảng 1450–1516
+sinhTai: "'s-Hertogenbosch, Hà Lan ngày nay"
+
+tieuSu:
+  - loai: du-kien
+    chu: Tên thật là Jheronimus van Aken. Ông lấy họ Bosch theo tên thành phố quê mình, và sống ở đó gần
+      cả đời. Ông không để lại thư hay nhật ký nào. Ngày nay chỉ khoảng 25 bức được tin chắc là của
+      ông.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Hieronymus Bosch"
+    url: https://en.wikipedia.org/wiki/Hieronymus_Bosch

@@ -1,0 +1,124 @@
+ten: Vua Jahangir và vị thánh Sufi
+tenGoc: Jahangir Preferring a Sufi Shaikh to Kings
+ngonNguGoc: en
+hoaSi: bichitr
+nam:
+  hienThi: khoảng 1615–1618
+  tu: 1615
+  den: 1618
+chatLieu: Màu nước đục, vàng và mực trên giấy
+noiTrungBay: Freer Gallery of Art, Washington, Mỹ
+truongPhai: mughal
+
+kyThuat:
+  - mau-nuoc-duc
+
+mauTuong: "#23344f"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Bichitr_-_Jahangir_Preferring_a_Sufi_Shaikh_to_Kings,_from_the_St._Petersburg_album_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/6/64/Bichitr_-_Jahangir_Preferring_a_Sufi_Shaikh_to_Kings%2C_from_the_St._Petersburg_album_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Vua Jahangir ngồi trên chiếc đồng hồ cát khổng lồ, sau đầu là vầng hào quang mặt trời ôm trăng
+    khuyết. Ông trao quyển sách cho một ông lão râu trắng. Bên dưới ông lão là một vị sultan, một vị
+    vua châu Âu và một họa sĩ cầm tranh. Viền ngoài đầy hoa.
+
+cauMoDau: Bốn người đứng chờ. Nhà vua chỉ nhìn một người.
+
+quanSat:
+  - hoi: Trong bốn người bên trái, ai được nhà vua để ý?
+    goiY: Nhìn quyển sách.
+  - hoi: Nhà vua ngồi trên cái gì?
+    goiY: Nhìn phần thủy tinh và cát.
+
+chiTiet:
+  - id: trao-sach
+    ten: Quyển sách
+    x: 40
+    y: 50
+    phong: 4.5
+    loi: Vua trao sách cho Shaikh Husain, một vị thầy Sufi. Sufi là nhánh Hồi giáo thiên về đời sống nội
+      tâm.
+  - id: hao-quang
+    ten: Vầng hào quang
+    x: 53
+    y: 36
+    phong: 2.6
+    loi: Mặt trời và trăng khuyết gộp làm một, to hơn cả người vua.
+  - id: dong-ho-cat
+    ten: Đồng hồ cát
+    x: 53
+    y: 65
+    phong: 3.6
+    loi: Cát đang chảy. Hai thiên sứ nhỏ ngồi dưới chân, và trên kính có lời chúc vua trị vì một nghìn
+      năm.
+  - id: vua-anh
+    ten: Vua nước Anh
+    x: 28.5
+    y: 65
+    phong: 5
+    loi: Đây là vua James I, chép từ một bức chân dung do sứ thần Anh mang sang. Ông đứng thứ ba, sau cả
+      vị sultan.
+  - id: hoa-si
+    ten: Họa sĩ tự vẽ mình
+    x: 24.5
+    y: 72
+    phong: 5.5
+    loi: Người áo vàng ở góc dưới là Bichitr. Tay ông cầm một bức tranh nhỏ.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Jahangir là vua đời thứ tư của triều Mughal ở Ấn Độ. Vị sultan Ottoman có vẻ không phải một
+      người cụ thể. Còn vua James I thì nhận ra được, vì Bichitr chép theo tranh châu Âu.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: "Hai câu thơ Ba Tư trên và dưới tranh nói đại ý: bề ngoài các vua chúa đứng chầu, nhưng lòng
+      nhà vua luôn hướng về bậc tu hành. Phần thơ và viền hoa được thêm vào sau."
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Đưa chính mình vào tranh như một chữ ký, về sau thành thói quen của họa sĩ Mughal.
+    nguon:
+      - wiki
+      - bichitr
+
+yNghia:
+  - loai: dien-giai
+    chu: "Thông điệp thật khéo: vua khiêm nhường trước người tu hành, nhưng vẫn ngồi cao hơn mọi vua
+      khác. Người càng quan trọng thì được đặt càng cao."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Đồng hồ cát nhắc rằng thời gian đang trôi, dù với vua. Nó cũng có thể gợi tới năm thứ một nghìn
+      của lịch Hồi giáo, vừa qua trước khi ông lên ngôi.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  mau-nuoc-duc: Từng sợi râu, từng cánh hoa đều sắc nét. Màu đục cho phép vẽ chi tiết nhỏ như vậy mà vẫn kín nền.
+
+kyThuatGanDung:
+  - vang-la
+  - khoang-trong
+
+cauHoiNhanh:
+  hoi: Người mặc áo vàng ở góc dưới bên trái là ai?
+  dung: Chính họa sĩ Bichitr
+  sai:
+    - Con trai nhà vua
+    - Vua nước Anh
+    - Một người bán tranh
+  giaiThich: Ông tự vẽ mình vào, tay cầm một bức tranh.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Jahangir Preferring a Sufi Shaikh to Kings"
+    url: https://en.wikipedia.org/wiki/Jahangir_Preferring_a_Sufi_Shaikh_to_Kings
+  - id: bichitr
+    ten: "Wikipedia: Bichitr"
+    url: https://en.wikipedia.org/wiki/Bichitr
+  - id: mughal
+    ten: "Wikipedia: Mughal painting"
+    url: https://en.wikipedia.org/wiki/Mughal_painting

@@ -1,0 +1,28 @@
+ten: Bà Pompadour trang điểm
+tacGia: François Boucher
+nam: khoảng 1750, về sau vẽ thêm
+truongPhai: rococo
+truongPhaiGanDung:
+  - baroque
+
+viSao:
+  - "Hồng, trắng, xanh nhạt: đúng bảng màu Rococo."
+  - Nơ, ren, hoa và phấn son khắp nơi.
+  - Cảnh riêng tư của một người quý tộc.
+luuY: Bà Pompadour là người bảo trợ của Boucher. Tên hai người gắn liền với phong cách này.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Boucher_-_Jeanne-Antoinette_Poisson,_Marquise_de_Pompadour_-_1966.47_-_Fogg_Museum.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/d/df/Fran%C3%A7ois_Boucher_-_Jeanne-Antoinette_Poisson%2C_Marquise_de_Pompadour_-_1966.47_-_Fogg_Museum.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Chân dung trong khung bầu dục: một phụ nữ tóc phấn cài hoa, áo choàng trắng thắt nơ hồng, tay
+    cầm cọ phấn, trước mặt là gương và hoa."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: François Boucher"
+    url: https://en.wikipedia.org/wiki/François_Boucher
+  - id: truong-phai
+    ten: "Wikipedia: Rococo"
+    url: https://en.wikipedia.org/wiki/Rococo
