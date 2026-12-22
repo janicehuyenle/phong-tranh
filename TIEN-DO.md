@@ -8,7 +8,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
 - Giai đoạn 5 (thêm nội dung) đã viết xong cả 4 đợt.
-- App có 50 bài học, 95 tranh luyện mắt, 22 trường phái, 20 kỹ thuật và 21 cặp so sánh.
+- App có 50 bài học, 96 tranh luyện mắt, 22 trường phái, 20 kỹ thuật và 21 cặp so sánh.
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 viết xong ngày 23/12/2026, **chưa đưa lên mạng**. Đang chờ chủ dự án thử.
 
@@ -16,11 +16,10 @@ App: https://janicehuyenle.github.io/phong-tranh/
 
 1. Chủ dự án thử đợt 4 (và đợt 2, đợt 3 nếu chưa) trên iPhone. Đến giờ các bài này mới được xem ở khổ điện thoại trên máy tính.
 2. Chủ dự án đồng ý thì mới đẩy đợt 4 lên GitHub.
-3. Chọn một tranh Lãng mạn thay cho Xe chở cỏ khô (bị trùng, xem mục "Thay đổi so với danh sách đợt 4").
 
 ### Trường phái còn ít tranh luyện mắt
 
-Không còn trường phái nào có từ 2 bức trở xuống. Các trường phái có 3 bức: Lãng mạn.
+Không còn trường phái nào có từ 2 bức trở xuống. Trường phái nào cũng có ít nhất 4 bức.
 
 ### Đoạn còn gắn nhãn "cần kiểm tra"
 
@@ -51,7 +50,7 @@ Các ảnh này rộng từ 1.100 điểm trở xuống nên phóng to sẽ mề
 
 ## Thay đổi so với danh sách đợt 4 đã duyệt
 
-- **Xe chở cỏ qua suối (Constable): không thêm.** Bức này đã có sẵn trong app với tên Xe chở cỏ khô (`xe-cho-co-kho`). Vì vậy đợt 4 chỉ có 13 tranh luyện mắt. Muốn thêm bức thay thì chủ dự án phải duyệt.
+- Xe chở cỏ qua suối (Constable) → **Cơn ác mộng** (Henry Fuseli). Bức cũ đã có sẵn trong app với tên Xe chở cỏ khô (`xe-cho-co-kho`). Chủ dự án đã chọn bức thay ngày 23/12/2026.
 - Người đẹp (Miindo): không phải của Shin Yun-bok. Trang Commons ghi không rõ tác giả, thế kỷ 19, trước đây từng cho là của Yun Du-seo.
 - Thành phố Paris: 1910–1912, theo Wikipedia tiếng Pháp. Sóng ở Matsushima: khoảng thập niên 1620.
 - Tự họa với cành hoa trà: cành chỉ có lá, không có hoa. Bài học nói rõ điều này.
@@ -63,6 +62,7 @@ Các ảnh này rộng từ 1.100 điểm trở xuống nên phóng to sẽ mề
 - `hoa-bim-bim`: 70, 74, 3732, 1778
 - `le-hoi-sada`: 262, 290, 2190, 3200
 - `laila-va-majnun-o-truong-hoc`: 164, 212, 2086, 3504
+- `con-ac-mong`: 36, 26, 3798, 3052
 
 Vị trí các chi tiết phóng to của Hoa bìm bìm và Lễ hội Sada tính theo ảnh đã cắt.
 
@@ -122,7 +122,7 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 145 bức: 132 ảnh Public domain, 13 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 146 bức: 133 ảnh Public domain, 13 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
 ## Bài học (50 bức, xếp theo lộ trình)
 
@@ -201,7 +201,7 @@ Tổng cộng 145 bức: 132 ảnh Public domain, 13 ảnh CC0. Giấy phép ghi
 | 9 | Chân dung Madeleine<br>`chan-dung-madeleine` | Marie-Guillemine Benoist | 1800 | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:Portrait_d%27une_femme_noire_-_Marie-Guillemine_Benoist_Mus%C3%A9e_du_Louvre_Peintures_INV_2508.jpg) | Public domain |
 | 10 | Tự họa với cành hoa trà<br>`tu-hoa-voi-canh-hoa-tra` | Paula Modersohn-Becker | 1906–1907 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Paula_Modersohn-Becker_-_Selbstbildnis_mit_Kamelienzweig_%28ca._1907%29.jpg) | Public domain |
 
-## Tranh luyện mắt (95 bức)
+## Tranh luyện mắt (96 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -307,7 +307,7 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 17 | Ngô Quyền trên sông Bạch Đằng<br>`ngo-quyen-tren-song-bach-dang` | Nghệ nhân làng Đông Hồ | không rõ năm | Tranh dân gian Việt Nam | [Commons](https://commons.wikimedia.org/wiki/File:Ng%C3%B4_Quy%E1%BB%81n_%C4%91%E1%BA%A1i_ph%C3%A1_qu%C3%A2n_Nam_H%C3%A1n_tr%C3%AAn_s%C3%B4ng_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng.jpg) | Public domain |
 | 18 | Tự họa: Ẩn dụ về Hội họa<br>`tu-hoa-an-du-ve-hoi-hoa` | Artemisia Gentileschi | 1638–1639 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg) | Public domain |
 
-### Giai đoạn 5, đợt 4 (13 bức)
+### Giai đoạn 5, đợt 4 (14 bức)
 
 | # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
 |---|---|---|---|---|---|---|
@@ -324,3 +324,4 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 11 | Sóng ở Matsushima<br>`song-o-matsushima` | Tawaraya Sōtatsu | khoảng thập niên 1620 | Rinpa | [Commons](https://commons.wikimedia.org/wiki/File:SotatsuScreen1.jpg) | Public domain |
 | 12 | Gió thông muôn khe<br>`gio-thong-muon-khe` | Lý Đường (Li Tang) | 1124 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg) | Public domain |
 | 13 | Laila và Majnun ở trường học<br>`laila-va-majnun-o-truong-hoc` | Shaikh Zada | 1524–1525 | Tiểu họa Ba Tư | [The Met](https://www.metmuseum.org/art/collection/search/446603) | CC0 |
+| 14 | Cơn ác mộng<br>`con-ac-mong` | Henry Fuseli | 1781 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg) | Public domain |

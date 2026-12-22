@@ -1,0 +1,28 @@
+ten: Cơn ác mộng
+tacGia: Henry Fuseli
+nam: "1781"
+truongPhai: lang-man
+truongPhaiGanDung:
+  - baroque
+  - tan-co-dien
+
+viSao:
+  - Vẽ giấc mơ và nỗi sợ, những thứ mắt thường không thấy được.
+  - Con quỷ ngồi trên ngực người ngủ, như bước ra từ chuyện dân gian.
+  - Người phụ nữ sáng trắng giữa căn phòng tối, càng làm cảnh thêm rợn.
+luuY: Sáng tối mạnh dễ làm bạn nghĩ tới Baroque. Hãy nhìn đề tài. Ngày xưa người ta tin rằng ác mộng là do một con quỷ đè lên ngực người ngủ.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg/3840px-Johann_Heinrich_F%C3%BCssli_-_The_Nightmare_55.5.A-d1-2019-04-15.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ mặc váy trắng nằm ngửa, đầu và tay thõng khỏi giường. Một con quỷ lông lá ngồi trên người cô, nhìn ra ngoài. Đầu ngựa mắt trắng dã ló qua tấm rèm đỏ sẫm.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Nightmare"
+    url: https://en.wikipedia.org/wiki/The_Nightmare
+  - id: fuseli
+    ten: "Wikipedia: Henry Fuseli"
+    url: https://en.wikipedia.org/wiki/Henry_Fuseli
