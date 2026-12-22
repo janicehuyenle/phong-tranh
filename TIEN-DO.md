@@ -12,7 +12,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 
 ## Việc còn lại
 
-1. Đợt 3: danh sách đã soạn (xem mục "Đợt 3" bên dưới), chờ chủ dự án duyệt rồi mới viết bài.
+1. Đợt 3: danh sách đã được chủ dự án duyệt (xem mục "Đợt 3" bên dưới). Việc tiếp theo: viết 10 bài và 18 tranh luyện mắt.
 2. Đợt 4 làm tương tự, để tới khoảng 50 bài.
 3. Chủ dự án thử đợt 2 trên iPhone. Đến giờ các bài này mới được xem ở khổ điện thoại trên máy tính.
 
@@ -42,7 +42,7 @@ Các ảnh này rộng từ 1.100 điểm trở xuống nên phóng to sẽ mề
 - Sáu quả hồng: 593 × 558 (luyện mắt)
 - Shah Jahan trên ngai Công: 745 × 953 (luyện mắt)
 
-## Đợt 3: danh sách đề xuất (CHỜ CHỦ DỰ ÁN DUYỆT)
+## Đợt 3: danh sách đã duyệt ngày 22/12/2026, chưa viết bài
 
 Soạn ngày 22/12/2026. Chưa viết bài nào. Ảnh và giấy phép đã tra trên Commons. Năm và tác giả ghi tạm, phải đối chiếu nguồn bảo tàng khi viết bài.
 
