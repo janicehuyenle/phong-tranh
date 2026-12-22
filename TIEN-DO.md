@@ -9,13 +9,12 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
 - Giai đoạn 5 (thêm nội dung) đã xong 3 trên 4 đợt.
 - App có 40 bài học, 82 tranh luyện mắt, 22 trường phái, 20 kỹ thuật và 21 cặp so sánh.
-- Đợt 3 mới nằm trên máy, chưa đưa lên mạng. Chờ chủ dự án đồng ý.
+- Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 
 ## Việc còn lại
 
-1. Hỏi chủ dự án, rồi đưa đợt 3 lên mạng (push).
-2. Chủ dự án thử đợt 2 và đợt 3 trên iPhone. Đến giờ các bài này mới được xem ở khổ điện thoại trên máy tính.
-3. Đợt 4, để tới khoảng 50 bài: soạn danh sách, chờ chủ dự án duyệt, rồi mới viết.
+1. Chủ dự án thử đợt 2 và đợt 3 trên iPhone. Đến giờ các bài này mới được xem ở khổ điện thoại trên máy tính.
+2. Đợt 4, để tới khoảng 50 bài: soạn danh sách, chờ chủ dự án duyệt, rồi mới viết.
 
 ### Trường phái còn ít tranh luyện mắt
 
