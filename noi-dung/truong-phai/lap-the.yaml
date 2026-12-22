@@ -1,0 +1,25 @@
+ten: Lập thể
+thoiGian: Từ khoảng 1907, Paris
+nam:
+  tu: 1907
+  den: 1925
+giaiThich: Picasso và Braque khởi xướng. Thay vì đứng yên một chỗ mà vẽ, họa sĩ bẻ đồ vật thành từng mảng,
+  rồi ghép nhiều góc nhìn vào cùng một bức. Tên gọi đến từ một nhà phê bình, người thấy mọi thứ trong tranh
+  Braque biến thành "hình khối".
+
+dauHieu:
+  - Đồ vật vỡ thành mảng có cạnh, chồng lên nhau
+  - Một món đồ được nhìn từ nhiều phía cùng lúc
+  - Vẫn tìm ra được đàn, chai, tờ báo, mặt người
+  - Không gian dẹt, ít chiều sâu
+
+nguon:
+  - id: tate
+    ten: "Tate: Cubism"
+    url: https://www.tate.org.uk/art/art-terms/c/cubism
+  - id: ng-cubist
+    ten: "National Gallery, London: Cubist"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/cubist
+  - id: wiki
+    ten: "Wikipedia: Cubism"
+    url: https://en.wikipedia.org/wiki/Cubism

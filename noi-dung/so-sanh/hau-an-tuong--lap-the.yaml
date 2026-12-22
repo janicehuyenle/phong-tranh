@@ -1,0 +1,32 @@
+haiBen:
+  - hau-an-tuong
+  - lap-the
+tranh:
+  - nui-sainte-victoire
+  - tinh-vat-voi-khan-ban-ke-o
+viSaoNham: Cả hai dựng tranh bằng những mảng màu có cạnh. Các họa sĩ Lập thể học trực tiếp từ Cézanne.
+
+tieuChi:
+  - ten: Hình còn nguyên không
+    trai: Còn. Núi vẫn là núi
+    phai: Vỡ thành mảng rồi ghép lại
+  - ten: Chỗ đứng của người vẽ
+    trai: Gần như một chỗ
+    phai: Nhiều chỗ cùng lúc
+  - ten: Nét cọ
+    trai: Lộ rõ, đi cùng một nhịp
+    phai: Hay phẳng, cạnh cắt sắc
+  - ten: Đề tài
+    trai: Phong cảnh, người, tĩnh vật
+    phai: Hay gặp đàn, chai, báo, ly cốc
+
+meo: Thử lấy tay vẽ lại đường viền của một món đồ. Vẽ được trọn vòng thì nghĩ tới Hậu Ấn tượng. Cứ bị đứt và lệch thì
+  nghĩ tới Lập thể.
+
+nguon:
+  - id: tate
+    ten: "Tate: Cubism"
+    url: https://www.tate.org.uk/art/art-terms/c/cubism
+  - id: cezanne
+    ten: "Wikipedia: Paul Cézanne"
+    url: https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne

@@ -1,0 +1,26 @@
+ten: Vệ Nữ trang điểm
+tacGia: François Boucher
+nam: "1751"
+truongPhai: rococo
+truongPhaiGanDung: [baroque]
+
+viSao:
+  - Da hồng, rèm lụa xanh, thần tình yêu bé xíu vây quanh.
+  - Đường cong ở khắp nơi, từ ghế tới rèm.
+  - Thần thoại chỉ là cái cớ để vẽ cảnh đẹp và êm.
+luuY: Tranh vẽ cho phòng tắm của bà Pompadour, người tình của vua Louis XV.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Toilet_of_Venus,_by_Fran%C3%A7ois_Boucher.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/c/c5/The_Toilet_of_Venus%2C_by_Fran%C3%A7ois_Boucher.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Thần Vệ Nữ ngồi trên ghế dài phủ lụa, các thần tình yêu nhỏ chải tóc cho nàng, có chim bồ câu trắng.
+
+nguon:
+  - id: met
+    ten: "The Met (API mở): The Toilette of Venus"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/435739
+  - id: wiki
+    ten: "Wikipedia: The Toilet of Venus (Boucher)"
+    url: https://en.wikipedia.org/wiki/The_Toilet_of_Venus_(Boucher)

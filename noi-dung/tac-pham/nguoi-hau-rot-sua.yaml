@@ -1,0 +1,117 @@
+ten: Người hầu rót sữa
+tenGoc: Het melkmeisje
+ngonNguGoc: nl
+hoaSi: vermeer
+nam:
+  hienThi: khoảng 1660
+  tu: 1657
+  den: 1661
+
+kichThuoc:
+  cao: 45.5
+  rong: 41
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Rijksmuseum, Amsterdam, Hà Lan
+truongPhai: ha-lan
+
+kyThuat:
+  - chiaroscuro
+
+mauTuong: "#3b3a30"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/2/20/Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Trong căn phòng tường trắng, một người phụ nữ khỏe khoắn mặc áo vàng, tạp dề xanh đang rót sữa vào bát
+    đất. Trên bàn có giỏ bánh mì. Ánh sáng vào từ cửa sổ bên trái.
+
+cauMoDau: Cả căn phòng im lặng để nghe tiếng sữa chảy.
+
+quanSat:
+  - hoi: Trong tranh, thứ gì đang chuyển động?
+    goiY: Chỉ có một thứ.
+  - hoi: Ánh sáng đến từ đâu, và nó làm bức tường ra sao?
+    goiY: So bên trái với bên phải của tường.
+
+chiTiet:
+  - id: dong-sua
+    ten: Dòng sữa
+    x: 33.5
+    y: 58
+    phong: 5
+    loi: Thứ duy nhất đang động. Hai đường chéo của bức tranh gặp nhau ở cổ tay phải của chị, ngay phía trên.
+  - id: banh-mi
+    ten: Bánh mì
+    x: 33
+    y: 68
+    phong: 3.4
+    loi: Lại gần sẽ thấy hàng trăm chấm sáng li ti. Vermeer dùng chúng để tả nắng lấp lánh trên vỏ bánh.
+  - id: cai-dinh
+    ten: Cái đinh trên tường
+    x: 47
+    y: 6
+    phong: 6
+    loi: Một cái đinh và vài lỗ thủng. Bức tường trống mà vẫn có dấu vết của người ở.
+  - id: lo-suoi
+    ten: Lò sưởi chân
+    x: 85
+    y: 87
+    phong: 4
+    loi: Hộp gỗ này đựng than để sưởi chân. Viên gạch men phía sau có hình thần tình yêu Cupid.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Tên quen gọi là "cô gái vắt sữa", nhưng chị là người hầu làm việc bếp. Vermeer vẽ bức này khi
+      còn chưa tới ba mươi tuổi.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Năm 2022, Rijksmuseum soi thấy trên tường, sau đầu chị, từng có một giá treo bình. Chỗ góc dưới từng có
+      một cái giỏ. Vermeer đã vẽ đè lên cả hai, để lại bức tường trống.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Một nhà nghiên cứu cho rằng chị đang làm bánh pudding từ bánh mì cũ và sữa. Rót phải thật đều tay, vì sai
+      lượng là hỏng.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Tranh Hà Lan thời ấy hay vẽ người hầu lười biếng hoặc lẳng lơ. Vermeer vẽ chị đứng vững như một pho
+      tượng, chăm chú vào việc. Một công việc bình thường bỗng thành trang trọng.
+    nguon:
+      - rijks
+      - wiki
+
+kyThuatTrongTranh:
+  chiaroscuro: Nắng từ cửa sổ chiếu lên trán, vai và cánh tay, nửa mặt kia chìm trong bóng. Nhờ vậy thân người có
+    khối, trông nặng và thật.
+
+kyThuatGanDung:
+  - men-son-dau
+  - impasto
+  - net-co-roi
+  - but-phap-tu-do
+  - sfumato
+  - tenebrism
+  - phoi-canh-tuyen-tinh
+
+cauHoiNhanh:
+  hoi: Vermeer đã xóa thứ gì khỏi bức tường sau lưng chị?
+  dung: Một giá treo bình
+  sai:
+    - Một tấm bản đồ
+    - Một cửa sổ thứ hai
+    - Một chiếc gương
+  giaiThich: Ảnh chụp khoa học năm 2022 cho thấy giá treo bình nằm dưới lớp sơn. Bỏ nó đi, mắt ta chỉ còn nhìn chị.
+
+nguon:
+  - id: rijks
+    ten: "Rijksmuseum: The Milkmaid"
+    url: https://www.rijksmuseum.nl/en/collection/SK-A-2344
+  - id: wiki
+    ten: "Wikipedia: The Milkmaid (Vermeer)"
+    url: https://en.wikipedia.org/wiki/The_Milkmaid_(Vermeer)

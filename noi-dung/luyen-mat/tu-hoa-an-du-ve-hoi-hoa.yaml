@@ -1,0 +1,27 @@
+ten: "Tự họa: Ẩn dụ về Hội họa"
+tacGia: Artemisia Gentileschi
+nam: 1638–1639
+truongPhai: baroque
+truongPhaiGanDung: [ha-lan]
+
+viSao:
+  - Ánh sáng chiếu mạnh từ một phía, nền tối.
+  - Thân người vặn chéo, đang vẽ dở. Không ai ngồi yên tạo dáng.
+  - Ta như đứng ngay cạnh bà.
+luuY: Thời đó, nghề vẽ hay được vẽ thành một người phụ nữ. Artemisia là phụ nữ và là họa sĩ, nên bà vẽ luôn chính mình.
+  Không phải ai cũng chắc đây là mặt bà.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/0/05/Self-portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Người phụ nữ tóc đen, áo xanh sẫm nghiêng mình, một tay giơ cọ lên cao, tay kia cầm bảng màu. Cổ đeo dây chuyền vàng.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Self-Portrait as the Allegory of Painting"
+    url: https://en.wikipedia.org/wiki/Self-Portrait_as_the_Allegory_of_Painting
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg

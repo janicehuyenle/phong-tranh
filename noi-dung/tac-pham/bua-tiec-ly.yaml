@@ -1,0 +1,131 @@
+ten: Bữa tiệc ly
+tenGoc: L'Ultima Cena
+ngonNguGoc: it
+hoaSi: leonardo-da-vinci
+nam:
+  hienThi: khoảng 1495–1498
+  tu: 1495
+  den: 1498
+
+kichThuoc:
+  cao: 460
+  rong: 880
+chatLieu: Tempera và sơn dầu trên tường khô
+noiTrungBay: Tu viện Santa Maria delle Grazie, Milan, Ý
+truongPhai: phuc-hung
+
+kyThuat:
+  - phoi-canh-tuyen-tinh
+  - tempera
+
+mauTuong: "#3a322c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/48/The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Chúa Jesus ngồi giữa một bàn dài phủ khăn trắng, trước ba ô cửa sổ. Mười hai tông đồ ngồi hai bên,
+    chia thành bốn nhóm ba người, đang sững sốt, chỉ trỏ và thì thầm.
+
+cauMoDau: Một câu nói vừa rơi xuống bàn ăn.
+
+quanSat:
+  - hoi: Ai bình tĩnh, ai hoảng hốt?
+    goiY: So người ở giữa với hai bên.
+  - hoi: Thử đếm xem mười hai người ngồi thành mấy nhóm?
+    goiY: Tìm những khoảng hở giữa các vai áo.
+
+chiTiet:
+  - id: chua-jesus
+    ten: Chúa Jesus
+    x: 51.5
+    y: 55
+    phong: 4
+    loi: Ngài vừa nói rằng một người trong bàn sẽ phản bội mình. Thân Ngài xòe thành hình tam giác vững
+      chãi, khung cửa sáng phía sau thay cho vầng hào quang.
+  - id: judas
+    ten: Judas
+    x: 31
+    y: 57.5
+    phong: 5
+    loi: Người ngả ra sau, mặt chìm trong bóng tối. Tay ông nắm chặt túi tiền.
+  - id: ngon-tay
+    ten: Ngón tay chỉ lên trời
+    x: 58.5
+    y: 51
+    phong: 7
+    loi: Đây là Thomas. Theo Kinh Thánh, sau này chính ông không tin Chúa sống lại cho tới khi tận mắt thấy.
+  - id: khung-cua
+    ten: Khung cửa bị đục
+    x: 51
+    y: 88
+    phong: 3
+    loi: Năm 1652 người ta đục một cửa ra vào ngay giữa tranh, mất luôn phần chân của Chúa. Sau đó cửa được
+      bịt lại.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Công tước Ludovico Sforza của Milan đặt Leonardo vẽ bức này. Ông vẽ khoảng ba năm, lúc làm lúc nghỉ.
+      Bức tường ấy thuộc phòng ăn của tu viện.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Vẽ tường thời đó thường dùng fresco, tức là vẽ lên vữa còn ướt và phải thật nhanh. Leonardo thích sửa
+      tới sửa lui, nên ông vẽ trên tường đã khô. Cách này cho màu đẹp nhưng sơn không bám. Chưa đầy hai mươi
+      năm sau, tranh đã bong.
+    nguon:
+      - wiki
+      - lumen
+  - loai: giai-thoai
+    chu: Người ta kể vị tu viện trưởng than phiền Leonardo vẽ quá chậm. Ông đáp rằng mình còn đang tìm một
+      gương mặt đủ xấu xa cho Judas. Nếu tìm không ra, ông sẽ mượn mặt vị tu viện trưởng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Đợt phục chế cuối kéo dài hơn hai mươi năm, xong vào 1999. Chỉ còn chừng hai phần năm mặt tranh là
+      nét vẽ của Leonardo.
+    nguon:
+      - wiki
+      - lumen
+
+yNghia:
+  - loai: dien-giai
+    chu: Trước đó, họa sĩ hay đặt Judas ngồi riêng một phía bàn cho dễ nhận. Leonardo để ông ngồi lẫn với mọi
+      người. Kẻ phản bội trông cũng giống bất cứ ai, và bạn phải tự tìm ra.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Bốn nhóm ba người, ba ô cửa sổ. Nhiều người cho rằng số ba gợi tới Chúa Ba Ngôi trong đạo Thiên Chúa.
+    nguon:
+      - lumen
+
+kyThuatTrongTranh:
+  phoi-canh-tuyen-tinh: Các ô trần và mép tường đều chạy về một điểm, nằm ngay trên khuôn mặt Chúa. Dù nhìn từ
+    đâu, mắt bạn cũng bị kéo về đó.
+  tempera: Leonardo dùng màu keo, có pha sơn dầu, trên lớp nền khô. Đây không phải fresco, dù tranh nằm trên
+    tường.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - sfumato
+  - men-son-dau
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Vì sao bức tranh hỏng rất sớm?
+  dung: Vì vẽ trên tường khô nên sơn không bám
+  sai:
+    - Vì tu viện quét vôi đè lên
+    - Vì Leonardo pha màu với muối
+    - Vì tranh bị cháy năm 1500
+  giaiThich: Fresco vẽ trên vữa ướt thì màu ngấm vào tường. Leonardo vẽ trên nền khô, tường lại ẩm, nên sơn bong
+    dần.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Last Supper (Leonardo)"
+    url: https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)
+  - id: lumen
+    ten: "Lumen Learning, Art History II: The Last Supper"
+    url: https://courses.lumenlearning.com/suny-arthistory2/chapter/the-last-supper/

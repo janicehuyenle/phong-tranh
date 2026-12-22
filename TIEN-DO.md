@@ -7,88 +7,56 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Đang ở đâu
 
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
-- Giai đoạn 5 (thêm nội dung) đã xong 2 trên 4 đợt.
-- App có 30 bài học, 64 tranh luyện mắt, 20 trường phái, 18 kỹ thuật và 18 cặp so sánh.
+- Giai đoạn 5 (thêm nội dung) đã xong 3 trên 4 đợt.
+- App có 40 bài học, 82 tranh luyện mắt, 22 trường phái, 20 kỹ thuật và 21 cặp so sánh.
+- Đợt 3 mới nằm trên máy, chưa đưa lên mạng. Chờ chủ dự án đồng ý.
 
 ## Việc còn lại
 
-1. Đợt 3: danh sách đã được chủ dự án duyệt (xem mục "Đợt 3" bên dưới). Việc tiếp theo: viết 10 bài và 18 tranh luyện mắt.
-2. Đợt 4 làm tương tự, để tới khoảng 50 bài.
-3. Chủ dự án thử đợt 2 trên iPhone. Đến giờ các bài này mới được xem ở khổ điện thoại trên máy tính.
+1. Hỏi chủ dự án, rồi đưa đợt 3 lên mạng (push).
+2. Chủ dự án thử đợt 2 và đợt 3 trên iPhone. Đến giờ các bài này mới được xem ở khổ điện thoại trên máy tính.
+3. Đợt 4, để tới khoảng 50 bài: soạn danh sách, chờ chủ dự án duyệt, rồi mới viết.
 
 ### Trường phái còn ít tranh luyện mắt
 
 Các trường phái dưới đây có từ 2 bức trở xuống. Nên bổ sung ở đợt sau, vì ít tranh thì dễ nhớ mặt tranh thay vì tập nhìn.
 
-- Tiểu họa Mughal (2)
-- Rococo (2)
-- Tân cổ điển (2)
-- Thủy mặc Nhật Bản (2)
-- Trừu tượng (2)
+- Hội họa Joseon (2)
+- Lập thể (2)
 
 ### Đoạn còn gắn nhãn "cần kiểm tra"
 
 - **Đám cưới chuột:** Ta không biết ván đầu tiên được khắc năm nào. Gia đình nghệ nhân Nguyễn Hữu Sam kể rằng họ giữ được ván cổ của bức này, và có ván trong nhà đã hơn 400 năm.
+- **Ngày Đoan Ngọ:** Hai chú tiểu đang nhìn trộm, và chúng ta cũng đang nhìn. Họa sĩ như trêu luôn cả người xem tranh.
 - **Sự ra đời của thần Vệ Nữ:** Sau nhiều thế kỷ mà nghệ thuật châu Âu chủ yếu phục vụ nhà thờ, vẽ một nữ thần ngoại giáo khỏa thân gần bằng người thật là điều táo bạo. Đó cũng là tinh thần Phục Hưng: quay về với thần thoại và vẻ đẹp Hy Lạp, La Mã.
 - **Thiếu nữ đeo hoa tai ngọc trai:** Cô vừa ngoái lại, môi hé mở như sắp nói. Vermeer không vẽ đường sống mũi, chỉ để má và mũi hòa vào nhau trong ánh sáng.
 - **Thiếu nữ đeo hoa tai ngọc trai:** Loại đá ấy được chở từ vùng Afghanistan ngày nay và rất đắt đỏ.
+- **Tĩnh vật với khăn bàn kẻ ô:** Có người thấy các món đồ ghép lại thành đầu một con bò tót, con vật gắn với quê hương Tây Ban Nha của ông.
+- **Tĩnh vật với khăn bàn kẻ ô:** Thử ghép nhé. Cái tách ở dưới là mõm, vòng tròn đen trắng là mắt, chai bia là tai, đường cong của cây đàn bên trái là sừng.
 
 ### Ảnh gốc nhỏ
 
 Các ảnh này rộng từ 1.100 điểm trở xuống nên phóng to sẽ mềm. Nếu tìm được ảnh tốt hơn, đúng giấy phép, thì thay và tăng số trong `KHO_ANH`.
 
 - Thầy đồ Cóc: 1024 × 639 (bài học)
+- Chim trên cành khô: 1024 × 3406 (luyện mắt)
 - Đàn lợn: 640 × 458 (luyện mắt)
 - Sáu quả hồng: 593 × 558 (luyện mắt)
 - Shah Jahan trên ngai Công: 745 × 953 (luyện mắt)
 
-## Đợt 3: danh sách đã duyệt ngày 22/12/2026, chưa viết bài
+## Thay đổi so với danh sách đợt 3 đã duyệt
 
-Soạn ngày 22/12/2026. Chưa viết bài nào. Ảnh và giấy phép đã tra trên Commons. Năm và tác giả ghi tạm, phải đối chiếu nguồn bảo tàng khi viết bài.
+Không đổi bức nào. Chỉ sửa năm và tác giả theo nguồn đã đọc:
 
-### Bài học (10 bức)
+- Kiến trúc hội họa (Popova): 1916, theo trang Commons, không phải 1917–1918.
+- Núi Sainte-Victoire (Cézanne): 1902–1904. Cézanne vẽ núi này nhiều lần; đây là bức ở Philadelphia.
+- Sóc trên cây tiêu huyền: khoảng 1605–1610.
+- Tĩnh vật với đàn guitar (Gris): tháng 11 năm 1920, đọc từ chữ ký trên tranh ("11-20"). Trang bảo tàng Saint Louis chặn đọc tự động.
+- Thuần phục voi Hawa'i: khoảng 1590–1595. Tranh trải hai trang sách, ảnh này là trang trái.
+- Chim trên cành khô (Musashi): không phải bức chim bách thanh nổi tiếng. Nguồn không ghi năm, và tranh chỉ được cho là của ông.
+- Đàn gà: tranh vẽ cả gà trống và gà mái, có lẽ là mẫu "Thư hùng", không phải mẫu "Đàn gà mẹ con".
 
-| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
-|---|---|---|---|---|---|---|
-| 1 | Bữa tiệc ly | Leonardo da Vinci | khoảng 1495–1498 | Phục Hưng Ý | [Commons](https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg) | Public domain |
-| 2 | Các sứ thần | Hans Holbein Con | 1533 | Phục Hưng Bắc Âu | [Commons](https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg) | Public domain |
-| 3 | Người hầu rót sữa | Johannes Vermeer | khoảng 1660 | Hoàng kim Hà Lan | [Commons](https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg) | Public domain |
-| 4 | Dung Tất trai | Nghê Toản (Ni Zan) | 1372 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:Ni_Zan._The_Rongxi_Studio.1372._74,7x35,3._National_Palace_Museum,_Taipei.jpg) | Public domain |
-| 5 | Sóc trên cây tiêu huyền | Abu'l Hasan (có thể cùng Mansur) | khoảng 1610 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg) | Public domain |
-| 6 | Ngày Đoan Ngọ | Shin Yun-bok | đầu thế kỷ 19 | Hội họa Joseon (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Hyewon-Danopungjeong.jpg) | Public domain |
-| 7 | Tắm cho bé | Mary Cassatt | 1893 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_The_Child%27s_Bath_-_Google_Art_Project.jpg) | Public domain |
-| 8 | Núi Sainte-Victoire | Paul Cézanne | khoảng 1902–1906 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_Mont_Sainte-Victoire.jpg) | Public domain |
-| 9 | Mười bức lớn nhất, số 7 | Hilma af Klint | 1907 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_%E2%80%94_The_Ten_Largest_%E2%80%94_Number_7_Adulthood.jpg) | Public domain |
-| 10 | Tĩnh vật với khăn bàn kẻ ô | Juan Gris | 1915 | Lập thể (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg) | CC0 |
-
-### Tranh luyện mắt (18 bức)
-
-| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
-|---|---|---|---|---|---|---|
-| 1 | Thuần phục voi Hawa'i | Basawan và Chitra | khoảng 1590 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:Akbar_domptant_l%27%C3%A9l%C3%A9phant_Hawai.jpg) | Public domain |
-| 2 | Tắc kè hoa | Mansur | khoảng 1612 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:Mansur._A_Chameleon._1612,_Royal_Collection,_Windsor_Castle..jpg) | Public domain |
-| 3 | Cô gái đọc sách | Jean-Honoré Fragonard | khoảng 1769 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Jean_Honor%C3%A9_Fragonard,_Young_Girl_Reading,_c._1769,_NGA_46303.jpg) | CC0 |
-| 4 | Vệ Nữ trang điểm | François Boucher | 1751 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:The_Toilet_of_Venus,_by_Fran%C3%A7ois_Boucher.jpg) | Public domain |
-| 5 | Marie Antoinette với hoa hồng | Élisabeth Vigée Le Brun | 1783 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg) | Public domain |
-| 6 | Cái chết của Socrates | Jacques-Louis David | 1787 | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg) | Public domain |
-| 7 | Bà Récamier | Jacques-Louis David | 1800 | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:Juliette_R%C3%A9camier,_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg) | Public domain |
-| 8 | Phong cảnh mùa đông | Sesshū Tōyō | cuối thế kỷ 15 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:SesshuShuutouTou.jpg) | Public domain |
-| 9 | Chim trên cành khô | Miyamoto Musashi | thế kỷ 17 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:Bird_on_Branch_by_Miyamoto_Musashi.jpg) | Public domain |
-| 10 | Trắng trên trắng | Kazimir Malevich | 1918 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:White_on_White_%28Malevich,_1918%29.png) | Public domain |
-| 11 | Kiến trúc hội họa | Lyubov Popova | khoảng 1917–1918 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:Painterly_Architectonic_-_Lyubov_Popova.jpg) | Public domain |
-| 12 | Người lữ hành | Lyubov Popova | 1915 | Lập thể (mới) | [Commons](https://commons.wikimedia.org/wiki/File:%27The_Traveler%27_by_Liubov_Popova,_Norton_Simon_Museum.JPG) | Public domain |
-| 13 | Tĩnh vật với đàn guitar | Juan Gris | cần tra | Lập thể (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Still_Life_with_Guitar_-_9-1940_-_Saint_Louis_Art_Museum.jpg) | Public domain |
-| 14 | Lớp học làng | Kim Hong-do | cuối thế kỷ 18 | Hội họa Joseon (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Danwon_Seodang.jpg) | Public domain |
-| 15 | Núi Inwang sau mưa | Jeong Seon | 1751 | Hội họa Joseon (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Inwangjesaekdo.jpg) | Public domain |
-| 16 | Đàn gà | Nghệ nhân làng Đông Hồ | không rõ năm | Tranh dân gian Việt Nam | [Commons](https://commons.wikimedia.org/wiki/File:Rooster_and_hen,_Dong_Ho_picture,_paper_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC05287.JPG) | CC0 |
-| 17 | Ngô Quyền trên sông Bạch Đằng | Nghệ nhân làng Đông Hồ | không rõ năm | Tranh dân gian Việt Nam | [Commons](https://commons.wikimedia.org/wiki/File:Ng%C3%B4_Quy%E1%BB%81n_%C4%91%E1%BA%A1i_ph%C3%A1_qu%C3%A2n_Nam_H%C3%A1n_tr%C3%AAn_s%C3%B4ng_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng.jpg) | Public domain |
-| 18 | Tự họa: Ẩn dụ về Hội họa | Artemisia Gentileschi | khoảng 1638–1639 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg) | Public domain |
-
-### Khi làm đợt này
-
-- Trường phái mới: Hội họa Joseon (Triều Tiên) và Lập thể. Mỗi cái có 2 tranh luyện mắt và cần ít nhất 1 cặp so sánh. Gợi ý: Joseon – Sơn thủy Trung Quốc, Lập thể – Trừu tượng, Lập thể – Hậu Ấn tượng.
-- Xem lại `truongPhaiGanDung` của tranh cũ, nhất là tranh Sơn thủy, Trừu tượng và Hậu Ấn tượng.
-- Tra ảnh Commons: ô tìm kiếm hay quá tải. Nên hỏi thẳng tên file hoặc thể loại, gộp nhiều file vào một yêu cầu, nghỉ giữa các lần.
+Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh lớn liền nhau. Ảnh gốc rộng quá 3840 điểm thì dùng bản 3840px, vẫn dư cho app.
 
 ## Thay đổi so với danh sách đợt 2 đã duyệt
 
@@ -130,9 +98,9 @@ Soạn ngày 22/12/2026. Chưa viết bài nào. Ảnh và giấy phép đã tra
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 94 bức: 87 ảnh Public domain, 7 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 122 bức: 112 ảnh Public domain, 10 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
-## Bài học (30 bức, xếp theo lộ trình)
+## Bài học (40 bức, xếp theo lộ trình)
 
 ### Bức mẫu, giai đoạn 1 (10 bức)
 
@@ -179,7 +147,22 @@ Tổng cộng 94 bức: 87 ảnh Public domain, 7 ảnh CC0. Giấy phép ghi th
 | 9 | Composition VIII<br>`composition-viii` | Wassily Kandinsky | 1923 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_Composition_VIII.jpg) | Public domain |
 | 10 | Thầy đồ Cóc<br>`thay-do-coc` | Nghệ nhân làng Đông Hồ | không rõ năm khắc ván | Tranh dân gian Việt Nam | [Commons](https://commons.wikimedia.org/wiki/File:%E1%BA%BEch_%C4%91i_h%E1%BB%8Dc.JPG) | Public domain |
 
-## Tranh luyện mắt (64 bức)
+### Giai đoạn 5, đợt 3 (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Bữa tiệc ly<br>`bua-tiec-ly` | Leonardo da Vinci | khoảng 1495–1498 | Phục Hưng Ý | [Commons](https://commons.wikimedia.org/wiki/File:The_Last_Supper_-_Leonardo_Da_Vinci_-_High_Resolution_32x16.jpg) | Public domain |
+| 2 | Ngày Đoan Ngọ<br>`ngay-doan-ngo` | Shin Yun-bok | cuối thế kỷ 18 – đầu thế kỷ 19 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Hyewon-Danopungjeong.jpg) | Public domain |
+| 3 | Người hầu rót sữa<br>`nguoi-hau-rot-sua` | Johannes Vermeer | khoảng 1660 | Hoàng kim Hà Lan (thời Baroque) | [Commons](https://commons.wikimedia.org/wiki/File:Johannes_Vermeer_-_Het_melkmeisje_-_Google_Art_Project.jpg) | Public domain |
+| 4 | Núi Sainte-Victoire<br>`nui-sainte-victoire` | Paul Cézanne | 1902–1904 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_Mont_Sainte-Victoire.jpg) | Public domain |
+| 5 | Tĩnh vật với khăn bàn kẻ ô<br>`tinh-vat-voi-khan-ban-ke-o` | Juan Gris | 1915 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg) | CC0 |
+| 6 | Dung Tất trai<br>`dung-tat-trai` | Nghê Toản | 1372 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:Ni_Zan._The_Rongxi_Studio.1372._74,7x35,3._National_Palace_Museum,_Taipei.jpg) | Public domain |
+| 7 | Các sứ thần<br>`cac-su-than` | Hans Holbein Con | 1533 | Phục Hưng Bắc Âu | [Commons](https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg) | Public domain |
+| 8 | Tắm cho bé<br>`tam-cho-be` | Mary Cassatt | 1893 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_The_Child%27s_Bath_-_Google_Art_Project.jpg) | Public domain |
+| 9 | Sóc trên cây tiêu huyền<br>`soc-tren-cay-tieu-huyen` | Abu'l Hasan | khoảng 1605–1610 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:6Abu%27l_Hasan_Squirrels_in_a_Plane_Tree,_ca._1610,_India_Office_Library_and_Records,_London.jpg) | Public domain |
+| 10 | Mười bức lớn nhất, số 7<br>`muoi-buc-lon-nhat-so-7` | Hilma af Klint | 1907 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_%E2%80%94_The_Ten_Largest_%E2%80%94_Number_7_Adulthood.jpg) | Public domain |
+
+## Tranh luyện mắt (82 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -261,3 +244,26 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 16 | Shah Jahan trên ngai Công<br>`shah-jahan-tren-ngai-cong` | có lẽ là Govardhan | khoảng 1635 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:Shah_Jahan_op_de_pauwentroon.jpg) | Public domain |
 | 17 | Tàu chiến Temeraire<br>`tau-chien-temeraire` | J. M. W. Turner | 1838 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg) | Public domain |
 | 18 | Triều đình Gayumars<br>`trieu-dinh-gayumars` | được cho là của Sultan Muhammad | thập niên 1520 | Tiểu họa Ba Tư | [Commons](https://commons.wikimedia.org/wiki/File:Court_of_Gayumars_Persian_miniature.jpg) | Public domain |
+
+### Giai đoạn 5, đợt 3 (18 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Thuần phục voi Hawa'i<br>`thuan-phuc-voi-hawai` | Basawan và Chetar | khoảng 1590–1595 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:Akbar_domptant_l%27%C3%A9l%C3%A9phant_Hawai.jpg) | Public domain |
+| 2 | Tắc kè hoa<br>`tac-ke-hoa` | Mansur | khoảng 1612 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:Mansur._A_Chameleon._1612,_Royal_Collection,_Windsor_Castle..jpg) | Public domain |
+| 3 | Cô gái đọc sách<br>`co-gai-doc-sach` | Jean-Honoré Fragonard | khoảng 1769 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Jean_Honor%C3%A9_Fragonard,_Young_Girl_Reading,_c._1769,_NGA_46303.jpg) | CC0 |
+| 4 | Vệ Nữ trang điểm<br>`ve-nu-trang-diem` | François Boucher | 1751 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:The_Toilet_of_Venus,_by_Fran%C3%A7ois_Boucher.jpg) | Public domain |
+| 5 | Marie Antoinette với hoa hồng<br>`marie-antoinette-voi-hoa-hong` | Élisabeth Vigée Le Brun | 1783 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg) | Public domain |
+| 6 | Cái chết của Socrates<br>`cai-chet-cua-socrates` | Jacques-Louis David | 1787 | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg) | Public domain |
+| 7 | Bà Récamier<br>`ba-recamier` | Jacques-Louis David | 1800 | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:Juliette_R%C3%A9camier,_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg) | Public domain |
+| 8 | Phong cảnh mùa đông<br>`phong-canh-mua-dong` | Sesshū Tōyō | cuối thế kỷ 15 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:SesshuShuutouTou.jpg) | Public domain |
+| 9 | Chim trên cành khô<br>`chim-tren-canh-kho` | Miyamoto Musashi | thế kỷ 17 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:Bird_on_Branch_by_Miyamoto_Musashi.jpg) | Public domain |
+| 10 | Trắng trên trắng<br>`trang-tren-trang` | Kazimir Malevich | 1918 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:White_on_White_%28Malevich,_1918%29.png) | Public domain |
+| 11 | Kiến trúc hội họa<br>`kien-truc-hoi-hoa` | Lyubov Popova | 1916 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:Painterly_Architectonic_-_Lyubov_Popova.jpg) | Public domain |
+| 12 | Người lữ hành<br>`nguoi-lu-hanh` | Lyubov Popova | 1915 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:%27The_Traveler%27_by_Liubov_Popova,_Norton_Simon_Museum.JPG) | Public domain |
+| 13 | Tĩnh vật với đàn guitar<br>`tinh-vat-voi-dan-guitar` | Juan Gris | tháng 11 năm 1920 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Still_Life_with_Guitar_-_9-1940_-_Saint_Louis_Art_Museum.jpg) | Public domain |
+| 14 | Lớp học làng<br>`lop-hoc-lang` | Kim Hong-do | cuối thế kỷ 18 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Danwon_Seodang.jpg) | Public domain |
+| 15 | Núi Inwang sau mưa<br>`nui-inwang-sau-mua` | Jeong Seon | 1751 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Inwangjesaekdo.jpg) | Public domain |
+| 16 | Đàn gà<br>`dan-ga` | Nghệ nhân làng Đông Hồ | không rõ năm | Tranh dân gian Việt Nam | [Commons](https://commons.wikimedia.org/wiki/File:Rooster_and_hen,_Dong_Ho_picture,_paper_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC05287.JPG) | CC0 |
+| 17 | Ngô Quyền trên sông Bạch Đằng<br>`ngo-quyen-tren-song-bach-dang` | Nghệ nhân làng Đông Hồ | không rõ năm | Tranh dân gian Việt Nam | [Commons](https://commons.wikimedia.org/wiki/File:Ng%C3%B4_Quy%E1%BB%81n_%C4%91%E1%BA%A1i_ph%C3%A1_qu%C3%A2n_Nam_H%C3%A1n_tr%C3%AAn_s%C3%B4ng_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng.jpg) | Public domain |
+| 18 | Tự họa: Ẩn dụ về Hội họa<br>`tu-hoa-an-du-ve-hoi-hoa` | Artemisia Gentileschi | 1638–1639 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_%28La_Pittura%29_-_Artemisia_Gentileschi.jpg) | Public domain |

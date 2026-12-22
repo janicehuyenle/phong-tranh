@@ -1,0 +1,132 @@
+ten: Tĩnh vật với khăn bàn kẻ ô
+tenGoc: Nature morte à la nappe à carreaux
+ngonNguGoc: fr
+hoaSi: juan-gris
+nam:
+  hienThi: "1915"
+  tu: 1915
+  den: 1915
+
+kichThuoc:
+  cao: 116.2
+  rong: 89.2
+chatLieu: Sơn dầu và chì trên vải
+noiTrungBay: Bảo tàng Met, New York, Mỹ
+truongPhai: lap-the
+
+kyThuat:
+  - nhieu-goc-nhin
+  - hinh-hoc
+
+mauTuong: "#2b3a35"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/7e/Still_Life_with_Checked_Tablecloth_MET_DP332907_ms.jpg
+  giayPhep: CC0
+  ghiCong: Wikimedia Commons
+  moTa: Khăn bàn kẻ ô xanh, đỏ, trắng dựng đứng giữa nền tối. Trên đó chồng chéo chùm nho xanh, chai rượu vang, chai bia,
+    ly cốc và tờ báo có chữ LE JOURNAL.
+
+cauMoDau: Một bàn đồ ăn, và có thể một con bò đang nhìn bạn.
+
+quanSat:
+  - hoi: Kể tên năm món đồ bạn tìm được.
+    goiY: Bắt đầu từ chùm nho, rồi đi vòng quanh.
+  - hoi: Giờ lùi ra xa. Các món đồ có ghép thành một khuôn mặt không?
+    goiY: Tìm con mắt tròn đen trắng ở bên trái trước.
+
+chiTiet:
+  - id: chum-nho
+    ten: Chùm nho
+    x: 48
+    y: 31
+    phong: 3
+    loi: Thứ duy nhất tròn trịa như thật. Mọi thứ quanh nó đều bị cắt cạnh.
+  - id: chu-eau
+    ten: Ba chữ cái
+    x: 62
+    y: 26
+    phong: 4
+    loi: Nhãn chai chỉ còn chữ "eau", tiếng Pháp nghĩa là nước. Nhưng trong chai là rượu vang đỏ.
+  - id: to-bao
+    ten: Tờ báo
+    x: 77
+    y: 70
+    phong: 2.2
+    loi: Chữ LE JOURNAL trông như in, thật ra vẽ tay. Tờ báo rất hay gặp trong tranh Lập thể.
+  - id: vong-tron
+    ten: Vòng tròn đen trắng
+    x: 33
+    y: 50
+    phong: 4
+    loi: Miệng tròn nhìn từ trên xuống, còn phần thân bên dưới lại nhìn từ bên cạnh. Lùi ra xa, nó thành con mắt.
+  - id: chai-bia
+    ten: Chai bia
+    x: 81
+    y: 42
+    phong: 3
+    loi: Nhãn vẽ tỉ mỉ. Miệng chai lại tròn xoe vì được nhìn từ phía trên.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Gris là người Tây Ban Nha sống ở Paris. Ông vẽ bức này vào tháng 3 năm 1915, giữa Thế chiến thứ nhất.
+    nguon:
+      - wiki
+      - met
+  - loai: du-kien
+    chu: Cũng tháng đó, ông viết thư cho người bán tranh của mình. Ông mừng vì tranh đã liền thành một khối, không còn
+      là bản kê đồ vật nữa.
+    nguon:
+      - wiki
+  - loai: giai-thoai
+    chu: Ông mê hình tam giác. Bạn ông kể, một lần thấy cái ly hình tam giác, ông reo lên rằng cuối cùng hội họa cũng
+      ảnh hưởng tới đời sống.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Năm 2014, tranh được bán với giá 34,8 triệu bảng, cao nhất từ trước tới lúc đó cho một bức của Gris. Người mua
+      là bảo tàng Met.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Có người thấy các món đồ ghép lại thành đầu một con bò tót, con vật gắn với quê hương Tây Ban Nha của ông.
+    nguon:
+      - wiki
+    canKiemTra: true
+  - loai: dien-giai
+    chu: Thử ghép nhé. Cái tách ở dưới là mõm, vòng tròn đen trắng là mắt, chai bia là tai, đường cong của cây đàn bên trái
+      là sừng.
+    canKiemTra: true
+  - loai: dien-giai
+    chu: Lập thể không phá đồ vật cho vui. Bạn biết cái chai tròn ở miệng và thẳng ở thân, nên họa sĩ cho bạn thấy cả hai
+      cùng lúc.
+    nguon:
+      - tate
+
+kyThuatTrongTranh:
+  nhieu-goc-nhin: Khăn bàn nhìn từ trên xuống, chai nhìn từ bên cạnh, miệng chai lại nhìn từ trên. Tất cả nằm chung một
+    bức.
+  hinh-hoc: Đếm thử tam giác. Góc khăn, góc bàn, tờ báo cắt chéo, chỗ nào cũng có.
+
+cauHoiNhanh:
+  hoi: Dấu hiệu nào cho biết đây là tranh Lập thể?
+  dung: Đồ vật nhìn từ nhiều phía cùng lúc
+  sai:
+    - Màu loang nhẹ như sương
+    - Vàng lá dát trên nền
+    - Nét mực nhanh trên giấy trống
+  giaiThich: Chai thấy cả thân lẫn miệng tròn. Đứng yên một chỗ thì không thể thấy cả hai như vậy.
+
+nguon:
+  - id: met
+    ten: "The Met (API mở): Still Life with Checked Tablecloth"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/646469
+  - id: wiki
+    ten: "Wikipedia: Still Life with Checked Tablecloth"
+    url: https://en.wikipedia.org/wiki/Still_Life_with_Checked_Tablecloth
+  - id: tate
+    ten: "Tate: Cubism"
+    url: https://www.tate.org.uk/art/art-terms/c/cubism

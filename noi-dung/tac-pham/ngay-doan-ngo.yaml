@@ -1,0 +1,126 @@
+ten: Ngày Đoan Ngọ
+tenGoc: 단오풍정
+ngonNguGoc: ko
+hoaSi: shin-yun-bok
+nam:
+  hienThi: cuối thế kỷ 18 – đầu thế kỷ 19
+  tu: 1775
+  den: 1813
+
+kichThuoc:
+  cao: 28.2
+  rong: 35.2
+chatLieu: Mực và màu nhạt trên giấy
+noiTrungBay: Bảo tàng Kansong, Seoul, Hàn Quốc
+truongPhai: joseon
+
+kyThuat:
+  - muc-mau-nhat
+
+mauTuong: "#45424c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Hyewon-Danopungjeong.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/f9/Hyewon-Danopungjeong.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Bên suối, một phụ nữ váy đỏ áo vàng đứng trên xích đu. Hai người khác ngồi trên dốc, một người sửa bím tóc
+    dài. Bốn phụ nữ tắm và gội đầu dưới suối. Sau tảng đá bên trái, hai chú tiểu nhìn trộm.
+
+cauMoDau: Một ngày hiếm hoi được ra ngoài chơi.
+
+quanSat:
+  - hoi: Màu nào kéo mắt bạn tới đầu tiên?
+    goiY: Cả bức chỉ có một chỗ đỏ rực.
+  - hoi: Có ai đang nhìn trộm không?
+    goiY: Tìm sau tảng đá.
+
+chiTiet:
+  - id: xich-du
+    ten: Người đánh đu
+    x: 65
+    y: 37
+    phong: 2.4
+    loi: Áo vàng, váy đỏ, một chân đặt lên bàn đu. Đánh đu là trò chơi của phụ nữ trong ngày Đoan Ngọ.
+  - id: chu-tieu
+    ten: Hai chú tiểu
+    x: 17
+    y: 24
+    phong: 5
+    loi: Hai chú tiểu trẻ nấp sau đá, cười tủm tỉm. Nhờ họ mà cảnh thành chuyện hóm hỉnh.
+  - id: bim-toc
+    ten: Bím tóc dài
+    x: 79.5
+    y: 22
+    phong: 4
+    loi: Cô đang sửa bím tóc độn. Quấn lên đầu, nó thành búi tóc lớn như của những người khác trong tranh.
+  - id: tam-suoi
+    ten: Bên dòng suối
+    x: 25
+    y: 80
+    phong: 2.2
+    loi: Gội đầu ngày này là tục lệ. Người ta dùng nước nấu xương bồ, một loại cây thơm, và tin rằng tóc sẽ bóng mượt.
+  - id: goi-do
+    ten: Người đội gói đồ
+    x: 88.5
+    y: 62
+    phong: 2.6
+    loi: Cô mang đồ ăn tới cho cả nhóm. Lưng quay về phía ta, cô dẫn mắt ta đi vào tranh.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đoan Ngọ là ngày 5 tháng 5 âm lịch, tiếng Hàn gọi là Dano. Hôm đó phụ nữ gội đầu và chơi đu, còn đàn ông đấu
+      vật. Việt Nam cũng có tết này.
+    nguon:
+      - dano
+  - loai: du-kien
+    chu: Ngày thường phụ nữ ít được ra ngoài. Riêng ngày này họ được chơi thoải mái.
+    nguon:
+      - itwiki
+  - loai: du-kien
+    chu: Bức này nằm trong một tập 30 tranh của Shin Yun-bok. Tập tranh từng lưu lạc sang Nhật. Năm 1930, nhà sưu tập
+      Jeon Hyeong-pil mua lại ở Osaka, và nay nó là Quốc bảo số 135 của Hàn Quốc.
+    nguon:
+      - tap-tranh
+
+yNghia:
+  - loai: dien-giai
+    chu: Nhiều người cho rằng các cô là kỹ nữ, vì họ đều đội tóc giả lớn. Xã hội Joseon rất nghiêm về lễ giáo, nên vẽ
+      cảnh này là táo bạo.
+    nguon:
+      - best-of-korea
+  - loai: dien-giai
+    chu: Hai chú tiểu đang nhìn trộm, và chúng ta cũng đang nhìn. Họa sĩ như trêu luôn cả người xem tranh.
+    canKiemTra: true
+
+kyThuatTrongTranh:
+  muc-mau-nhat: Nét mực mảnh vẽ người, cây và đá, rồi phủ màu loãng. Chỉ váy đỏ và áo vàng được tô đậm, nên mắt bạn
+    tới đó trước.
+
+kyThuatGanDung:
+  - thuy-mac
+  - khoang-trong
+  - net-co-roi
+
+cauHoiNhanh:
+  hoi: Ai đang nấp sau tảng đá?
+  dung: Hai chú tiểu
+  sai:
+    - Hai người lính
+    - Chồng của các cô
+    - Chính họa sĩ
+  giaiThich: Hai nhà sư trẻ lẽ ra không nên nhìn, vậy mà lại đang nhìn. Cái cười của tranh nằm ở đó.
+
+nguon:
+  - id: tap-tranh
+    ten: "Wikipedia: Hyewon pungsokdo"
+    url: https://en.wikipedia.org/wiki/Hyewon_pungsokdo
+  - id: itwiki
+    ten: "IT Wiki (tiếng Hàn): Danopungjeong"
+    url: https://itwiki.kr/w/%EB%8B%A8%EC%98%A4%ED%92%8D%EC%A0%95
+  - id: dano
+    ten: "Wikipedia: Dano (festival)"
+    url: https://en.wikipedia.org/wiki/Dano_(Korean_festival)
+  - id: best-of-korea
+    ten: "Best of Korea: Three Giants of Joseon Art"
+    url: https://bestofkorea.com/giants-of-joseon-art-3-korean-artists-you-must-know/

@@ -1,0 +1,22 @@
+ten: Hilma af Klint
+nam:
+  sinh: 1862
+  mat: 1944
+sinhTai: Thụy Điển
+
+tieuSu:
+  - loai: du-kien
+    chu: Bà học Viện Mỹ thuật ở Stockholm. Bà cùng bốn người bạn nữ lập nhóm "Năm người", thường họp nhau để
+      tìm cách liên lạc với các linh hồn. Từ 1906, bà vẽ những bức trừu tượng lớn, sớm hơn tranh trừu
+      tượng thuần túy của Kandinsky và Mondrian.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Bà dặn người cháu giữ kín các tranh ấy ít nhất hai mươi năm sau khi bà mất.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Hilma af Klint"
+    url: https://en.wikipedia.org/wiki/Hilma_af_Klint

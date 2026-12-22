@@ -1,0 +1,18 @@
+ten: Juan Gris
+nam:
+  sinh: 1887
+  mat: 1927
+sinhTai: Madrid, Tây Ban Nha
+
+tieuSu:
+  - loai: du-kien
+    chu: Tên thật là José Victoriano González-Pérez. Ông học kỹ thuật, rồi sang Paris năm 1906 và vẽ tranh
+      châm biếm cho báo để sống. Tới 1911 ông mới vẽ nghiêm túc. Tranh Lập thể của ông rõ ràng, ngăn nắp
+      và nhiều màu hơn tranh Picasso và Braque cùng thời.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Juan Gris"
+    url: https://en.wikipedia.org/wiki/Juan_Gris

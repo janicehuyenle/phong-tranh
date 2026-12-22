@@ -1,0 +1,28 @@
+ten: Chim trên cành khô
+tacGia: Miyamoto Musashi
+nam: thế kỷ 17
+truongPhai: thuy-mac-nhat-ban
+truongPhaiGanDung: [son-thuy, joseon]
+
+viSao:
+  - Chỉ có mực, chỗ loãng chỗ đặc.
+  - Vài nhát cọ là xong cành cây. Nét thô, để nguyên không sửa.
+  - Phần lớn mặt tranh để trống, mắt dồn vào con chim.
+luuY: Musashi là kiếm sĩ lừng danh. Ông tin rằng hiểu đạo kiếm thì học nghề nào cũng không cần thầy. Tranh được cho là
+  của ông.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Bird_on_Branch_by_Miyamoto_Musashi.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/3/36/Bird_on_Branch_by_Miyamoto_Musashi.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Bức trục treo hẹp và cao. Một con chim đầu đen, lông sẫm đậu trên cành khô, ngoái mỏ sang trái. Trên và dưới là khoảng
+    trống.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Miyamoto Musashi"
+    url: https://en.wikipedia.org/wiki/Miyamoto_Musashi
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Bird_on_Branch_by_Miyamoto_Musashi.jpg

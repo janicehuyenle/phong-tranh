@@ -1,0 +1,27 @@
+ten: Người lữ hành
+tacGia: Lyubov Popova
+nam: "1915"
+truongPhai: lap-the
+truongPhaiGanDung: [truu-tuong, bieu-hien]
+
+viSao:
+  - Một người bị bẻ thành nhiều mảng nhọn và cong.
+  - Vẫn còn manh mối đời thật. Có chữ Nga, có chuỗi hạt vàng ở cổ.
+  - Người và nền dính vào nhau, khó tách.
+luuY: Popova từng sang Paris học với các họa sĩ Lập thể.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%27The_Traveler%27_by_Liubov_Popova,_Norton_Simon_Museum.JPG
+  tai: https://upload.wikimedia.org/wikipedia/commons/e/e2/%27The_Traveler%27_by_Liubov_Popova%2C_Norton_Simon_Museum.JPG
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Các mảng hình nón và tam giác trắng, đen, xanh, đỏ ghép thành dáng một người đeo chuỗi hạt vàng, lẫn nhiều chữ cái
+    Nga.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Lyubov Popova"
+    url: https://en.wikipedia.org/wiki/Lyubov_Popova
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:%27The_Traveler%27_by_Liubov_Popova,_Norton_Simon_Museum.JPG

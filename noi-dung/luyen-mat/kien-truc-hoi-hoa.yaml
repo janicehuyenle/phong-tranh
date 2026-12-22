@@ -1,0 +1,26 @@
+ten: Kiến trúc hội họa
+tacGia: Lyubov Popova
+nam: "1916"
+truongPhai: truu-tuong
+truongPhaiGanDung: [lap-the]
+
+viSao:
+  - Chỉ có những mảng màu phẳng chồng lên nhau.
+  - Không tìm ra đồ vật nào, dù nhìn kỹ.
+  - Các cạnh thẳng và chéo như đang đẩy nhau.
+luuY: Popova học vẽ Lập thể trước rồi mới bỏ hẳn đồ vật. Vì vậy các mảng vẫn chồng nhau kiểu Lập thể.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Painterly_Architectonic_-_Lyubov_Popova.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Painterly_Architectonic_-_Lyubov_Popova.jpg/3840px-Painterly_Architectonic_-_Lyubov_Popova.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Mảng đỏ cam, đen, nâu, xanh dương và xanh lá, cạnh thẳng, xếp chồng nhau trên nền trắng.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Lyubov Popova"
+    url: https://en.wikipedia.org/wiki/Lyubov_Popova
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Painterly_Architectonic_-_Lyubov_Popova.jpg

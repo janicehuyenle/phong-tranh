@@ -2,6 +2,8 @@ ten: "Những người chơi bài"
 tacGia: "Paul Cézanne"
 nam: "đầu thập niên 1890"
 truongPhai: hau-an-tuong
+truongPhaiGanDung:
+  - lap-the
 
 viSao:
   - "Người và bàn dựng bằng những mảng màu chắc, như khối đất."

@@ -1,0 +1,29 @@
+ten: Núi Inwang sau mưa
+tacGia: Jeong Seon
+nam: "1751"
+truongPhai: joseon
+truongPhaiGanDung: [son-thuy, thuy-mac-nhat-ban]
+
+viSao:
+  - Ngọn núi có thật ở Seoul, không phải núi tưởng tượng.
+  - Vách đá quét mực đen đậm, nhiều lớp.
+  - Sương là giấy để trống.
+luuY: Rất dễ lẫn với sơn thủy Trung Quốc. Ông vẽ khi đã ngoài bảy mươi, tương truyền là để tặng người bạn thân đang ốm nặng.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Inwangjesaekdo.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Inwangjesaekdo.jpg/3840px-Inwangjesaekdo.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Khối núi đá đen lớn nhô lên khỏi dải sương trắng. Phía dưới bên phải có mái nhà giữa rặng cây.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Inwangjesaekdo"
+    url: https://en.wikipedia.org/wiki/Inwangjesaekdo
+  - id: wiki-ko
+    ten: "Wikipedia tiếng Hàn: Jeong Seon pil Inwangjesaekdo"
+    url: https://ko.wikipedia.org/wiki/%EC%A0%95%EC%84%A0_%ED%95%84_%EC%9D%B8%EC%99%95%EC%A0%9C%EC%83%89%EB%8F%84
+  - id: jeong-seon
+    ten: "Wikipedia: Jeong Seon"
+    url: https://en.wikipedia.org/wiki/Jeong_Seon

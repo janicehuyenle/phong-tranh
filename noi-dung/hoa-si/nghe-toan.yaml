@@ -1,0 +1,18 @@
+ten: Nghê Toản
+nam:
+  sinh: 1301
+  mat: 1374
+sinhTai: Vô Tích, Trung Quốc
+
+tieuSu:
+  - loai: du-kien
+    chu: Tên phiên âm quốc tế là Ni Zan. Ông sinh trong nhà giàu. Giữa lúc loạn lạc cuối thời Nguyên, ông
+      cho hết của cải, xuống sống trên một chiếc thuyền và đi vẽ khắp nơi. Ông được xếp vào bốn họa sĩ
+      lớn của thời Nguyên.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ni Zan"
+    url: https://en.wikipedia.org/wiki/Ni_Zan

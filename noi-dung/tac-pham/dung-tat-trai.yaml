@@ -1,0 +1,122 @@
+ten: Dung Tất trai
+tenGoc: 容膝齋圖
+ngonNguGoc: zh
+hoaSi: nghe-toan
+nam:
+  hienThi: "1372"
+  tu: 1372
+  den: 1372
+
+kichThuoc:
+  cao: 74.7
+  rong: 35.3
+chatLieu: Mực trên giấy
+noiTrungBay: Bảo tàng Cố cung Quốc gia, Đài Bắc
+truongPhai: son-thuy
+
+kyThuat:
+  - thuy-mac
+  - khoang-trong
+
+mauTuong: "#4a4436"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Ni_Zan._The_Rongxi_Studio.1372._74,7x35,3._National_Palace_Museum,_Taipei.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/0/09/Ni_Zan._The_Rongxi_Studio.1372._74%2C7x35%2C3._National_Palace_Museum%2C_Taipei.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh dọc vẽ mực trên giấy ngà. Phía dưới là bờ đá, năm thân cây thưa lá và một ngôi đình trống. Giữa
+    tranh để trắng như mặt nước. Phía trên là dãy núi thấp, chữ viết tay và dấu son đỏ.
+
+cauMoDau: Một ngôi đình không có ai.
+
+quanSat:
+  - hoi: Bao nhiêu phần bức tranh không vẽ gì?
+    goiY: Nhìn khoảng giữa hai bờ.
+  - hoi: Nếu được ngồi trong ngôi đình ấy, bạn nghe thấy gì?
+    goiY: Không có người, không có thuyền, không có chim.
+
+chiTiet:
+  - id: dinh
+    ten: Ngôi đình trống
+    x: 54
+    y: 75
+    phong: 3
+    loi: Vài nét là xong một mái đình. Tranh Nghê Toản gần như không bao giờ có người.
+  - id: cay
+    ten: Mấy cái cây
+    x: 38
+    y: 65
+    phong: 1.8
+    loi: Thân mảnh, lá thưa. Chúng là thứ cao nhất ở bờ bên này và nối hai bờ với nhau.
+  - id: nuoc
+    ten: Mặt nước
+    x: 72
+    y: 64
+    phong: 2.2
+    loi: Không có nét sóng nào. Giấy để trắng mà mắt ta tự hiểu đó là hồ rộng.
+  - id: chu-viet
+    ten: Bài thơ và dòng đề
+    x: 62
+    y: 13
+    phong: 1.7
+    loi: Chữ do chính họa sĩ viết. Dòng sát mép phải ghi ngày vẽ. Phần còn lại viết thêm hai năm sau.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Nghê Toản vẽ bức này để tặng một người bạn tên Bách Hiên. Hai năm sau, người bạn muốn đem tranh mừng thọ
+      một thầy thuốc là Phan Nhân Trọng, nên nhờ ông viết thêm bài thơ.
+    nguon:
+      - quang-minh
+  - loai: du-kien
+    chu: '"Dung Tất trai" là tên phòng đọc sách của vị thầy thuốc, nghĩa là "căn phòng chỉ vừa đủ chỗ cho hai đầu
+      gối". Vậy là tranh có trước, tên có sau.'
+    nguon:
+      - quang-minh
+  - loai: du-kien
+    chu: Từ giữa đời, ông vẽ đi vẽ lại một kiểu cảnh gồm vài cái cây bên này, khoảng nước rộng, bờ núi bên kia.
+      Bức này được coi là tiêu biểu cho lối vẽ ấy.
+    nguon:
+      - wiki
+      - quang-minh
+
+yNghia:
+  - loai: dien-giai
+    chu: Tên phòng mượn ý một bài văn của Đào Uyên Minh. Nhà chật tới mức chỉ vừa đầu gối, vậy mà lòng thấy yên. Bức
+      tranh cũng vậy, ít đồ mà rộng.
+    nguon:
+      - quang-minh
+  - loai: dien-giai
+    chu: Nghê Toản từng nói ông vẽ để trút điều trong lòng, chẳng bận tâm giống hay không giống. Cảnh vắng này có thể
+      là tâm trạng của ông hơn là một nơi có thật.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  thuy-mac: Bút gần khô, mực nhạt, kéo nghiêng qua giấy tạo thành mặt đá. Chỉ vài chấm đậm trên núi và lá cây.
+  khoang-trong: Nửa giữa bức tranh là giấy trắng. Nó thành hồ nước, và cũng thành sự im lặng.
+
+kyThuatGanDung:
+  - phoi-canh-khong-khi
+  - muc-mau-nhat
+  - nhieu-goc-nhin
+
+cauHoiNhanh:
+  hoi: '"Dung Tất" nghĩa là gì?'
+  dung: Vừa đủ chỗ cho hai đầu gối
+  sai:
+    - Ngôi đình bên hồ
+    - Người bạn đi xa
+    - Núi sau cơn mưa
+  giaiThich: Đó là tên phòng đọc sách của người được tặng tranh. Phòng nhỏ, nhưng đủ để thấy yên lòng.
+
+nguon:
+  - id: quang-minh
+    ten: "Báo Quang Minh (đăng lại trên Sina): Tiểu trai dung tất độ niên hoa"
+    url: https://finance.sina.cn/2026-07-31/detail-inikrrtt1027243.d.html?vt=4
+  - id: wiki
+    ten: "Wikipedia: Ni Zan"
+    url: https://en.wikipedia.org/wiki/Ni_Zan
+  - id: hkbu
+    ten: "Thư viện Đại học Baptist Hồng Kông: The Jung-hsi Studio"
+    url: https://bcc.lib.hkbu.edu.hk/artcollection/nr1-44/

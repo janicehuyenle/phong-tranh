@@ -1,0 +1,122 @@
+ten: Mười bức lớn nhất, số 7
+tenGoc: The Ten Largest, No. 7, Adulthood
+ngonNguGoc: en
+hoaSi: hilma-af-klint
+nam:
+  hienThi: "1907"
+  tu: 1907
+  den: 1907
+
+chatLieu: Màu keo trứng (tempera) trên giấy, dán lên vải
+noiTrungBay: Quỹ Hilma af Klint, Stockholm, Thụy Điển
+truongPhai: truu-tuong
+
+kyThuat:
+  - tempera
+
+mauTuong: "#443b4d"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Hilma_af_Klint_%E2%80%94_The_Ten_Largest_%E2%80%94_Number_7_Adulthood.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Hilma_af_Klint_%E2%80%94_The_Ten_Largest_%E2%80%94_Number_7_Adulthood.jpg/3840px-Hilma_af_Klint_%E2%80%94_The_Ten_Largest_%E2%80%94_Number_7_Adulthood.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Nền tím nhạt. Giữa tranh là một hình vàng lớn như bông hoa hai cánh, bên dưới nối với một hình vàng như quả
+    trứng. Xung quanh là vòng tròn xanh lá, tua dây đỏ, đường xoắn ốc và chữ viết bay lượn.
+
+cauMoDau: Bức tranh cao hơn ba mét này được giấu kín rất lâu.
+
+quanSat:
+  - hoi: Bạn thấy hoa, thấy con ốc, hay thấy tế bào?
+    goiY: Không có đáp án đúng. Thử tìm thêm một thứ nữa.
+  - hoi: Có bao nhiêu đường xoắn trong tranh?
+    goiY: Nhìn cả bốn góc.
+
+chiTiet:
+  - id: hoa-vang
+    ten: Hình vàng lớn
+    x: 57
+    y: 33
+    phong: 1.6
+    loi: Hai nửa đánh số I và II chồng lên nhau, một nửa viền xanh, một nửa viền đỏ. Phần chung ở giữa giống một hạt
+      mầm.
+  - id: day-do
+    ten: Dây leo đỏ
+    x: 15
+    y: 38
+    phong: 2.8
+    loi: Trông như dây đậu có lá và nụ. Nét vẽ cong một hơi dài, không ngập ngừng.
+  - id: xoan-oc
+    ten: Đường xoắn ốc
+    x: 42
+    y: 9
+    phong: 4
+    loi: Hình xoắn có ở khắp tranh bà. Nó gợi sự lớn lên và thay đổi.
+  - id: chu-viet
+    ten: Dòng chữ
+    x: 53
+    y: 94
+    phong: 4
+    loi: Chữ "vestalasket" viết liền, uốn như dây leo. Trong tranh bà, chữ cái cũng là hình vẽ.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Bức này thuộc loạt mười tranh kể bốn tuổi của đời người, gồm tuổi thơ, tuổi trẻ, trưởng thành và tuổi già. Mỗi
+      tuổi có một màu nền. Số 7 là tuổi trưởng thành, nền tím.
+    nguon:
+      - moderna
+      - bilbao
+  - loai: du-kien
+    chu: Bà trải giấy ngay trên sàn nhà mà vẽ, có hai người bạn giúp. Mỗi bức chỉ mất khoảng bốn ngày.
+    nguon:
+      - moderna
+  - loai: du-kien
+    chu: Theo lời bà kể, các vị thầy ở cõi linh hồn đã dặn bà vẽ "mười bức tranh đẹp như thiên đường".
+    nguon:
+      - bilbao
+  - loai: du-kien
+    chu: Bà dặn giữ kín tranh ít nhất hai mươi năm sau khi mình mất. Mãi tới triển lãm ở Guggenheim New York năm
+      2018–2019, hơn 600.000 người mới tới xem.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Trong tranh bà, xanh dương thường chỉ phần nữ, vàng chỉ phần nam, hồng và đỏ chỉ tình yêu. Hai nửa tìm về nhau là
+      ý bà theo đuổi suốt loạt tranh.
+    nguon:
+      - wiki
+      - moderna
+  - loai: dien-giai
+    chu: Bà vẽ những bức này trước tranh trừu tượng thuần túy của Kandinsky vài năm. Vì vậy tên bà hay được nhắc
+      tới khi người ta hỏi ai vẽ trừu tượng đầu tiên.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  tempera: Màu keo trứng khô rất nhanh nên phải tính trước rồi vẽ một mạch. Mặt tranh lì, không bóng như sơn dầu.
+
+kyThuatGanDung:
+  - hinh-hoc
+  - nhieu-goc-nhin
+  - mau-nuoc-duc
+
+cauHoiNhanh:
+  hoi: Loạt "Mười bức lớn nhất" kể về điều gì?
+  dung: Bốn tuổi của đời người
+  sai:
+    - Mười loài hoa ở Thụy Điển
+    - Mười vị vua Bắc Âu
+    - Bốn mùa trong vườn nhà bà
+  giaiThich: Tuổi thơ, tuổi trẻ, trưởng thành, tuổi già. Màu nền đổi theo từng tuổi.
+
+nguon:
+  - id: moderna
+    ten: "Moderna Museet, Stockholm: The Ten Largest"
+    url: https://guide.modernamuseet.se/stockholm/en/collection/hilma-af-klint/de-tio-storsta/
+  - id: bilbao
+    ten: "Guggenheim Bilbao: The Ten Largest (1907)"
+    url: https://www.guggenheim-bilbao.eus/en/exhibition/the-ten-largest-1907
+  - id: wiki
+    ten: "Wikipedia: Hilma af Klint"
+    url: https://en.wikipedia.org/wiki/Hilma_af_Klint

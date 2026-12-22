@@ -1,0 +1,26 @@
+ten: Đàn gà
+tacGia: Nghệ nhân làng Đông Hồ
+nam: không rõ năm
+truongPhai: dan-gian-viet-nam
+
+viSao:
+  - Viền đen đậm, màu phẳng in từng mảng.
+  - Con vật quen thuộc ở sân nhà, vẽ như hoa văn.
+  - Tranh mang lời chúc, ở đây là gia đình hạnh phúc, đầm ấm.
+luuY: Tranh gà Đông Hồ có nhiều mẫu. Mẫu vẽ cả gà trống lẫn gà mái như thế này hay được gọi là "Thư hùng", nghĩa là mái và
+  trống.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Rooster_and_hen,_Dong_Ho_picture,_paper_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC05287.JPG
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Rooster_and_hen%2C_Dong_Ho_picture%2C_paper_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi%2C_Vietnam_-_DSC05287.JPG/3840px-Rooster_and_hen%2C_Dong_Ho_picture%2C_paper_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi%2C_Vietnam_-_DSC05287.JPG
+  giayPhep: CC0
+  ghiCong: Wikimedia Commons
+  moTa: Gà trống lớn đuôi dài đứng cạnh gà mái, quanh chân là đàn gà con. Màu nâu đỏ, vàng đất và đen, góc trên có mấy chữ cổ.
+
+nguon:
+  - id: tinnhanh
+    ten: "Tin nhanh Chứng khoán: 6 loại gà trong tranh Đông Hồ"
+    url: https://www.tinnhanhchungkhoan.vn/giai-ma-cuc-thu-vi-6-loai-ga-trong-tranh-dong-ho-post152543.html
+  - id: daidoanket
+    ten: "Đại Đoàn Kết: Con gà trong tranh dân gian"
+    url: https://daidoanket.vn/con-ga-trong-tranh-dan-gian-10063334.html

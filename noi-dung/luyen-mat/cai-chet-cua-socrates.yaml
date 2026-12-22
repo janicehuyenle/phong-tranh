@@ -1,0 +1,27 @@
+ten: Cái chết của Socrates
+tacGia: Jacques-Louis David
+nam: "1787"
+truongPhai: tan-co-dien
+truongPhaiGanDung: [lang-man]
+
+viSao:
+  - Chuyện Hy Lạp cổ, dạy về lòng can đảm.
+  - Người xếp thành một hàng ngang, như phù điêu trên đá.
+  - Đường nét rõ, nền tường trơn, không có gì thừa.
+luuY: Triết gia Socrates bị xử uống thuốc độc. Ông vẫn giảng bài trong lúc với tay lấy chén.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/David_-_The_Death_of_Socrates.jpg/3840px-David_-_The_Death_of_Socrates.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ông già khoác vải trắng ngồi trên giường, một tay chỉ lên trời, tay kia với lấy chén. Học trò vây quanh, người che mặt,
+    người gục đầu.
+
+nguon:
+  - id: met
+    ten: "The Met (API mở): The Death of Socrates"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/436105
+  - id: wiki
+    ten: "Wikipedia: The Death of Socrates"
+    url: https://en.wikipedia.org/wiki/The_Death_of_Socrates

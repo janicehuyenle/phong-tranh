@@ -1,0 +1,119 @@
+ten: Tắm cho bé
+tenGoc: The Child's Bath
+ngonNguGoc: en
+hoaSi: cassatt
+nam:
+  hienThi: "1893"
+  tu: 1893
+  den: 1893
+
+kichThuoc:
+  cao: 100.3
+  rong: 66.1
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Art Institute of Chicago, Mỹ
+truongPhai: an-tuong
+
+kyThuat:
+  - net-co-roi
+
+mauTuong: "#3a4038"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Mary_Cassatt_-_The_Child%27s_Bath_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/72/Mary_Cassatt_-_The_Child%27s_Bath_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Nhìn từ trên xuống, một người phụ nữ mặc váy sọc xanh, tím, trắng ôm bé gái trên đùi và rửa chân cho bé trong
+    chậu nước. Bên cạnh có bình sứ trắng vẽ hoa. Sàn trải thảm, tường và tủ đầy hoa văn.
+
+cauMoDau: Hai mái đầu chụm lại, cùng nhìn xuống một chậu nước.
+
+quanSat:
+  - hoi: Bạn đang đứng ở đâu để nhìn cảnh này?
+    goiY: Bạn thấy cả đỉnh đầu lẫn lòng chậu.
+  - hoi: Có bao nhiêu chỗ hai người chạm vào nhau?
+    goiY: Bắt đầu từ bàn chân, đi dần lên.
+
+chiTiet:
+  - id: ban-chan
+    ten: Bàn tay và bàn chân
+    x: 30
+    y: 76
+    phong: 3.6
+    loi: Tay người mẹ ôm trọn bàn chân nhỏ dưới nước. Chắc mà nhẹ.
+  - id: hai-guong-mat
+    ten: Hai gương mặt
+    x: 49
+    y: 21
+    phong: 2.4
+    loi: Không ai nhìn ta. Cả hai nhìn xuống nước, nên ta cũng nhìn theo.
+  - id: tay-om
+    ten: Bàn tay ôm
+    x: 67
+    y: 43
+    phong: 4
+    loi: Tay kia của mẹ giữ quanh bụng bé. Bé chống tay lên đầu gối mẹ để khỏi trượt.
+  - id: binh-nuoc
+    ten: Bình nước
+    x: 80
+    y: 86
+    phong: 2.6
+    loi: Đặt sát mép dưới, bị cắt một chút. Cách cắt cảnh này học từ tranh in Nhật Bản.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Năm 1890, Cassatt xem một triển lãm lớn về tranh khắc gỗ Nhật ở Paris và mê ngay. Góc nhìn từ trên cao, hoa
+      văn phẳng và khổ tranh dài của bức này đều học từ đó.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Thập niên 1880, nước Pháp nhiều lần có dịch tả. Người ta kêu gọi tắm rửa thường xuyên và khuyên mẹ tự chăm
+      con. Cảnh tắm cho bé khi ấy là chuyện rất mới.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Bảo tàng Art Institute of Chicago mua bức này năm 1910. Giờ nó là một trong những tranh được yêu thích nhất ở đó.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Vẽ mẹ và con là đề tài cũ, thường là Đức Mẹ và Chúa Hài Đồng. Cassatt giữ vẻ trang nghiêm ấy, nhưng nhân vật
+      là hai người bình thường trong một căn phòng bình thường.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Bà không vẽ người mẹ như một hình ảnh đẹp để ngắm. Bà vẽ việc người mẹ làm, và vẽ nó như một việc quan trọng.
+    nguon:
+      - wiki
+      - cassatt
+
+kyThuatTrongTranh:
+  net-co-roi: Lại gần, sọc váy và tấm thảm là những vệt cọ thô đặt cạnh nhau. Riêng da em bé được vẽ mịn hơn, nên nổi
+    bật giữa hoa văn.
+
+kyThuatGanDung:
+  - but-phap-tu-do
+  - impasto
+  - nhieu-goc-nhin
+
+cauHoiNhanh:
+  hoi: Góc nhìn từ trên xuống trong tranh học từ đâu?
+  dung: Tranh khắc gỗ Nhật Bản
+  sai:
+    - Tranh tường Ai Cập
+    - Tranh kính nhà thờ
+    - Ảnh chụp từ khinh khí cầu
+  giaiThich: Cassatt xem triển lãm tranh in Nhật ở Paris năm 1890. Ba năm sau bà vẽ bức này.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Child's Bath"
+    url: https://en.wikipedia.org/wiki/The_Child%27s_Bath
+  - id: cassatt
+    ten: "Wikipedia: Mary Cassatt"
+    url: https://en.wikipedia.org/wiki/Mary_Cassatt
+  - id: wikidata
+    ten: "Wikidata: The Child's Bath (1910.2)"
+    url: https://www.wikidata.org/wiki/Q3172226

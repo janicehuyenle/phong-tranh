@@ -1,0 +1,24 @@
+ten: Hội họa Joseon
+thoiGian: Triều Joseon (1392–1897), Triều Tiên; nở rộ thế kỷ 18
+nam:
+  tu: 1392
+  den: 1897
+giaiThich: Joseon là triều đại cuối cùng của Triều Tiên. Ban đầu họa sĩ học theo tranh mực Trung Quốc. Tới
+  thế kỷ 18, họ quay sang vẽ núi sông có thật của nước mình, và vẽ người thường đang học, làm, chơi.
+
+dauHieu:
+  - "Người mặc hanbok, áo quần truyền thống Triều Tiên: áo ngắn, váy hoặc quần rộng"
+  - Nét mực mảnh, tô màu nhạt, vài chỗ đỏ hoặc xanh nổi lên
+  - Cảnh sinh hoạt thường ngày, đôi khi hóm hỉnh
+  - Phong cảnh là nơi có thật, không phải núi tưởng tượng
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Korean painting"
+    url: https://en.wikipedia.org/wiki/Korean_painting
+  - id: jeong-seon
+    ten: "Wikipedia: Jeong Seon"
+    url: https://en.wikipedia.org/wiki/Jeong_Seon
+  - id: best-of-korea
+    ten: "Best of Korea: Three Giants of Joseon Art"
+    url: https://bestofkorea.com/giants-of-joseon-art-3-korean-artists-you-must-know/

@@ -1,0 +1,27 @@
+ten: Cô gái đọc sách
+tacGia: Jean-Honoré Fragonard
+nam: khoảng 1769
+truongPhai: rococo
+truongPhaiGanDung: [an-tuong]
+
+viSao:
+  - Màu mềm và ấm. Váy vàng chanh, gối tím nhạt.
+  - Một khoảnh khắc riêng tư, nhẹ nhàng.
+  - Nét cọ nhanh và bay, nhất là ở diềm váy và cổ áo.
+luuY: Nét cọ phóng khoáng dễ làm ta nghĩ tới Ấn tượng. Nhưng tranh này vẽ trước đó cả trăm năm, cô ngồi trong phòng, nền
+  tối.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Jean_Honor%C3%A9_Fragonard,_Young_Girl_Reading,_c._1769,_NGA_46303.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/9/91/Jean_Honor%C3%A9_Fragonard%2C_Young_Girl_Reading%2C_c._1769%2C_NGA_46303.jpg
+  giayPhep: CC0
+  ghiCong: Wikimedia Commons
+  moTa: Một cô gái váy vàng ngồi nghiêng, tựa lưng vào gối lớn, tay cầm cuốn sách nhỏ.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: A Young Girl Reading"
+    url: https://en.wikipedia.org/wiki/A_Young_Girl_Reading
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Jean_Honor%C3%A9_Fragonard,_Young_Girl_Reading,_c._1769,_NGA_46303.jpg

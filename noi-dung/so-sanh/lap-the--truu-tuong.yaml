@@ -1,0 +1,32 @@
+haiBen:
+  - lap-the
+  - truu-tuong
+tranh:
+  - tinh-vat-voi-khan-ban-ke-o
+  - composition-viii
+viSaoNham: Cả hai đầy tam giác, đường chéo và mảng màu. Nhiều họa sĩ trừu tượng đi qua Lập thể trước.
+
+tieuChi:
+  - ten: Có đồ vật không
+    trai: Có, chỉ là bị bẻ vụn
+    phai: Không có gì để tìm
+  - ten: Bắt đầu từ đâu
+    trai: Từ một món đồ có thật
+    phai: Từ hình, đường và màu
+  - ten: Manh mối
+    trai: Chữ trên báo, dây đàn, cổ chai
+    phai: Không có, và không cần
+
+meo: Tìm một manh mối đời thường, như chữ in, dây đàn, quai cốc. Có thì nghĩ tới Lập thể. Tìm mãi không ra thì nghĩ
+  tới Trừu tượng.
+
+nguon:
+  - id: tate
+    ten: "Tate: Cubism"
+    url: https://www.tate.org.uk/art/art-terms/c/cubism
+  - id: ng-cubist
+    ten: "National Gallery, London: Cubist"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/cubist
+  - id: popova
+    ten: "Wikipedia: Lyubov Popova"
+    url: https://en.wikipedia.org/wiki/Lyubov_Popova

@@ -1,0 +1,25 @@
+ten: Trắng trên trắng
+tacGia: Kazimir Malevich
+nam: "1918"
+truongPhai: truu-tuong
+
+viSao:
+  - Không có đồ vật nào.
+  - Chỉ có hình vuông trắng trên nền trắng ấm hơn một chút.
+  - Hình đặt nghiêng, nên có cảm giác đang trôi.
+luuY: Cùng họa sĩ với Hình vuông đen, vẽ sau ba năm. Ông muốn màu trắng gợi sự vô tận.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:White_on_White_(Malevich,_1918).png
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/4c/White_on_White_%28Malevich%2C_1918%29.png
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một hình vuông trắng hơi lạnh nằm nghiêng, lệch về góc trên bên phải, trên nền trắng ngà.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: White on White"
+    url: https://en.wikipedia.org/wiki/White_on_White
+  - id: suprematism
+    ten: "Wikipedia: Suprematism"
+    url: https://en.wikipedia.org/wiki/Suprematism

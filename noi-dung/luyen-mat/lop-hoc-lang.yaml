@@ -1,0 +1,27 @@
+ten: Lớp học làng
+tacGia: Kim Hong-do
+nam: cuối thế kỷ 18
+truongPhai: joseon
+truongPhaiGanDung: [ukiyo-e]
+
+viSao:
+  - Cảnh thường ngày, có chút hóm hỉnh. Một cậu bé đang khóc, bạn bè cười.
+  - Nét mực gọn, màu rất nhạt.
+  - Nền để trống hoàn toàn. Người ngồi thành vòng tròn.
+luuY: Người trong tranh mặc hanbok, tóc trẻ con tết bím dài. Đây là seodang, trường làng tư thời Joseon.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Danwon_Seodang.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/0/03/Danwon_Seodang.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Thầy đồ đội mũ đen ngồi sau bàn thấp. Trước mặt thầy, một cậu bé lau nước mắt. Các bạn ngồi hai bên với sách mở,
+    có người đang cười.
+
+nguon:
+  - id: tap-tranh
+    ten: "Wikipedia: Danwon pungsokdo cheop"
+    url: https://en.wikipedia.org/wiki/Danwon_pungsokdo_cheop
+  - id: seodang
+    ten: "Wikipedia: Seodang"
+    url: https://en.wikipedia.org/wiki/Seodang

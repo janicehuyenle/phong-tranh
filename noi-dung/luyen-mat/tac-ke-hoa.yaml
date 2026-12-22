@@ -1,0 +1,26 @@
+ten: Tắc kè hoa
+tacGia: Mansur
+nam: khoảng 1612
+truongPhai: mughal
+truongPhaiGanDung: [tieu-hoa-ba-tu]
+
+viSao:
+  - Vẽ một con vật thật kỹ, như ghi chép khoa học.
+  - Da, mắt và ngón chân đều đúng với con vật thật.
+  - Nền gần như để trống để mắt chỉ nhìn vào con vật.
+luuY: Vua Jahangir mê chim thú lạ. Mansur là một trong hai họa sĩ ông quý nhất.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Mansur._A_Chameleon._1612,_Royal_Collection,_Windsor_Castle..jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/a7/Mansur._A_Chameleon._1612%2C_Royal_Collection%2C_Windsor_Castle..jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Con tắc kè hoa màu xanh lá bám trên cành cây mảnh, đuôi cong.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ustad Mansur"
+    url: https://en.wikipedia.org/wiki/Ustad_Mansur
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Mansur._A_Chameleon._1612,_Royal_Collection,_Windsor_Castle..jpg

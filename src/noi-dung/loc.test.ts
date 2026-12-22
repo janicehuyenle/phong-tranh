@@ -5,13 +5,13 @@ import { locTranh, soSanhCua, timSoSanh } from './loc.ts'
 describe('lọc tranh', () => {
   it('không lọc: đủ mọi bức, đúng thứ tự lộ trình', () => expect(locTranh({})).toEqual(loTrinh))
   it('từng điều kiện', () => {
-    expect(locTranh({ 'truong-phai': 'phuc-hung' }).sort()).toEqual(['mona-lisa', 'su-ra-doi-cua-than-ve-nu', 'su-tao-dung-adam'])
-    expect(locTranh({ 'ky-thuat': 'chiaroscuro' }).sort()).toEqual(['cai-chet-cua-marat', 'ngay-3-thang-5-nam-1808', 'thieu-nu-deo-hoa-tai-ngoc-trai', 'tuan-dem'])
+    expect(locTranh({ 'truong-phai': 'phuc-hung' }).sort()).toEqual(['bua-tiec-ly', 'mona-lisa', 'su-ra-doi-cua-than-ve-nu', 'su-tao-dung-adam'])
+    expect(locTranh({ 'ky-thuat': 'chiaroscuro' }).sort()).toEqual(['cai-chet-cua-marat', 'ngay-3-thang-5-nam-1808', 'nguoi-hau-rot-sua', 'thieu-nu-deo-hoa-tai-ngoc-trai', 'tuan-dem'])
     expect(locTranh({ 'hoa-si': 'monet' })).toEqual(['an-tuong-mat-troi-moc'])
-    expect(locTranh({ 'thoi-ky': 'dau-the-ky-20' })).toEqual(['nu-hon', 'composition-viii'])
+    expect(locTranh({ 'thoi-ky': 'dau-the-ky-20' })).toEqual(['nu-hon', 'composition-viii', 'nui-sainte-victoire', 'tinh-vat-voi-khan-ban-ke-o', 'muoi-buc-lon-nhat-so-7'])
   })
   it('thời kỳ tính theo năm vẽ xong; tranh không rõ năm không vào mốc nào', () => {
-    expect(locTranh({ 'thoi-ky': 'truoc-1400' })).toEqual(['dau-xuan'])
+    expect(locTranh({ 'thoi-ky': 'truoc-1400' })).toEqual(['dau-xuan', 'dung-tat-trai'])
     expect(locTranh({ 'thoi-ky': 'the-ky-17' })).toContain('thanh-matthew-duoc-goi')
     expect(thoiKy.some((k) => locTranh({ 'thoi-ky': k.id }).includes('dam-cuoi-chuot'))).toBe(false)
   })

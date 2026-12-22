@@ -1,0 +1,26 @@
+ten: Marie Antoinette với hoa hồng
+tacGia: Élisabeth Vigée Le Brun
+nam: "1783"
+truongPhai: rococo
+truongPhaiGanDung: [tan-co-dien, baroque]
+
+viSao:
+  - Lụa, ren và ngọc trai mềm như chạm được.
+  - Màu xanh xám với hồng nhạt, rất dịu.
+  - Người trong tranh duyên dáng, thư thả, tay cầm hoa.
+luuY: Trước đó hoàng hậu được vẽ trong áo vải mỏng, bị chê là quá xuề xòa. Bức này vẽ thay, mặc lụa cho đúng phép.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg/3840px-Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Hoàng hậu Marie Antoinette mặc váy lụa xanh xám viền ren, đeo ngọc trai, tay cầm bông hồng, sau lưng là cây tối.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Marie Antoinette with a Rose"
+    url: https://en.wikipedia.org/wiki/Marie_Antoinette_with_a_Rose
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Louise_Elisabeth_Vig%C3%A9e-Lebrun_-_Marie-Antoinette_dit_%C2%AB_%C3%A0_la_Rose_%C2%BB_-_Google_Art_Project.jpg

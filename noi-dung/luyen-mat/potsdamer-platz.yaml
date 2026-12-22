@@ -2,6 +2,8 @@ ten: "Potsdamer Platz"
 tacGia: "Ernst Ludwig Kirchner"
 nam: "1914"
 truongPhai: bieu-hien
+truongPhaiGanDung:
+  - lap-the
 
 viSao:
   - "Hình nhọn và kéo dài, mặt người như mặt nạ."

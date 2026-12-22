@@ -1,0 +1,16 @@
+ten: Mực và màu nhạt
+giaiThich: Họa sĩ vẽ nét bằng mực trước, rồi phủ màu nước thật loãng lên. Màu trong nên vẫn thấy nét mực và
+  giấy bên dưới. Tranh sinh hoạt Joseon hay dùng cách này.
+
+dauHieu:
+  - Nét mực mảnh giữ vai trò chính
+  - Màu loãng, thấy được giấy
+  - Chỉ vài chỗ có màu tươi
+
+nguon:
+  - id: danwon
+    ten: "Wikipedia: Danwon pungsokdo cheop"
+    url: https://en.wikipedia.org/wiki/Danwon_pungsokdo_cheop
+  - id: best-of-korea
+    ten: "Best of Korea: Three Giants of Joseon Art"
+    url: https://bestofkorea.com/giants-of-joseon-art-3-korean-artists-you-must-know/

@@ -1,0 +1,16 @@
+ten: Nhiều góc nhìn
+giaiThich: Vẽ một món đồ như thể bạn đi vòng quanh nó. Mặt bàn nhìn từ trên xuống, cái cốc nhìn từ bên
+  cạnh, tất cả ghép vào một bức. Đây là ý tưởng chính của tranh Lập thể.
+
+dauHieu:
+  - Các phần của một vật không khớp về một chỗ đứng
+  - Mặt bàn dựng lên, đồ vật như sắp trượt xuống
+  - Nhiều mảng chồng lên nhau, khó nói cái nào ở trước
+
+nguon:
+  - id: tate
+    ten: "Tate: Cubism"
+    url: https://www.tate.org.uk/art/art-terms/c/cubism
+  - id: wiki
+    ten: "Wikipedia: Cubism"
+    url: https://en.wikipedia.org/wiki/Cubism

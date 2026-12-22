@@ -1,0 +1,29 @@
+ten: Ngô Quyền trên sông Bạch Đằng
+tacGia: Nghệ nhân làng Đông Hồ
+nam: không rõ năm
+truongPhai: dan-gian-viet-nam
+
+viSao:
+  - Viền đen đậm, vài màu phẳng, không đổ bóng.
+  - Người quan trọng nhất được vẽ to nhất.
+  - Kể chuyện lịch sử nước mình, có chữ viết ngay trên tranh.
+luuY: Năm 938, Ngô Quyền cho đóng cọc nhọn dưới lòng sông Bạch Đằng, chờ nước rút để đánh thuyền quân Nam Hán.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Ng%C3%B4_Quy%E1%BB%81n_%C4%91%E1%BA%A1i_ph%C3%A1_qu%C3%A2n_Nam_H%C3%A1n_tr%C3%AAn_s%C3%B4ng_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/2/27/Ng%C3%B4_Quy%E1%BB%81n_%C4%91%E1%BA%A1i_ph%C3%A1_qu%C3%A2n_Nam_H%C3%A1n_tr%C3%AAn_s%C3%B4ng_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ngô Quyền mặc giáp đứng trên mũi thuyền, tay chỉ về phía trước, sau lưng là lá cờ lớn. Quân lính bên mạn thuyền, xa xa
+    là đoàn thuyền giữa sóng xanh đỏ.
+
+nguon:
+  - id: bach-dang
+    ten: "Wikipedia tiếng Việt: Trận Bạch Đằng (938)"
+    url: https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_(938)
+  - id: dong-ho
+    ten: "Wikipedia tiếng Việt: Tranh Đông Hồ"
+    url: https://vi.wikipedia.org/wiki/Tranh_%C4%90%C3%B4ng_H%E1%BB%93
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Ng%C3%B4_Quy%E1%BB%81n_%C4%91%E1%BA%A1i_ph%C3%A1_qu%C3%A2n_Nam_H%C3%A1n_tr%C3%AAn_s%C3%B4ng_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng.jpg

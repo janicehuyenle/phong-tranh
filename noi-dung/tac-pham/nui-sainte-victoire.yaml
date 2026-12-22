@@ -1,0 +1,128 @@
+ten: Núi Sainte-Victoire
+tenGoc: Mont Sainte-Victoire
+ngonNguGoc: fr
+hoaSi: cezanne
+nam:
+  hienThi: 1902–1904
+  tu: 1902
+  den: 1904
+
+kichThuoc:
+  cao: 73
+  rong: 91.9
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Philadelphia Museum of Art, Mỹ
+truongPhai: hau-an-tuong
+
+kyThuat:
+  - net-co-roi
+
+mauTuong: "#39404a"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Paul_C%C3%A9zanne,_Mont_Sainte-Victoire.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/d/df/Paul_C%C3%A9zanne%2C_Mont_Sainte-Victoire.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ngọn núi xanh tím nhô cao giữa bầu trời loang màu xanh và tím. Bên dưới là đồng bằng ghép từ những mảng cọ vuông
+    xanh lá, vàng đất, lẫn vài mái nhà cam. Tiền cảnh là mảng cây tối.
+
+cauMoDau: Ngọn núi ông vẽ đi vẽ lại suốt gần ba mươi năm.
+
+quanSat:
+  - hoi: Nheo mắt lại. Bạn thấy đồng ruộng, hay thấy những miếng màu?
+    goiY: Mở mắt ra rồi thử lại lần nữa.
+  - hoi: Màu xanh lá của đồng ruộng còn xuất hiện ở đâu nữa?
+    goiY: Nhìn lên trời.
+
+chiTiet:
+  - id: dinh-nui
+    ten: Đỉnh núi
+    x: 53
+    y: 20
+    phong: 2.6
+    loi: Viền núi gồm nhiều nét xanh đứt quãng, chỗ đậm, chỗ mất hẳn. Vài mảng sáng làm sườn núi có cạnh như khối
+      đá đẽo.
+  - id: mai-nha
+    ten: Mấy ngôi nhà
+    x: 34
+    y: 73
+    phong: 4
+    loi: Mỗi mái nhà chỉ là một hai nhát cọ cam. Nhà đã gần thành khối vuông.
+  - id: bau-troi
+    ten: Bầu trời
+    x: 75
+    y: 14
+    phong: 2.6
+    loi: Trời cũng xây bằng từng mảng như mặt đất, có cả mảng ngả xanh lá. Nhờ vậy trời và đất dính liền nhau.
+  - id: dong-ruong
+    ten: Đồng ruộng
+    x: 60
+    y: 52
+    phong: 3
+    loi: Không có đường viền nào. Các mảng vàng và xanh tựa vào nhau mà thành cánh đồng.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Ngọn núi này ở gần Aix-en-Provence, quê của Cézanne ở miền nam nước Pháp. Ông vẽ nó khoảng tám mươi lần, cả
+      sơn dầu lẫn màu nước.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Năm 1902, ông dựng xưởng vẽ trên đồi Les Lauves, phía bắc thành phố. Từ đó nhìn ra thấy trọn đồng bằng và ngọn
+      núi. Bức này thuộc loạt tranh cuối đời ấy.
+    nguon:
+      - wiki
+      - philadelphia
+  - loai: du-kien
+    chu: Monet muốn bắt một khoảnh khắc. Cézanne thì quay lại cùng một chỗ nhiều lần. Trong tranh ông khó biết đang là mấy
+      giờ hay mùa nào.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Ông không tả ngọn núi trông ra sao vào hôm đó. Ông tìm cái khung vững chắc bên dưới, thứ không đổi theo nắng
+      mưa.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Vài năm sau, Picasso và Braque đi tiếp từ những mảng màu này và bẻ hẳn đồ vật thành khối. Vì thế nhiều người
+      coi Cézanne là cây cầu dẫn sang Lập thể.
+    nguon:
+      - wiki
+      - cezanne
+
+kyThuatTrongTranh:
+  net-co-roi: Khác với chấm màu lung linh của Monet, mỗi nhát cọ ở đây vuông vức như một viên gạch. Đặt cạnh nhau, chúng
+    xây nên ngọn núi.
+
+kyThuatGanDung:
+  - but-phap-tu-do
+  - impasto
+  - hinh-hoc
+  - phoi-canh-khong-khi
+  - nhieu-goc-nhin
+
+cauHoiNhanh:
+  hoi: Vì sao Cézanne vẽ mãi một ngọn núi?
+  dung: Ông tìm cấu trúc bền vững bên dưới vẻ ngoài
+  sai:
+    - Ông được trả tiền để quảng cáo du lịch
+    - Ông không được phép rời thành phố
+    - Ông muốn ghi lại từng giờ trong ngày
+  giaiThich: Ghi lại từng giờ là việc của Monet. Cézanne tìm thứ không đổi, nên mỗi lần vẽ là một lần hiểu thêm.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Mont Sainte-Victoire (Cézanne)"
+    url: https://en.wikipedia.org/wiki/Mont_Sainte-Victoire_(C%C3%A9zanne)
+  - id: cezanne
+    ten: "Wikipedia: Paul Cézanne"
+    url: https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne
+  - id: wikidata
+    ten: "Wikidata: Mont Sainte-Victoire (E1936-1-1)"
+    url: https://www.wikidata.org/wiki/Q20808604
+  - id: philadelphia
+    ten: "Philadelphia Museum of Art: Mont Sainte-Victoire"
+    url: https://philamuseum.org/collection/object/102997

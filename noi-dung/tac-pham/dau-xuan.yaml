@@ -92,6 +92,8 @@ kyThuatTrongTranh:
 kyThuatGanDung:
   - phoi-canh-khong-khi
   - khoang-trong
+  - muc-mau-nhat
+  - nhieu-goc-nhin
 
 cauHoiNhanh:
   hoi: Điều gì lạ trong cách Quách Hy vẽ núi?

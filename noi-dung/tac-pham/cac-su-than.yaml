@@ -1,0 +1,127 @@
+ten: Các sứ thần
+tenGoc: The Ambassadors
+ngonNguGoc: en
+hoaSi: holbein
+nam:
+  hienThi: "1533"
+  tu: 1533
+  den: 1533
+
+kichThuoc:
+  cao: 207
+  rong: 209.5
+chatLieu: Sơn dầu trên gỗ sồi
+noiTrungBay: National Gallery, London, Anh
+truongPhai: phuc-hung-bac-au
+
+kyThuat:
+  - men-son-dau
+
+mauTuong: "#26352a"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/3840px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Hai người đàn ông đứng hai bên một kệ hai tầng bày quả địa cầu, dụng cụ đo sao, sách và đàn. Sau lưng
+    là rèm xanh lá. Trên sàn đá có một hình dài, xiên và méo mó, màu xám.
+
+cauMoDau: Có thứ gì đó nằm lạc trên sàn nhà.
+
+quanSat:
+  - hoi: Hình xám dưới chân hai người là gì?
+    goiY: Áp má sát cạnh phải điện thoại rồi nhìn chéo xuống.
+  - hoi: Món đồ nào trên kệ bị hỏng hoặc thiếu?
+    goiY: Nhìn cây đàn ở tầng dưới.
+
+chiTiet:
+  - id: dau-lau
+    ten: Cái đầu lâu
+    x: 47
+    y: 88
+    phong: 2
+    loi: Đứng trước tranh thì chỉ thấy một vệt méo. Nhìn từ sát bên phải, nó hiện thành đầu lâu.
+  - id: cay-dan
+    ten: Cây đàn đứt dây
+    x: 60
+    y: 63
+    phong: 4
+    loi: Đàn luýt (một loại đàn gảy cổ) có một dây bị đứt. Bộ sáo bên cạnh thiếu một cây. Thiếu vậy thì
+      không hòa âm được.
+  - id: thanh-gia
+    ten: Cây thánh giá
+    x: 6
+    y: 6
+    phong: 8
+    loi: Sau mép rèm, sát góc trái, có tượng Chúa trên thánh giá. Rất ít người để ý.
+  - id: qua-cau
+    ten: Quả địa cầu
+    x: 45.5
+    y: 60
+    phong: 6
+    loi: Trên đó có ghi Polisy, ngôi làng nơi người đàn ông bên trái có lâu đài. Bức tranh này từng treo ở đó.
+  - id: dao-gam
+    ten: Bao dao găm
+    x: 20
+    y: 54
+    phong: 5
+    loi: "Trên bao dao có khắc tuổi của ông: đang ở năm thứ 29 của đời, tức là 28 tuổi."
+
+cauChuyen:
+  - loai: du-kien
+    chu: Bên trái là Jean de Dinteville, sứ thần Pháp ở London. Bên phải là bạn thân của ông, giám mục Georges
+      de Selve, mới 24 tuổi.
+    nguon:
+      - ng
+  - loai: du-kien
+    chu: Năm ấy vua Anh Henry VIII bỏ vợ, cưới Anne Boleyn và sắp tách khỏi Giáo hội Rome. Dinteville phải ở lại
+      theo dõi và báo về cho vua Pháp. Trong thư, ông tự gọi mình là sứ thần buồn chán nhất xưa nay. Bạn sang
+      thăm thì ông mới vui lên.
+    nguon:
+      - ng
+  - loai: du-kien
+    chu: Holbein ít khi ký tên lên tranh. Bức này ông ký rất cẩn thận trong bóng tối, dưới sàn bên trái.
+    nguon:
+      - ng
+
+yNghia:
+  - loai: dien-giai
+    chu: Kiểu nhắc người ta nhớ rằng ai cũng sẽ chết gọi là "memento mori", tiếng Latinh. Hai người trẻ, giàu,
+      giỏi, nhưng cái chết vẫn nằm ngay dưới chân.
+    nguon:
+      - ng
+  - loai: dien-giai
+    chu: Dây đàn đứt, sáo thiếu, sách toán mở đúng trang phép chia. Những món ấy có thể nói về một châu Âu
+      đang chia rẽ vì tôn giáo. Cây thánh giá khuất sau rèm lại gợi hy vọng.
+    nguon:
+      - ng
+      - wiki
+
+kyThuatTrongTranh:
+  men-son-dau: Lông thú mềm, lụa hồng bóng, kim loại lạnh, mỗi thứ một chất. Sơn dầu khô chậm nên Holbein kịp tả
+    từng sợi lông, mà mặt tranh vẫn nhẵn.
+
+kyThuatGanDung:
+  - vang-la
+  - phoi-canh-tuyen-tinh
+  - chiaroscuro
+  - nhieu-goc-nhin
+
+cauHoiNhanh:
+  hoi: Phải đứng ở đâu mới thấy rõ cái đầu lâu?
+  dung: Sát bên phải bức tranh, nhìn chéo
+  sai:
+    - Ngay chính giữa, thật gần
+    - Lùi thật xa ra sau
+    - Nằm ngửa dưới sàn nhìn lên
+  giaiThich: Holbein cố tình kéo méo cái đầu lâu. Cách vẽ này gọi là anamorphosis, tức là hình chỉ đúng khi nhìn
+    từ một góc.
+
+nguon:
+  - id: ng
+    ten: "National Gallery, London: The Ambassadors"
+    url: https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors
+  - id: wiki
+    ten: "Wikipedia: The Ambassadors (Holbein)"
+    url: https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)

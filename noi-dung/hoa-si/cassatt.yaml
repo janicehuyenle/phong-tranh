@@ -1,0 +1,17 @@
+ten: Mary Cassatt
+nam:
+  sinh: 1844
+  mat: 1926
+sinhTai: Allegheny, Pennsylvania, Mỹ
+
+tieuSu:
+  - loai: du-kien
+    chu: Bà là người Mỹ, sống phần lớn đời mình ở Pháp. Năm 1877, Degas mời bà triển lãm cùng nhóm Ấn tượng.
+      Bà hay vẽ đời sống của phụ nữ và tình mẹ con. Bà cũng ủng hộ phong trào đòi quyền bầu cử cho phụ nữ.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Mary Cassatt"
+    url: https://en.wikipedia.org/wiki/Mary_Cassatt

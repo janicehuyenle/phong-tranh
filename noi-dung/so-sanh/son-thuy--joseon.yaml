@@ -1,0 +1,33 @@
+haiBen:
+  - son-thuy
+  - joseon
+tranh:
+  - dau-xuan
+  - ngay-doan-ngo
+viSaoNham: Cả hai vẽ bằng bút lông và mực, có con dấu đỏ. Họa sĩ Triều Tiên học theo tranh Trung Quốc suốt nhiều thế
+  kỷ.
+
+tieuChi:
+  - ten: Cảnh ở đâu
+    trai: Núi sông trong tâm tưởng
+    phai: Thường là nơi có thật, hoặc góc phố, bờ suối
+  - ten: Con người
+    trai: Nhỏ xíu, phải đi tìm
+    phai: Hay là nhân vật chính, thấy rõ nét mặt
+  - ten: Áo quần
+    trai: Khó thấy vì người quá nhỏ
+    phai: Hanbok, áo ngắn và váy rộng
+  - ten: Không khí
+    trai: Trang nghiêm, tĩnh lặng
+    phai: Gần gũi, có khi hóm hỉnh
+
+meo: Nhìn người trong tranh. Thấy hanbok và chuyện đời thường thì nghĩ tới Joseon. Nếu là tranh núi, hỏi xem đó có
+  phải một ngọn núi có tên không.
+
+nguon:
+  - id: korean-painting
+    ten: "Wikipedia: Korean painting"
+    url: https://en.wikipedia.org/wiki/Korean_painting
+  - id: jeong-seon
+    ten: "Wikipedia: Jeong Seon"
+    url: https://en.wikipedia.org/wiki/Jeong_Seon

@@ -1,0 +1,21 @@
+ten: Paul Cézanne
+nam:
+  sinh: 1839
+  mat: 1906
+sinhTai: Aix-en-Provence, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: Tranh ông từng bị chê cười, tới năm 1895 mới có triển lãm riêng đầu tiên. Ông khuyên người trẻ hãy
+      nhìn thiên nhiên qua hình trụ, hình cầu và hình nón. Các họa sĩ Lập thể sau này học ông rất nhiều.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tháng 10 năm 1906, ông mắc mưa bão khi đang vẽ ngoài đồng, bị viêm phổi rồi mất.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Paul Cézanne"
+    url: https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne

@@ -1,0 +1,26 @@
+ten: Tĩnh vật với đàn guitar
+tacGia: Juan Gris
+nam: tháng 11 năm 1920
+truongPhai: lap-the
+truongPhaiGanDung: [truu-tuong]
+
+viSao:
+  - Cây đàn bị cắt ngang, nửa trên và nửa dưới không khớp nhau.
+  - Thân ly nhìn từ bên cạnh, miệng ly lại nhìn từ trên xuống.
+  - Mảng phẳng, cạnh rõ, chiều sâu rất ít.
+luuY: Tìm ra cây đàn là biết ngay không phải Trừu tượng. Dưới chữ ký ở góc phải, họa sĩ ghi 11-20, tức tháng 11 năm 1920.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Still_Life_with_Guitar_-_9-1940_-_Saint_Louis_Art_Museum.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Juan_Gris_-_Still_Life_with_Guitar_-_9-1940_-_Saint_Louis_Art_Museum.jpg/3840px-Juan_Gris_-_Still_Life_with_Guitar_-_9-1940_-_Saint_Louis_Art_Museum.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Cây đàn guitar vàng cam nằm chéo giữa tranh, bên trái có ly rượu và đĩa nho xanh. Nền ghép từ mảng nâu, đen, xanh.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Juan Gris"
+    url: https://en.wikipedia.org/wiki/Juan_Gris
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Still_Life_with_Guitar_-_9-1940_-_Saint_Louis_Art_Museum.jpg

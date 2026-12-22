@@ -1,0 +1,26 @@
+ten: Bà Récamier
+tacGia: Jacques-Louis David
+nam: "1800"
+truongPhai: tan-co-dien
+truongPhaiGanDung: [lang-man]
+
+viSao:
+  - Váy trắng, tóc ngắn, ghế dài, tất cả theo kiểu cổ đại.
+  - Phòng gần như trống trơn.
+  - Dáng người là một đường viền gọn và rõ.
+luuY: Bức này chưa vẽ xong. Nhìn nền sẽ thấy những nét cọ còn để lộ.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Juliette_R%C3%A9camier,_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Juliette_R%C3%A9camier%2C_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg/3840px-Juliette_R%C3%A9camier%2C_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ váy trắng, chân trần, tựa trên ghế dài, quay đầu nhìn ta. Bên trái có cây đèn cao. Nền nâu trống.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Portrait of Madame Récamier"
+    url: https://en.wikipedia.org/wiki/Portrait_of_Madame_R%C3%A9camier
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Juliette_R%C3%A9camier,_n%C3%A9e_Bernard_-_Jacques-Louis_David_-_Mus%C3%A9e_duLouvre_Peintures_INV_3708.jpg

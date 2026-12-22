@@ -1,0 +1,28 @@
+ten: Phong cảnh mùa đông
+tacGia: Sesshū Tōyō
+nam: cuối thế kỷ 15
+truongPhai: thuy-mac-nhat-ban
+truongPhaiGanDung: [son-thuy, joseon]
+
+viSao:
+  - Chỉ có mực, từ xám nhạt tới đen.
+  - Nét viền dày, gãy góc như dao chém.
+  - Một vách núi chỉ còn là một đường răng cưa chạy thẳng lên trời.
+luuY: Sesshū học từ tranh mực Trung Quốc nên rất giống sơn thủy. Tranh ông cứng và dứt khoát hơn, tìm người bé xíu đang leo
+  dốc nhé.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:SesshuShuutouTou.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/SesshuShuutouTou.jpg/3840px-SesshuShuutouTou.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Cảnh tuyết vẽ bằng mực. Một người bé xíu đi trên con dốc về phía mấy mái nhà. Giữa tranh có đường nét đen gãy khúc
+    vươn lên cao.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Autumn and Winter Landscapes"
+    url: https://en.wikipedia.org/wiki/Autumn_and_Winter_Landscapes
+  - id: sesshu
+    ten: "Wikipedia: Sesshū Tōyō"
+    url: https://en.wikipedia.org/wiki/Sessh%C5%AB_T%C5%8Dy%C5%8D
