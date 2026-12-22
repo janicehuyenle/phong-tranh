@@ -1,0 +1,112 @@
+ten: Sóng lừng ngoài khơi Kanagawa
+tenGoc: 神奈川沖浪裏
+ngonNguGoc: ja
+hoaSi: hokusai
+
+nam:
+  hienThi: khoảng 1830–1832
+  tu: 1830
+  den: 1832
+
+kichThuoc:
+  cao: 25.7
+  rong: 37.9
+chatLieu: Tranh khắc gỗ in màu trên giấy
+noiTrungBay: Nhiều bản in, ảnh này là bản của bảo tàng Met, New York
+truongPhai: ukiyo-e
+
+kyThuat:
+  - khac-go-mau
+mauTuong: "#173a63"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/3840px-Tsunami_by_hokusai_19th_century.jpg
+  giayPhep: Public domain
+  ghiCong: The Metropolitan Museum of Art, Wikimedia Commons
+  moTa: Một con sóng xanh khổng lồ dựng lên bên trái, bọt trắng xòe như móng vuốt. Ba chiếc thuyền dài
+    bị nhồi trên biển. Phía xa, núi Phú Sĩ phủ tuyết nhỏ xíu giữa lòng sóng.
+cauMoDau: Ngọn núi linh thiêng nhất Nhật Bản bé hơn một con sóng.
+
+quanSat:
+  - hoi: Có bao nhiêu chiếc thuyền? Người trên thuyền đang làm gì?
+    goiY: Một chiếc nằm khuất bên trái, sau con sóng.
+  - hoi: Vật gì trong tranh đứng yên hoàn toàn?
+    goiY: Tìm một hình tam giác nhỏ, dễ nhầm với sóng.
+
+chiTiet:
+  - id: nui-phu-si
+    ten: Núi Phú Sĩ
+    x: 62
+    y: 70
+    phong: 3.6
+    loi: Đỉnh phủ tuyết, nằm gọn trong lòng sóng. Bọt sóng phía trên rơi xuống như tuyết.
+  - id: mong-vuot-song
+    ten: Móng vuốt sóng
+    x: 51
+    y: 31
+    phong: 3
+    loi: Bọt sóng tẽ thành từng móc nhỏ, lặp đi lặp lại như hoa văn.
+  - id: nguoi-cheo-thuyen
+    ten: Người chèo thuyền
+    x: 82
+    y: 66
+    phong: 2.8
+    loi: Hàng người cúi rạp trên thuyền nhanh, loại thuyền chở cá tươi ra chợ.
+
+cauChuyen:
+  - loai: du-kien
+    chu: 'Con sóng chiếm trọn mắt ta, nhưng nhân vật chính của loạt tranh lại là hình tam giác nhỏ phía
+      xa: núi Phú Sĩ. Bức này thuộc bộ "Ba mươi sáu cảnh núi Phú Sĩ", ra đời khi Hokusai đã khoảng
+      70 tuổi.'
+    nguon:
+      - met
+      - wiki
+  - loai: du-kien
+    chu: Ba chiếc thuyền chở cá đang bị nhồi giữa biển động, người chèo rạp mình bám chặt. Ngọn sóng xòe
+      thành những móng vuốt, sắp đổ xuống. Khoảnh khắc ấy đứng yên mãi, cạnh ngọn núi không hề lay
+      chuyển.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Đây là tranh in từ ván gỗ khắc, nên có nhiều bản, giá bình dân và ai cũng mua được. Màu xanh
+      đậm là xanh Phổ, sắc tố mới nhập từ châu Âu, in chồng với màu chàm truyền thống. Khi tranh
+      Nhật sang tới Paris, đến lượt Monet và Van Gogh say mê chúng.
+    nguon:
+      - wiki
+      - wiki-ukiyo-e
+
+yNghia:
+  - loai: dien-giai
+    chu: Ngọn sóng thường được tả như một con quái vật, với bọt nước là móng vuốt chực vồ lấy người chèo
+      thuyền.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Sóng chỉ tồn tại trong tích tắc, còn núi Phú Sĩ là hình ảnh trung tâm của cả bộ tranh. Đặt cạnh
+      nhau, con người trông rất nhỏ bé.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  khac-go-mau: Đường viền xanh rõ nét và các mảng màu phẳng là dấu vết của ván khắc. Mỗi màu cần một lượt in.
+
+cauHoiNhanh:
+  hoi: Bức tranh thuộc bộ nào?
+  dung: Ba mươi sáu cảnh núi Phú Sĩ
+  sai:
+    - Một trăm danh thắng Edo
+    - Năm mươi ba trạm Tokaido
+    - Bốn mùa trên biển Nhật Bản
+  giaiThich: Hai bộ về Edo và Tokaido nổi tiếng là của Hiroshige.
+
+nguon:
+  - id: met
+    ten: The Metropolitan Museum of Art
+    url: https://www.metmuseum.org/art/collection/search/45434
+  - id: wiki
+    ten: "Wikipedia: The Great Wave off Kanagawa"
+    url: https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa
+  - id: wiki-ukiyo-e
+    ten: "Wikipedia: Ukiyo-e"
+    url: https://en.wikipedia.org/wiki/Ukiyo-e

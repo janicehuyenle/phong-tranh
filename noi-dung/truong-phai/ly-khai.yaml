@@ -1,0 +1,20 @@
+ten: Ly khai Vienna
+thoiGian: Từ 1897, Áo
+
+nam:
+  tu: 1897
+  den: 1914
+giaiThich: Nhánh Áo của Tân nghệ thuật (Art Nouveau). Hội họa, kiến trúc và đồ trang trí được coi ngang hàng.
+
+dauHieu:
+  - Hoa văn phẳng
+  - Đường cong
+  - Vật liệu quý như vàng lá
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Vienna Secession"
+    url: https://en.wikipedia.org/wiki/Vienna_Secession
+  - id: art-nouveau
+    ten: "Wikipedia: Art Nouveau"
+    url: https://en.wikipedia.org/wiki/Art_Nouveau

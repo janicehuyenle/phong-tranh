@@ -1,0 +1,18 @@
+ten: Vincent van Gogh
+
+nam:
+  sinh: 1853
+  mat: 1890
+sinhTai: Zundert, Hà Lan
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông chỉ bắt đầu theo nghề vẽ năm 1880, và trong khoảng mười năm đã làm ra chừng 2.100 tác phẩm.
+      Lúc sinh thời ông không thành công. Thư gửi em trai Theo là chìa khóa để hiểu ông.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Vincent van Gogh"
+    url: https://en.wikipedia.org/wiki/Vincent_van_Gogh

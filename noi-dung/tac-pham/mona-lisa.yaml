@@ -1,0 +1,118 @@
+ten: Mona Lisa
+tenGoc: La Gioconda
+ngonNguGoc: it
+hoaSi: leonardo-da-vinci
+
+nam:
+  hienThi: khoảng 1503–1519
+  tu: 1503
+  den: 1519
+
+kichThuoc:
+  cao: 79.4
+  rong: 53.4
+chatLieu: Sơn dầu trên gỗ dương
+noiTrungBay: Bảo tàng Louvre, Paris, Pháp
+truongPhai: phuc-hung
+
+kyThuat:
+  - sfumato
+  - phoi-canh-khong-khi
+mauTuong: "#3d3a22"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/3840px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg
+  giayPhep: Public domain
+  ghiCong: C2RMF, Wikimedia Commons
+  moTa: Chân dung bán thân một phụ nữ mặc áo sẫm, tay đặt chồng lên nhau, khẽ mỉm cười. Phía sau là
+    đường uốn khúc, sông và núi mờ xanh.
+cauMoDau: Nụ cười như biến mất mỗi khi bạn nhìn thẳng vào nó.
+
+quanSat:
+  - hoi: Nhìn khóe miệng bà. Bạn có tìm được chỗ nụ cười bắt đầu và kết thúc không?
+    goiY: Thử tìm một đường viền rõ ở môi.
+  - hoi: So phong cảnh bên trái và bên phải. Có gì lạ?
+    goiY: Để ý độ cao của đường chân trời hai bên.
+
+chiTiet:
+  - id: nu-cuoi
+    ten: Nụ cười
+    x: 45
+    y: 30
+    phong: 3.6
+    loi: Khóe miệng chìm trong bóng mờ. Thử nhìn vào mắt bà rồi mới liếc xuống miệng.
+  - id: phong-canh
+    ten: Phong cảnh phía sau
+    x: 14
+    y: 38
+    phong: 2.8
+    loi: "Càng xa, cảnh càng nhạt và ngả xanh: đó là phối cảnh không khí. Đường chân trời hai bên cũng
+      không bằng nhau."
+  - id: doi-tay
+    ten: Đôi tay
+    x: 38
+    y: 81
+    phong: 2.8
+    loi: Đặt chồng lên nhau rất thư thái, tạo phần đế vững cho bố cục hình tam giác.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Người mẫu là Lisa Gherardini, vợ thương gia Francesco del Giocondo ở Florence. Leonardo bắt đầu
+      vẽ khoảng năm 1503, nhưng không giao tranh cho gia đình bà. Ông giữ bên mình, chỉnh sửa suốt
+      nhiều năm và mang theo sang Pháp.
+    nguon:
+      - louvre
+      - wiki
+  - loai: du-kien
+    chu: Bí mật của nụ cười nằm ở kỹ thuật sfumato, nghĩa là "tan như khói". Leonardo phủ nhiều lớp màu
+      rất mỏng để khóe miệng và đuôi mắt không có đường viền rõ.
+    nguon:
+      - ng-sfumato
+      - wiki
+  - loai: dien-giai
+    chu: Mắt ta không tìm được ranh giới nên nét mặt cứ như đang đổi.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Năm 1911, Vincenzo Peruggia, một người Ý từng làm việc ở Louvre, lấy trộm bức tranh vì cho rằng
+      nó thuộc về nước Ý. Hai năm sau tranh mới được tìm thấy. Báo chí khắp thế giới đưa tin, và một
+      kiệt tác vốn được giới nghệ thuật trọng vọng trở thành bức tranh nổi tiếng nhất hành tinh.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Leonardo đặt đường chân trời ngang tầm mắt người mẫu. Nhờ vậy con người và phong cảnh như nối
+      vào nhau, và bức chân dung thêm phần bí ẩn.
+    nguon:
+      - wiki
+  - loai: giai-thoai
+    chu: Vasari, người viết tiểu sử họa sĩ ở thế kỷ 16, kể rằng Leonardo mời người đàn hát và pha trò để
+      người mẫu luôn vui. Nhưng Vasari chưa từng nhìn thấy bức tranh.
+    nguon:
+      - louvre
+
+kyThuatTrongTranh:
+  sfumato: "Nhìn khóe miệng và đuôi mắt: không có đường viền nào, chỉ có bóng tan dần."
+  phoi-canh-khong-khi: Núi và nước phía sau càng xa càng nhạt, càng ngả xanh.
+
+cauHoiNhanh:
+  hoi: Kỹ thuật nào khiến nụ cười Mona Lisa trở nên mơ hồ?
+  dung: Sfumato, chuyển màu tan như khói
+  sai:
+    - Chiaroscuro, tương phản sáng tối thật mạnh
+    - Impasto, đắp những lớp sơn thật dày
+    - Pointillism, chấm các điểm màu nhỏ
+  giaiThich: Sfumato làm mờ đường viền ở khóe miệng và đuôi mắt.
+
+nguon:
+  - id: louvre
+    ten: Bảo tàng Louvre (tiếng Pháp)
+    url: https://collections.louvre.fr/en/ark:/53355/cl010062370
+  - id: ng-sfumato
+    ten: "National Gallery, London: Sfumato"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/sfumato
+  - id: wiki
+    ten: "Wikipedia: Mona Lisa"
+    url: https://en.wikipedia.org/wiki/Mona_Lisa

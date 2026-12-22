@@ -1,0 +1,21 @@
+ten: Hoàng kim Hà Lan (thời Baroque)
+thoiGian: Thế kỷ 17, Hà Lan
+
+nam:
+  tu: 1600
+  den: 1700
+giaiThich: Thương gia thay nhà thờ và vua chúa trở thành người mua tranh, nên tranh vẽ người thường,
+  căn phòng, món đồ.
+
+dauHieu:
+  - Ánh sáng chiếu từ một phía
+  - Nền tối
+  - Khoảnh khắc đời thường
+
+nguon:
+  - id: ng-baroque
+    ten: "National Gallery, London: Baroque"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/baroque
+  - id: wiki
+    ten: "Wikipedia: Dutch Golden Age painting"
+    url: https://en.wikipedia.org/wiki/Dutch_Golden_Age_painting

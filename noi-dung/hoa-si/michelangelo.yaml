@@ -1,0 +1,18 @@
+ten: Michelangelo
+
+nam:
+  sinh: 1475
+  mat: 1564
+sinhTai: Caprese, Ý
+
+tieuSu:
+  - loai: du-kien
+    chu: Nhà điêu khắc, họa sĩ, kiến trúc sư và nhà thơ. Ông tạc tượng Pietà khi mới ngoài 20 tuổi, sau
+      đó là tượng David. Về già, ông thiết kế mái vòm Vương cung thánh đường Thánh Phêrô.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Michelangelo"
+    url: https://en.wikipedia.org/wiki/Michelangelo

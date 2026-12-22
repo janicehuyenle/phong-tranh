@@ -1,0 +1,120 @@
+ten: Thiếu nữ đeo hoa tai ngọc trai
+tenGoc: Meisje met de parel
+ngonNguGoc: nl
+hoaSi: vermeer
+
+nam:
+  hienThi: khoảng 1665
+  tu: 1664
+  den: 1667
+
+kichThuoc:
+  cao: 44.5
+  rong: 39
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Mauritshuis, La Haye, Hà Lan
+truongPhai: ha-lan
+
+kyThuat:
+  - chiaroscuro
+mauTuong: "#1f3b5c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1665_Girl_with_a_Pearl_Earring.jpg/3840px-1665_Girl_with_a_Pearl_Earring.jpg
+  giayPhep: Public domain
+  ghiCong: Mauritshuis, Wikimedia Commons
+  moTa: Một thiếu nữ ngoái nhìn qua vai trái, môi hé mở. Cô quấn khăn xanh và vàng, mặc áo nâu vàng,
+    đeo một viên ngọc lớn sáng lên trên nền tối.
+cauMoDau: Viên ngọc nổi tiếng nhất hội họa chỉ gồm vài nét cọ.
+
+quanSat:
+  - hoi: Cô vừa quay lại hay sắp quay đi? Điều gì khiến bạn nghĩ vậy?
+    goiY: Nhìn vai, ánh mắt và đôi môi.
+  - hoi: Nhìn kỹ viên ngọc. Bạn thấy bao nhiêu nét vẽ?
+    goiY: Tìm đường viền và cái móc treo.
+
+chiTiet:
+  - id: vien-ngoc
+    ten: Viên ngọc
+    x: 62
+    y: 53
+    phong: 4.4
+    loi: Một chấm sáng ở trên và một vệt phản chiếu cổ áo ở dưới. Không có viền, cũng chẳng có móc treo.
+  - id: anh-mat
+    ten: Ánh mắt
+    x: 39
+    y: 39
+    phong: 3.4
+    loi: Mỗi mắt có một chấm trắng nhỏ. Hàng lông mi vẽ rất mảnh nay đã phai, mắt thường không còn thấy.
+  - id: khan-xanh
+    ten: Khăn xanh
+    x: 53
+    y: 25
+    phong: 2.6
+    loi: Màu ultramarine từ đá lapis lazuli. Mảng sáng và tối đặt cạnh nhau rất dứt khoát.
+
+cauChuyen:
+  - loai: du-kien
+    chu: 'Đây không phải chân dung một người cụ thể. Người Hà Lan gọi loại tranh này là "tronie": nghiên
+      cứu một gương mặt, một kiểu trang phục, một biểu cảm. Khăn quấn đầu kiểu phương Đông là để tạo
+      vẻ lạ.'
+    nguon:
+      - wiki
+      - wiki-tronie
+  - loai: dien-giai
+    chu: Cô vừa ngoái lại, môi hé mở như sắp nói. Vermeer không vẽ đường sống mũi, chỉ để má và mũi hòa
+      vào nhau trong ánh sáng.
+    canKiemTra: true
+  - loai: du-kien
+    chu: Màu xanh của khăn là ultramarine tự nhiên, làm từ đá lapis lazuli.
+    nguon:
+      - sac-to
+  - loai: du-kien
+    chu: Loại đá ấy được chở từ vùng Afghanistan ngày nay và rất đắt đỏ.
+    canKiemTra: true
+  - loai: du-kien
+    chu: Năm 1881, bức tranh được bán đấu giá với giá chỉ hơn hai gulden. Đợt nghiên cứu bắt đầu năm
+      2018 phát hiện cô từng có lông mi, và nền đen vốn là màu xanh lục, có lẽ vẽ một tấm rèm.
+    nguon:
+      - wiki
+      - nen-tranh
+
+yNghia:
+  - loai: du-kien
+    chu: Khi Vermeer mất, bản kê tài sản có ghi hai bức tronie "vẽ theo kiểu Thổ Nhĩ Kỳ". Có thể đây là
+      một trong hai bức ấy.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Nền tối không chỉ là khoảng trống. Các nhà nghiên cứu cho rằng nó làm cô nổi lên và tiến gần về
+      phía người xem.
+    nguon:
+      - nen-tranh
+
+kyThuatTrongTranh:
+  chiaroscuro: Nền gần như đen đẩy gương mặt sáng về phía ta. Vùng sáng và tối trên má chuyển êm,
+    không gắt như ở nhiều tranh Baroque khác.
+
+cauHoiNhanh:
+  hoi: '"Tronie" là gì?'
+  dung: Tranh nghiên cứu gương mặt, không phải chân dung ai cụ thể
+  sai:
+    - Chân dung cưới do gia đình quý tộc đặt họa sĩ vẽ
+    - Bản phác thảo bằng than trước khi vẽ sơn dầu
+    - Tranh vẽ trang sức để quảng cáo cho thợ kim hoàn
+  giaiThich: Vì thế ta không biết, và có lẽ không cần biết, cô gái là ai.
+
+nguon:
+  - id: sac-to
+    ten: "Heritage Science 2019: bản đồ sắc tố của bức tranh"
+    url: https://doi.org/10.1186/s40494-019-0348-9
+  - id: nen-tranh
+    ten: "Heritage Science 2019: khoảng tối quanh cô gái"
+    url: https://doi.org/10.1186/s40494-019-0311-9
+  - id: wiki
+    ten: "Wikipedia: Girl with a Pearl Earring"
+    url: https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring
+  - id: wiki-tronie
+    ten: "Wikipedia: Tronie"
+    url: https://en.wikipedia.org/wiki/Tronie

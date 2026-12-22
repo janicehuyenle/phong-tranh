@@ -1,0 +1,20 @@
+ten: Phục Hưng
+thoiGian: Thế kỷ 14–16, Ý rồi lan khắp châu Âu
+
+nam:
+  tu: 1400
+  den: 1600
+giaiThich: Con người trở lại vị trí trung tâm. Họa sĩ học giải phẫu, phối cảnh và tượng cổ Hy Lạp, La Mã.
+
+dauHieu:
+  - Cơ thể có khối
+  - Không gian có chiều sâu
+  - Bố cục cân đối
+
+nguon:
+  - id: ng-renaissance
+    ten: "National Gallery, London: Renaissance"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/renaissance
+  - id: wiki
+    ten: "Wikipedia: Italian Renaissance painting"
+    url: https://en.wikipedia.org/wiki/Italian_Renaissance_painting

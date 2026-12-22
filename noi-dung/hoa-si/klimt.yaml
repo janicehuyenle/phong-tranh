@@ -1,0 +1,19 @@
+ten: Gustav Klimt
+
+nam:
+  sinh: 1862
+  mat: 1918
+sinhTai: Baumgarten, gần Vienna, Áo
+
+tieuSu:
+  - loai: du-kien
+    chu: Đồng sáng lập và chủ tịch đầu tiên của nhóm Ly khai Vienna (1897), những người muốn tách khỏi
+      lối vẽ hàn lâm. Tranh của ông từng bị chê là khiêu dâm. Ông mất năm 55 tuổi, để lại nhiều bức
+      chưa hoàn thành.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Gustav Klimt"
+    url: https://en.wikipedia.org/wiki/Gustav_Klimt

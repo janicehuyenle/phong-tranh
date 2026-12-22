@@ -1,0 +1,19 @@
+ten: Leonardo da Vinci
+
+nam:
+  sinh: 1452
+  mat: 1519
+sinhTai: Vinci, Ý
+
+tieuSu:
+  - loai: du-kien
+    chu: Họa sĩ, kỹ sư, nhà giải phẫu, nhà phát minh. Ông để lại hàng nghìn trang ghi chép nhưng chỉ
+      khoảng hai chục bức tranh, nhiều bức còn dang dở. Ông mất ở Pháp, dưới sự bảo trợ của vua
+      François I.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Leonardo da Vinci"
+    url: https://en.wikipedia.org/wiki/Leonardo_da_Vinci

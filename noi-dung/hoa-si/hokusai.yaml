@@ -1,0 +1,18 @@
+ten: Katsushika Hokusai
+
+nam:
+  sinh: 1760
+  mat: 1849
+sinhTai: Edo (Tokyo), Nhật Bản
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông làm nghề suốt khoảng 70 năm, đổi nghệ danh hơn 30 lần và có lúc tự gọi mình là "ông già mê
+      vẽ". Ông từng viết rằng những gì mình vẽ trước tuổi 70 chẳng có gì đáng kể.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Katsushika Hokusai"
+    url: https://en.wikipedia.org/wiki/Hokusai

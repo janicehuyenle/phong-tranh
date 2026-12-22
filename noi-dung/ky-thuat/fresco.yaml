@@ -1,0 +1,16 @@
+ten: Fresco (bích họa)
+nghiaTen: Tươi, còn ướt (tiếng Ý)
+giaiThich: Vẽ lên lớp vữa còn ướt. Khi vữa khô, màu trở thành một phần của tường. Mỗi ngày thợ chỉ
+  trát đủ phần vữa vẽ kịp trong ngày.
+
+dauHieu:
+  - Tranh nằm ngay trên tường hoặc trần
+  - Bề mặt lì, đôi khi thấy vết nứt của vữa
+
+nguon:
+  - id: ng-fresco
+    ten: "National Gallery, London: Fresco"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/fresco
+  - id: wiki
+    ten: "Wikipedia: Fresco"
+    url: https://en.wikipedia.org/wiki/Fresco

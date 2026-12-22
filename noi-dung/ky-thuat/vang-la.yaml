@@ -1,0 +1,15 @@
+ten: Vàng lá
+giaiThich: Vàng được đập thành lá cực mỏng rồi dán lên tranh. Vàng phẳng và lóa, nên hình như tách
+  khỏi không gian đời thường.
+
+dauHieu:
+  - Mảng vàng sáng lên khi đổi góc nhìn
+  - Nền phẳng, không có chiều sâu
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Gold leaf"
+    url: https://en.wikipedia.org/wiki/Gold_leaf
+  - id: nu-hon
+    ten: "Wikipedia: The Kiss"
+    url: https://en.wikipedia.org/wiki/The_Kiss_(Klimt)

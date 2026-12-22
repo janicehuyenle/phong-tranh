@@ -1,0 +1,19 @@
+ten: Claude Monet
+
+nam:
+  sinh: 1840
+  mat: 1926
+sinhTai: Paris, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: "Lớn lên ở Le Havre. Ông vẽ đi vẽ lại một cảnh vào nhiều giờ khác nhau: đống rơm, nhà thờ
+      Rouen, hoa súng. Cuối đời bị đục thủy tinh thể, ông vẫn vẽ loạt Hoa súng khổng lồ trong khu
+      vườn ở Giverny."
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Claude Monet"
+    url: https://en.wikipedia.org/wiki/Claude_Monet

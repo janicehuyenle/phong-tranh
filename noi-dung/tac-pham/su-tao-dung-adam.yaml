@@ -1,0 +1,127 @@
+ten: Sự tạo dựng Adam
+tenGoc: Creazione di Adamo
+ngonNguGoc: it
+hoaSi: michelangelo
+
+nam:
+  hienThi: khoảng 1511–1512
+  tu: 1511
+  den: 1512
+
+kichThuoc:
+  cao: 280
+  rong: 570
+chatLieu: Bích họa (fresco) trên vữa trần
+noiTrungBay: Nhà nguyện Sistine, Vatican
+truongPhai: phuc-hung
+
+kyThuat:
+  - fresco
+mauTuong: "#4c3a45"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Creaci%C3%B3n_de_Ad%C3%A1m.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/ac/Creaci%C3%B3n_de_Ad%C3%A1m.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Bên trái, Adam khỏa thân nằm trên sườn đất, tay trái giơ ra lơi lỏng. Bên phải, Chúa râu bạc
+    bay tới giữa các thiên thần trong tấm áo đỏ, vươn tay về phía Adam. Hai ngón tay gần chạm nhau.
+cauMoDau: Cả câu chuyện nằm ở khoảng trống giữa hai đầu ngón tay.
+
+quanSat:
+  - hoi: So hai bàn tay. Tay nào đang cố, tay nào còn buông?
+    goiY: Nhìn cổ tay và ngón trỏ.
+  - hoi: Hình dạng tấm áo quanh Chúa gợi cho bạn điều gì?
+    goiY: Nheo mắt lại, chỉ nhìn đường viền ngoài.
+
+chiTiet:
+  - id: hai-ngon-tay
+    ten: Hai ngón tay
+    x: 38.5
+    y: 45
+    phong: 4.2
+    loi: Tay Chúa vươn hết sức, tay Adam còn buông lơi. Chúng chưa chạm nhau, nên khoảnh khắc ấy căng
+      mãi.
+  - id: tam-ao
+    ten: Tấm áo quanh Chúa
+    x: 71
+    y: 37
+    phong: 2.1
+    loi: "Nhìn đường viền: có giống mặt cắt bộ não không? Chúa cùng các thiên thần như đang lao tới."
+  - id: than-hinh-adam
+    ten: Thân hình Adam
+    x: 14
+    y: 55
+    phong: 2.3
+    loi: Cơ bắp nổi khối như tượng. Dáng nằm gợi các tượng thần sông thời cổ đại.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là một trong chín cảnh Sáng Thế Ký chạy dọc trần Nhà nguyện Sistine. Giáo hoàng Julius II
+      giao việc cho Michelangelo, dù ông luôn coi mình là nhà điêu khắc chứ không phải họa sĩ. Ông
+      nhận lời một cách miễn cưỡng rồi làm trong bốn năm, 1508–1512.
+    nguon:
+      - vatican-tran
+      - wiki-tran
+  - loai: du-kien
+    chu: Nhiều người tưởng ông nằm ngửa để vẽ. Nhưng Vasari và Condivi, hai người viết tiểu sử cùng
+      thời, kể rằng ông đứng trên giàn giáo, ngửa cổ và vươn tay lên trần. Ông còn viết một bài thơ
+      than thở về cái lưng và cái cổ của mình.
+    nguon:
+      - wiki-tran
+      - pmc
+  - loai: du-kien
+    chu: Vẽ fresco là vẽ lên vữa còn ướt, khô là khó sửa. Vậy mà cơ thể Adam vẫn có khối như tượng đá.
+    nguon:
+      - ng-fresco
+  - loai: dien-giai
+    chu: Năm 1990, bác sĩ Frank Meshberger cho rằng tấm áo quanh Chúa có hình bộ não người, như thể món
+      quà trao cho Adam là trí tuệ. Đây là một giả thuyết thú vị, chưa có bằng chứng Michelangelo
+      chủ ý.
+    nguon:
+      - wiki-adam
+
+yNghia:
+  - loai: dien-giai
+    chu: Tâm điểm là chỗ hai ngón tay sắp gặp nhau. Theo Bảo tàng Vatican, hơi thở sự sống được truyền
+      qua đó.
+    nguon:
+      - vatican-adam
+  - loai: dien-giai
+    chu: "Adam được vẽ như một vận động viên đang nghỉ. Vẻ đẹp ấy nhắc tới lời Kinh Thánh: con người
+      được tạo ra theo hình ảnh của Chúa."
+    nguon:
+      - vatican-adam
+
+kyThuatTrongTranh:
+  fresco: Tranh vẽ thẳng lên trần nhà nguyện. Màu ngấm vào vữa ướt nên trở thành một phần của bức
+    tường, không phải lớp sơn phủ bên ngoài.
+
+cauHoiNhanh:
+  hoi: Michelangelo vẽ trần Sistine ở tư thế nào?
+  dung: Đứng trên giàn giáo, ngửa cổ
+  sai:
+    - Nằm ngửa trên giàn giáo cao
+    - Ngồi trên ghế treo bằng dây
+    - Vẽ dưới đất rồi gắn lên trần
+  giaiThich: Hình ảnh ông nằm ngửa phổ biến nhờ phim ảnh, nhưng ông vẽ đứng.
+
+nguon:
+  - id: vatican-adam
+    ten: "Bảo tàng Vatican: Sự tạo dựng Adam"
+    url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta/storie-centrali/creazione-di-adamo.html
+  - id: vatican-tran
+    ten: "Bảo tàng Vatican: Trần nhà nguyện Sistine"
+    url: https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/cappella-sistina/volta.html
+  - id: ng-fresco
+    ten: "National Gallery, London: Fresco"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/fresco
+  - id: pmc
+    ten: Bài nghiên cứu về bài thơ và hình vẽ của Michelangelo (PMC)
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4737516/
+  - id: wiki-tran
+    ten: "Wikipedia: Sistine Chapel ceiling"
+    url: https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling
+  - id: wiki-adam
+    ten: "Wikipedia: The Creation of Adam"
+    url: https://en.wikipedia.org/wiki/The_Creation_of_Adam

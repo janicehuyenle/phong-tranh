@@ -1,0 +1,14 @@
+ten: Tempera (màu keo)
+giaiThich: Bột màu trộn với chất kết dính tan trong nước, thường là lòng đỏ trứng. Màu khô rất nhanh.
+
+dauHieu:
+  - Bề mặt lì, ít bóng
+  - Đường nét thanh và rõ, màu ít hòa vào nhau
+
+nguon:
+  - id: ng-tempera
+    ten: "National Gallery, London: Tempera"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/tempera
+  - id: wiki
+    ten: "Wikipedia: Tempera"
+    url: https://en.wikipedia.org/wiki/Tempera

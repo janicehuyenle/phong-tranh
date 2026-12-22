@@ -1,0 +1,120 @@
+ten: Đêm đầy sao
+tenGoc: De sterrennacht
+ngonNguGoc: nl
+hoaSi: van-gogh
+
+nam:
+  hienThi: tháng 6/1889
+  tu: 1889
+  den: 1889
+
+kichThuoc:
+  cao: 73.7
+  rong: 92.1
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Nghệ thuật Hiện đại (MoMA), New York, Mỹ
+truongPhai: hau-an-tuong
+
+kyThuat:
+  - impasto
+  - net-co-roi
+mauTuong: "#1c2f63"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/3840px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Bầu trời đêm xanh cuộn thành những vòng xoáy lớn, có sao vàng và trăng lưỡi liềm. Bên trái là
+    cây bách sẫm vươn cao. Phía dưới là ngôi làng nhỏ với tháp nhà thờ nhọn.
+cauMoDau: Bầu trời chuyển động, ngôi làng ngủ yên.
+
+quanSat:
+  - hoi: Phần nào của tranh đang chuyển động, phần nào đứng yên?
+    goiY: So nét cọ ở bầu trời và ở ngôi làng.
+  - hoi: Những gì nối mặt đất với bầu trời?
+    goiY: Có hai vật nhọn vươn lên.
+
+chiTiet:
+  - id: sao-mai
+    ten: Sao mai
+    x: 36
+    y: 53
+    phong: 3.6
+    loi: Đốm trắng lớn này là sao Kim, đúng như ông tả trong thư gửi Theo.
+  - id: vong-xoay
+    ten: Vòng xoáy
+    x: 52
+    y: 33
+    phong: 2.4
+    loi: Các nét cọ ngắn nối đuôi nhau tạo cảm giác chuyển động. Đây là kỹ thuật impasto, đắp sơn dày.
+  - id: ngoi-lang
+    ten: Ngôi làng
+    x: 57
+    y: 78
+    phong: 3.2
+    loi: Những ô cửa vàng bé xíu, tháp chuông nhọn nối đất với trời, giống như cây bách bên trái.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Van Gogh vẽ bức này khi đang điều trị ở nhà thương Saint-Paul-de-Mausole, Saint-Rémy, miền nam
+      nước Pháp. Trong thư gửi em trai Theo, ông kể đã nhìn qua cửa sổ trước bình minh và thấy ngôi
+      sao mai rất to.
+    nguon:
+      - thu-777
+      - wiki
+  - loai: du-kien
+    chu: Nhưng ông không chép lại cảnh thật. Ông vẽ vào ban ngày, trong xưởng, ghép điều đã thấy với
+      điều tưởng tượng.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Ngôi làng là do ông thêm vào, tháp nhà thờ nhọn giống ở quê hương Hà Lan hơn là ở miền nam nước
+      Pháp.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Trường phái Ấn tượng ghi lại ánh sáng mắt thấy. Van Gogh dùng màu và nét cọ để nói điều mình
+      cảm thấy. Sơn đắp dày, từng vệt cuộn theo một dòng chảy. Con đường đó dẫn thẳng tới trường
+      phái Biểu hiện.
+    nguon:
+      - ng-post-impressionism
+      - ng-impasto
+
+yNghia:
+  - loai: dien-giai
+    chu: Cây bách hay được trồng ở nghĩa trang vùng Địa Trung Hải. Vì thế có nhà nghiên cứu xem nó là
+      hình ảnh của cái chết, vươn từ đất lên trời.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Chính Van Gogh không hài lòng với bức này. Trong thư gửi Theo, ông coi nó là một thất bại.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  impasto: "Phóng to vòng xoáy: từng vệt sơn nổi lên, thấy rõ hướng cọ đi."
+  net-co-roi: Các nét ngắn không hòa vào nhau. Chúng nối đuôi thành dòng nên bầu trời như đang chảy.
+
+cauHoiNhanh:
+  hoi: Van Gogh vẽ bức tranh này như thế nào?
+  dung: Vẽ ban ngày, kết hợp quan sát và tưởng tượng
+  sai:
+    - Vẽ ngoài trời đêm, dưới ánh nến gắn trên mũ
+    - Chép lại từ một bức ảnh do Theo gửi tới
+    - Vẽ tại Paris sau khi rời miền nam nước Pháp
+  giaiThich: Ông thấy sao mai qua cửa sổ, rồi vẽ trong xưởng vào ban ngày.
+
+nguon:
+  - id: thu-777
+    ten: Thư số 777 gửi Theo, Bảo tàng Van Gogh (tiếng Pháp)
+    url: https://vangoghletters.org/vg/letters/let777/letter.html
+  - id: ng-impasto
+    ten: "National Gallery, London: Impasto"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/impasto
+  - id: ng-post-impressionism
+    ten: "National Gallery, London: Post-Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/post-impressionism
+  - id: wiki
+    ten: "Wikipedia: The Starry Night"
+    url: https://en.wikipedia.org/wiki/The_Starry_Night

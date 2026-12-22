@@ -1,0 +1,19 @@
+ten: Rembrandt van Rijn
+
+nam:
+  sinh: 1606
+  mat: 1669
+sinhTai: Leiden, Hà Lan
+
+tieuSu:
+  - loai: du-kien
+    chu: Bậc thầy ánh sáng và bóng tối. Ông tự họa khoảng 100 lần, trong đó hơn 40 bức là tranh sơn, từ
+      lúc trẻ tới lúc già. Từng giàu có, ông vỡ nợ năm 1656 nhưng vẫn vẽ những bức sâu lắng nhất vào
+      cuối đời.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Rembrandt van Rijn"
+    url: https://en.wikipedia.org/wiki/Rembrandt

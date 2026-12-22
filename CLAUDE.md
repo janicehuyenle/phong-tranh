@@ -1,0 +1,46 @@
+# Phòng tranh
+
+App học xem tranh bằng tiếng Việt, cho một người tự học trên iPhone, 5–10 phút mỗi ngày.
+Chủ dự án không rành lập trình: giải thích bằng tiếng Việt, lời đơn giản, từng bước.
+
+## Mục tiêu
+Sau vài tháng, đứng trước một bức tranh lạ, người học:
+- đoán được trường phái, thời kỳ và nói được vì sao
+- nhận ra kỹ thuật (sfumato, chiaroscuro, impasto, fresco...)
+- hiểu ý nghĩa, biểu tượng, nhớ câu chuyện
+- nhớ tên tác phẩm và tác giả
+
+Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong app.
+
+## Quy tắc nội dung
+- Ảnh: chỉ phạm vi công cộng hoặc CC0, từ Wikimedia Commons hoặc API mở của The Met, Art Institute of Chicago, Cleveland. Lưu link nguồn và giấy phép từng ảnh. Không lấy dữ liệu từ trang Google Arts & Culture.
+- Tự viết bằng tiếng Việt, không chép hay dịch nguyên văn. Mỗi bức ít nhất 2 nguồn, ưu tiên trang bảo tàng.
+- Không bịa. Mỗi đoạn có `loai`: `du-kien`, `dien-giai` hoặc `giai-thoai`. Chưa kiểm chứng được thì `canKiemTra: true`.
+- Chỉ ghi nguồn đã thật sự mở ra đọc.
+- Giọng gần gũi, câu ngắn. Giải thích thuật ngữ ngay lần đầu xuất hiện.
+- `ban-mau/` là bản gốc, không sửa.
+- Danh sách tranh mới phải được chủ dự án duyệt trước.
+
+## Quyết định kỹ thuật
+- PWA: Vite, React, TypeScript. Không backend. Đặt trên GitHub Pages (kho công khai), định tuyến dạng `#/`.
+- Nội dung ở `noi-dung/`, mỗi mục một file YAML; tên file là id. Schema: `src/noi-dung/schema.ts`. Thêm một bức mới không phải sửa code.
+- Ảnh gốc ở `anh-goc/` (không vào git). `npm run anh` tải về và tạo WebP trong `public/anh/`.
+- Dữ liệu học lưu trong IndexedDB, có số phiên bản. Không bao giờ đổi cấu trúc mà thiếu bước chuyển dữ liệu cũ. Không đổi id nội dung đã phát hành.
+- Lịch ôn dùng `ts-fsrs`, không tự viết thuật toán.
+- Trong trang, một ngón luôn cuộn trang. Phóng và kéo chỉ có trong trình xem phủ kín màn hình.
+- Điện thoại 360–430 px trước; vùng chạm ≥ 44 px; có chế độ tối; dùng được với trình đọc màn hình; tôn trọng giảm chuyển động.
+- Commit dùng email ẩn danh của GitHub.
+
+## Lệnh
+Node nằm ở `~/.local/node/bin` (thêm vào PATH trước khi chạy).
+- `npm run dev` chạy thử · `npm test` test · `npm run kiem-tra` kiểm tra nội dung · `npm run build` dựng
+
+## Giai đoạn
+Xong mỗi giai đoạn thì dừng để chủ dự án thử trên điện thoại.
+1. Khung app, 10 bức mẫu, trang tác phẩm, trình xem
+2. Ôn tập, Hôm nay, ~30 tranh luyện mắt (duyệt danh sách trước), yêu thích, ghi chú, xuất/nhập JSON
+3. Khám phá, trang trường phái, kỹ thuật, so sánh
+4. Offline
+5. Thêm nội dung, mỗi đợt 10 bức, tới ~50, có nghệ thuật châu Á
+
+Trước khi báo xong: test, chạy app ở khổ điện thoại, xem ảnh chụp màn hình, commit.

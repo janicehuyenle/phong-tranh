@@ -1,0 +1,15 @@
+ten: Tranh khắc gỗ màu
+giaiThich: Họa sĩ vẽ mẫu, thợ khắc hình lên ván gỗ, thợ in bôi màu rồi ép giấy lên. Một bức có thể
+  cần mười ván trở lên và in được rất nhiều bản.
+
+dauHieu:
+  - Đường viền rõ, màu thành từng mảng phẳng
+  - In trên giấy, thường có khung chữ và chữ ký
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Woodblock printing in Japan"
+    url: https://en.wikipedia.org/wiki/Woodblock_printing_in_Japan
+  - id: ukiyo-e
+    ten: "Wikipedia: Ukiyo-e"
+    url: https://en.wikipedia.org/wiki/Ukiyo-e

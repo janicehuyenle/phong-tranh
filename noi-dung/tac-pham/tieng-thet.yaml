@@ -1,0 +1,108 @@
+ten: Tiếng thét
+tenGoc: Skrik
+ngonNguGoc: no
+hoaSi: munch
+
+nam:
+  hienThi: "1893"
+  tu: 1893
+  den: 1893
+
+kichThuoc:
+  cao: 91
+  rong: 73.5
+chatLieu: Màu keo (tempera) và bút sáp trên bìa cứng
+noiTrungBay: Bảo tàng Quốc gia Na Uy, Oslo
+truongPhai: bieu-hien
+
+kyThuat:
+  - tempera
+mauTuong: "#5e2a20"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg
+  giayPhep: Public domain
+  ghiCong: Nasjonalmuseet, Wikimedia Commons
+  moTa: Một người không tóc, mặt như đầu lâu, hai tay áp vào má, miệng há tròn, đứng bên lan can. Phía
+    sau có hai người đi bộ, vịnh nước sẫm và bầu trời đỏ cam uốn lượn.
+cauMoDau: Người trong tranh không thét. Người ấy đang bịt tai.
+
+quanSat:
+  - hoi: Người ở giữa đang thét, hay đang nghe thấy tiếng thét?
+    goiY: Nhìn vị trí hai bàn tay.
+  - hoi: Tìm những đường thẳng. Chúng ở đâu, còn lại là đường gì?
+    goiY: So lan can với bầu trời và thân người.
+
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt
+    x: 52
+    y: 60
+    phong: 3.2
+    loi: Không tóc, không tuổi, không giới tính. Bất kỳ ai cũng có thể thấy mình ở đây.
+  - id: hai-nguoi-ban
+    ten: Hai người bạn
+    x: 7
+    y: 43
+    phong: 3.6
+    loi: Dáng thẳng, vẫn bước đi. Khoảng cách với họ làm nỗi cô độc rõ hơn.
+  - id: bau-troi
+    ten: Bầu trời
+    x: 42
+    y: 17
+    phong: 2.2
+    loi: Những dải đỏ và cam uốn lượn. Dòng chữ bút chì nằm ở góc trên bên trái của tranh.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Munch kể rằng khi đang đi dạo với hai người bạn lúc hoàng hôn, bầu trời bỗng đỏ như máu. Bạn
+      ông bước tiếp, còn ông đứng lại, run rẩy và cảm thấy một tiếng thét vô tận xuyên qua thiên
+      nhiên.
+    nguon:
+      - bao-tang
+  - loai: dien-giai
+    chu: Vậy tiếng thét đến từ cảnh vật, còn con người ôm lấy đầu để chống lại nó. Bầu trời, vịnh biển
+      và cả thân hình đều lượn theo cùng một làn sóng. Chỉ có cây cầu và hai người bạn là thẳng, như
+      thể họ thuộc về một thế giới khác, không nghe thấy gì.
+    nguon:
+      - bao-tang
+  - loai: du-kien
+    chu: 'Munch làm nhiều phiên bản của tác phẩm này. Trên bản năm 1893 có dòng chữ bút chì rất nhỏ:
+      "Chỉ có thể do một kẻ điên vẽ". Năm 2021, bảo tàng dùng ảnh hồng ngoại so nét chữ và xác nhận
+      chính Munch đã viết, có lẽ sau khi bị công chúng chê bai.'
+    nguon:
+      - dong-chu
+
+yNghia:
+  - loai: dien-giai
+    chu: Bảo tàng Quốc gia Na Uy cho biết tranh hay được hiểu là hình ảnh chung của nỗi lo âu và cảm
+      giác lạc lõng.
+    nguon:
+      - bao-tang
+  - loai: du-kien
+    chu: "Nhân vật được cố ý vẽ khó đoán: nam hay nữ, mặt người hay đầu lâu? Ngày nay hình này có cả
+      biểu tượng cảm xúc riêng trên điện thoại."
+    nguon:
+      - bao-tang
+
+kyThuatTrongTranh:
+  tempera: Màu keo khô nhanh, mặt lì, có chỗ mỏng tới mức lộ cả bìa. Munch vẽ thêm bằng bút sáp nên
+    nét trông vội và thô.
+
+cauHoiNhanh:
+  hoi: Theo lời Munch, tiếng thét đến từ đâu?
+  dung: Từ thiên nhiên quanh ông
+  sai:
+    - Từ nhân vật chính trên cầu
+    - Từ hai người bạn phía sau
+    - Từ một con tàu trên vịnh
+  giaiThich: Nhân vật ôm đầu để chống lại tiếng thét xuyên qua cảnh vật.
+
+nguon:
+  - id: bao-tang
+    ten: Bảo tàng Quốc gia Na Uy
+    url: https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939
+  - id: dong-chu
+    ten: "Bảo tàng Quốc gia Na Uy: dòng chữ bút chì"
+    url: https://www.nasjonalmuseet.no/en/stories/explore-the-collection/munch-malet-av-gal-mann-engelsk/

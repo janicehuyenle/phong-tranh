@@ -1,0 +1,20 @@
+ten: Ấn tượng
+thoiGian: Thập niên 1870–1880, Pháp
+
+nam:
+  tu: 1870
+  den: 1886
+giaiThich: Họa sĩ mang giá vẽ ra ngoài trời để bắt lấy ánh sáng đang thay đổi, thay vì hoàn thiện trong xưởng.
+
+dauHieu:
+  - Nét cọ ngắn lộ rõ
+  - Màu tươi
+  - Ít dùng màu đen
+
+nguon:
+  - id: ng-impressionism
+    ten: "National Gallery, London: Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/impressionism
+  - id: wiki
+    ten: "Wikipedia: Impressionism"
+    url: https://en.wikipedia.org/wiki/Impressionism

@@ -1,0 +1,117 @@
+ten: Tuần đêm
+tenGoc: De Nachtwacht
+ngonNguGoc: nl
+hoaSi: rembrandt
+
+nam:
+  hienThi: "1642"
+  tu: 1642
+  den: 1642
+
+kichThuoc:
+  cao: 379.5
+  rong: 453.5
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Rijksmuseum, Amsterdam, Hà Lan
+truongPhai: ha-lan
+
+kyThuat:
+  - chiaroscuro
+mauTuong: "#4a2a16"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:La_ronda_de_noche,_por_Rembrandt_van_Rijn.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/3840px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg
+  giayPhep: Public domain
+  ghiCong: Rijksmuseum, Wikimedia Commons
+  moTa: Một đội dân quân đông người chuẩn bị xuất phát trước cổng tối. Ở giữa, đại úy áo đen dải đỏ
+    giơ tay, cạnh viên trung úy áo vàng nhạt. Phía sau có một cô bé sáng rực, bên phải có người đánh
+    trống.
+cauMoDau: Không phải ban đêm, và cũng chẳng ai đang đi tuần.
+
+quanSat:
+  - hoi: Ánh sáng rơi vào những ai? Mắt bạn dừng ở đâu trước tiên?
+    goiY: Có ba điểm rất sáng.
+  - hoi: Đây là tranh chân dung nhóm. Nó khác gì một tấm ảnh chụp tập thể?
+    goiY: Mỗi người đang làm gì?
+
+chiTiet:
+  - id: ban-tay-dai-uy
+    ten: Bàn tay đại úy
+    x: 51
+    y: 59
+    phong: 3.2
+    loi: Bàn tay như vươn ra khỏi tranh. Bóng của nó đổ lên áo vàng của viên trung úy, cho thấy nguồn
+      sáng.
+  - id: co-be
+    ten: Cô bé phát sáng
+    x: 32
+    y: 61
+    phong: 3.4
+    loi: Linh vật của đại đội. Con gà treo ở thắt lưng gợi tới móng vuốt, biểu tượng của hội súng hỏa
+      mai.
+  - id: nguoi-danh-trong
+    ten: Người đánh trống
+    x: 93
+    y: 72
+    phong: 2.8
+    loi: Ông là người được thuê, nên không phải góp tiền để có mặt trong tranh.
+
+cauChuyen:
+  - loai: du-kien
+    chu: 'Tên thật của tranh rất dài: đại đội dân quân Quận II dưới quyền đại úy Frans Banninck Cocq.
+      Lớp dầu bóng sẫm dần theo thời gian khiến người đời sau tưởng là cảnh đêm và đặt biệt danh
+      "Tuần đêm". Thật ra đây là ban ngày.'
+    nguon:
+      - rijks
+      - wiki
+  - loai: du-kien
+    chu: "Thời đó, tranh chân dung tập thể thường xếp mọi người thành hàng ngay ngắn, ai trả tiền thì
+      được thấy rõ mặt. Rembrandt phá lệ: ông vẽ đúng lúc đại úy ra lệnh xuất phát, người nạp súng,
+      người giương cờ, trống nổi lên, chó sủa. Một bức ảnh nhóm biến thành một cảnh kịch."
+    nguon:
+      - rijks
+  - loai: du-kien
+    chu: Năm 1715, tranh được chuyển sang Tòa thị chính Amsterdam và bị cắt cả bốn cạnh cho vừa tường.
+      Các mảnh cắt đã mất. Năm 2021, Rijksmuseum phục dựng phần thiếu nhờ một bản sao cũ và trí tuệ
+      nhân tạo.
+    nguon:
+      - rijks-2021
+      - wiki
+
+yNghia:
+  - loai: du-kien
+    chu: Rembrandt dùng ánh sáng để chỉ cho ta chỗ quan trọng, như bàn tay ra lệnh của đại úy và cô bé
+      phía sau.
+    nguon:
+      - rijks
+  - loai: dien-giai
+    chu: 'Cô bé là linh vật của đại đội. Con gà treo ở thắt lưng được hiểu là dấu hiệu của hội súng hỏa
+      mai (tiếng Hà Lan: kloveniers), vì tên hội nghe gần giống chữ "móng vuốt".'
+    nguon:
+      - wiki
+      - rijks
+
+kyThuatTrongTranh:
+  chiaroscuro: "Ánh sáng chỉ rơi vào vài chỗ: bàn tay đại úy, áo viên trung úy, cô bé. Phần còn lại
+    chìm trong tối, nên mắt ta biết phải nhìn đâu."
+
+cauHoiNhanh:
+  hoi: Vì sao tranh bị gọi nhầm là "Tuần đêm"?
+  dung: Lớp dầu bóng sẫm đi theo thời gian
+  sai:
+    - Rembrandt vẽ tranh vào ban đêm
+    - Đội dân quân chỉ đi tuần lúc khuya
+    - Tranh từng bị cháy xém trong hỏa hoạn
+  giaiThich: Lớp phủ tối đi khiến cảnh ban ngày trông như đêm.
+
+nguon:
+  - id: rijks
+    ten: Rijksmuseum
+    url: https://www.rijksmuseum.nl/en/collection/SK-C-5
+  - id: rijks-2021
+    ten: "Rijksmuseum: phục dựng phần bị cắt"
+    url: https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again
+  - id: wiki
+    ten: "Wikipedia: The Night Watch"
+    url: https://en.wikipedia.org/wiki/The_Night_Watch

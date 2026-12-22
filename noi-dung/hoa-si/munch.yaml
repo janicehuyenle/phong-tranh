@@ -1,0 +1,18 @@
+ten: Edvard Munch
+
+nam:
+  sinh: 1863
+  mat: 1944
+sinhTai: Ådalsbruk, Na Uy
+
+tieuSu:
+  - loai: du-kien
+    chu: "Tuổi thơ ông nhiều mất mát: mẹ và chị gái đều qua đời vì lao phổi. Nỗi sợ, tình yêu và cái
+      chết trở thành đề tài suốt đời. Ông để lại toàn bộ tác phẩm của mình cho thành phố Oslo."
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Edvard Munch"
+    url: https://en.wikipedia.org/wiki/Edvard_Munch

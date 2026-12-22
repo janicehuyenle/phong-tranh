@@ -1,0 +1,17 @@
+ten: Biểu hiện
+thoiGian: Đầu thế kỷ 20, Đức và Bắc Âu
+
+nam:
+  tu: 1893
+  den: 1930
+giaiThich: Vẽ thế giới bên trong. Munch là người mở đường cho trào lưu này từ thập niên 1890.
+
+dauHieu:
+  - Hình méo
+  - Màu gắt
+  - Không khí lo âu
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Expressionism"
+    url: https://en.wikipedia.org/wiki/Expressionism

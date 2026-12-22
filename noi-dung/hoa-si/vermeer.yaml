@@ -1,0 +1,18 @@
+ten: Johannes Vermeer
+
+nam:
+  sinh: 1632
+  mat: 1675
+sinhTai: Delft, Hà Lan
+
+tieuSu:
+  - loai: du-kien
+    chu: Gần như cả đời sống ở Delft, vẽ rất chậm và chỉ để lại chừng 35 bức. Ông mất trong cảnh nợ nần
+      và chìm vào quên lãng khoảng hai thế kỷ trước khi được phát hiện lại.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Johannes Vermeer"
+    url: https://en.wikipedia.org/wiki/Johannes_Vermeer

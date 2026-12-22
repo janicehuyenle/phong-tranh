@@ -1,0 +1,40 @@
+import { describe, expect, it } from 'vitest'
+import { docNoiDung } from './doc-file.ts'
+import { kiemTra, type DuLieuTho } from './kiem-tra.ts'
+
+const that = docNoiDung('noi-dung')
+// Sửa một bản sao rồi xem bộ kiểm tra có bắt được lỗi không.
+const sua = (f: (d: any) => void) => {
+  const d = structuredClone(that) as DuLieuTho
+  f(d)
+  return kiemTra(d).loi.join('\n')
+}
+const mona = (f: (t: any) => void) => sua((d) => f(d.tacPham['mona-lisa']))
+
+describe('nội dung thật', () => {
+  it('không có lỗi', () => expect(kiemTra(that).loi).toEqual([]))
+  it('đủ 10 bức mẫu', () => expect(Object.keys(kiemTra(that).noiDung.tacPham).length).toBeGreaterThanOrEqual(10))
+})
+
+describe('bắt lỗi nội dung', () => {
+  it.each<[string, (t: any) => void, RegExp]>([
+    ['thiếu tên', (t) => delete t.ten, /mona-lisa\.yaml: ten – thiếu nội dung chữ/],
+    ['dưới 2 nguồn', (t) => { t.nguon = t.nguon.slice(0, 1) }, /cần ít nhất 2 nguồn/],
+    ['hai nguồn cùng link', (t) => { t.nguon[1].url = t.nguon[0].url }, /nguồn bị lặp link/],
+    ['giấy phép lạ', (t) => { t.anh.giayPhep = 'CC BY-SA 4.0' }, /giấy phép phải là/],
+    ['ảnh từ nơi khác', (t) => { t.anh.nguon = 'https://example.com/a.jpg' }, /ảnh phải lấy từ/],
+    ['nguồn Google Arts', (t) => { t.nguon[0].url = 'https://artsandculture.google.com/asset/x' }, /Google Arts/],
+    ['họa sĩ không tồn tại', (t) => { t.hoaSi = 'khong-co' }, /chưa có họa sĩ "khong-co"/],
+    ['trường phái không tồn tại', (t) => { t.truongPhai = 'khong-co' }, /chưa có trường phái/],
+    ['kỹ thuật không tồn tại', (t) => { t.kyThuat.push('khong-co') }, /chưa có kỹ thuật/],
+    ['tọa độ ngoài tranh', (t) => { t.chiTiet[0].x = 140 }, /tọa độ phải từ 0 đến 100/],
+    ['đoạn không nguồn', (t) => { t.cauChuyen[0].nguon = [] }, /cần ghi nguồn/],
+    ['dẫn nguồn không có', (t) => { t.cauChuyen[0].nguon = ['bia'] }, /dẫn nguồn "bia"/],
+    ['gõ sai tên mục', (t) => { t.cauMoDauu = 'x' }, /mục lạ.*cauMoDauu/],
+    ['đáp án trùng', (t) => { t.cauHoiNhanh.sai[0] = t.cauHoiNhanh.dung }, /phương án trùng/],
+    ['năm ngược', (t) => { t.nam.tu = 1600 }, /năm bắt đầu/],
+  ])('%s', (_, f, mong) => expect(mona(f)).toMatch(mong))
+
+  it('thiếu ảnh', () => expect(kiemTra(that, (i) => i !== 'mona-lisa').loi.join()).toMatch(/chưa có ảnh/))
+  it('lộ trình thiếu tác phẩm', () => expect(sua((d) => d.loTrinh.pop())).toMatch(/lo-trinh\.yaml: thiếu tác phẩm/))
+})

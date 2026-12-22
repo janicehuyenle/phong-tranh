@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Phòng tranh tự học</title>
+<meta name="claude:search" content="Ứng dụng tự học lịch sử hội họa bằng tiếng Việt với 10 kiệt tác, từ Botticelli đến Klimt. Người xem dạo một bức tường treo tranh đúng tỉ lệ thật, phóng to từng chi tiết, đọc câu chuyện và tiểu sử họa sĩ, xem dòng thời gian trường phái và làm câu hỏi ôn tập. Art history app, museum gallery, painting quiz.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17100f);--ink:light-dark(#211518,#f5ecea);--mute:light-dark(#6b5559,#bda8aa);--line:light-dark(#e6dadb,#3b2a2d);--soft:light-dark(#f8efee,#251a1b);--acc:light-dark(#9c1f3d,#ff9aa8);--wall:#5c1a2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,36px)}h3{font-size:22px}
+p{margin:0}a{color:var(--acc)}img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid #ffd3a8;outline-offset:3px}
+main :focus-visible{outline-color:var(--acc)}.wall :focus-visible{outline-color:#ffd3a8}
+[hidden]{display:none!important}
+.in{max-width:1180px;margin:auto;padding-inline:max(5vw,18px)}
+.wall{background:var(--wall);color:#fff;transition:background .4s}
+nav{background:#2a0d16;color:#fff}nav .in{display:flex;flex-wrap:wrap;gap:0 22px;align-items:center}
+nav a{color:#fff;text-decoration:none;padding:12px 0;min-height:48px;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:#ffb9a3}nav b{font:700 21px Alegreya,serif;margin-right:auto}
+.btn{min-height:46px;padding:9px 18px;border-radius:6px;background:var(--acc);color:light-dark(#fff,#2a0d16);font-weight:700;text-decoration:none;display:inline-block}
+@media(max-width:480px){nav .in{gap:0 15px;flex-wrap:nowrap}nav a{font-size:16px;white-space:nowrap}nav b{font-size:18px;white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<nav aria-label="Chính"><div class="in"><b>Phòng tranh</b><a href="#phong-tranh">Tranh</a><a href="#truong-phai">Trường phái</a><a href="#on-tap">Ôn tập</a></div></nav>
+<style>
+.hero{padding-top:30px}.hero p{max-width:60ch;margin-top:8px}
+.hang{--u:.86px;display:flex;gap:34px;overflow-x:auto;padding:14px max(5vw,18px) 0;margin-top:10px;background:linear-gradient(transparent calc(100% - 34px),#c69a72 34px,#a87c57 0) ;background:linear-gradient(to top,#b98a62 34px,#f1ded0 34px 40px,transparent 40px);scrollbar-color:#ffb9a3 transparent}
+.hang a{flex:none;height:calc(445*var(--u) + 40px);display:flex;flex-direction:column;align-items:center;color:#fff;text-decoration:none;font-size:15px;line-height:1.2;text-align:center;min-width:84px}
+.hang i{flex:none;height:calc(395*var(--u));display:grid;place-items:center}
+.hang img{width:calc(var(--w)*var(--u));height:calc(var(--h)*var(--u));box-shadow:0 0 0 3px #d9b36c,0 7px 14px #0007}
+.hang span{max-width:130px;text-shadow:0 1px 3px #0008}
+.hang svg{flex:none;height:calc(165*var(--u));align-self:flex-end;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:30px 24px;padding-block:22px 60px}
+.grid a{color:inherit;text-decoration:none}.grid img{width:100%;aspect-ratio:1;object-fit:cover;margin-bottom:10px}
+.grid h3{font-size:20px}.grid p{color:var(--mute);font-size:16px}.grid a:hover h3{color:var(--acc)}
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:8px 20px;padding-top:40px}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:24px 14px}.hang{--u:.74px}}
+.work{display:grid;gap:22px 40px;padding-block:26px 34px;align-items:center}
+@media(min-width:900px){.work{grid-template-columns:minmax(0,1.55fr) minmax(290px,1fr)}}
+.frame{position:relative;overflow:hidden;margin:auto;width:min(100%,calc(74vh*var(--r)));aspect-ratio:var(--r);box-shadow:0 0 0 7px #d9b36c,0 0 0 9px #7d5a24,0 16px 34px #0008;touch-action:pan-y}
+.frame.z{touch-action:none;cursor:grab}.lay{position:absolute;inset:0;transform-origin:0 0;transition:transform .7s cubic-bezier(.3,.7,.2,1)}
+.lay img{width:100%;height:100%;user-select:none;-webkit-user-drag:none}.bw img{filter:grayscale(1)}
+.pin{position:absolute;width:44px;height:44px;margin:-22px;padding:0;display:grid;place-items:center}
+.pin::before{content:attr(data-n);width:27px;height:27px;border-radius:50%;background:#fff;color:#211518;font:700 15px/27px "Alegreya Sans",sans-serif;box-shadow:0 0 0 3px #0006}
+.z .pin{visibility:hidden}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.ctl button,.sp button{border:1.5px solid #fff8;border-radius:6px;min-height:44px;padding:6px 14px}.ctl button:hover,.sp button:hover{background:#fff2}
+.work h1{font-size:clamp(30px,4vw,44px)}.or{font:italic 500 19px Alegreya,serif;opacity:.88;margin-top:4px}
+.by{margin-top:10px;font-size:19px}.sp{display:grid;gap:8px;margin-top:18px}.sp button{text-align:left}
+.sp button[aria-pressed=true]{background:#fff;color:#211518}
+.note{min-height:5.2em;margin-top:12px;font-size:17px}
+.read{display:grid;gap:36px 60px;padding-block:44px}
+@media(min-width:860px){.read{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}}
+.hook{font:500 clamp(23px,3vw,30px)/1.25 Alegreya,serif;margin-bottom:20px;text-wrap:balance}
+.story p+p{margin-top:1em}.story{max-width:66ch;font-size:19px}
+dl{margin:0;border-top:1px solid var(--line)}dl div{padding:9px 0;border-bottom:1px solid var(--line)}dt{color:var(--mute);font-size:15px}dd{margin:0}
+.art{background:var(--soft);padding-block:38px}.art .in,.qz{display:grid;gap:14px;max-width:1180px}.art p{max-width:68ch}
+.chk{padding-block:40px;display:grid;gap:14px}.ops{display:grid;gap:10px;max-width:700px;margin-block:14px}
+.ops button{text-align:left;border:1.5px solid var(--line);border-radius:6px;padding:11px 16px;min-height:48px}
+.ops button:not(:disabled):hover{border-color:var(--acc)}.ops button:disabled{cursor:default;color:var(--ink)}
+.ops .ok{background:light-dark(#dff1e3,#1f4029);border-color:light-dark(#2c7a45,#76c78e)}.ops .no{background:light-dark(#fbdfe0,#542029);border-color:light-dark(#b3263c,#ff9aa8)}
+.ex{min-height:1.6em;max-width:68ch}.pn{display:flex;justify-content:space-between;gap:16px;padding-block:8px 50px;flex-wrap:wrap}
+.pn a{padding:10px 0;font-weight:700}
+.tl{padding-block:34px 60px}.ax{display:grid;gap:9px;margin-top:24px}
+.ax a{display:grid;grid-template-columns:170px 1fr;gap:12px;align-items:center;color:inherit;text-decoration:none}
+.ax s{display:block;position:relative;height:34px;text-decoration:none;background:repeating-linear-gradient(90deg,#fff3 0 1px,transparent 1px 20%)}
+.ax s i{position:absolute;inset-block:0;background:#ffb9a3;border-radius:3px}.ax s em{position:absolute;top:4px;font:500 15px/26px "Alegreya Sans",sans-serif;white-space:nowrap}
+.yr{display:flex;justify-content:space-between;margin-left:182px;font-size:15px;opacity:.85}
+@media(max-width:560px){.ax a{grid-template-columns:104px 1fr;font-size:16px;line-height:1.15}.yr{margin-left:116px}}
+.mv{display:grid;gap:14px 40px;padding-block:28px;border-bottom:1px solid var(--line)}
+@media(min-width:760px){.mv{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}}
+.mv .d{color:var(--mute)}.mv p{max-width:62ch;margin-top:8px}.th{display:flex;gap:10px;align-items:start}.th a{flex:0 1 150px}.th img{width:100%;height:120px;object-fit:cover}
+.qz{padding-block:36px 60px;gap:18px}.crop{width:min(100%,430px);aspect-ratio:4/3;background-repeat:no-repeat}
+.big{font:700 72px/1 Alegreya,serif;color:var(--acc)}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:16px;padding-block:22px 40px}
+</style>
+<main id="app"></main>
+<footer><div class="in">Ảnh tác phẩm thuộc phạm vi công cộng, từ Wikimedia Commons và The Met. Bản mẫu 10 bức để tự học.</div></footer>
+<script src="data.js"></script>
+<script>{
+const app=document.getElementById('app'),$=s=>app.querySelector(s),$$=s=>[...app.querySelectorAll(s)];
+let seen=[];try{seen=JSON.parse(localStorage.getItem('seen')||'[]')}catch(e){}
+const mark=id=>{if(!seen.includes(id)){seen.push(id);try{localStorage.setItem('seen',JSON.stringify(seen))}catch(e){}}};
+const by=id=>WORKS.find(w=>w.id===id),mv=id=>MOVES.find(m=>m.id===id);
+const mix=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const cm=n=>String(n).replace('.',',');
+const wall=c=>document.documentElement.style.setProperty('--wall',c);
+
+function home(){
+ wall('#5c1a2e');
+ const man=`<svg viewBox="0 0 50 165" role="img" aria-label="Người cao 165 cm để so sánh" fill="#f1ded0"><circle cx="25" cy="12" r="11"/><path d="M25 25c12 0 17 6 18 17l3 42c0 5-6 6-7 1l-4-30v104c0 8-9 8-9 0V95h-2v64c0 8-9 8-9 0V55l-4 30c-1 5-7 4-7-1l3-42c1-11 6-17 18-17z"/></svg>`;
+ const it=WORKS.map(w=>`<a href="#${w.id}"><i><img src="img/${w.id}-s.jpg" alt="" style="--w:${w.w};--h:${w.h}"></i><span>${w.t}</span></a>`);
+ it.splice(2,0,man);
+ app.innerHTML=`<section class="wall hero"><div class="in"><h1>Mười kiệt tác, đúng tỉ lệ thật</h1><p>Mọi bức tranh treo cùng một tỉ lệ với người cao 165 cm. Kéo ngang để đi dọc bức tường, bấm vào tranh để xem gần.</p></div><div class="hang" tabindex="0" aria-label="Bức tường treo tranh">${it.join('')}</div></section>
+ <div class="in"><div class="bar"><h2>Chọn một bức để bắt đầu</h2><p>${seen.length?`Bạn đã xem ${seen.length}/${WORKS.length} bức`:'Xếp theo thời gian, từ 1485 đến 1908'}</p></div>
+ <div class="grid">${WORKS.map(w=>`<a href="#${w.id}"><img src="img/${w.id}-s.jpg" alt="" loading="lazy"><h3>${w.t}</h3><p>${w.a}, ${w.y}${seen.includes(w.id)?' · đã xem':''}</p></a>`).join('')}</div></div>`;
+}
+
+function ask(box,w,done){
+ const [q,ok,bad,why]=w.q,ops=mix([ok,...bad]);
+ box.innerHTML=`<h3>${q}</h3><div class="ops">${ops.map(o=>`<button>${o}</button>`).join('')}</div><p class="ex" aria-live="polite"></p>`;
+ grade(box,ops,ok,why,done);
+}
+function grade(box,ops,ok,why,done){
+ const bs=[...box.querySelectorAll('.ops button')];
+ bs.forEach((b,i)=>b.onclick=()=>{const r=ops[i]===ok;bs.forEach((x,j)=>{x.disabled=true;if(ops[j]===ok)x.className='ok'});if(!r)b.className='no';
+  box.querySelector('.ex').innerHTML=`<b>${r?'Đúng rồi.':'Chưa đúng.'}</b> ${why}`;done&&done(r)});
+}
+
+function work(w){
+ mark(w.id);wall(w.c);const i=WORKS.indexOf(w),pv=WORKS[i-1],nx=WORKS[i+1],m=mv(w.mv);
+ app.innerHTML=`<section class="wall"><div class="in work"><div><div class="frame" style="--r:1"><div class="lay"><img src="img/${w.id}.jpg" alt="${w.t}, ${w.a}">${w.spots.map((s,n)=>`<button class="pin" data-n="${n+1}" data-s="${n}" style="left:${s[0]}%;top:${s[1]}%" aria-label="${s[3]}"></button>`).join('')}</div></div>
+ <div class="ctl"><button id="zo" aria-label="Thu nhỏ">−</button><button id="zi" aria-label="Phóng to">+</button><button id="all">Toàn cảnh</button>${w.bw?'<button id="bw" aria-pressed="false">Xem đen trắng</button>':''}</div></div>
+ <div><h1>${w.t}</h1><p class="or">${w.o}</p><p class="by"><b>${w.a}</b>, ${w.y}</p><div class="sp">${w.spots.map((s,n)=>`<button data-s="${n}" aria-pressed="false"><b>${n+1}.</b> ${s[3]}</button>`).join('')}</div><p class="note" aria-live="polite">Bấm vào một chi tiết để nhìn thật gần.</p></div></div></section>
+ <div class="in read"><article class="story"><p class="hook">${w.hook}</p>${w.s.map(p=>`<p>${p}</p>`).join('')}</article>
+ <aside><dl><div><dt>Chất liệu</dt><dd>${w.m}</dd></div><div><dt>Kích thước (cao × rộng)</dt><dd>${cm(w.h)} × ${cm(w.w)} cm</dd></div><div><dt>Đang ở</dt><dd>${w.p}</dd></div><div><dt>Trường phái</dt><dd><a href="#truong-phai">${m.n}</a></dd></div><div><dt>Dấu hiệu nhận biết</dt><dd>${m.k}</dd></div><div><dt>Đọc thêm (tiếng Anh)</dt><dd><a href="${w.src[1]}" target="_blank" rel="noopener">${w.src[0]}</a></dd></div></dl></aside></div>
+ <section class="art"><div class="in"><h2>${w.a}</h2><p><b>${w.bio[0]}, sinh tại ${w.bio[1]}</b></p><p>${w.bio[2]}</p></div></section>
+ <div class="in"><section class="chk"><h2>Bạn còn nhớ không?</h2><div id="ck"></div></section>
+ <div class="pn">${pv?`<a href="#${pv.id}">← ${pv.t}</a>`:'<span></span>'}${nx?`<a href="#${nx.id}">${nx.t} →</a>`:'<a href="#on-tap">Làm bài ôn tập →</a>'}</div></div>`;
+ ask($('#ck'),w);
+ const f=$('.frame'),l=$('.lay'),im=$('.lay img'),v={s:1,x:0,y:0};
+ const fit=()=>im.naturalWidth&&f.style.setProperty('--r',im.naturalWidth/im.naturalHeight);
+ f.style.setProperty('--r',w.w/w.h);im.complete?fit():im.onload=fit;
+ const put=()=>{const lo=100-100*v.s;v.x=Math.min(0,Math.max(lo,v.x));v.y=Math.min(0,Math.max(lo,v.y));l.style.transform=`translate(${v.x}%,${v.y}%) scale(${v.s})`;f.classList.toggle('z',v.s>1)};
+ const sel=n=>{$$('.sp button').forEach((b,j)=>b.setAttribute('aria-pressed',j===n));$('.note').textContent=n<0?'Bấm vào một chi tiết để nhìn thật gần.':w.spots[n][4]};
+ const go=(s,px,py)=>{v.s=s;v.x=50-px*s;v.y=50-py*s;put()};
+ const zoom=k=>{const s=Math.min(6,Math.max(1,v.s*k));go(s,(50-v.x)/v.s,(50-v.y)/v.s);if(s===1)sel(-1)};
+ $$('[data-s]').forEach(b=>b.onclick=()=>{const n=+b.dataset.s,s=w.spots[n];go(s[2],s[0],s[1]);sel(n);if(b.closest('.sp')&&innerWidth<900)f.scrollIntoView({block:'center',behavior:'smooth'})});
+ $('#zi').onclick=()=>zoom(1.5);$('#zo').onclick=()=>zoom(1/1.5);$('#all').onclick=()=>{go(1,50,50);sel(-1)};
+ if(w.bw)$('#bw').onclick=e=>{const on=f.classList.toggle('bw');e.target.setAttribute('aria-pressed',on);e.target.textContent=on?'Trả lại màu':'Xem đen trắng'};
+ let d=null;f.onpointerdown=e=>{if(v.s>1){d=[e.clientX,e.clientY,v.x,v.y];f.setPointerCapture(e.pointerId);l.style.transition='none'}};
+ f.onpointermove=e=>{if(d){v.x=d[2]+(e.clientX-d[0])/f.clientWidth*100;v.y=d[3]+(e.clientY-d[1])/f.clientHeight*100;put()}};
+ f.onpointerup=f.onpointercancel=()=>{d=null;l.style.transition=''};
+}
+
+function moves(){
+ wall('#5c1a2e');const a=1440,b=1950,pc=y=>(y-a)/(b-a)*100;
+ app.innerHTML=`<section class="wall tl"><div class="in"><h1>Năm trăm năm, mười cuộc đời</h1><div class="ax">${WORKS.map(w=>{const [s,e]=w.bio[0].split('–').map(Number),r=pc(e)>62;return`<a href="#${w.id}"><b>${w.a}</b><s><i style="left:${pc(s)}%;width:${pc(e)-pc(s)}%"></i><em style="${r?`right:${102-pc(s)}%`:`left:${pc(e)+2}%`}">${w.bio[0]}</em></s></a>`}).join('')}</div><div class="yr"><span>1440</span><span>1950</span></div></div></section>
+ <div class="in">${MOVES.map(m=>`<section class="mv"><div><h2>${m.n}</h2><p class="d">${m.d}</p><p>${m.x}</p><p><b>Nhận ra nhờ:</b> ${m.k}</p></div><div class="th">${WORKS.filter(w=>w.mv===m.id).map(w=>`<a href="#${w.id}"><img src="img/${w.id}-s.jpg" alt="${w.t}" loading="lazy"></a>`).join('')}</div></section>`).join('')}</div>`;
+}
+
+let Z=null;
+const deal=()=>{const crop=new Set(mix(WORKS).slice(0,5).map(w=>w.id));return{n:0,r:[],l:mix(WORKS).map(w=>({id:w.id,k:crop.has(w.id)?1+(Math.random()*2|0):0}))}};
+function quiz(){
+ wall('#5c1a2e');Z=Z||deal();
+ if(Z.n>=Z.l.length){const miss=Z.l.filter((_,i)=>!Z.r[i]).map(x=>by(x.id));
+  app.innerHTML=`<div class="in qz"><h1>Xong rồi</h1><p class="big">${Z.r.filter(Boolean).length}/${Z.l.length}</p>${miss.length?`<h3>Nên xem lại</h3><div class="grid" style="padding:0">${miss.map(w=>`<a href="#${w.id}"><img src="img/${w.id}-s.jpg" alt=""><h3>${w.t}</h3><p>${w.a}</p></a>`).join('')}</div>`:'<p>Bạn nhớ hết cả mười bức.</p>'}<div><button class="btn" id="ag">Làm lại</button></div></div>`;
+  $('#ag').onclick=()=>{Z=null;quiz()};return}
+ const c=Z.l[Z.n],w=by(c.id);
+ app.innerHTML=`<div class="in qz"><p>Câu ${Z.n+1} trên ${Z.l.length}</p><div id="q"></div><div><button class="btn" id="nx" hidden>${Z.n+1<Z.l.length?'Câu tiếp theo':'Xem kết quả'}</button></div></div>`;
+ const done=r=>{Z.r[Z.n]=r;$('#nx').hidden=false;$('#nx').focus()};
+ $('#nx').onclick=()=>{Z.n++;quiz();scrollTo(0,0)};
+ if(!c.k){ask($('#q'),w,done);const e=document.createElement('p');e.innerHTML=`<b>${w.t}</b>, ${w.a}`;$('#q').prepend(e);return}
+ const s=w.spots[c.k],ok=`${w.t}, ${w.a}`,ops=mix([ok,...mix(WORKS.filter(x=>x!==w)).slice(0,3).map(x=>`${x.t}, ${x.a}`)]);
+ $('#q').innerHTML=`<h3>Chi tiết này nằm trong bức nào?</h3><div class="crop" role="img" aria-label="Một chi tiết trong tranh" style="margin-block:14px"></div><div class="ops">${ops.map(o=>`<button>${o}</button>`).join('')}</div><p class="ex" aria-live="polite"></p>`;
+ const el=$('.crop'),im=new Image;im.onload=()=>{const W=el.clientWidth,H=el.clientHeight,k=Math.max(W/im.width,H/im.height)*s[2],iw=im.width*k,ih=im.height*k,cl=(v,m)=>Math.min(0,Math.max(m,v));
+  el.style.cssText+=`background-image:url(img/${w.id}.jpg);background-size:${iw}px ${ih}px;background-position:${cl(W/2-iw*s[0]/100,W-iw)}px ${cl(H/2-ih*s[1]/100,H-ih)}px`};im.src=`img/${w.id}.jpg`;
+ grade($('#q'),ops,ok,`${s[3]}: ${s[4]}`,done);
+}
+
+function show(){
+ const h=location.hash.slice(1),w=by(h);
+ w?work(w):h==='truong-phai'?moves():h==='on-tap'?quiz():home();
+ const cur=h==='truong-phai'||h==='on-tap'?h:'phong-tranh';
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+cur?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ scrollTo(0,0);
+}
+addEventListener('hashchange',show);
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({Z}));
+const start=d=>{Z=d?.Z||null;show()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>

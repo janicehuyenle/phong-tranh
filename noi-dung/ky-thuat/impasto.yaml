@@ -1,0 +1,15 @@
+ten: Impasto
+nghiaTen: Bột nhào (tiếng Ý)
+giaiThich: Đắp sơn thật dày, tới mức thấy rõ vết cọ hoặc vết dao. Mặt tranh gồ ghề nên bắt sáng.
+
+dauHieu:
+  - Vệt sơn nổi lên khỏi mặt vải
+  - Thấy được hướng đi của cọ
+
+nguon:
+  - id: ng-impasto
+    ten: "National Gallery, London: Impasto"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/impasto
+  - id: wiki
+    ten: "Wikipedia: Impasto"
+    url: https://en.wikipedia.org/wiki/Impasto

@@ -1,0 +1,18 @@
+ten: Sandro Botticelli
+
+nam:
+  sinh: 1445
+  mat: 1510
+sinhTai: Florence, Ý
+
+tieuSu:
+  - loai: du-kien
+    chu: Họa sĩ được gia tộc Medici ưa chuộng. Sau khi mất, ông gần như bị lãng quên, mãi đến thế kỷ 19
+      mới được yêu thích trở lại. Một kiệt tác khác của ông là bức Mùa xuân (Primavera).
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Sandro Botticelli"
+    url: https://en.wikipedia.org/wiki/Sandro_Botticelli

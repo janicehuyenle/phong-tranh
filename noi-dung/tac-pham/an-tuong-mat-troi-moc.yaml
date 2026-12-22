@@ -1,0 +1,111 @@
+ten: Ấn tượng, mặt trời mọc
+tenGoc: Impression, soleil levant
+ngonNguGoc: fr
+hoaSi: monet
+
+nam:
+  hienThi: "1872"
+  tu: 1872
+  den: 1872
+
+kichThuoc:
+  cao: 50
+  rong: 65
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Marmottan Monet, Paris, Pháp
+truongPhai: an-tuong
+
+kyThuat:
+  - net-co-roi
+mauTuong: "#33505a"
+xemDenTrang: true
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/3840px-Monet_-_Impression%2C_Sunrise.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Bến cảng mờ sương lúc bình minh, tông xanh xám. Mặt trời cam nhỏ in bóng xuống nước. Một chiếc
+    thuyền con sẫm màu ở giữa, phía sau là cột buồm, ống khói và cần cẩu lờ mờ.
+cauMoDau: Một lời chê bai đã đặt tên cho cả một trường phái.
+
+quanSat:
+  - hoi: Che mặt trời bằng ngón tay. Bức tranh thay đổi thế nào?
+    goiY: So màu cam với màu xung quanh.
+  - hoi: Bạn nhận ra được những gì trong sương?
+    goiY: Tìm cột buồm, ống khói, cần cẩu.
+
+chiTiet:
+  - id: mat-troi
+    ten: Mặt trời
+    x: 61
+    y: 32
+    phong: 4
+    loi: Chỉ là một đốm cam. Nó chói vì cam đứng cạnh sắc xanh, hai màu bổ túc của nhau.
+  - id: thuyen-con
+    ten: Chiếc thuyền con
+    x: 47
+    y: 72
+    phong: 3.4
+    loi: Vài vệt sẫm là thành người và thuyền. Lại thật gần, hình sẽ tan thành nét cọ.
+  - id: chu-ky
+    ten: Chữ ký
+    x: 13
+    y: 93
+    phong: 3.6
+    loi: Monet ký tên ở góc dưới bên trái. Theo bảo tàng Marmottan, con số "72" được thêm vào về sau.
+
+cauChuyen:
+  - loai: du-kien
+    chu: "Từ cửa sổ khách sạn ở Le Havre, Monet nhìn ra bến cảng lúc bình minh: sương, khói tàu, cần cẩu
+      lờ mờ, một chiếc thuyền con. Ông vẽ thật nhanh, không tả từng chi tiết mà giữ lại cảm giác của
+      khoảnh khắc."
+    nguon:
+      - marmottan
+  - loai: du-kien
+    chu: Năm 1874, tranh được trưng bày trong triển lãm của một nhóm họa sĩ độc lập ở Paris. Nhà phê
+      bình Louis Leroy mượn chữ "Ấn tượng" trong tên tranh để chế giễu cả nhóm là vẽ còn dở dang.
+      Các họa sĩ sau đó dùng luôn cái tên ấy.
+    nguon:
+      - marmottan
+      - wiki
+  - loai: du-kien
+    chu: 'Mặt trời trông rực rỡ, nhưng thật ra độ sáng của nó gần bằng nền trời xung quanh. Bấm "Xem đen
+      trắng" để thấy nó gần như tan biến. Năm 2014, nhà thiên văn Donald Olson dựa vào vị trí mặt
+      trời, thủy triều và thời tiết để đoán thời điểm trong tranh: khoảng 7 giờ 35 sáng ngày
+      13/11/1872.'
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: du-kien
+    chu: 'Chữ "ấn tượng" vốn là tiếng nghề của họa sĩ thời đó: giữ lại không khí của một cảnh, thay vì
+      tả tỉ mỉ từng thứ.'
+    nguon:
+      - marmottan
+  - loai: du-kien
+    chu: Vài ngày sau bài chế giễu, nhà phê bình Jules Castagnary dùng lại chữ này với nghĩa khen. Từ đó
+      nó thành tên chung của cả nhóm.
+    nguon:
+      - marmottan
+
+kyThuatTrongTranh:
+  net-co-roi: Bóng mặt trời trên nước chỉ là vài vệt cam đặt rời nhau. Đứng xa, mắt ta tự ghép chúng
+    thành ánh sáng.
+
+cauHoiNhanh:
+  hoi: Tên gọi "trường phái Ấn tượng" bắt nguồn từ đâu?
+  dung: Lời chế giễu của một nhà phê bình
+  sai:
+    - Tuyên ngôn do chính Monet viết
+    - Tên quán cà phê nhóm hay lui tới
+    - Giải thưởng của Viện Hàn lâm Pháp
+  giaiThich: Louis Leroy chế nhạo tên tranh, nhóm họa sĩ lại nhận lấy cái tên.
+
+nguon:
+  - id: marmottan
+    ten: Bảo tàng Marmottan Monet
+    url: https://www.marmottan.fr/en/notice/4014/
+  - id: wiki
+    ten: "Wikipedia: Impression, Sunrise"
+    url: https://en.wikipedia.org/wiki/Impression,_Sunrise

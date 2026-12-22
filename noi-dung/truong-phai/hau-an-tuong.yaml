@@ -1,0 +1,20 @@
+ten: Hậu Ấn tượng
+thoiGian: Khoảng 1886–1905, Pháp
+
+nam:
+  tu: 1886
+  den: 1905
+giaiThich: Không phải một nhóm thống nhất. Van Gogh, Cézanne, Gauguin, Seurat mỗi người đi xa hơn Ấn
+  tượng theo một hướng.
+
+dauHieu:
+  - Màu sắc và hình khối phục vụ cảm xúc hoặc cấu trúc, không chỉ tả ánh sáng
+  - Hình có thể méo đi, màu không giống thật
+
+nguon:
+  - id: ng-post-impressionism
+    ten: "National Gallery, London: Post-Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/post-impressionism
+  - id: wiki
+    ten: "Wikipedia: Post-Impressionism"
+    url: https://en.wikipedia.org/wiki/Post-Impressionism

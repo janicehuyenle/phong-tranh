@@ -1,0 +1,108 @@
+ten: Nụ hôn
+tenGoc: Der Kuss
+ngonNguGoc: de
+hoaSi: klimt
+
+nam:
+  hienThi: 1907–1908
+  tu: 1907
+  den: 1908
+
+kichThuoc:
+  cao: 180
+  rong: 180
+chatLieu: Sơn dầu và vàng lá trên vải
+noiTrungBay: Cung điện Belvedere, Vienna, Áo
+truongPhai: ly-khai
+
+kyThuat:
+  - vang-la
+mauTuong: "#5a4413"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg/3840px-The_Kiss_-_Gustav_Klimt_-_Google_Cultural_Institute.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một đôi tình nhân quỳ ôm nhau trên thảm hoa, cùng phủ trong áo vàng. Áo chàng có hình chữ nhật
+    đen trắng, áo nàng có vòng tròn và hoa. Nàng nhắm mắt, nền phía sau vàng óng.
+cauMoDau: Hai người yêu nhau hòa vào làm một khối vàng.
+
+quanSat:
+  - hoi: Phần nào của tranh trông như thật, phần nào phẳng như hoa văn?
+    goiY: So da thịt với quần áo.
+  - hoi: Áo của chàng và áo của nàng khác nhau thế nào?
+    goiY: Tìm hình khối lặp lại trên mỗi áo.
+
+chiTiet:
+  - id: guong-mat-nang
+    ten: Gương mặt nàng
+    x: 57
+    y: 14
+    phong: 3.2
+    loi: Mắt nhắm, đầu ngửa. Ta không thấy mặt chàng, nên cảm xúc dồn cả vào nàng.
+  - id: ao-cua-chang
+    ten: Áo của chàng
+    x: 34
+    y: 34
+    phong: 2.4
+    loi: Hình chữ nhật đen, trắng, bạc, trong khi áo nàng là những vòng tròn và hoa. Hai bộ hoa văn đối
+      đáp nhau.
+  - id: ban-chan
+    ten: Bàn chân bên bờ vực
+    x: 78
+    y: 70
+    phong: 3
+    loi: Ngón chân bấm vào mép thảm hoa. Phía sau không còn gì ngoài khoảng vàng.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đôi tình nhân quỳ trên thảm hoa, ngay mép một bờ vực. Gương mặt, bàn tay và bàn chân được vẽ
+      như thật, còn mọi thứ khác phẳng lì như trang trí. Nhờ vậy, mắt ta tìm ngay tới những phần có
+      da thịt.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Đây là đỉnh cao "Thời kỳ Vàng" của Klimt. Ông dùng vàng lá thật. Cha ông là thợ chạm vàng,
+      nhưng cú hích lớn là chuyến đi Ravenna năm 1903, khi ông được thấy những bức khảm Byzantine
+      lấp lánh.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tranh ra mắt năm 1908 tại một triển lãm ở Vienna. Dù chưa vẽ xong hẳn, Bộ Giáo dục Áo đã mua
+      ngay với giá 25.000 kronen, một số tiền rất lớn thời đó.
+    nguon:
+      - wiki-de
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: "Nhà sử học nghệ thuật Werner Hofmann cho rằng sự căng thẳng nam và nữ được chuyển hết vào hoa
+      văn: chữ nhật đối với hình tròn."
+    nguon:
+      - wiki-de
+  - loai: giai-thoai
+    chu: Người ta hay kể đôi tình nhân là Klimt và bạn đời Emilie Flöge. Không có bằng chứng nào xác
+      nhận điều này.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  vang-la: Nền và áo phủ vàng nên phẳng và lóa sáng như tranh khảm. Chỉ da thịt được vẽ có khối.
+
+cauHoiNhanh:
+  hoi: Điều gì gợi cảm hứng cho Klimt dùng vàng lá?
+  dung: Tranh khảm Byzantine ở Ravenna
+  sai:
+    - Mặt nạ vàng của Tutankhamun
+    - Tranh khắc gỗ của Hokusai
+    - Đồ thờ trong nhà thờ Vienna
+  giaiThich: Ông tới Ravenna năm 1903. Mộ Tutankhamun thì mãi tới 1922 mới được tìm thấy.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Kiss"
+    url: https://en.wikipedia.org/wiki/The_Kiss_(Klimt)
+  - id: wiki-de
+    ten: "Wikipedia (tiếng Đức): Der Kuss"
+    url: https://de.wikipedia.org/wiki/Der_Kuss_(Klimt)

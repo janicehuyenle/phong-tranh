@@ -1,0 +1,16 @@
+ten: Sfumato
+nghiaTen: Tan như khói (tiếng Ý)
+giaiThich: Chuyển từ sáng sang tối thật từ từ, không để lại đường viền. Leonardo da Vinci khuyên họa
+  sĩ vẽ "không có đường nét".
+
+dauHieu:
+  - Khóe miệng, đuôi mắt, đường má mờ đi như có khói
+  - Không tìm thấy nét viền quanh khuôn mặt
+
+nguon:
+  - id: ng-sfumato
+    ten: "National Gallery, London: Sfumato"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/sfumato
+  - id: wiki
+    ten: "Wikipedia: Sfumato"
+    url: https://en.wikipedia.org/wiki/Sfumato

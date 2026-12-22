@@ -1,0 +1,15 @@
+ten: Chiaroscuro
+nghiaTen: Sáng – tối (tiếng Ý)
+giaiThich: Dùng tương phản sáng tối rõ rệt để hình có khối và cảnh thêm kịch tính.
+
+dauHieu:
+  - Một phần được chiếu sáng, phần còn lại chìm trong tối
+  - Ánh sáng dẫn mắt tới chỗ quan trọng
+
+nguon:
+  - id: ng-chiaroscuro
+    ten: "National Gallery, London: Chiaroscuro"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/chiaroscuro
+  - id: wiki
+    ten: "Wikipedia: Chiaroscuro"
+    url: https://en.wikipedia.org/wiki/Chiaroscuro

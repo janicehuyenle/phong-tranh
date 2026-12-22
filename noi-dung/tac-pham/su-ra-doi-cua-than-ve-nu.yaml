@@ -1,0 +1,122 @@
+ten: Sự ra đời của thần Vệ Nữ
+tenGoc: La nascita di Venere
+ngonNguGoc: it
+hoaSi: botticelli
+
+nam:
+  hienThi: khoảng 1485
+  tu: 1480
+  den: 1490
+
+kichThuoc:
+  cao: 172.5
+  rong: 278.5
+chatLieu: Màu keo trứng (tempera) trên vải
+noiTrungBay: Phòng tranh Uffizi, Florence, Ý
+truongPhai: phuc-hung
+
+kyThuat:
+  - tempera
+  - vang-la
+mauTuong: "#2f4a4c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_ProjectFXD.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_ProjectFXD.jpg/3840px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_ProjectFXD.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Nữ thần tóc vàng dài đứng trên vỏ sò lớn giữa biển. Bên trái, hai vị thần gió ôm nhau, thổi
+    hoa hồng về phía nàng. Bên phải, một phụ nữ váy hoa dang áo choàng đỏ ra đón.
+cauMoDau: Một nữ thần không trọng lượng, đẹp vì được vẽ sai giải phẫu.
+
+quanSat:
+  - hoi: Nhìn dáng đứng của nữ thần. Bạn thử đứng y như vậy, có giữ thăng bằng được không?
+    goiY: Để ý cổ, vai trái và bàn chân trụ.
+  - hoi: Gió thổi từ phía nào? Những gì trong tranh cho bạn biết điều đó?
+    goiY: Nhìn tóc, hoa, áo choàng và mặt nước.
+
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt Vệ Nữ
+    x: 53.7
+    y: 14.5
+    phong: 3.4
+    loi: Đầu nghiêng, mắt nhìn xa xăm. Tư thế che thân lấy từ tượng cổ, gọi là "Venus pudica" (Vệ Nữ e
+      lệ).
+  - id: than-gio
+    ten: Hai vị thần gió
+    x: 33
+    y: 16
+    phong: 2.8
+    loi: Zephyr, gió tây, ôm một nữ thần, có lẽ là Aura. Hoa hồng bay theo hơi thở của họ.
+  - id: vo-so
+    ten: Vỏ sò
+    x: 45
+    y: 78
+    phong: 2.6
+    loi: Vỏ sò chở nàng vào bờ. Sóng được vẽ thành những dấu chữ V nhỏ, trang trí hơn là tả thực.
+
+cauChuyen:
+  - loai: du-kien
+    chu: "Cái tên dễ gây hiểu lầm: tranh không vẽ lúc Vệ Nữ ra đời, mà vẽ lúc nàng cập bờ. Sinh ra từ
+      bọt biển, nàng được thần gió thổi vào đảo Cyprus trên một vỏ sò khổng lồ. Bên phải, một nữ
+      thần mùa xuân đang dang áo choàng đầy hoa ra đón."
+    nguon:
+      - uffizi
+  - loai: dien-giai
+    chu: Bức tranh rất có thể do một người trong gia tộc Medici đặt vẽ.
+    nguon:
+      - uffizi
+  - loai: dien-giai
+    chu: "Sau nhiều thế kỷ mà nghệ thuật châu Âu chủ yếu phục vụ nhà thờ, vẽ một nữ thần ngoại giáo khỏa
+      thân gần bằng người thật là điều táo bạo. Đó cũng là tinh thần Phục Hưng: quay về với thần
+      thoại và vẻ đẹp Hy Lạp, La Mã."
+    canKiemTra: true
+  - loai: du-kien
+    chu: "Hãy nhìn kỹ dáng đứng: cổ quá dài, vai trái xuôi hẳn xuống, trọng tâm lệch khỏi chân trụ.
+      Ngoài đời không ai đứng được như vậy."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Botticelli chọn đường nét uyển chuyển thay vì sự chính xác.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Vệ Nữ là biểu tượng của tình yêu và cái đẹp. Bảo tàng Uffizi ví nàng đứng trên vỏ sò tinh khiết
+      và hoàn hảo như một viên ngọc trai.
+    nguon:
+      - uffizi
+  - loai: du-kien
+    chu: Hoa hồng bay trong gió và áo choàng đầy hoa đều nhắc tới mùa xuân.
+    nguon:
+      - uffizi
+  - loai: dien-giai
+    chu: Hàng cây bên phải là cây cam. Thời đó cây cam có tên là "mala medica", nghe gần giống Medici,
+      nên được xem là dấu hiệu của gia tộc này.
+    nguon:
+      - uffizi
+
+kyThuatTrongTranh:
+  tempera: Màu khô nhanh nên không trộn mềm được như sơn dầu. Hãy nhìn các đường viền thanh và sắc
+    quanh cơ thể, lọn tóc và nếp áo.
+  vang-la: Theo bảo tàng Uffizi, tóc Vệ Nữ được điểm vàng để bắt sáng. Phóng to lọn tóc để tìm những
+    vệt óng.
+
+cauHoiNhanh:
+  hoi: Tranh vẽ khoảnh khắc nào?
+  dung: Vệ Nữ cập bờ trên vỏ sò
+  sai:
+    - Vệ Nữ sinh ra từ bọt biển
+    - Vệ Nữ rời bờ ra biển khơi
+    - Vệ Nữ dạo chơi giữa mùa xuân
+  giaiThich: Nàng đã sinh ra từ trước. Tranh vẽ lúc gió đưa nàng vào đảo Cyprus.
+
+nguon:
+  - id: uffizi
+    ten: Phòng tranh Uffizi
+    url: https://www.uffizi.it/en/artworks/birth-of-venus
+  - id: wiki
+    ten: "Wikipedia: The Birth of Venus"
+    url: https://en.wikipedia.org/wiki/The_Birth_of_Venus

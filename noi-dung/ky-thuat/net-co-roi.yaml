@@ -1,0 +1,15 @@
+ten: Nét cọ rời
+giaiThich: Đặt những nét ngắn, lộ rõ cạnh nhau, không vuốt cho mịn. Nhìn gần là vệt màu, lùi xa mới
+  thành hình.
+
+dauHieu:
+  - Lại gần thì hình tan thành nét cọ
+  - Màu tươi, viền mờ hoặc không có viền
+
+nguon:
+  - id: ng-impressionism
+    ten: "National Gallery, London: Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/impressionism
+  - id: wiki
+    ten: "Wikipedia: Impressionism"
+    url: https://en.wikipedia.org/wiki/Impressionism
