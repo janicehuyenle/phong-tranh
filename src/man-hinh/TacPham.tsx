@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router'
 import { Hinh } from '../Hinh.tsx'
 import { datYeuThich, ghiGhiChu, ghiTienDo, useDuLieu } from '../luu-tru/db.ts'
+import { NutLui } from '../NutLui.tsx'
 import { anh, hoaSi, kyThuat, loTrinh, srcSet, tacPham, tiLe, truongPhai } from '../noi-dung/index.ts'
 import type { Doan, TacPham as Kieu } from '../noi-dung/schema.ts'
 import { catO } from '../trinh-xem/phep-tinh.ts'
@@ -50,7 +51,7 @@ function Trang({ id, t }: { id: string; t: Kieu }) {
   return (
     <article style={{ '--tuong': t.mauTuong } as React.CSSProperties}>
       <div className="tuong dau-trang">
-        <Link to="/" className="nut-tron" aria-label="Về Hôm nay"><Hinh ten="lui" /></Link>
+        <NutLui ve="/" />
         <button className="nut-tron" disabled={!d} onClick={doiThich} aria-pressed={thich} aria-label="Yêu thích"><Hinh ten="tim" day={thich} /></button>
         <button className="nut-tron" disabled={!d} onClick={toiGhiChu} aria-label="Viết ghi chú"><Hinh ten="but" /></button>
       </div>
@@ -110,13 +111,13 @@ function Trang({ id, t }: { id: string; t: Kieu }) {
             <h2 id="kt">Kỹ thuật</h2>
             {t.kyThuat.map((k) => (
               <div className="ky-thuat" key={k}>
-                <h3>{kyThuat[k].ten}</h3>
+                <h3><Link className="link-tieu-de" to={`/kham-pha/ky-thuat/${k}`}>{kyThuat[k].ten}</Link></h3>
                 {kyThuat[k].nghiaTen && <p className="mo-nhat">{kyThuat[k].nghiaTen}</p>}
                 <p>{kyThuat[k].giaiThich}</p>
                 <p><b>Trong bức này:</b> {t.kyThuatTrongTranh[k]}</p>
               </div>
             ))}
-            <h3>Trường phái: {tp.ten}</h3>
+            <h3><Link className="link-tieu-de" to={`/kham-pha/truong-phai/${t.truongPhai}`}>Trường phái: {tp.ten}</Link></h3>
             <p className="mo-nhat">{tp.thoiGian}</p>
             <p>{tp.giaiThich}</p>
             <p><b>Nhận ra nhờ:</b></p>

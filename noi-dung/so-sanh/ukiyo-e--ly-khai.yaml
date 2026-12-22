@@ -1,0 +1,33 @@
+haiBen: [ukiyo-e, ly-khai]
+tranh: [song-lung-ngoai-khoi-kanagawa, nu-hon]
+viSaoNham: "Cả hai đều có mảng phẳng, viền rõ và hoa văn. Không phải tình cờ: tranh in Nhật Bản đã ảnh hưởng tới châu Âu từ nửa sau thế kỷ 19, cả tới Klimt."
+
+tieuChi:
+  - ten: "Chất liệu"
+    trai: "In từ ván gỗ lên giấy, nhiều bản giống nhau"
+    phai: "Thường là sơn dầu trên vải, mỗi bức chỉ có một"
+  - ten: "Đề tài"
+    trai: "Diễn viên kabuki, mỹ nhân, phong cảnh"
+    phai: "Chân dung, tình yêu, những ý niệm lớn như sống và chết"
+  - ten: "Mặt và tay"
+    trai: "Vài nét viền, gần như không có bóng"
+    phai: "Thường có khối, nổi lên giữa hoa văn phẳng"
+  - ten: "Dấu vết riêng"
+    trai: "Khung chữ Nhật, con dấu đỏ"
+    phai: "Vàng lá, ô vuông, xoắn ốc"
+
+meo: "Nhìn khuôn mặt. Chỉ có viền là ukiyo-e. Có khối như thật, nhưng quần áo lại phẳng, thì nghĩ tới Ly khai Vienna."
+
+nguon:
+  - id: wiki-ukiyo-e
+    ten: "Wikipedia: Ukiyo-e"
+    url: https://en.wikipedia.org/wiki/Ukiyo-e
+  - id: japonisme
+    ten: "Wikipedia: Japonisme"
+    url: https://en.wikipedia.org/wiki/Japonisme
+  - id: beethoven
+    ten: "Wikipedia: Beethoven Frieze"
+    url: https://en.wikipedia.org/wiki/Beethoven_Frieze
+  - id: wiki-ly-khai
+    ten: "Wikipedia: Vienna Secession"
+    url: https://en.wikipedia.org/wiki/Vienna_Secession

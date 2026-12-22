@@ -1,0 +1,7 @@
+# Các mốc để lọc tranh theo thời kỳ. Tranh thuộc mốc chứa năm bắt đầu vẽ (nam.tu).
+# Các mốc phải nối liền nhau, không hở và không chồng.
+- { id: the-ky-15-16, ten: Thế kỷ 15–16, tu: 1400, den: 1599 }
+- { id: the-ky-17, ten: Thế kỷ 17, tu: 1600, den: 1699 }
+- { id: the-ky-18-giua-19, ten: Thế kỷ 18 đến giữa thế kỷ 19, tu: 1700, den: 1859 }
+- { id: cuoi-the-ky-19, ten: Cuối thế kỷ 19, tu: 1860, den: 1899 }
+- { id: dau-the-ky-20, ten: Đầu thế kỷ 20, tu: 1900, den: 1945 }

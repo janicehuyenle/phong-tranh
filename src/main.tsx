@@ -13,10 +13,12 @@ import { createRoot } from 'react-dom/client'
 import { createHashRouter, NavLink, Outlet, ScrollRestoration } from 'react-router'
 import { RouterProvider } from 'react-router/dom'
 import { Hinh } from './Hinh.tsx'
+import { TrangKyThuat, TrangSoSanh, TrangTruongPhai } from './man-hinh/ChuDe.tsx'
 import { HomNay } from './man-hinh/HomNay.tsx'
 import { CuaToi } from './man-hinh/CuaToi.tsx'
+import { KhamPha } from './man-hinh/KhamPha.tsx'
 import { OnTap } from './man-hinh/OnTap.tsx'
-import { KhongThay, SapCo } from './man-hinh/Phu.tsx'
+import { KhongThay } from './man-hinh/Phu.tsx'
 import { TrangTacPham } from './man-hinh/TacPham.tsx'
 
 const MUC = [['/', 'hom', 'Hôm nay'], ['/kham-pha', 'kham', 'Khám phá'], ['/on-tap', 'on', 'Ôn tập'], ['/cua-toi', 'toi', 'Của tôi']] as const
@@ -27,7 +29,8 @@ const Khung = () => (
     <nav className="duoi" aria-label="Chính">
       {MUC.map(([to, h, t]) => <NavLink key={to} to={to} end={to === '/'}><Hinh ten={h} /><span>{t}</span></NavLink>)}
     </nav>
-    <ScrollRestoration />
+    {/* Trang mở thẳng đều có key "default"; dùng địa chỉ để không lẫn vị trí cuộn của nhau. */}
+    <ScrollRestoration getKey={(l) => (l.key === 'default' ? l.pathname + l.search : l.key)} />
   </>
 )
 
@@ -37,7 +40,10 @@ const router = createHashRouter([{
   children: [
     { path: '/', element: <HomNay /> },
     { path: '/tranh/:id', element: <TrangTacPham /> },
-    { path: '/kham-pha', element: <SapCo ten="Khám phá" loi="Lọc tranh theo trường phái, kỹ thuật, họa sĩ và thời kỳ. Trong lúc chờ, bạn xem cả 10 bức ở mục Hôm nay." /> },
+    { path: '/kham-pha', element: <KhamPha /> },
+    { path: '/kham-pha/truong-phai/:id', element: <TrangTruongPhai /> },
+    { path: '/kham-pha/ky-thuat/:id', element: <TrangKyThuat /> },
+    { path: '/kham-pha/so-sanh/:id', element: <TrangSoSanh /> },
     { path: '/on-tap', element: <OnTap /> },
     { path: '/cua-toi', element: <CuaToi /> },
     { path: '*', element: <KhongThay /> },

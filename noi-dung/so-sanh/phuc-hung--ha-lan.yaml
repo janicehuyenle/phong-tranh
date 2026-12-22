@@ -1,0 +1,30 @@
+haiBen: [phuc-hung, ha-lan]
+tranh: [mona-lisa, thieu-nu-deo-hoa-tai-ngoc-trai]
+viSaoNham: "Cả hai đều vẽ người có khối, da thịt như thật, và đều có nhiều chân dung. Khi gặp nền tối, bạn càng dễ lẫn."
+
+tieuChi:
+  - ten: "Khoảnh khắc"
+    trai: "Tĩnh, cân đối, như đứng ngoài thời gian"
+    phai: "Đang diễn ra: vừa ngoái lại, vừa ngẩng lên"
+  - ten: "Ánh sáng"
+    trai: "Thường êm và trải đều"
+    phai: "Thường chiếu từ một phía, tối và sáng chênh nhau rõ"
+  - ten: "Đề tài hay gặp"
+    trai: "Kinh Thánh, thần thoại, người quyền quý"
+    phai: "Người thường, căn phòng, món đồ, phong cảnh"
+  - ten: "Con người"
+    trai: "Đẹp theo lý tưởng"
+    phai: "Gần với đời thật, giữ cả nét riêng"
+
+meo: "Hỏi: người trong tranh đang tạo dáng cho muôn đời, hay vừa bị bắt gặp? Vừa bị bắt gặp thì nghĩ tới Hà Lan thế kỷ 17."
+
+nguon:
+  - id: wiki-baroque
+    ten: "Wikipedia: Baroque painting"
+    url: https://en.wikipedia.org/wiki/Baroque_painting
+  - id: wiki-ha-lan
+    ten: "Wikipedia: Dutch Golden Age painting"
+    url: https://en.wikipedia.org/wiki/Dutch_Golden_Age_painting
+  - id: ng-renaissance
+    ten: "National Gallery, London: Renaissance"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/renaissance

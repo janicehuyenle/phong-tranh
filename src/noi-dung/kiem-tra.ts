@@ -1,21 +1,21 @@
 import { z } from 'zod'
-import { HoaSi, KyThuat, LuyenMat, TacPham, TruongPhai, type NoiDung } from './schema.ts'
+import { HoaSi, KyThuat, LuyenMat, SoSanh, TacPham, ThoiKy, TruongPhai, type NoiDung } from './schema.ts'
 
-export type DuLieuTho = { [K in keyof Omit<NoiDung, 'loTrinh'>]: Record<string, unknown> } & { loTrinh: unknown }
+export type DuLieuTho = { [K in keyof Omit<NoiDung, 'loTrinh' | 'thoiKy'>]: Record<string, unknown> } & { loTrinh: unknown; thoiKy: unknown }
 
-const THU_MUC = { tacPham: 'tac-pham', hoaSi: 'hoa-si', truongPhai: 'truong-phai', kyThuat: 'ky-thuat', luyenMat: 'luyen-mat' } as const
-const SCHEMA = { tacPham: TacPham, hoaSi: HoaSi, truongPhai: TruongPhai, kyThuat: KyThuat, luyenMat: LuyenMat }
+const THU_MUC = { tacPham: 'tac-pham', hoaSi: 'hoa-si', truongPhai: 'truong-phai', kyThuat: 'ky-thuat', luyenMat: 'luyen-mat', soSanh: 'so-sanh' } as const
+const SCHEMA = { tacPham: TacPham, hoaSi: HoaSi, truongPhai: TruongPhai, kyThuat: KyThuat, luyenMat: LuyenMat, soSanh: SoSanh }
 const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/
 
 /** Kiểm tra toàn bộ nội dung. Trả về mọi lỗi cùng lúc để sửa một lượt. */
 export function kiemTra(tho: DuLieuTho, coAnh: (id: string) => boolean = () => true) {
   const loi: string[] = []
-  const nd = { tacPham: {}, hoaSi: {}, truongPhai: {}, kyThuat: {}, luyenMat: {}, loTrinh: [] } as NoiDung
+  const nd = { tacPham: {}, hoaSi: {}, truongPhai: {}, kyThuat: {}, luyenMat: {}, soSanh: {}, loTrinh: [], thoiKy: [] } as NoiDung
 
   for (const loai of Object.keys(SCHEMA) as (keyof typeof SCHEMA)[]) {
     for (const [id, x] of Object.entries(tho[loai])) {
       const file = `${THU_MUC[loai]}/${id}.yaml`
-      if (!ID.test(id)) loi.push(`${file}: tên file chỉ gồm chữ thường không dấu, số và dấu gạch ngang`)
+      if (loai !== 'soSanh' && !ID.test(id)) loi.push(`${file}: tên file chỉ gồm chữ thường không dấu, số và dấu gạch ngang`)
       const kq = SCHEMA[loai].safeParse(x)
       if (kq.success) (nd[loai] as Record<string, unknown>)[id] = kq.data
       else for (const i of kq.error.issues) loi.push(`${file}: ${i.path.join('.') || '(cả file)'} – ${dich(i)}`)
@@ -47,6 +47,29 @@ export function kiemTra(tho: DuLieuTho, coAnh: (id: string) => boolean = () => t
     if (!coAnh(id)) loi.push(`${file}: chưa có ảnh trong public/anh/. Chạy "npm run anh"`)
   }
   for (const [id, h] of Object.entries(nd.hoaSi)) kiemNguon(`hoa-si/${id}.yaml`, h.nguon, h.tieuSu, loi)
+
+  for (const [id, s] of Object.entries(nd.soSanh)) {
+    const file = `so-sanh/${id}.yaml`, [a, b] = s.haiBen
+    if (id !== `${a}--${b}`) loi.push(`${file}: tên file phải là "${a}--${b}.yaml"`)
+    if (a === b) loi.push(`${file}: hai trường phái phải khác nhau`)
+    if (`${b}--${a}` in tho.soSanh && a < b) loi.push(`${file}: cặp này đã có ở ${b}--${a}.yaml`)
+    s.haiBen.forEach((p, i) => {
+      if (!(p in tho.truongPhai)) loi.push(`${file}: chưa có trường phái "${p}" trong truong-phai/`)
+      const t = nd.tacPham[s.tranh[i]]
+      if (!(s.tranh[i] in tho.tacPham)) loi.push(`${file}: chưa có tác phẩm "${s.tranh[i]}"`)
+      else if (t && t.truongPhai !== p) loi.push(`${file}: "${s.tranh[i]}" không thuộc trường phái "${p}"`)
+    })
+    kiemNguon(file, s.nguon, [], loi)
+  }
+
+  const tk = ThoiKy.safeParse(tho.thoiKy)
+  if (!tk.success) loi.push(...tk.error.issues.map((i) => `thoi-ky.yaml: ${i.path.join('.')} – ${dich(i)}`))
+  else {
+    nd.thoiKy = tk.data
+    trung(tk.data.map((t) => t.id)).forEach((i) => loi.push(`thoi-ky.yaml: "${i}" bị lặp`))
+    tk.data.forEach((t, i) => { if (i && t.tu !== tk.data[i - 1].den + 1) loi.push(`thoi-ky.yaml: "${t.ten}" phải bắt đầu từ năm ${tk.data[i - 1].den + 1}`) })
+    for (const [id, t] of Object.entries(nd.tacPham)) if (!tk.data.some((k) => t.nam.tu >= k.tu && t.nam.tu <= k.den)) loi.push(`thoi-ky.yaml: chưa có mốc cho năm ${t.nam.tu} của "${id}"`)
+  }
 
   const lt = z.array(z.string()).safeParse(tho.loTrinh)
   if (!lt.success) loi.push('lo-trinh.yaml: phải là danh sách id tác phẩm')

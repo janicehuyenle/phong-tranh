@@ -43,6 +43,16 @@ describe('bắt lỗi nội dung', () => {
   ])('luyện mắt: %s', (_, f, mong) => expect(sua((d) => f(d.luyenMat['truong-hoc-athens']))).toMatch(mong))
   it('luyện mắt trùng tên tác phẩm', () => expect(sua((d) => { d.luyenMat['mona-lisa'] = d.luyenMat['truong-hoc-athens'] })).toMatch(/trùng tên/))
 
+  const cap = 'an-tuong--hau-an-tuong'
+  it.each<[string, (d: any) => void, RegExp]>([
+    ['tên file không khớp', (d) => { d.soSanh['sai-ten'] = d.soSanh[cap] }, /tên file phải là "an-tuong--hau-an-tuong\.yaml"/],
+    ['tranh sai trường phái', (d) => { d.soSanh[cap].tranh[0] = 'mona-lisa' }, /không thuộc trường phái/],
+    ['trường phái lạ', (d) => { d.soSanh[cap].haiBen[0] = 'khong-co' }, /chưa có trường phái/],
+    ['cặp lặp theo chiều ngược', (d) => { const s = structuredClone(d.soSanh[cap]); s.haiBen.reverse(); s.tranh.reverse(); d.soSanh['hau-an-tuong--an-tuong'] = s }, /cặp này đã có/],
+    ['mốc thời kỳ bị hở', (d) => { d.thoiKy[1].tu = 1610 }, /phải bắt đầu từ năm 1600/],
+    ['năm không thuộc mốc nào', (d) => { d.thoiKy.pop() }, /chưa có mốc cho năm 1907/],
+  ])('so sánh và thời kỳ: %s', (_, f, mong) => expect(sua(f)).toMatch(mong))
+
   it('thiếu ảnh', () => expect(kiemTra(that, (i) => i !== 'mona-lisa').loi.join()).toMatch(/chưa có ảnh/))
   it('lộ trình thiếu tác phẩm', () => expect(sua((d) => d.loTrinh.pop())).toMatch(/lo-trinh\.yaml: thiếu tác phẩm/))
 })

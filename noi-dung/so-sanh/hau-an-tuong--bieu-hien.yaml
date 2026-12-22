@@ -1,0 +1,30 @@
+haiBen: [hau-an-tuong, bieu-hien]
+tranh: [dem-day-sao, tieng-thet]
+viSaoNham: "Cả hai đều dùng màu mạnh và bóp méo hình. Các họa sĩ Biểu hiện còn học trực tiếp từ Van Gogh."
+
+tieuChi:
+  - ten: "Bóp méo tới đâu"
+    trai: "Cảnh vật vẫn nhận ra dễ dàng"
+    phai: "Mạnh tay hơn, cả thế giới cong vẹo theo tâm trạng"
+  - ten: "Màu"
+    trai: "Rực, chọn để gợi cảm xúc hoặc dựng khối"
+    phai: "Gắt và chọi nhau, có khi gây khó chịu"
+  - ten: "Tả điều gì"
+    trai: "Cảnh trước mắt, đi qua cách nhìn riêng của họa sĩ"
+    phai: "Cảm xúc bên trong là chính, cảnh chỉ là cái cớ"
+  - ten: "Thời gian"
+    trai: "Khoảng 1886–1905, chủ yếu ở Pháp"
+    phai: "Nở rộ đầu thế kỷ 20, chủ yếu ở Đức"
+
+meo: "Nhìn người và cảnh. Vẫn ra người, ra cảnh, chỉ khác màu và nét cọ: nghiêng về Hậu Ấn tượng. Mặt người thành mặt nạ, cảnh vật vặn theo tâm trạng: nghiêng về Biểu hiện."
+
+nguon:
+  - id: wiki-hau
+    ten: "Wikipedia: Post-Impressionism"
+    url: https://en.wikipedia.org/wiki/Post-Impressionism
+  - id: wiki-bieu-hien
+    ten: "Wikipedia: Expressionism"
+    url: https://en.wikipedia.org/wiki/Expressionism
+  - id: ng-post-impressionism
+    ten: "National Gallery, London: Post-Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/post-impressionism

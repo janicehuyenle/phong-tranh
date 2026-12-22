@@ -95,11 +95,25 @@ export const LuyenMat = z.strictObject({
   nguon: dsNguon(2),
 })
 
+/** So sánh hai trường phái dễ nhầm. Tên file là hai id nối bằng "--". */
+export const SoSanh = z.strictObject({
+  haiBen: z.tuple([id, id], { error: 'cần đúng 2 trường phái' }),
+  tranh: z.tuple([id, id], { error: 'cần đúng 2 tác phẩm' }),
+  viSaoNham: chu,
+  tieuChi: z.array(z.strictObject({ ten: chu, trai: chu, phai: chu })).min(3, 'cần ít nhất 3 điểm so sánh'),
+  meo: chu,
+  nguon: dsNguon(2),
+})
+
+export const ThoiKy = z.array(z.strictObject({ id, ten: chu, tu: z.int(), den: z.int() }).refine((t) => t.tu <= t.den, 'năm bắt đầu phải trước năm kết thúc')).min(1)
+
 export type TacPham = z.infer<typeof TacPham>
 export type HoaSi = z.infer<typeof HoaSi>
 export type TruongPhai = z.infer<typeof TruongPhai>
 export type KyThuat = z.infer<typeof KyThuat>
 export type LuyenMat = z.infer<typeof LuyenMat>
+export type SoSanh = z.infer<typeof SoSanh>
+export type ThoiKy = z.infer<typeof ThoiKy>[number]
 export type Doan = TacPham['cauChuyen'][number]
 
 export type Bang<T> = Record<string, T>
@@ -109,5 +123,7 @@ export interface NoiDung {
   truongPhai: Bang<TruongPhai>
   kyThuat: Bang<KyThuat>
   luyenMat: Bang<LuyenMat>
+  soSanh: Bang<SoSanh>
   loTrinh: string[]
+  thoiKy: ThoiKy[]
 }

@@ -1,0 +1,30 @@
+haiBen: [bieu-hien, ly-khai]
+tranh: [tieng-thet, nu-hon]
+viSaoNham: "Cả hai gần nhau về thời gian, đều bỏ lối vẽ giống thật và dùng nhiều đường cong. Egon Schiele, một họa sĩ Biểu hiện, còn được Klimt dìu dắt."
+
+tieuChi:
+  - ten: "Cảm giác đầu tiên"
+    trai: "Bất an, căng thẳng"
+    phai: "Lộng lẫy, như ngắm một món trang sức"
+  - ten: "Đường nét"
+    trai: "Gấp, méo, đôi khi thô"
+    phai: "Mềm, uốn lượn, được chăm chút"
+  - ten: "Bề mặt"
+    trai: "Lộ vết cọ, có khi như vẽ vội"
+    phai: "Hoa văn phủ kín, có khi dát vàng lá"
+  - ten: "Mục đích"
+    trai: "Nói thẳng nỗi lòng"
+    phai: "Đưa cái đẹp vào mọi thứ, từ tranh tới nhà cửa, đồ dùng"
+
+meo: "Tìm hoa văn. Hoa văn lặp lại và được chăm chút là dấu hiệu của Ly khai. Hình méo vì xúc động là dấu hiệu của Biểu hiện."
+
+nguon:
+  - id: wiki-bieu-hien
+    ten: "Wikipedia: Expressionism"
+    url: https://en.wikipedia.org/wiki/Expressionism
+  - id: wiki-ly-khai
+    ten: "Wikipedia: Vienna Secession"
+    url: https://en.wikipedia.org/wiki/Vienna_Secession
+  - id: schiele
+    ten: "Wikipedia: Egon Schiele"
+    url: https://en.wikipedia.org/wiki/Egon_Schiele

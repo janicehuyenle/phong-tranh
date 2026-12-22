@@ -28,6 +28,8 @@ Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong a
 - Dữ liệu học lưu trong IndexedDB, có số phiên bản. Không bao giờ đổi cấu trúc mà thiếu bước chuyển dữ liệu cũ. Không đổi id nội dung đã phát hành.
 - Lịch ôn dùng `ts-fsrs`, không tự viết thuật toán. Ngày học bắt đầu lúc 4 giờ sáng, tối đa 15 thẻ mỗi ngày (`src/on-tap/lich.ts`).
 - Tranh "luyện mắt" ở `noi-dung/luyen-mat/`: chỉ để đoán trường phái, không có bài học. `truongPhaiGanDung` và `kyThuatGanDung` là những đáp án cũng nghe có lý, app sẽ không đưa ra làm phương án sai.
+- So sánh hai trường phái: `noi-dung/so-sanh/<id>--<id>.yaml`. Mốc thời kỳ để lọc: `noi-dung/thoi-ky.yaml`, các mốc phải nối liền nhau. Trang trường phái và kỹ thuật tự gom tranh ví dụ.
+- Tranh luyện mắt chỉ hiện trong Khám phá sau khi người học đã gặp lúc ôn.
 - Đổi cấu trúc dữ liệu học thì sửa cả `src/luu-tru/db.ts` (PHIEN_BAN) và `sao-luu.ts` (PHIEN_BAN_FILE).
 - Trong trang, một ngón luôn cuộn trang. Phóng và kéo chỉ có trong trình xem phủ kín màn hình.
 - Điện thoại 360–430 px trước; vùng chạm ≥ 44 px; có chế độ tối; dùng được với trình đọc màn hình; tôn trọng giảm chuyển động.

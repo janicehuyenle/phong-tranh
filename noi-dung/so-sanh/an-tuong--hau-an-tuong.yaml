@@ -1,0 +1,30 @@
+haiBen: [an-tuong, hau-an-tuong]
+tranh: [an-tuong-mat-troi-moc, dem-day-sao]
+viSaoNham: "Cả hai đều có màu tươi và nét cọ lộ rõ, lại nối tiếp nhau ở Pháp. Hậu Ấn tượng lớn lên từ Ấn tượng rồi rẽ sang hướng khác."
+
+tieuChi:
+  - ten: "Họa sĩ muốn gì"
+    trai: "Bắt lấy ánh sáng của khoảnh khắc trước mắt"
+    phai: "Nói lên cảm xúc, ý nghĩa, hoặc dựng lại hình khối vững chắc"
+  - ten: "Màu"
+    trai: "Gần với điều mắt nhìn thấy"
+    phai: "Có thể khác hẳn đời thật"
+  - ten: "Nét cọ"
+    trai: "Ngắn, nhanh, như ánh sáng lung linh"
+    phai: "Có chủ ý: xoáy, chấm đều, hoặc thành mảng chắc"
+  - ten: "Hình"
+    trai: "Viền mờ, tan vào không khí"
+    phai: "Rõ hơn, đôi khi bị kéo méo"
+
+meo: "Hỏi: bức này đang tả thời tiết và ánh sáng, hay đang sắp xếp lại thế giới theo ý họa sĩ? Nếu là ý sau, hãy nghĩ tới Hậu Ấn tượng."
+
+nguon:
+  - id: ng-impressionism
+    ten: "National Gallery, London: Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/impressionism
+  - id: ng-post-impressionism
+    ten: "National Gallery, London: Post-Impressionism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/post-impressionism
+  - id: wiki
+    ten: "Wikipedia: Post-Impressionism"
+    url: https://en.wikipedia.org/wiki/Post-Impressionism

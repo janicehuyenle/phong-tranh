@@ -1,0 +1,29 @@
+import { describe, expect, it } from 'vitest'
+import { loTrinh, soSanh, truongPhai } from './index.ts'
+import { locTranh, soSanhCua, timSoSanh } from './loc.ts'
+
+describe('lọc tranh', () => {
+  it('không lọc: đủ mọi bức, đúng thứ tự lộ trình', () => expect(locTranh({})).toEqual(loTrinh))
+  it('từng điều kiện', () => {
+    expect(locTranh({ 'truong-phai': 'phuc-hung' }).sort()).toEqual(['mona-lisa', 'su-ra-doi-cua-than-ve-nu', 'su-tao-dung-adam'])
+    expect(locTranh({ 'ky-thuat': 'chiaroscuro' }).sort()).toEqual(['thieu-nu-deo-hoa-tai-ngoc-trai', 'tuan-dem'])
+    expect(locTranh({ 'hoa-si': 'monet' })).toEqual(['an-tuong-mat-troi-moc'])
+    expect(locTranh({ 'thoi-ky': 'dau-the-ky-20' })).toEqual(['nu-hon'])
+  })
+  it('kết hợp: phải khớp tất cả', () => {
+    expect(locTranh({ 'truong-phai': 'phuc-hung', 'ky-thuat': 'sfumato' })).toEqual(['mona-lisa'])
+    expect(locTranh({ 'truong-phai': 'phuc-hung', 'thoi-ky': 'the-ky-17' })).toEqual([])
+  })
+  it('giá trị lạ trong địa chỉ trang không làm hỏng app', () => expect(locTranh({ 'hoa-si': 'khong-co' })).toEqual([]))
+})
+
+describe('so sánh', () => {
+  it('tìm được cặp theo cả hai chiều', () => {
+    expect(timSoSanh('hau-an-tuong', 'an-tuong')).toBe('an-tuong--hau-an-tuong')
+    expect(timSoSanh('an-tuong', 'ukiyo-e')).toBeUndefined()
+  })
+  it('trường phái nào cũng có trong ít nhất một cặp', () => {
+    for (const p of Object.keys(truongPhai)) expect(soSanhCua(p).length, p).toBeGreaterThan(0)
+    expect(Object.keys(soSanh).length).toBeGreaterThanOrEqual(5)
+  })
+})

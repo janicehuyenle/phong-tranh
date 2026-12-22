@@ -4,6 +4,7 @@ import { ghiLanOn, useDuLieu } from '../luu-tru/db.ts'
 import type { LanOn, TatCa, The } from '../luu-tru/kieu.ts'
 import { anh, hoaSi, kyThuat, luyenMat, srcSet, tacPham, tiLe, truongPhai } from '../noi-dung/index.ts'
 import * as kho from '../noi-dung/index.ts'
+import { timSoSanh } from '../noi-dung/loc.ts'
 import { conNoiDung, taoCauHoi, type CauHoi } from '../on-tap/cau-hoi.ts'
 import { chamThe, DIEM, ngayHoc, theHomNay, type Diem } from '../on-tap/lich.ts'
 import { catO } from '../trinh-xem/phep-tinh.ts'
@@ -132,6 +133,7 @@ function Cau({ the, so, tong, tao, ghi, tiep }: PropsCau) {
 
 function LoiGiai({ the, c, chon }: { the: The; c: CauHoi; chon: string }) {
   if (the.loai === 'truong-phai') {
+    const cap = chon !== c.dung && timSoSanh(chon, c.dung)
     const l = luyenMat[c.tranh], p = truongPhai[c.dung], nham = chon !== c.dung && truongPhai[chon]
     return (
       <div className="loi-giai">
@@ -141,6 +143,7 @@ function LoiGiai({ the, c, chon }: { the: The; c: CauHoi; chon: string }) {
         <ul>{l.viSao.map((v) => <li key={v}>{v}</li>)}</ul>
         {l.luuY && <p>{l.luuY}</p>}
         {nham && <p><b>Còn {nham.ten}</b> thường có: {nham.dauHieu.map((x) => x[0].toLowerCase() + x.slice(1)).join('; ')}.</p>}
+        {cap && <Link className="link-dong" to={`/kham-pha/so-sanh/${cap}`}>So sánh hai trường phái này</Link>}
         <details><summary>Nguồn</summary><ul className="nguon">
           {l.nguon.map((n) => <li key={n.id}><a href={n.url} target="_blank" rel="noreferrer">{n.ten}</a></li>)}
           <li><a href={l.anh.nguon} target="_blank" rel="noreferrer">Ảnh: {l.anh.ghiCong}</a></li>
