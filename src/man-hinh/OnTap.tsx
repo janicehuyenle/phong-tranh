@@ -4,7 +4,7 @@ import { ghiLanOn, useDuLieu } from '../luu-tru/db.ts'
 import type { LanOn, TatCa, The } from '../luu-tru/kieu.ts'
 import { anh, hoaSi, kyThuat, luyenMat, srcSet, tacPham, tiLe, truongPhai } from '../noi-dung/index.ts'
 import * as kho from '../noi-dung/index.ts'
-import { timSoSanh } from '../noi-dung/loc.ts'
+import { namCua, timSoSanh } from '../noi-dung/loc.ts'
 import { conNoiDung, taoCauHoi, type CauHoi } from '../on-tap/cau-hoi.ts'
 import { chamThe, DIEM, ngayHoc, theHomNay, type Diem } from '../on-tap/lich.ts'
 import { catO } from '../trinh-xem/phep-tinh.ts'
@@ -155,7 +155,7 @@ function LoiGiai({ the, c, chon }: { the: The; c: CauHoi; chon: string }) {
   return (
     <div className="loi-giai">
       <h2>{t.ten}</h2>
-      <p>{h.ten} ({h.nam.sinh}–{h.nam.mat}), tranh vẽ {t.nam.hienThi}</p>
+      <p>{h.voDanh ? `${h.ten}, ${t.nam.hienThi}` : `${h.ten} (${namCua(h)}), tranh vẽ ${t.nam.hienThi}`}</p>
       {ct && <p><b>{ct.ten}.</b> {ct.loi}</p>}
       {the.loai === 'tac-gia' && <p>{h.tieuSu[0].chu}</p>}
       {the.loai === 'ky-thuat' && <><p>{kyThuat[c.dung].giaiThich}</p><p><b>Trong bức này:</b> {t.kyThuatTrongTranh[c.dung]}</p></>}

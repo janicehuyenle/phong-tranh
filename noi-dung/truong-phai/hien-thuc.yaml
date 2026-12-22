@@ -1,0 +1,20 @@
+ten: Hiện thực
+thoiGian: Từ thập niên 1840, Pháp
+nam:
+  tu: 1840
+  den: 1880
+giaiThich: Vẽ người và việc của thời mình, đúng như mắt thấy, không tô đẹp. Lần đầu người lao động
+  nghèo được vẽ trang trọng.
+
+dauHieu:
+  - Người lao động, cảnh sống thường ngày
+  - Không tô đẹp, không anh hùng hóa
+  - Màu đất, màu trầm
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Realism (art movement)"
+    url: https://en.wikipedia.org/wiki/Realism_(art_movement)
+  - id: millet
+    ten: "Wikipedia: Jean-François Millet"
+    url: https://en.wikipedia.org/wiki/Jean-François_Millet

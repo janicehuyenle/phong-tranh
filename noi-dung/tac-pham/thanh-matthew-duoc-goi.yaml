@@ -1,0 +1,121 @@
+ten: Thánh Matthew được gọi
+tenGoc: Vocazione di san Matteo
+ngonNguGoc: it
+hoaSi: caravaggio
+nam:
+  hienThi: 1599–1600
+  tu: 1599
+  den: 1600
+
+kichThuoc:
+  cao: 322
+  rong: 340
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Nhà thờ San Luigi dei Francesi, Rome, Ý
+truongPhai: baroque
+
+kyThuat:
+  - tenebrism
+
+mauTuong: "#2c2018"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/3840px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg
+  giayPhep: CC0
+  ghiCong: Wikimedia Commons
+  moTa: Trong căn phòng tối, năm người ngồi quanh bàn đếm tiền. Bên phải, Chúa Jesus và thánh Peter
+    vừa bước vào, Chúa giơ tay chỉ về phía bàn. Một vệt sáng xiên trên tường.
+
+cauMoDau: Một ngón tay giơ lên, và một người chưa kịp tin là mình được gọi.
+
+quanSat:
+  - hoi: Ánh sáng đến từ đâu? Có phải từ cửa sổ không?
+    goiY: Theo vệt sáng xiên trên tường.
+  - hoi: Ai trong bàn đã nhận ra có người vào, ai thì chưa?
+    goiY: Nhìn hai người ở mép trái.
+
+chiTiet:
+  - id: tay-chua
+    ten: Bàn tay của Chúa
+    x: 68
+    y: 41
+    phong: 4.5
+    loi: Bàn tay buông nhẹ, gợi nhớ bàn tay Adam mà Michelangelo vẽ trên trần Sistine.
+  - id: nguoi-rau
+    ten: Người đàn ông có râu
+    x: 33
+    y: 50
+    phong: 3.5
+    loi: 'Ngón tay chỉ, mắt mở to, như hỏi: "Tôi ư?" Phần lớn các nhà nghiên cứu cho đây là Matthew.'
+  - id: dem-tien
+    ten: Chàng trai đếm tiền
+    x: 23
+    y: 60
+    phong: 3.5
+    loi: Cúi gằm, mải đếm, không hay biết gì. Có người cho rằng đây mới là Matthew, ngay trước lúc ngẩng
+      lên.
+  - id: vet-sang
+    ten: Vệt sáng trên tường
+    x: 82
+    y: 30
+    phong: 2.4
+    loi: Ánh sáng đi vào cùng phía với Chúa, ngay trên đầu ngài. Ô cửa sổ thì lại mờ đục.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Matthew làm nghề thu thuế, nghề bị nhiều người ghét. Kinh Thánh kể Chúa đi ngang, nói "Hãy theo
+      ta", và ông đứng dậy đi theo.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Đây là đơn đặt hàng lớn đầu tiên của Caravaggio cho một nhà thờ. Vừa ra mắt, tranh gây xôn xao
+      cả Rome, và từ đó ông không thiếu khách.
+    nguon:
+      - wiki
+      - caravaggio
+  - loai: du-kien
+    chu: Ngày nay tranh vẫn treo đúng chỗ cũ, trong nhà nguyện Contarelli, cạnh hai bức khác Caravaggio
+      vẽ về Matthew.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: "Ánh sáng ở đây giống như lời gọi: nó tới cùng lúc với bàn tay, và soi vào những người đang
+      ngồi trong tối."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Ai là Matthew? Đa số nói là người có râu, vì ông cũng xuất hiện trong hai bức bên cạnh. Một số
+      người nói là chàng trai đếm tiền. Tranh để ngỏ cho bạn chọn.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  tenebrism: Hơn nửa bức tranh gần như đen. Một vệt sáng xiên từ bên phải vào, chạm từng khuôn mặt và
+    bàn tay rồi tắt.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - men-son-dau
+
+cauHoiNhanh:
+  hoi: Vì sao có người nghĩ Matthew là chàng trai đếm tiền?
+  dung: Vì ngón tay người có râu có thể đang chỉ sang cậu
+  sai:
+    - Vì cậu đội vòng hào quang
+    - Vì tên cậu được viết trên bàn
+    - Vì cậu đang đứng dậy đi theo Chúa
+  giaiThich: Ngón tay ấy có thể nói "Tôi ư?", mà cũng có thể nói "Cậu này ư?".
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Calling of Saint Matthew"
+    url: https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew
+  - id: caravaggio
+    ten: "Wikipedia: Caravaggio"
+    url: https://en.wikipedia.org/wiki/Caravaggio
+  - id: tenebrism
+    ten: "Wikipedia: Tenebrism"
+    url: https://en.wikipedia.org/wiki/Tenebrism

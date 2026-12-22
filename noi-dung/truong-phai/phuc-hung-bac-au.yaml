@@ -1,0 +1,21 @@
+ten: Phục Hưng Bắc Âu
+thoiGian: Thế kỷ 15–16, vùng Bỉ và Hà Lan ngày nay
+nam:
+  tu: 1420
+  den: 1566
+giaiThich: Họa sĩ phương Bắc làm chủ sơn dầu rất sớm. Họ vẽ trên ván gỗ, tả từng sợi lông, từng ánh
+  kim loại, và hay gửi ý nghĩa vào đồ vật.
+
+dauHieu:
+  - Chi tiết tỉ mỉ tới từng sợi
+  - Màu sâu và trong, bề mặt nhẵn
+  - Đồ vật trong tranh thường mang nghĩa
+  - Người và áo quần của phương Bắc, ít thần thoại
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Early Netherlandish painting"
+    url: https://en.wikipedia.org/wiki/Early_Netherlandish_painting
+  - id: son-dau
+    ten: "Wikipedia: Oil painting"
+    url: https://en.wikipedia.org/wiki/Oil_painting

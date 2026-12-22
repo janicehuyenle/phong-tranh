@@ -1,0 +1,16 @@
+ten: Lớp men sơn dầu
+nghiaTen: Tiếng Anh gọi là 'glazing'
+giaiThich: Phủ nhiều lớp sơn dầu thật mỏng, gần như trong suốt. Ánh sáng đi xuyên qua các lớp rồi
+  dội lại, nên màu sâu và như phát sáng.
+
+dauHieu:
+  - Màu sâu, trong như thủy tinh
+  - Bề mặt nhẵn, gần như không thấy nét cọ
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Oil painting"
+    url: https://en.wikipedia.org/wiki/Oil_painting
+  - id: van-eyck
+    ten: "Wikipedia: Jan van Eyck"
+    url: https://en.wikipedia.org/wiki/Jan_van_Eyck

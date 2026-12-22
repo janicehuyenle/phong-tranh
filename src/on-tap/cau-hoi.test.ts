@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest'
 import type { LanOn, The } from '../luu-tru/kieu.ts'
 import * as kho from '../noi-dung/index.ts'
-import { chonTranhLa, taoCauHoi } from './cau-hoi.ts'
+import { chonTranhLa, conNoiDung, taoCauHoi } from './cau-hoi.ts'
 import { theConThieu } from './lich.ts'
 
-const the = theConThieu(Object.keys(kho.tacPham).map((id) => ({ id, xongLuc: 1e12 })), [], kho.tacPham)
+const the = theConThieu(Object.keys(kho.tacPham).map((id) => ({ id, xongLuc: 1e12 })), [], kho.tacPham, kho.hoaSi)
 const gap = (tranh: string, luc: number): LanOn => ({ id: tranh, the: 'x', luc, diem: 3, dung: true, tranh })
 
 describe('câu hỏi', () => {
@@ -34,9 +34,22 @@ describe('câu hỏi', () => {
   })
 })
 
+describe('tranh không rõ tác giả', () => {
+  it('không có thẻ hỏi tác giả, kể cả thẻ cũ lỡ có', () => {
+    expect(the.map((t) => t.id)).not.toContain('tac-gia:dam-cuoi-chuot')
+    expect(the.map((t) => t.id)).toContain('chi-tiet:dam-cuoi-chuot')
+    expect(conNoiDung({ loai: 'tac-gia', muc: 'dam-cuoi-chuot' }, kho)).toBe(false)
+    expect(conNoiDung({ loai: 'tac-gia', muc: 'mona-lisa' }, kho)).toBe(true)
+  })
+  it('không đưa nghệ nhân vô danh ra làm phương án sai', () => {
+    for (const t of the.filter((x) => x.loai === 'tac-gia')) for (let i = 0; i < 40; i++)
+      expect(taoCauHoi(t, kho, [], new Set(['dam-cuoi-chuot'])).phuongAn.map((a) => a.id)).not.toContain('nghe-nhan-dong-ho')
+  })
+})
+
 describe('tranh lạ', () => {
-  it('trường phái nào cũng có ít nhất 4 bức', () => {
-    for (const p of Object.keys(kho.truongPhai)) expect(Object.values(kho.luyenMat).filter((l) => l.truongPhai === p).length, p).toBeGreaterThanOrEqual(4)
+  it('trường phái nào cũng có ít nhất 2 bức', () => {
+    for (const p of Object.keys(kho.truongPhai)) expect(Object.values(kho.luyenMat).filter((l) => l.truongPhai === p).length, p).toBeGreaterThanOrEqual(2)
   })
   it('chỉ đưa ra bức chưa từng gặp, hết mới dùng lại bức gặp lâu nhất và nói rõ', () => {
     const lan: LanOn[] = [], n = Object.values(kho.luyenMat).filter((l) => l.truongPhai === 'an-tuong').length

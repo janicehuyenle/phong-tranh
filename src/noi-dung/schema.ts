@@ -35,8 +35,12 @@ export const TacPham = z.strictObject({
   tenGoc: chu,
   ngonNguGoc: chu,
   hoaSi: id,
-  nam: z.strictObject({ hienThi: chu, tu: z.int(), den: z.int() }).refine((n) => n.tu <= n.den, 'năm bắt đầu phải trước năm kết thúc'),
-  kichThuoc: z.strictObject({ cao: z.number().positive(), rong: z.number().positive() }),
+  /** Không rõ năm thì chỉ ghi hienThi, bỏ cả tu lẫn den. */
+  nam: z.strictObject({ hienThi: chu, tu: z.int().optional(), den: z.int().optional() })
+    .refine((n) => (n.tu === undefined) === (n.den === undefined), 'cần ghi cả tu và den, hoặc bỏ cả hai')
+    .refine((n) => n.tu === undefined || n.tu <= n.den!, 'năm bắt đầu phải trước năm kết thúc'),
+  /** Bỏ trống nếu nguồn không ghi. */
+  kichThuoc: z.strictObject({ cao: z.number().positive(), rong: z.number().positive() }).optional(),
   chatLieu: chu,
   noiTrungBay: chu,
   truongPhai: id,
@@ -58,11 +62,15 @@ export const TacPham = z.strictObject({
 
 export const HoaSi = z.strictObject({
   ten: chu,
-  nam: z.strictObject({ sinh: z.int(), mat: z.int() }),
-  sinhTai: chu,
+  nam: z.strictObject({ sinh: z.int(), mat: z.int() }).optional(),
+  /** Thay cho nam khi năm sinh, năm mất không chắc. */
+  namChu: chu.optional(),
+  /** Tranh dân gian, không ai biết người vẽ: app sẽ không hỏi "Ai là tác giả?". */
+  voDanh: z.boolean().default(false),
+  sinhTai: chu.optional(),
   tieuSu: z.array(doan).min(1),
   nguon: dsNguon(1),
-})
+}).refine((h) => !h.nam !== !h.namChu, 'cần đúng một trong hai: nam hoặc namChu')
 
 export const TruongPhai = z.strictObject({
   ten: chu,

@@ -1,0 +1,21 @@
+ten: Tranh dân gian Việt Nam
+thoiGian: Nhiều thế kỷ, nổi tiếng nhất là làng Đông Hồ, Bắc Ninh
+nam:
+  tu: 1600
+  den: 1945
+giaiThich: Tranh do cả làng cùng làm, in bằng ván gỗ rồi đem bán dịp Tết. Tranh chúc phúc, kể
+  chuyện, và có khi châm biếm.
+
+dauHieu:
+  - Nét viền đen đậm, vài màu phẳng
+  - Giấy điệp có ánh lấp lánh
+  - Đề tài làng quê, con vật, truyện xưa
+  - Thường có chữ Hán hoặc chữ Nôm
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Đông Hồ painting"
+    url: https://en.wikipedia.org/wiki/Đông_Hồ_painting
+  - id: wiki-vi
+    ten: "Wikipedia tiếng Việt: Tranh Đông Hồ"
+    url: https://vi.wikipedia.org/wiki/Tranh_Đông_Hồ

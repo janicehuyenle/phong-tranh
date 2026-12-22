@@ -1,0 +1,25 @@
+ten: Phù Đổng Thiên Vương
+tacGia: Nghệ nhân làng Đông Hồ
+nam: không rõ năm
+truongPhai: dan-gian-viet-nam
+
+viSao:
+  - Vài màu phẳng, mỗi màu in một ván, viền đen đậm.
+  - "Truyện Thánh Gióng: ngựa sắt và bụi tre làm vũ khí."
+  - Có hàng chữ Hán chạy ngang phía trên.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Tranh_%C4%90%C3%B4ng_H%E1%BB%93_v%E1%BA%BD_Ph%C3%B9_%C4%90%E1%BB%95ng_Thi%C3%AAn_V%C6%B0%C6%A1ng.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/7d/Tranh_%C4%90%C3%B4ng_H%E1%BB%93_v%E1%BA%BD_Ph%C3%B9_%C4%90%E1%BB%95ng_Thi%C3%AAn_V%C6%B0%C6%A1ng.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Thánh Gióng cưỡi ngựa đỏ, vung khóm tre đánh giặc. Quân giặc ngã dưới vó ngựa. Phía trên có
+    bảy chữ Hán.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Đông Hồ painting"
+    url: https://en.wikipedia.org/wiki/Đông_Hồ_painting
+  - id: commons
+    ten: "Wikimedia Commons: trang hồ sơ ảnh"
+    url: https://commons.wikimedia.org/wiki/File:Tranh_%C4%90%C3%B4ng_H%E1%BB%93_v%E1%BA%BD_Ph%C3%B9_%C4%90%E1%BB%95ng_Thi%C3%AAn_V%C6%B0%C6%A1ng.jpg

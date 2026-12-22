@@ -1,0 +1,29 @@
+ten: Người bán nước ở Seville
+tacGia: Diego Velázquez
+nam: khoảng 1618–1622
+truongPhai: baroque
+truongPhaiGanDung:
+  - ha-lan
+  - hien-thuc
+
+viSao:
+  - Nền tối, ánh sáng chiếu từ một phía.
+  - Người thường được vẽ trang nghiêm, da nhăn và áo rách để nguyên.
+  - Vò gốm, ly nước thật tới mức muốn chạm vào.
+luuY: Rất dễ nhầm với tranh Hà Lan. Đây là Tây Ban Nha, Velázquez vẽ lúc khoảng 20 tuổi.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:El_aguador_de_Sevilla,_por_Diego_Vel%C3%A1zquez.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/2/2a/El_aguador_de_Sevilla%2C_por_Diego_Vel%C3%A1zquez.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ông già áo nâu trao ly nước cho một cậu bé. Phía trước là hai vò gốm lớn, sau lưng có một
+    người đàn ông mờ trong bóng tối.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Waterseller of Seville"
+    url: https://en.wikipedia.org/wiki/The_Waterseller_of_Seville
+  - id: truong-phai
+    ten: "Wikipedia: Baroque painting"
+    url: https://en.wikipedia.org/wiki/Baroque_painting

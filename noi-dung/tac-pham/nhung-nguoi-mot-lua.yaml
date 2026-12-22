@@ -1,0 +1,116 @@
+ten: Những người mót lúa
+tenGoc: Des glaneuses
+ngonNguGoc: fr
+hoaSi: millet
+nam:
+  hienThi: "1857"
+  tu: 1857
+  den: 1857
+
+kichThuoc:
+  cao: 83.8
+  rong: 111.8
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Orsay, Paris, Pháp
+truongPhai: hien-thuc
+
+kyThuat:
+  - phoi-canh-khong-khi
+
+mauTuong: "#5a4a2e"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/3840px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ba người phụ nữ nông dân trên cánh đồng đã gặt. Hai người cúi gập lưng nhặt bông lúa, một
+    người hơi khom. Xa phía sau là những đống lúa lớn, xe chở và đông thợ gặt.
+
+cauMoDau: Phía sau là cả một vụ mùa. Phần của họ là những gì rơi lại.
+
+quanSat:
+  - hoi: Thử cúi như người phụ nữ ở giữa trong 10 giây. Bạn thấy thế nào?
+    goiY: Họ làm vậy cả ngày.
+  - hoi: So sánh phía trước và phía sau. Bên nào nhiều lúa, bên nào ít?
+    goiY: Nhìn đường chân trời.
+
+chiTiet:
+  - id: ban-tay
+    ten: Bàn tay nhặt lúa
+    x: 38
+    y: 75
+    phong: 4.5
+    loi: Bàn tay thô, sạm nắng, tìm từng bông nhỏ trên gốc rạ.
+  - id: dong-lua
+    ten: Những đống lúa
+    x: 25
+    y: 27
+    phong: 2.8
+    loi: Vụ mùa được to, nhưng không phải của họ.
+  - id: nguoi-cuoi-ngua
+    ten: Người cưỡi ngựa
+    x: 88.5
+    y: 31
+    phong: 6
+    loi: Bóng người trên lưng ngựa bé xíu ở phía xa, đứng tách khỏi đám thợ đang làm.
+  - id: ba-dang
+    ten: Ba dáng người
+    x: 50
+    y: 50
+    phong: 1.7
+    loi: "Cúi, nhặt, đứng dậy: ba người như ba nhịp của cùng một động tác. Không ai nhìn ta."
+
+cauChuyen:
+  - loai: du-kien
+    chu: Mót lúa là nhặt những bông còn sót sau khi gặt. Chỉ những người nghèo nhất ở nông thôn mới làm
+      việc này.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tranh bày ở Paris năm 1857 và bị giới giàu có chê. Cỡ tranh này thường dành cho chuyện Kinh
+      Thánh hay thần thoại. Chỉ 9 năm sau cuộc cách mạng 1848, hình ảnh dân nghèo to lớn như vậy làm
+      họ lo.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Bức tranh lúc đầu bán chỉ vài nghìn franc. Tới năm 1890, bà Pommery mua với giá 300.000 franc
+      để tặng cho nhà nước Pháp.
+    nguon:
+      - wiki-fr
+
+yNghia:
+  - loai: dien-giai
+    chu: 'Một nhà phê bình mỉa mai rằng họ đứng như "ba nữ thần số mệnh của cảnh nghèo". Ông định chê,
+      nhưng vô tình nói đúng: Millet cho họ dáng vẻ trang nghiêm như tượng.'
+    nguon:
+      - wiki
+      - wiki-fr
+
+kyThuatTrongTranh:
+  phoi-canh-khong-khi: Ba người phụ nữ sẫm và rõ nét. Đống lúa, xe và đám thợ gặt phía sau thì nhạt,
+    chìm trong bụi nắng, như thuộc về một thế giới khác.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - but-phap-tu-do
+
+cauHoiNhanh:
+  hoi: Vì sao giới giàu có thời đó khó chịu với bức tranh?
+  dung: Người nghèo được vẽ to và trang trọng
+  sai:
+    - Tranh vẽ quá nhiều màu đỏ
+    - Họa sĩ chép tranh người khác
+    - Tranh vẽ một ông vua đi mót lúa
+  giaiThich: Cỡ tranh ấy vốn để dành cho thánh và thần.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Gleaners"
+    url: https://en.wikipedia.org/wiki/The_Gleaners
+  - id: wiki-fr
+    ten: "Wikipedia tiếng Pháp: Des glaneuses"
+    url: https://fr.wikipedia.org/wiki/Des_glaneuses
+  - id: millet
+    ten: "Wikipedia: Jean-François Millet"
+    url: https://en.wikipedia.org/wiki/Jean-François_Millet

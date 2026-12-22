@@ -1,0 +1,31 @@
+haiBen:
+  - tieu-hoa-ba-tu
+  - rinpa
+tranh:
+  - hoi-dong-chim
+  - hoa-dien-vi-o-yatsuhashi
+viSaoNham: Cùng có vàng, màu phẳng, không bóng đổ, và cùng hay lấy ý từ văn thơ.
+
+tieuChi:
+  - ten: Kích cỡ
+    trai: Bằng trang sách
+    phai: Bằng cả tấm bình phong
+  - ten: Mật độ
+    trai: Dày đặc chi tiết nhỏ
+    phai: Ít hình, nhiều khoảng trống
+  - ten: Chữ và khung
+    trai: Có khung và dòng thơ ngay trong tranh
+    phai: Thường chỉ có chữ ký và con dấu
+  - ten: Cách xem
+    trai: Cầm trên tay, ngắm từng chút
+    phai: Nhìn từ xa, bước dọc theo tranh
+
+meo: Muốn cầm kính lúp thì nghĩ tới Ba Tư. Muốn lùi lại vài bước thì nghĩ tới Rinpa.
+
+nguon:
+  - id: wiki-ba-tu
+    ten: "Wikipedia: Persian miniature"
+    url: https://en.wikipedia.org/wiki/Persian_miniature
+  - id: wiki-rinpa
+    ten: "Wikipedia: Rinpa school"
+    url: https://en.wikipedia.org/wiki/Rinpa_school

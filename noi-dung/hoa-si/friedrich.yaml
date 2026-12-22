@@ -1,0 +1,21 @@
+ten: Caspar David Friedrich
+nam:
+  sinh: 1774
+  mat: 1840
+sinhTai: Greifswald, Đức ngày nay
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông vẽ sương mù, núi, biển và những người đứng quay lưng. Năm 13 tuổi, ông chứng kiến em trai
+      chết đuối dưới lớp băng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Ông cho rằng họa sĩ không chỉ vẽ điều thấy trước mắt, mà cả điều thấy trong lòng mình.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Caspar David Friedrich"
+    url: https://en.wikipedia.org/wiki/Caspar_David_Friedrich

@@ -1,0 +1,113 @@
+ten: Hoa diên vĩ ở Yatsuhashi
+tenGoc: 八橋図屏風
+ngonNguGoc: ja
+hoaSi: korin
+nam:
+  hienThi: sau 1709
+  tu: 1709
+  den: 1716
+
+kichThuoc:
+  cao: 179.1
+  rong: 371.5
+chatLieu: Mực và màu trên vàng lá trên giấy, đôi bình phong sáu tấm
+noiTrungBay: Bảo tàng Met, New York, Mỹ
+truongPhai: rinpa
+
+kyThuat:
+  - vang-la
+
+mauTuong: "#3b3f2c"
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/39664
+  tai: https://images.metmuseum.org/CRDImages/as/original/DT231.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Bình phong nền vàng có sáu tấm. Từng cụm hoa diên vĩ xanh tím, lá xanh đậm trải khắp tranh.
+    Một cây cầu gỗ xám gấp khúc chạy chéo từ góc trái lên phía trên.
+
+cauMoDau: Có cầu, có hoa mọc dưới nước. Chỉ thiếu nước.
+
+quanSat:
+  - hoi: Nước ở đâu?
+    goiY: Diên vĩ này mọc ở chỗ lầy, và có cầu bắc qua.
+  - hoi: Nheo mắt lại. Hoa giống hoa thật, hay giống nốt nhạc?
+    goiY: Chú ý chỗ dày, chỗ thưa.
+
+chiTiet:
+  - id: cay-cau
+    ten: Cây cầu gấp khúc
+    x: 38
+    y: 24
+    phong: 2.4
+    loi: Yatsuhashi nghĩa là "tám nhịp cầu". Cầu cắt chéo tranh, dẫn mắt bạn đi từ tấm này sang tấm kia.
+  - id: cum-hoa
+    ten: Cụm hoa
+    x: 41
+    y: 46
+    phong: 5.5
+    loi: Hoa chỉ có vài sắc xanh, lá là những vệt thẳng. Không bóng đổ, gần như không tả khối.
+  - id: chu-ky
+    ten: Chữ ký và con dấu
+    x: 95.6
+    y: 72
+    phong: 5.5
+    loi: Tên họa sĩ viết dọc, bên dưới là con dấu tròn màu đỏ.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Tranh lấy ý từ Truyện Ise, một cuốn sách cổ của Nhật. Một chàng trai rời kinh đô, dừng chân bên
+      cây cầu tám nhịp, thấy diên vĩ nở và nhớ vợ.
+    nguon:
+      - met
+      - wiki
+  - loai: du-kien
+    chu: Chàng làm một bài thơ. Ghép âm đầu của từng dòng lại thì thành "kakitsubata", tên loài hoa ấy.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Khoảng 5 đến 12 năm trước đó, Kōrin đã vẽ một đôi bình phong diên vĩ không có cầu, nay ở bảo
+      tàng Nezu, Tokyo. Ảnh bạn đang xem là một trong hai bức của đôi có cầu.
+    nguon:
+      - wiki
+      - met
+
+yNghia:
+  - loai: dien-giai
+    chu: Trong tranh không có chàng trai nào. Nhưng người Nhật xưa thuộc truyện, nên chỉ cần thấy cầu và
+      hoa là nhớ ra nỗi nhớ nhà.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Người ta tin rằng các bản sao tranh diên vĩ của Kōrin đã ảnh hưởng tới Van Gogh, kể cả khi ông
+      vẽ hoa diên vĩ.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  vang-la: Vàng lá phủ kín nền. Không có nước, không có trời, chỉ có hoa và cây cầu nổi trên một
+    khoảng sáng.
+
+kyThuatGanDung:
+  - mau-nuoc-duc
+
+cauHoiNhanh:
+  hoi: Cây cầu và hoa trong tranh gợi tới điều gì?
+  dung: Một đoạn trong Truyện Ise
+  sai:
+    - Khu vườn nhà Kōrin
+    - Một trận đánh nổi tiếng
+    - Lễ cưới của nhà vua
+  giaiThich: Người xem thời ấy thuộc truyện, nên không cần vẽ nhân vật.
+
+nguon:
+  - id: met
+    ten: "Bảo tàng Met, New York: Hoa diên vĩ ở Yatsuhashi"
+    url: https://www.metmuseum.org/art/collection/search/39664
+  - id: wiki
+    ten: "Wikipedia: Irises screen"
+    url: https://en.wikipedia.org/wiki/Irises_screen
+  - id: rinpa
+    ten: "Wikipedia: Rinpa school"
+    url: https://en.wikipedia.org/wiki/Rinpa_school

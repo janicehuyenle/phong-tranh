@@ -1,0 +1,25 @@
+ten: Đấu vật
+tacGia: Nghệ nhân làng Đông Hồ
+nam: không rõ năm
+truongPhai: dan-gian-viet-nam
+
+viSao:
+  - Nét viền đen đậm, in từ ván gỗ.
+  - Người mập mạp, giản lược, dáng ngộ nghĩnh.
+  - Cảnh hội làng quen thuộc của miền Bắc.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%A5u_v%E1%BA%ADt.JPG
+  tai: https://upload.wikimedia.org/wikipedia/commons/b/bd/%C4%90%E1%BA%A5u_v%E1%BA%ADt.JPG
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Tám đô vật đóng khố trong khung viền đen: hai cặp đang vật, những người khác chờ tới lượt.
+    Phía trên treo hai xâu dài như dây pháo."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Đông Hồ painting"
+    url: https://en.wikipedia.org/wiki/Đông_Hồ_painting
+  - id: commons
+    ten: "Wikimedia Commons: trang hồ sơ ảnh"
+    url: https://commons.wikimedia.org/wiki/File:%C4%90%E1%BA%A5u_v%E1%BA%ADt.JPG

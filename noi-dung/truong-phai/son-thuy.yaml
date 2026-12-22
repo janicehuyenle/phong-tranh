@@ -1,0 +1,21 @@
+ten: Sơn thủy Trung Quốc
+thoiGian: Từ khoảng thế kỷ 5, nở rộ thời Tống (960–1279)
+nam:
+  tu: 960
+  den: 1279
+giaiThich: '"Sơn thủy" nghĩa là núi và nước. Họa sĩ không chép lại một nơi có thật, mà vẽ điều mình
+  nghĩ và cảm về thiên nhiên.'
+
+dauHieu:
+  - Núi, nước và mây mù, vẽ bằng mực
+  - Người nhỏ xíu giữa cảnh lớn
+  - Nhiều khoảng trống
+  - Có chữ và con dấu đỏ trên tranh
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Shan shui"
+    url: https://en.wikipedia.org/wiki/Shan_shui
+  - id: thuy-mac
+    ten: "Wikipedia: Ink wash painting"
+    url: https://en.wikipedia.org/wiki/Ink_wash_painting

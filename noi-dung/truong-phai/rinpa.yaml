@@ -1,0 +1,20 @@
+ten: Rinpa
+thoiGian: Từ thế kỷ 17, Kyoto, Nhật Bản
+nam:
+  tu: 1600
+  den: 1870
+giaiThich: Lối vẽ trang trí của Nhật, đặt theo tên Kōrin ("Rinpa" là "phái của Rin"). Hoa cỏ, chim
+  muông hiện lên thành mảng màu trên nền vàng lá.
+
+dauHieu:
+  - Nền vàng lá phẳng
+  - Hoa lá giản lược, lặp lại như hoa văn
+  - Thường vẽ trên bình phong, nhiều khoảng trống
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Rinpa school"
+    url: https://en.wikipedia.org/wiki/Rinpa_school
+  - id: korin
+    ten: "Wikipedia: Ogata Kōrin"
+    url: https://en.wikipedia.org/wiki/Ogata_Kōrin

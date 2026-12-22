@@ -68,7 +68,7 @@ export function kiemTra(tho: DuLieuTho, coAnh: (id: string) => boolean = () => t
     nd.thoiKy = tk.data
     trung(tk.data.map((t) => t.id)).forEach((i) => loi.push(`thoi-ky.yaml: "${i}" bị lặp`))
     tk.data.forEach((t, i) => { if (i && t.tu !== tk.data[i - 1].den + 1) loi.push(`thoi-ky.yaml: "${t.ten}" phải bắt đầu từ năm ${tk.data[i - 1].den + 1}`) })
-    for (const [id, t] of Object.entries(nd.tacPham)) if (!tk.data.some((k) => t.nam.tu >= k.tu && t.nam.tu <= k.den)) loi.push(`thoi-ky.yaml: chưa có mốc cho năm ${t.nam.tu} của "${id}"`)
+    for (const [id, t] of Object.entries(nd.tacPham)) if (t.nam.den !== undefined && !tk.data.some((k) => t.nam.den! >= k.tu && t.nam.den! <= k.den)) loi.push(`thoi-ky.yaml: chưa có mốc cho năm ${t.nam.den} của "${id}"`)
   }
 
   const lt = z.array(z.string()).safeParse(tho.loTrinh)

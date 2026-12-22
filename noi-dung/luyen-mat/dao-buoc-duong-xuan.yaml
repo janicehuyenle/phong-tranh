@@ -1,0 +1,26 @@
+ten: Dạo bước đường xuân
+tacGia: Mã Viễn (Ma Yuan)
+nam: khoảng năm 1200
+truongPhai: son-thuy
+
+viSao:
+  - Hình dồn về một góc, phần còn lại để trống.
+  - Nét mực mảnh, cành liễu như viết bằng bút lông.
+  - Có thơ đề ngay trên tranh.
+luuY: Người trong tranh khá lớn so với cảnh. Đây là lối vẽ "một góc" nổi tiếng của Mã Viễn.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Ma_Yuan_Walking_on_Path_in_Spring.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/c/c2/Ma_Yuan_Walking_on_Path_in_Spring.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người áo dài đi dạo dưới rặng liễu, chim bay lên. Bên phải là khoảng trống lớn và hai dòng
+    thơ.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ma Yuan (painter)"
+    url: https://en.wikipedia.org/wiki/Ma_Yuan_(painter)
+  - id: truong-phai
+    ten: "Wikipedia: Shan shui"
+    url: https://en.wikipedia.org/wiki/Shan_shui

@@ -1,0 +1,35 @@
+haiBen:
+  - son-thuy
+  - lang-man
+tranh:
+  - dau-xuan
+  - lu-khach-tren-bien-suong
+viSaoNham: Cả hai đều có núi, sương mù và con người nhỏ bé, và đều vẽ cảm xúc chứ không chép cảnh.
+
+tieuChi:
+  - ten: Con người ở đâu
+    trai: Bé xíu, phải tìm mới thấy
+    phai: Có khi đứng ngay giữa tranh
+  - ten: Điểm nhìn
+    trai: "Nhiều điểm: ngước lên, nhìn sâu, nhìn xa"
+    phai: Một điểm, như đang đứng tại chỗ
+  - ten: Chất liệu
+    trai: Mực trên lụa hoặc giấy
+    phai: Sơn dầu trên vải
+  - ten: Cảm giác
+    trai: Hòa vào thiên nhiên
+    phai: Choáng ngợp trước thiên nhiên
+
+meo: Tìm con người. Người tan vào cảnh thì nghĩ tới sơn thủy. Người đối diện với cảnh thì nghĩ tới
+  Lãng mạn.
+
+nguon:
+  - id: wiki-son-thuy
+    ten: "Wikipedia: Shan shui"
+    url: https://en.wikipedia.org/wiki/Shan_shui
+  - id: wiki-lu-khach
+    ten: "Wikipedia: Wanderer above the Sea of Fog"
+    url: https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog
+  - id: quach-hy
+    ten: "Wikipedia: Guo Xi"
+    url: https://en.wikipedia.org/wiki/Guo_Xi

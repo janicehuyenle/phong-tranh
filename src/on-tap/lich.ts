@@ -1,5 +1,5 @@
 import { createEmptyCard, fsrs, type Card, type CardInput, type Grade } from 'ts-fsrs'
-import type { Bang, TacPham } from '../noi-dung/schema.ts'
+import type { Bang, HoaSi, TacPham } from '../noi-dung/schema.ts'
 import type { LanOn, The, TienDo } from '../luu-tru/kieu.ts'
 
 // Lịch ôn. Khoảng cách giữa các lần do ts-fsrs tính; ở đây chỉ có ngày học, giới hạn và thứ tự.
@@ -28,14 +28,14 @@ const luu = (c: Card): The['fsrs'] => {
 const doc = (t: The): CardInput => ({ ...t.fsrs, state: t.fsrs.state as Card['state'], due: t.han })
 
 /** Những thẻ còn thiếu cho các bức đã học xong. Gọi lại nhiều lần không tạo trùng. */
-export function theConThieu(tienDo: TienDo[], daCo: { id: string }[], tacPham: Bang<TacPham>): The[] {
+export function theConThieu(tienDo: TienDo[], daCo: { id: string }[], tacPham: Bang<TacPham>, hoaSi: Bang<HoaSi>): The[] {
   const co = new Set(daCo.map((t) => t.id)), ra: The[] = []
   for (const { id, xongLuc } of [...tienDo].sort((a, b) => (a.xongLuc ?? 0) - (b.xongLuc ?? 0))) {
     const t = tacPham[id]
     if (!xongLuc || !t) continue
     for (const [loai, muc] of [['chi-tiet', id], ['tac-gia', id], ['ky-thuat', id], ['truong-phai', t.truongPhai]] as const) {
       const ma = `${loai}:${muc}`
-      if (co.has(ma)) continue
+      if (co.has(ma) || (loai === 'tac-gia' && hoaSi[t.hoaSi].voDanh)) continue
       co.add(ma)
       ra.push({ id: ma, loai, muc, taoLuc: xongLuc, han: ngayHoc(xongLuc, 1), fsrs: luu(createEmptyCard(xongLuc)) })
     }

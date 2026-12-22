@@ -1,0 +1,30 @@
+haiBen:
+  - baroque
+  - ha-lan
+tranh:
+  - thanh-matthew-duoc-goi
+  - thieu-nu-deo-hoa-tai-ngoc-trai
+viSaoNham: Tranh Hà Lan thế kỷ 17 cũng thuộc thời Baroque, cũng có nền tối và ánh sáng từ một phía.
+  Khác nhau chủ yếu ở người mua và đề tài.
+
+tieuChi:
+  - ten: Ai mua tranh
+    trai: Nhà thờ, vua chúa
+    phai: Thương gia, người thành thị
+  - ten: Đề tài hay gặp
+    trai: Chuyện Kinh Thánh, cung đình
+    phai: Người thường, căn phòng, món đồ, phong cảnh
+  - ten: Không khí
+    trai: Kịch tính, như trên sân khấu
+    phai: Thường lặng và gần gũi
+
+meo: "Có thánh, có vua, có biến cố lớn thì nghĩ tới Baroque ở Ý hay Tây Ban Nha. Một góc nhà yên
+  tĩnh thì nghĩ tới Hà Lan. Tuần đêm là ngoại lệ: tranh Hà Lan mà rất kịch tính."
+
+nguon:
+  - id: wiki-baroque
+    ten: "Wikipedia: Baroque painting"
+    url: https://en.wikipedia.org/wiki/Baroque_painting
+  - id: wiki-ha-lan
+    ten: "Wikipedia: Dutch Golden Age painting"
+    url: https://en.wikipedia.org/wiki/Dutch_Golden_Age_painting

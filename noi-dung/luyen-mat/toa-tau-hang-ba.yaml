@@ -1,0 +1,28 @@
+ten: Toa tàu hạng ba
+tacGia: Honoré Daumier
+nam: khoảng 1862–1864
+truongPhai: hien-thuc
+truongPhaiGanDung:
+  - bieu-hien
+
+viSao:
+  - Người lao động nghèo trên chuyến tàu thường ngày.
+  - Màu nâu trầm, không tô đẹp.
+  - Mỗi người chìm trong suy nghĩ riêng, không có cao trào.
+luuY: Bức này vẽ chưa xong.
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/436095
+  tai: https://images.metmuseum.org/CRDImages/ep/original/DP-21027-001.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Trong toa tàu tối, một phụ nữ cho con bú, một bà cụ ôm giỏ, một cậu bé ngủ gục. Phía sau là
+    hành khách chen chúc.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Third-Class Carriage"
+    url: https://en.wikipedia.org/wiki/The_Third-Class_Carriage
+  - id: met
+    ten: Bảo tàng Met, New York
+    url: https://www.metmuseum.org/art/collection/search/436095

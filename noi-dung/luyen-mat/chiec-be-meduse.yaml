@@ -1,0 +1,28 @@
+ten: Chiếc bè Méduse
+tacGia: Théodore Géricault
+nam: 1818–1819
+truongPhai: lang-man
+truongPhaiGanDung:
+  - baroque
+
+viSao:
+  - "Cảm xúc cực điểm: tuyệt vọng và hy vọng trên cùng một chiếc bè."
+  - Con người nhỏ bé trước biển động.
+  - Thân người chồng lên nhau thành ngọn tháp, đỉnh là người vẫy khăn.
+luuY: "Chuyện có thật: tàu Méduse mắc cạn ngoài khơi châu Phi năm 1816."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/3840px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Những người sống sót và xác chết trên chiếc bè gỗ giữa sóng lớn. Ở đỉnh, một người vẫy khăn về
+    phía chân trời.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Raft of the Medusa"
+    url: https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa
+  - id: truong-phai
+    ten: "Wikipedia: Romanticism"
+    url: https://en.wikipedia.org/wiki/Romanticism

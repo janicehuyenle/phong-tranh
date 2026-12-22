@@ -1,0 +1,19 @@
+ten: Nghệ nhân làng Đông Hồ
+namChu: nhiều thế hệ, không ghi tên
+voDanh: true
+
+tieuSu:
+  - loai: du-kien
+    chu: "Tranh Đông Hồ không ghi tên người vẽ. Cả làng cùng làm: người khắc ván, người quét giấy điệp,
+      người in từng màu. Làng nằm bên sông Đuống, thuộc Bắc Ninh."
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Dân làng kể nghề có từ thời Lý, thế kỷ 11. Các nhà nghiên cứu thì cho là từ đầu thế kỷ 17.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Đông Hồ painting"
+    url: https://en.wikipedia.org/wiki/Đông_Hồ_painting

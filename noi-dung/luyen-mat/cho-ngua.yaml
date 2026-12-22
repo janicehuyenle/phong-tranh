@@ -1,0 +1,28 @@
+ten: Chợ ngựa
+tacGia: Rosa Bonheur
+nam: 1852–1855
+truongPhai: hien-thuc
+truongPhaiGanDung:
+  - lang-man
+
+viSao:
+  - Một phiên chợ có thật ở Paris, không phải cảnh thần thoại.
+  - Bắp thịt và dáng ngựa đúng như ngoài đời.
+  - Những người buôn ngựa bình thường được vẽ trên khổ tranh rộng hơn 5 mét.
+luuY: Bà tới chợ hai buổi mỗi tuần để ký họa, và phải xin phép cảnh sát để được mặc đồ nam.
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/435702
+  tai: https://images.metmuseum.org/CRDImages/ep/original/DP-23550-001.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Đoàn ngựa lực lưỡng, nhiều con trắng và xám, được dắt chạy vòng dưới hàng cây. Người buôn ngựa
+    mặc áo xanh ghì dây cương.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Horse Fair"
+    url: https://en.wikipedia.org/wiki/The_Horse_Fair
+  - id: met
+    ten: Bảo tàng Met, New York
+    url: https://www.metmuseum.org/art/collection/search/435702

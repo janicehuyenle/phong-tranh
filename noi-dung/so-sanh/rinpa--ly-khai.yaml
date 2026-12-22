@@ -1,0 +1,32 @@
+haiBen:
+  - rinpa
+  - ly-khai
+tranh:
+  - hoa-dien-vi-o-yatsuhashi
+  - nu-hon
+viSaoNham: Cùng có vàng lá, nền phẳng và hoa văn lặp lại, dù cách nhau khoảng hai thế kỷ và nửa vòng trái đất.
+
+tieuChi:
+  - ten: Nhân vật chính
+    trai: Hoa, cây, chim, dòng nước
+    phai: Con người, nhất là phụ nữ
+  - ten: Vàng dùng để làm gì
+    trai: Làm nền, như một khoảng không
+    phai: Làm nền và cả áo quần, đầy hoa văn
+  - ten: Khoảng trống
+    trai: Nhiều, để thở
+    phai: Ít, hoa văn phủ kín
+  - ten: Vật mang tranh
+    trai: Bình phong gấp
+    phai: Tranh treo tường
+
+meo: Vàng để trống thì nghĩ tới Rinpa. Vàng chật kín hoa văn, quấn quanh một thân người thì nghĩ tới
+  Ly khai Vienna.
+
+nguon:
+  - id: wiki-rinpa
+    ten: "Wikipedia: Rinpa school"
+    url: https://en.wikipedia.org/wiki/Rinpa_school
+  - id: wiki-nu-hon
+    ten: "Wikipedia: The Kiss (Klimt)"
+    url: https://en.wikipedia.org/wiki/The_Kiss_(Klimt)

@@ -1,0 +1,12 @@
+ten: Phối cảnh tuyến tính
+giaiThich: Vật càng xa vẽ càng nhỏ, và các đường thẳng chạy sâu vào tranh cùng gặp nhau ở một điểm,
+  gọi là điểm tụ. Nhờ vậy mặt phẳng trông như một căn phòng thật.
+
+dauHieu:
+  - Mép trần, sàn, tường cùng hướng về một điểm
+  - Người và vật nhỏ dần theo khoảng cách
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Perspective (graphical)"
+    url: https://en.wikipedia.org/wiki/Perspective_(graphical)

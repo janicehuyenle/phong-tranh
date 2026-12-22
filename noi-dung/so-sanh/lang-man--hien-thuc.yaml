@@ -1,0 +1,32 @@
+haiBen:
+  - lang-man
+  - hien-thuc
+tranh:
+  - tu-do-dan-dat-nhan-dan
+  - nhung-nguoi-mot-lua
+viSaoNham: Cùng thế kỷ 19, có khi cùng vẽ người nghèo và chuyện thời sự. Phái Hiện thực ra đời để
+  phản đối phái Lãng mạn.
+
+tieuChi:
+  - ten: Con người
+    trai: Anh hùng, say mê, có khi là biểu tượng
+    phai: Người thường, đang làm việc thường ngày
+  - ten: Khoảnh khắc
+    trai: "Đỉnh điểm: bão, trận đánh, giờ phút lớn"
+    phai: Một buổi làm như mọi buổi
+  - ten: Cảm xúc
+    trai: Trào ra ngoài
+    phai: Nén lại
+  - ten: Màu
+    trai: Rực, tương phản mạnh
+    phai: Màu đất, trầm
+
+meo: "Hỏi: ngày mai họ có làm lại đúng việc này không? Có thì nghĩ tới Hiện thực."
+
+nguon:
+  - id: wiki-lang-man
+    ten: "Wikipedia: Romanticism"
+    url: https://en.wikipedia.org/wiki/Romanticism
+  - id: wiki-hien-thuc
+    ten: "Wikipedia: Realism (art movement)"
+    url: https://en.wikipedia.org/wiki/Realism_(art_movement)

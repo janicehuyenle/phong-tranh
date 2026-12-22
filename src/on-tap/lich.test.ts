@@ -6,7 +6,7 @@ import { chamThe, DIEM, ngayHoc, theConThieu, theHomNay, TOI_DA } from './lich.t
 const luc = (s: string) => +new Date(s)
 const NGAY = 864e5
 const T0 = luc('2026-03-10T20:00')
-const moi = (id = 'mona-lisa', xongLuc = T0) => theConThieu([{ id, xongLuc }], [], kho.tacPham)
+const moi = (id = 'mona-lisa', xongLuc = T0) => theConThieu([{ id, xongLuc }], [], kho.tacPham, kho.hoaSi)
 const lan = (n: number, l: number): LanOn[] => Array.from({ length: n }, (_, i) => ({ id: `${l}-${i}`, the: 'x', luc: l, diem: 3, dung: true }))
 
 describe('ngày học bắt đầu lúc 4 giờ sáng', () => {
@@ -26,11 +26,11 @@ describe('tạo thẻ', () => {
     expect(theHomNay(t, [], luc('2026-03-11T04:00'))).toHaveLength(4)
   })
   it('bức thứ hai cùng trường phái không tạo lại thẻ trường phái', () => {
-    const hai = theConThieu([{ id: 'mona-lisa', xongLuc: T0 }, { id: 'su-tao-dung-adam', xongLuc: T0 }], moi(), kho.tacPham)
+    const hai = theConThieu([{ id: 'mona-lisa', xongLuc: T0 }, { id: 'su-tao-dung-adam', xongLuc: T0 }], moi(), kho.tacPham, kho.hoaSi)
     expect(hai.map((x) => x.id)).toEqual(['chi-tiet:su-tao-dung-adam', 'tac-gia:su-tao-dung-adam', 'ky-thuat:su-tao-dung-adam'])
   })
   it('bức chưa học xong hoặc không còn trong app thì bỏ qua', () =>
-    expect(theConThieu([{ id: 'mona-lisa', moLuc: T0 }, { id: 'da-xoa', xongLuc: T0 }], [], kho.tacPham)).toEqual([]))
+    expect(theConThieu([{ id: 'mona-lisa', moLuc: T0 }, { id: 'da-xoa', xongLuc: T0 }], [], kho.tacPham, kho.hoaSi)).toEqual([]))
 })
 
 describe('chấm thẻ', () => {
@@ -67,7 +67,7 @@ describe('chấm thẻ', () => {
 
 describe('thẻ hôm nay', () => {
   const nay = luc('2026-03-20T09:00')
-  const nhieu = theConThieu(Object.keys(kho.tacPham).map((id) => ({ id, xongLuc: T0 })), [], kho.tacPham)
+  const nhieu = theConThieu(Object.keys(kho.tacPham).map((id) => ({ id, xongLuc: T0 })), [], kho.tacPham, kho.hoaSi)
   it('không quá 15 thẻ, tính cả thẻ đã ôn trong ngày', () => {
     expect(nhieu.length).toBeGreaterThan(30)
     expect(theHomNay(nhieu, [], nay)).toHaveLength(TOI_DA)

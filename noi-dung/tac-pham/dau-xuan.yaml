@@ -1,0 +1,116 @@
+ten: Đầu xuân
+tenGoc: 早春圖
+ngonNguGoc: zh
+hoaSi: quach-hy
+nam:
+  hienThi: "1072"
+  tu: 1072
+  den: 1072
+
+kichThuoc:
+  cao: 158.3
+  rong: 108.1
+chatLieu: Mực và màu nhạt trên lụa, trục treo
+noiTrungBay: Bảo tàng Cố cung Quốc gia, Đài Bắc
+truongPhai: son-thuy
+
+kyThuat:
+  - thuy-mac
+
+mauTuong: "#4a4222"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Guo_Xi_-_Early_Spring_(large).jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/8/86/Guo_Xi_-_Early_Spring_%28large%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Núi lớn vươn lên giữa tranh, uốn lượn trong sương. Cây trụi lá mọc trên đá, thác nước chảy bên
+    phải, lầu gác nép trong khe núi, vài người rất nhỏ bên bờ nước.
+
+cauMoDau: Mùa đông vừa buông tay. Núi như đang cựa mình.
+
+quanSat:
+  - hoi: Tìm người trong tranh. Bạn thấy được mấy người?
+    goiY: Nhìn hai mép dưới, sát mặt nước.
+  - hoi: "Bạn đang đứng ở đâu để nhìn ngọn núi này: dưới chân, ngang tầm, hay trên cao?"
+    goiY: Có thể không chỉ một chỗ.
+
+chiTiet:
+  - id: dinh-nui
+    ten: Đỉnh núi
+    x: 58
+    y: 18
+    phong: 2.2
+    loi: Bạn phải ngước lên. Sương cắt ngang thân núi khiến đỉnh như trôi lơ lửng.
+  - id: nguoi-ben-nuoc
+    ten: Người bên bến nước
+    x: 24
+    y: 87.5
+    phong: 6
+    loi: Mấy dáng người chỉ nhỏ như hạt gạo. Có họ, ta mới biết núi lớn tới đâu.
+  - id: lau-gac
+    ten: Lầu gác trong khe núi
+    x: 78
+    y: 53
+    phong: 4
+    loi: Mái cong nhiều tầng nép giữa đá và cây.
+  - id: chu-ky
+    ten: Tên tranh và năm vẽ
+    x: 3.5
+    y: 43
+    phong: 6
+    loi: Hàng chữ nhỏ ghi "Đầu xuân", năm Nhâm Tý, "Quách Hy vẽ". Nhờ vậy ta biết chắc năm 1072.
+
+cauChuyen:
+  - loai: du-kien
+    chu: "Quách Hy không vẽ núi từ một chỗ đứng. Ông gộp ba cách nhìn: ngước lên cao, nhìn sâu vào
+      trong, và nhìn ra xa. Mắt bạn vì thế được đi dạo trong tranh."
+    nguon:
+      - wiki-zh
+      - quach-hy
+  - loai: du-kien
+    chu: Đá cuộn như mây, cành cây quắp như càng cua. Đó là hai nét riêng của ông mà người đời sau học
+      theo.
+    nguon:
+      - wiki-zh
+  - loai: du-kien
+    chu: Bài thơ ở góc trên bên phải không phải của họa sĩ. Vua Càn Long viết thêm vào năm 1759, gần 700
+      năm sau.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Quách Hy viết rằng núi mỗi mùa một vẻ, và núi mùa xuân như đang mỉm cười. Trong tranh, cây chưa
+      có lá nhưng sương đã nhẹ và nước đã chảy.
+    nguon:
+      - quach-hy
+
+kyThuatTrongTranh:
+  thuy-mac: Mực nhạt chồng nhiều lớp cho đá có khối. Chỗ để lụa trống trở thành sương.
+
+kyThuatGanDung:
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Điều gì lạ trong cách Quách Hy vẽ núi?
+  dung: Ông gộp nhiều điểm nhìn vào một bức
+  sai:
+    - Ông vẽ núi từ một bức ảnh
+    - Ông chỉ vẽ phần chân núi
+    - Ông tô núi bằng vàng lá
+  giaiThich: "Ngước lên, nhìn sâu, nhìn xa: ba cách nhìn cùng có mặt."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Early Spring (painting)"
+    url: https://en.wikipedia.org/wiki/Early_Spring_(painting)
+  - id: quach-hy
+    ten: "Wikipedia: Guo Xi"
+    url: https://en.wikipedia.org/wiki/Guo_Xi
+  - id: wiki-zh
+    ten: "Wikipedia tiếng Trung: 郭熙"
+    url: https://zh.wikipedia.org/wiki/郭熙
+  - id: uw
+    ten: "Đại học Washington: Hội họa Trung Quốc"
+    url: https://depts.washington.edu/chinaciv/painting/4pmtguox.htm

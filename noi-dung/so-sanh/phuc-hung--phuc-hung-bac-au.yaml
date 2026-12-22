@@ -1,0 +1,34 @@
+haiBen:
+  - phuc-hung
+  - phuc-hung-bac-au
+tranh:
+  - su-ra-doi-cua-than-ve-nu
+  - vo-chong-arnolfini
+viSaoNham: Cùng thời, cùng mang tên Phục Hưng, và cùng muốn vẽ con người cho thật.
+
+tieuChi:
+  - ten: Đề tài
+    trai: Thần thoại, Kinh Thánh, cơ thể đẹp như tượng cổ
+    phai: Kinh Thánh, chân dung, căn phòng của người đương thời
+  - ten: Cái thật nằm ở đâu
+    trai: "Ở cơ thể: khối, dáng, tỉ lệ"
+    phai: "Ở bề mặt: lông, vải, kim loại, gương"
+  - ten: Chất liệu
+    trai: Bích họa, tempera, về sau mới chuộng sơn dầu
+    phai: Sơn dầu trên ván gỗ từ rất sớm
+  - ten: Đồ vật
+    trai: Ít, làm nền cho người
+    phai: Nhiều, và thường mang nghĩa
+
+meo: "Hỏi: mắt bạn dừng ở cơ thể hay ở đồ vật? Muốn dí mắt vào xem từng sợi lông thì nghĩ tới Bắc Âu."
+
+nguon:
+  - id: wiki-bac-au
+    ten: "Wikipedia: Early Netherlandish painting"
+    url: https://en.wikipedia.org/wiki/Early_Netherlandish_painting
+  - id: wiki-y
+    ten: "Wikipedia: Italian Renaissance painting"
+    url: https://en.wikipedia.org/wiki/Italian_Renaissance_painting
+  - id: son-dau
+    ten: "Wikipedia: Oil painting"
+    url: https://en.wikipedia.org/wiki/Oil_painting

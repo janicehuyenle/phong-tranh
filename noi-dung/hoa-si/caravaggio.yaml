@@ -1,0 +1,18 @@
+ten: Caravaggio
+nam:
+  sinh: 1571
+  mat: 1610
+sinhTai: Milan, Ý
+
+tieuSu:
+  - loai: du-kien
+    chu: Tên thật là Michelangelo Merisi. Ông nổi tiếng khắp Rome vì tranh, và cũng vì tính nóng nảy,
+      hay gây gổ. Năm 1606 ông giết một người trong lúc xô xát, bị kết án tử và phải bỏ trốn. Ông
+      mất năm 38 tuổi, trên đường quay về Rome.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Caravaggio"
+    url: https://en.wikipedia.org/wiki/Caravaggio

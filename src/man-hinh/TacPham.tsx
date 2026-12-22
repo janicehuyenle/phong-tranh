@@ -4,6 +4,7 @@ import { Hinh } from '../Hinh.tsx'
 import { datYeuThich, ghiGhiChu, ghiTienDo, useDuLieu } from '../luu-tru/db.ts'
 import { NutLui } from '../NutLui.tsx'
 import { anh, hoaSi, kyThuat, loTrinh, srcSet, tacPham, tiLe, truongPhai } from '../noi-dung/index.ts'
+import { namCua } from '../noi-dung/loc.ts'
 import type { Doan, TacPham as Kieu } from '../noi-dung/schema.ts'
 import { catO } from '../trinh-xem/phep-tinh.ts'
 import { TrinhXem } from '../trinh-xem/TrinhXem.tsx'
@@ -61,7 +62,7 @@ function Trang({ id, t }: { id: string; t: Kieu }) {
         </button>
         <div className="cot">
           <h1>{t.ten}</h1>
-          <p className="phu"><span lang={t.ngonNguGoc}>{t.tenGoc}</span></p>
+          {t.tenGoc !== t.ten && <p className="phu"><span lang={t.ngonNguGoc}>{t.tenGoc}</span></p>}
           <p>{h.ten}, {t.nam.hienThi}</p>
         </div>
       </header>
@@ -126,7 +127,7 @@ function Trang({ id, t }: { id: string; t: Kieu }) {
 
           <section aria-labelledby="hs">
             <h2 id="hs">{h.ten}</h2>
-            <p className="mo-nhat">{h.nam.sinh}–{h.nam.mat}, sinh tại {h.sinhTai}</p>
+            <p className="mo-nhat">{namCua(h)}{h.sinhTai && `, sinh tại ${h.sinhTai}`}</p>
             <CacDoan ds={h.tieuSu} />
           </section>
 
@@ -139,9 +140,9 @@ function Trang({ id, t }: { id: string; t: Kieu }) {
 
           <section aria-labelledby="tt">
             <h2 id="tt">Thông tin và nguồn</h2>
-            <SoVoiNguoi id={id} t={t} />
+            {t.kichThuoc && <SoVoiNguoi id={id} co={t.kichThuoc} />}
             <dl>
-              <dt>Kích thước (cao × rộng)</dt><dd>{so(t.kichThuoc.cao)} × {so(t.kichThuoc.rong)} cm</dd>
+              {t.kichThuoc && <><dt>Kích thước (cao × rộng)</dt><dd>{so(t.kichThuoc.cao)} × {so(t.kichThuoc.rong)} cm</dd></>}
               <dt>Chất liệu</dt><dd>{t.chatLieu}</dd>
               <dt>Đang ở</dt><dd>{t.noiTrungBay}</dd>
               <dt>Nguồn bài viết</dt><dd><ul className="nguon">{t.nguon.map((n) => <li key={n.id}><a href={n.url} target="_blank" rel="noreferrer">{n.ten}</a></li>)}</ul></dd>
@@ -204,8 +205,8 @@ function CauHoiNhanh({ id, c }: { id: string; c: Kieu['cauHoiNhanh'] }) {
 }
 
 /** Tranh đặt cạnh người cao 165 cm, đúng tỉ lệ thật. */
-function SoVoiNguoi({ id, t }: { id: string; t: Kieu }) {
-  const { cao, rong } = t.kichThuoc, H = Math.max(cao, 172), W = 50 + 24 + rong
+function SoVoiNguoi({ id, co: { cao, rong } }: { id: string; co: NonNullable<Kieu['kichThuoc']> }) {
+  const H = Math.max(cao, 172), W = 50 + 24 + rong
   return (
     <figure className="so-sanh">
       <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={`Tranh đặt cạnh một người cao 165 cm. Tranh cao ${so(cao)} cm, rộng ${so(rong)} cm.`}>

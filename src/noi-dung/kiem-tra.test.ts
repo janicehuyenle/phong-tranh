@@ -32,6 +32,7 @@ describe('bắt lỗi nội dung', () => {
     ['dẫn nguồn không có', (t) => { t.cauChuyen[0].nguon = ['bia'] }, /dẫn nguồn "bia"/],
     ['gõ sai tên mục', (t) => { t.cauMoDauu = 'x' }, /mục lạ.*cauMoDauu/],
     ['đáp án trùng', (t) => { t.cauHoiNhanh.sai[0] = t.cauHoiNhanh.dung }, /phương án trùng/],
+    ['chỉ ghi một nửa năm', (t) => { delete t.nam.den }, /cần ghi cả tu và den/],
     ['năm ngược', (t) => { t.nam.tu = 1600 }, /năm bắt đầu/],
   ])('%s', (_, f, mong) => expect(mona(f)).toMatch(mong))
 
@@ -49,10 +50,11 @@ describe('bắt lỗi nội dung', () => {
     ['tranh sai trường phái', (d) => { d.soSanh[cap].tranh[0] = 'mona-lisa' }, /không thuộc trường phái/],
     ['trường phái lạ', (d) => { d.soSanh[cap].haiBen[0] = 'khong-co' }, /chưa có trường phái/],
     ['cặp lặp theo chiều ngược', (d) => { const s = structuredClone(d.soSanh[cap]); s.haiBen.reverse(); s.tranh.reverse(); d.soSanh['hau-an-tuong--an-tuong'] = s }, /cặp này đã có/],
-    ['mốc thời kỳ bị hở', (d) => { d.thoiKy[1].tu = 1610 }, /phải bắt đầu từ năm 1600/],
-    ['năm không thuộc mốc nào', (d) => { d.thoiKy.pop() }, /chưa có mốc cho năm 1907/],
+    ['mốc thời kỳ bị hở', (d) => { d.thoiKy[2].tu = 1610 }, /phải bắt đầu từ năm 1600/],
+    ['năm không thuộc mốc nào', (d) => { d.thoiKy.pop() }, /chưa có mốc cho năm 1908/],
   ])('so sánh và thời kỳ: %s', (_, f, mong) => expect(sua(f)).toMatch(mong))
 
+  it('họa sĩ không có năm sinh–mất lẫn lời thay thế', () => expect(sua((d) => { delete d.hoaSi.klimt.nam })).toMatch(/nam hoặc namChu/))
   it('thiếu ảnh', () => expect(kiemTra(that, (i) => i !== 'mona-lisa').loi.join()).toMatch(/chưa có ảnh/))
   it('lộ trình thiếu tác phẩm', () => expect(sua((d) => d.loTrinh.pop())).toMatch(/lo-trinh\.yaml: thiếu tác phẩm/))
 })

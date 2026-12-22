@@ -29,6 +29,9 @@ Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong a
 - Lịch ôn dùng `ts-fsrs`, không tự viết thuật toán. Ngày học bắt đầu lúc 4 giờ sáng, tối đa 15 thẻ mỗi ngày (`src/on-tap/lich.ts`).
 - Tranh "luyện mắt" ở `noi-dung/luyen-mat/`: chỉ để đoán trường phái, không có bài học. `truongPhaiGanDung` và `kyThuatGanDung` là những đáp án cũng nghe có lý, app sẽ không đưa ra làm phương án sai.
 - So sánh hai trường phái: `noi-dung/so-sanh/<id>--<id>.yaml`. Mốc thời kỳ để lọc: `noi-dung/thoi-ky.yaml`, các mốc phải nối liền nhau. Trang trường phái và kỹ thuật tự gom tranh ví dụ.
+- Họa sĩ không rõ năm sinh–mất: dùng `namChu` thay `nam`. Tranh dân gian không rõ người vẽ: file họa sĩ có `voDanh: true`, app không hỏi tác giả. Tranh không rõ năm: `nam` chỉ có `hienThi`.
+- Thêm trường phái mới: cần ít nhất 2 tranh luyện mắt, 1 cặp so sánh, và xem lại `truongPhaiGanDung` của tranh cũ. Thêm kỹ thuật mới: xem lại `kyThuatGanDung` của bài cũ.
+- Thời kỳ tính theo năm vẽ xong (`nam.den`).
 - Tranh luyện mắt chỉ hiện trong Khám phá sau khi người học đã gặp lúc ôn.
 - Đổi cấu trúc dữ liệu học thì sửa cả `src/luu-tru/db.ts` (PHIEN_BAN) và `sao-luu.ts` (PHIEN_BAN_FILE).
 - Offline (`src/sw.ts`, `src/ngoai-tuyen/`): khung app và ảnh 480 luôn tải sẵn; ảnh 960 và 1800 chỉ giữ cho bài đã học, đang mở dở và 3 bài kế tiếp. Thay ảnh của một bức đã phát hành thì tăng số trong `KHO_ANH`.

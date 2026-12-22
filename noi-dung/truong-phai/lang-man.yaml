@@ -1,0 +1,20 @@
+ten: Lãng mạn
+thoiGian: Khoảng 1800–1850, châu Âu
+nam:
+  tu: 1800
+  den: 1850
+giaiThich: Cảm xúc đứng trên lý trí. Họa sĩ mê thiên nhiên hùng vĩ, chuyện anh hùng và điều bí ẩn.
+  "Lãng mạn" ở đây không có nghĩa là tình yêu đôi lứa.
+
+dauHieu:
+  - Thiên nhiên lớn lao, con người nhỏ bé trước nó
+  - "Cảm xúc mạnh: say mê, sợ hãi, hy vọng"
+  - Màu và chuyển động quan trọng hơn đường viền
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Romanticism"
+    url: https://en.wikipedia.org/wiki/Romanticism
+  - id: delacroix
+    ten: "Wikipedia: Eugène Delacroix"
+    url: https://en.wikipedia.org/wiki/Eugène_Delacroix

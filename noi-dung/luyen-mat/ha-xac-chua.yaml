@@ -1,0 +1,28 @@
+ten: Hạ xác Chúa
+tacGia: Rogier van der Weyden
+nam: khoảng 1435
+truongPhai: phuc-hung-bac-au
+truongPhaiGanDung:
+  - phuc-hung
+
+viSao:
+  - Từng giọt nước mắt, nếp vải và sợi thêu vàng đều hiện rõ.
+  - Màu xanh, đỏ rất sâu và trong, đặc trưng của sơn dầu nhiều lớp.
+  - Người chen sát nhau trong một không gian nông như chiếc hộp.
+luuY: Thân Chúa cong như cây nỏ, vì nơi đặt tranh là phường bắn nỏ ở Leuven.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg/3840px-El_Descendimiento%2C_by_Rogier_van_der_Weyden%2C_from_Prado_in_Google_Earth.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Nhiều người đỡ xác Chúa từ thập giá xuống trước nền vàng. Đức Mẹ áo xanh ngất đi, dáng ngả
+    giống hệt dáng con.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Descent from the Cross (van der Weyden)"
+    url: https://en.wikipedia.org/wiki/The_Descent_from_the_Cross_(van_der_Weyden)
+  - id: truong-phai
+    ten: "Wikipedia: Early Netherlandish painting"
+    url: https://en.wikipedia.org/wiki/Early_Netherlandish_painting

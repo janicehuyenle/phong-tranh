@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { loTrinh, soSanh, truongPhai } from './index.ts'
+import { loTrinh, soSanh, thoiKy, truongPhai } from './index.ts'
 import { locTranh, soSanhCua, timSoSanh } from './loc.ts'
 
 describe('lọc tranh', () => {
@@ -9,6 +9,11 @@ describe('lọc tranh', () => {
     expect(locTranh({ 'ky-thuat': 'chiaroscuro' }).sort()).toEqual(['thieu-nu-deo-hoa-tai-ngoc-trai', 'tuan-dem'])
     expect(locTranh({ 'hoa-si': 'monet' })).toEqual(['an-tuong-mat-troi-moc'])
     expect(locTranh({ 'thoi-ky': 'dau-the-ky-20' })).toEqual(['nu-hon'])
+  })
+  it('thời kỳ tính theo năm vẽ xong; tranh không rõ năm không vào mốc nào', () => {
+    expect(locTranh({ 'thoi-ky': 'truoc-1400' })).toEqual(['dau-xuan'])
+    expect(locTranh({ 'thoi-ky': 'the-ky-17' })).toContain('thanh-matthew-duoc-goi')
+    expect(thoiKy.some((k) => locTranh({ 'thoi-ky': k.id }).includes('dam-cuoi-chuot'))).toBe(false)
   })
   it('kết hợp: phải khớp tất cả', () => {
     expect(locTranh({ 'truong-phai': 'phuc-hung', 'ky-thuat': 'sfumato' })).toEqual(['mona-lisa'])

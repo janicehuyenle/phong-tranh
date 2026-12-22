@@ -1,0 +1,17 @@
+ten: Ogata Kōrin
+nam:
+  sinh: 1658
+  mat: 1716
+sinhTai: Kyoto, Nhật Bản
+
+tieuSu:
+  - loai: du-kien
+    chu: Con nhà buôn vải giàu có, chuyên bán cho phụ nữ quý tộc. Được thừa kế gia tài, ông tiêu rộng
+      tay và cho vay đến mức phải đem đồ quý đi cầm. Phái Rinpa mang tên ông.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ogata Kōrin"
+    url: https://en.wikipedia.org/wiki/Ogata_Kōrin

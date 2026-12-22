@@ -1,6 +1,6 @@
 ten: Tranh khắc gỗ màu
-giaiThich: Họa sĩ vẽ mẫu, thợ khắc hình lên ván gỗ, thợ in bôi màu rồi ép giấy lên. Một bức có thể
-  cần mười ván trở lên và in được rất nhiều bản.
+giaiThich: Khắc hình lên ván gỗ, bôi màu rồi ép giấy lên. Mỗi màu cần một ván riêng, và một bộ ván
+  in được rất nhiều bản. Tranh Nhật có thể cần mười ván trở lên, tranh Đông Hồ chỉ vài ván.
 
 dauHieu:
   - Đường viền rõ, màu thành từng mảng phẳng
@@ -13,3 +13,6 @@ nguon:
   - id: ukiyo-e
     ten: "Wikipedia: Ukiyo-e"
     url: https://en.wikipedia.org/wiki/Ukiyo-e
+  - id: dong-ho
+    ten: "Wikipedia: Đông Hồ painting"
+    url: https://en.wikipedia.org/wiki/Đông_Hồ_painting

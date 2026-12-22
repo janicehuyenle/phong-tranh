@@ -1,6 +1,6 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb'
 import { useCallback, useEffect, useState } from 'react'
-import { tacPham } from '../noi-dung/index.ts'
+import { hoaSi, tacPham } from '../noi-dung/index.ts'
 import { theConThieu } from '../on-tap/lich.ts'
 import { KHO, RONG, type GhiChu, type LanOn, type TatCa, type The, type TienDo, type YeuThich } from './kieu.ts'
 
@@ -38,7 +38,7 @@ export async function docTatCa(): Promise<TatCa> {
 export async function taoTheConThieu() {
   const tx = (await db()).transaction(['tienDo', 'the'], 'readwrite')
   const [td, the] = await Promise.all([tx.objectStore('tienDo').getAll(), tx.objectStore('the').getAll()])
-  for (const t of theConThieu(td, the, tacPham)) tx.objectStore('the').put(t)
+  for (const t of theConThieu(td, the, tacPham, hoaSi)) tx.objectStore('the').put(t)
   await tx.done
 }
 

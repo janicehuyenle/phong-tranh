@@ -1,0 +1,17 @@
+ten: Tenebrism
+nghiaTen: 'Từ chữ "tenebroso": tối tăm, bí ẩn (tiếng Ý)'
+giaiThich: Chiaroscuro đẩy tới cực điểm. Bóng tối chiếm phần lớn bức tranh, ánh sáng rọi vào nhân
+  vật như đèn sân khấu.
+
+dauHieu:
+  - Phần lớn tranh là bóng tối
+  - Ánh sáng gắt, như chiếu bằng một ngọn đèn
+  - Sáng chuyển sang tối đột ngột
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Tenebrism"
+    url: https://en.wikipedia.org/wiki/Tenebrism
+  - id: caravaggio
+    ten: "Wikipedia: Caravaggio"
+    url: https://en.wikipedia.org/wiki/Caravaggio

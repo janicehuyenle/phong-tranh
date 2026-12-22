@@ -1,0 +1,116 @@
+ten: Đám cưới chuột
+tenGoc: Đám cưới chuột
+ngonNguGoc: vi
+hoaSi: nghe-nhan-dong-ho
+nam:
+  hienThi: không rõ năm khắc ván
+chatLieu: In ván gỗ, màu tự nhiên trên giấy điệp
+noiTrungBay: Nhiều bản in; ván được các gia đình ở làng Đông Hồ, Bắc Ninh gìn giữ
+truongPhai: dan-gian-viet-nam
+
+kyThuat:
+  - khac-go-mau
+
+mauTuong: "#5b2a20"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%C4%90%C3%A1m_c%C6%B0%E1%BB%9Bi_chu%E1%BB%99t.JPG
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/77/%C4%90%C3%A1m_c%C6%B0%E1%BB%9Bi_chu%E1%BB%99t.JPG
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Tranh in hai hàng. Hàng trên: bốn con chuột, hai con thổi kèn, một con xách cá, một con dâng
+    chim cho con mèo vàng to. Hàng dưới: chuột rước kiệu cô dâu, chú rể cưỡi ngựa đi trước."
+
+cauMoDau: Muốn cưới cho yên, họ nhà chuột phải lo quà cho mèo trước.
+
+quanSat:
+  - hoi: Ai là nhân vật to nhất trong tranh? Những con khác đứng trước nó thế nào?
+    goiY: Nhìn góc trên bên phải.
+  - hoi: Tìm cô dâu và chú rể. Vì sao bạn biết?
+    goiY: Một con ngồi kiệu, một con cưỡi ngựa.
+
+chiTiet:
+  - id: con-meo
+    ten: Mèo già
+    x: 82
+    y: 26
+    phong: 2.6
+    loi: To gấp mấy lần lũ chuột, một chân giơ lên. Chữ Hán bên cạnh ghi "Miêu", nghĩa là mèo.
+  - id: le-vat
+    ten: Lễ vật
+    x: 54
+    y: 24
+    phong: 3
+    loi: Một con dâng chim, một con xách cá. Hai chữ gần đó là "Tống lễ", tức biếu quà.
+  - id: co-dau
+    ten: Kiệu cô dâu
+    x: 24
+    y: 58
+    phong: 3
+    loi: Cô dâu ngồi trong kiệu mái cong, lính chuột khiêng. Mấy con đi sau ngoái đầu lại, như vẫn còn
+      lo.
+  - id: chu-re
+    ten: Chú rể cưỡi ngựa
+    x: 88
+    y: 60
+    phong: 3
+    loi: Mũ mão, ngựa hồng, có lọng che phía sau. Oai như một ông quan mới đỗ.
+
+cauChuyen:
+  - loai: du-kien
+    chu: 'Tranh chia làm hai tầng. Tầng trên lo lót cho mèo, tầng dưới rước dâu. Trên tranh có nhiều chữ
+      Hán: "Tác nhạc" là tấu nhạc, "Nghênh hôn" là đón dâu.'
+    nguon:
+      - vtc
+      - ddk
+  - loai: du-kien
+    chu: "Giấy in là giấy dó quét bột vỏ sò điệp, nên lấp lánh nhẹ. Màu lấy từ thiên nhiên: đen từ than
+      lá tre, đỏ từ sỏi son, vàng từ hoa hòe, xanh từ lá chàm hoặc gỉ đồng."
+    nguon:
+      - ddk
+      - wiki-vi
+  - loai: giai-thoai
+    chu: Ta không biết ván đầu tiên được khắc năm nào. Gia đình nghệ nhân Nguyễn Hữu Sam kể rằng họ giữ
+      được ván cổ của bức này, và có ván trong nhà đã hơn 400 năm.
+    nguon:
+      - lsvn
+    canKiemTra: true
+
+yNghia:
+  - loai: dien-giai
+    chu: Nghệ nhân Nguyễn Đăng Chế xem đây là tiếng cười châm biếm nạn quan lại nhũng nhiễu, ăn hối lộ.
+      Mèo là kẻ cai trị, chuột là dân.
+    nguon:
+      - vtc
+  - loai: dien-giai
+    chu: "Cũng có cách hiểu là chuột không hẳn đáng thương: chúng khôn lanh, biết nịnh để được yên
+      thân."
+    nguon:
+      - lsvn
+
+kyThuatTrongTranh:
+  khac-go-mau: "Một ván in nét đen, rồi mỗi màu thêm một ván: đỏ, vàng, xanh. Màu không khít hẳn với
+    nét, và đó là cái duyên của tranh in tay."
+
+cauHoiNhanh:
+  hoi: Vì sao chuột dâng chim và cá cho mèo?
+  dung: Để mèo để yên cho đám cưới
+  sai:
+    - Vì mèo là chú rể
+    - Để trả tiền thổi kèn
+    - Vì mèo thắng cuộc thi
+  giaiThich: Đó là quà lo lót. Vì vậy tranh thường được hiểu là châm biếm nạn hối lộ.
+
+nguon:
+  - id: vtc
+    ten: "VTC News: Ý nghĩa tranh Đám cưới chuột"
+    url: https://vtcnews.vn/dau-xuan-canh-ty-tim-hieu-y-nghia-sau-xa-trong-buc-tranh-dan-gian-dam-cuoi-chuot-ar522366.html
+  - id: lsvn
+    ten: "Tạp chí Luật sư Việt Nam: Loài chuột trên tranh Đông Hồ"
+    url: https://lsvn.vn/giai-ma-su-tinh-quai-cua-loai-chuot-tren-tranh-dong-ho-a1123.html
+  - id: ddk
+    ten: "Báo Đại Đoàn Kết: Chuột trong tranh Tết Đông Hồ"
+    url: https://daidoanket.vn/chuot-trong-tranh-tet-dong-ho-10146406.html
+  - id: wiki-vi
+    ten: "Wikipedia tiếng Việt: Tranh Đông Hồ"
+    url: https://vi.wikipedia.org/wiki/Tranh_Đông_Hồ

@@ -1,0 +1,32 @@
+haiBen:
+  - ukiyo-e
+  - dan-gian-viet-nam
+tranh:
+  - song-lung-ngoai-khoi-kanagawa
+  - dam-cuoi-chuot
+viSaoNham: Cả hai đều in từ ván gỗ, có viền đen, màu phẳng và có chữ trên tranh.
+
+tieuChi:
+  - ten: Giấy
+    trai: Giấy trơn
+    phai: Giấy điệp, quét bột vỏ sò nên lấp lánh
+  - ten: Số màu
+    trai: Có thể rất nhiều, chuyển màu tinh vi
+    phai: Vài màu, mỗi màu một ván
+  - ten: Người làm
+    trai: Họa sĩ có tên, ký trên tranh
+    phai: Cả làng cùng làm, không ghi tên
+  - ten: Đề tài
+    trai: Diễn viên, người đẹp, thắng cảnh
+    phai: Con vật, làng quê, lời chúc Tết, chuyện châm biếm
+
+meo: Nhìn nét viền. Nét thanh mảnh, uốn lượn và có chữ ký thì nghĩ tới Nhật. Nét đậm, mộc, hình vui
+  mắt thì nghĩ tới Đông Hồ.
+
+nguon:
+  - id: wiki-ukiyo-e
+    ten: "Wikipedia: Ukiyo-e"
+    url: https://en.wikipedia.org/wiki/Ukiyo-e
+  - id: wiki-dong-ho
+    ten: "Wikipedia: Đông Hồ painting"
+    url: https://en.wikipedia.org/wiki/Đông_Hồ_painting

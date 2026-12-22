@@ -1,0 +1,125 @@
+ten: Tự do dẫn dắt nhân dân
+tenGoc: La Liberté guidant le peuple
+ngonNguGoc: fr
+hoaSi: delacroix
+nam:
+  hienThi: "1830"
+  tu: 1830
+  den: 1830
+
+kichThuoc:
+  cao: 260
+  rong: 325
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Louvre, Paris, Pháp
+truongPhai: lang-man
+
+kyThuat:
+  - but-phap-tu-do
+
+mauTuong: "#3a3f47"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg/3840px-La_Libert%C3%A9_guidant_le_peuple_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_129_-_apr%C3%A8s_restauration_2024.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người phụ nữ để trần ngực giơ cao lá cờ ba màu, bước qua chiến lũy và xác người ngã xuống.
+    Bên phải là cậu bé cầm hai khẩu súng, bên trái có người đội mũ cao cầm súng dài. Phía xa là
+    Paris trong khói.
+
+cauMoDau: Cô không phải một người. Cô là một ý tưởng đang chạy.
+
+quanSat:
+  - hoi: Tìm ba màu xanh, trắng, đỏ. Ngoài lá cờ, chúng còn ở đâu nữa?
+    goiY: Nhìn người đang quỳ dưới chân cô.
+  - hoi: Những người đi theo cô có giống nhau không?
+    goiY: So mũ, áo và vũ khí của họ.
+
+chiTiet:
+  - id: la-co
+    ten: Lá cờ và chiếc mũ đỏ
+    x: 56
+    y: 13
+    phong: 2.6
+    loi: Chiếc mũ mềm này là dấu hiệu của tự do từ Cách mạng Pháp 1789. Nhờ nó ta biết cô là Nữ thần Tự
+      do.
+  - id: cau-be
+    ten: Cậu bé hai súng
+    x: 75
+    y: 37
+    phong: 3
+    loi: Đại diện cho dân lao động thành thị. Nhiều người liên tưởng tới Gavroche trong Những người khốn
+      khổ, viết sau bức tranh này.
+  - id: mu-cao
+    ten: Người đội mũ cao
+    x: 25
+    y: 36
+    phong: 3.2
+    loi: Từng có lời đồn đây là chính Delacroix. Các nhà nghiên cứu ngày nay không tin vậy.
+  - id: nha-tho
+    ten: Nhà thờ Đức Bà
+    x: 87
+    y: 37
+    phong: 7
+    loi: Trên đỉnh tháp có một lá cờ ba màu nữa, nhỏ xíu.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đây không phải Cách mạng 1789 như nhiều người tưởng. Tranh kể về tháng 7 năm 1830, khi dân
+      Paris dựng chiến lũy và lật đổ vua Charles X.
+    nguon:
+      - wiki
+      - louvre
+  - loai: du-kien
+    chu: "Delacroix không cầm súng. Ông viết cho anh trai: nếu không chiến đấu cho đất nước, thì ít ra
+      ông sẽ vẽ cho đất nước."
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Nhà nước mua tranh năm 1831 nhưng rồi cất đi, sợ nó xúi dân nổi dậy. Năm 2024, sau khi gỡ nhiều
+      lớp dầu bóng ố vàng, màu sắc mới tươi trở lại.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Người khá giả, sinh viên, thợ thuyền cùng tiến lên. Có thể hiểu rằng tự do là chuyện của mọi
+      tầng lớp.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: "Cô vừa là nữ thần, vừa là một phụ nữ bình dân: chân trần, tay cầm súng. Về sau cô được xem như
+      Marianne, hình ảnh của nước Pháp."
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  but-phap-tu-do: Khói, lá cờ và mây được quét bằng nét cọ rộng, viền mềm. Màu dẫn mắt ta đi, chứ
+    không phải đường viền.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - net-co-roi
+  - impasto
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Bức tranh kể về sự kiện nào?
+  dung: Cách mạng tháng Bảy năm 1830
+  sai:
+    - Cách mạng Pháp năm 1789
+    - Trận Waterloo năm 1815
+    - Công xã Paris năm 1871
+  giaiThich: Rất nhiều người nhầm với năm 1789.
+
+nguon:
+  - id: louvre
+    ten: Bảo tàng Louvre
+    url: https://collections.louvre.fr/en/ark:/53355/cl010065872
+  - id: wiki
+    ten: "Wikipedia: Liberty Leading the People"
+    url: https://en.wikipedia.org/wiki/Liberty_Leading_the_People
+  - id: delacroix
+    ten: "Wikipedia: Eugène Delacroix"
+    url: https://en.wikipedia.org/wiki/Eugène_Delacroix

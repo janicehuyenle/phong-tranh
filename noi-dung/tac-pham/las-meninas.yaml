@@ -1,0 +1,123 @@
+ten: Những cung nữ
+tenGoc: Las Meninas
+ngonNguGoc: es
+hoaSi: velazquez
+nam:
+  hienThi: "1656"
+  tu: 1656
+  den: 1656
+
+kichThuoc:
+  cao: 318
+  rong: 276
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Prado, Madrid, Tây Ban Nha
+truongPhai: baroque
+
+kyThuat:
+  - phoi-canh-tuyen-tinh
+  - but-phap-tu-do
+
+mauTuong: "#3a2f22"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/3840px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Trong căn phòng cao và tối, công chúa nhỏ váy trắng đứng giữa hai cung nữ. Bên trái, họa sĩ
+    cầm bảng màu sau khung vải lớn. Bên phải có hai người lùn và con chó nằm. Cuối phòng là một tấm
+    gương và khung cửa sáng.
+
+cauMoDau: Họa sĩ đang vẽ ai? Có thể là người đứng đúng chỗ bạn.
+
+quanSat:
+  - hoi: Những ai trong tranh đang nhìn thẳng về phía bạn?
+    goiY: Đếm từ trái sang phải.
+  - hoi: Có một khung sáng nhỏ trên tường cuối phòng. Đó là tranh hay là gương?
+    goiY: So nó với các bức tranh tối bên trên.
+
+chiTiet:
+  - id: cong-chua
+    ten: Công chúa Margarita
+    x: 48.5
+    y: 70
+    phong: 3.4
+    loi: Mới 5 tuổi, đứng ngay giữa vùng sáng. Một cung nữ quỳ xuống dâng nước.
+  - id: guong
+    ten: Tấm gương
+    x: 42
+    y: 56.5
+    phong: 6
+    loi: Hai bóng mờ là vua Philip IV và hoàng hậu Mariana, cha mẹ công chúa.
+  - id: hoa-si
+    ten: Chính Velázquez
+    x: 24.5
+    y: 57
+    phong: 3.8
+    loi: Ông tự vẽ mình đang làm việc. Chữ thập đỏ trên ngực được thêm vào sau, vì ba năm sau khi vẽ ông
+      mới được phong hiệp sĩ.
+  - id: khung-cua
+    ten: Người ở khung cửa
+    x: 58.5
+    y: 59
+    phong: 5
+    loi: José Nieto, người hầu của hoàng hậu, dừng trên bậc thang. Không rõ ông đang vào hay đang ra.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Cảnh diễn ra trong xưởng vẽ của Velázquez ở cung vua. "Meninas" là các cô gái quý tộc hầu cận
+      công chúa.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Thời đó ở Tây Ban Nha, vẽ bị coi là nghề tay chân, không sang như thơ hay nhạc. Velázquez vẽ
+      mình đứng ngang hàng với hoàng gia là một điều táo bạo.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Năm 1734, cung điện cháy. Tranh được cứu nhưng bị hỏng một phần, má trái của công chúa phải vẽ
+      lại.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Gương phản chiếu ai? Có người nói vua và hoàng hậu đang đứng làm mẫu, đúng chỗ bạn đứng. Có
+      người nói gương chỉ soi lại bức tranh đang vẽ dở trên khung vải.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Nhiều người coi đây là bức tranh nói về chính việc vẽ. Họa sĩ Luca Giordano gọi nó là "thần học
+      của hội họa".
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  phoi-canh-tuyen-tinh: Kéo dài mép trần và các khung tranh bên phải, chúng gặp nhau ở khung cửa sáng
+    cuối phòng. Đó là điểm tụ.
+  but-phap-tu-do: "Nhìn gần tay áo và mái tóc công chúa: chỉ là vài vệt sơn. Lùi lại, chúng thành lụa và ánh bạc."
+
+kyThuatGanDung:
+  - chiaroscuro
+  - tenebrism
+  - net-co-roi
+  - impasto
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Hai người trong tấm gương là ai?
+  dung: Vua Philip IV và hoàng hậu
+  sai:
+    - Hai cung nữ
+    - Velázquez và vợ
+    - Hai vị thánh
+  giaiThich: Họ có mặt trong tranh chỉ nhờ tấm gương.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Las Meninas"
+    url: https://en.wikipedia.org/wiki/Las_Meninas
+  - id: velazquez
+    ten: "Wikipedia: Diego Velázquez"
+    url: https://en.wikipedia.org/wiki/Diego_Velázquez

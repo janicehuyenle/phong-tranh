@@ -1,0 +1,123 @@
+ten: Chân dung vợ chồng Arnolfini
+tenGoc: The Arnolfini Portrait
+ngonNguGoc: en
+hoaSi: van-eyck
+nam:
+  hienThi: "1434"
+  tu: 1434
+  den: 1434
+
+kichThuoc:
+  cao: 82.2
+  rong: 60
+chatLieu: Sơn dầu trên ván gỗ sồi
+noiTrungBay: National Gallery, London, Anh
+truongPhai: phuc-hung-bac-au
+
+kyThuat:
+  - men-son-dau
+
+mauTuong: "#4a2320"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Arnolfini_portrait_(1434).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/The_Arnolfini_portrait_%281434%29.jpg/3840px-The_Arnolfini_portrait_%281434%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người đàn ông đội mũ đen lớn và một người phụ nữ váy xanh lá nắm tay nhau trong phòng.
+    Giữa họ, trên tường, có chiếc gương tròn. Dưới chân là một con chó nhỏ.
+
+cauMoDau: Trong phòng có hai người. Trong gương thì có bốn.
+
+quanSat:
+  - hoi: Nhìn chiếc gương tròn trên tường. Bạn đếm được mấy người trong đó?
+    goiY: Hai người quay lưng, và còn ai nữa ở cửa?
+  - hoi: Những món nào trong phòng cho thấy chủ nhà giàu có?
+    goiY: Nhìn cả trái cây bên cửa sổ.
+
+chiTiet:
+  - id: guong
+    ten: Chiếc gương lồi
+    x: 50.5
+    y: 30
+    phong: 5
+    loi: Gương chiếu lại cả căn phòng từ phía sau. Ở khung cửa có hai người đang bước vào, đúng chỗ bạn
+      đang đứng xem.
+  - id: chu-ky
+    ten: Chữ ký trên tường
+    x: 50
+    y: 21.5
+    phong: 5
+    loi: 'Dòng chữ Latin viết: "Jan van Eyck đã ở đây, 1434". Lạ hơn hẳn một chữ ký thường.'
+  - id: con-cho
+    ten: Con chó nhỏ
+    x: 46.5
+    y: 89
+    phong: 3.5
+    loi: Nhân vật duy nhất nhìn thẳng vào bạn. Lông được vẽ từng sợi.
+  - id: qua-cam
+    ten: Mấy quả cam
+    x: 9
+    y: 54
+    phong: 5
+    loi: Để hờ hững bên cửa sổ, nhưng hồi đó cam ở phương Bắc rất đắt.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Người đàn ông có lẽ là Giovanni di Nicolao Arnolfini, thương nhân Ý sống ở Bruges, nay thuộc
+      Bỉ. Bên cạnh là vợ ông. Đây là phòng tiếp khách. Thời đó người ta kê giường đẹp ngay trong
+      phòng khách.
+    nguon:
+      - ng
+      - wiki
+  - loai: du-kien
+    chu: Người vợ trông như đang mang thai, nhưng không phải. Cô chỉ nâng chiếc váy dày lên trước bụng,
+      đúng mốt thời ấy.
+    nguon:
+      - ng
+      - wiki
+  - loai: du-kien
+    chu: Khi soi tranh bằng tia hồng ngoại và nghiên cứu lớp sơn, người ta thấy con chó, chiếc đèn, đôi
+      guốc không có trong bản phác đầu. Họa sĩ thêm chúng vào sau.
+    nguon:
+      - ng
+
+yNghia:
+  - loai: dien-giai
+    chu: Trong một thời gian dài, tranh được hiểu là cảnh cưới, và chữ ký trên tường như lời làm chứng.
+      National Gallery cho biết ngày nay không còn hiểu như vậy nữa.
+    nguon:
+      - ng
+      - wiki
+  - loai: dien-giai
+    chu: Con chó thường được xem là dấu hiệu của lòng chung thủy. Nhưng cũng có thể nó chỉ là con chó
+      cưng của nhà.
+    nguon:
+      - ng
+      - wiki
+
+kyThuatTrongTranh:
+  men-son-dau: Nhìn chiếc váy xanh và khung gương. Màu được phủ nhiều lớp mỏng, nên nếp vải sâu thẳm
+    còn đồng thau thì lóe sáng.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - phoi-canh-tuyen-tinh
+  - sfumato
+
+cauHoiNhanh:
+  hoi: Chiếc gương trên tường cho ta thấy điều gì?
+  dung: Có hai người đang bước vào phòng
+  sai:
+    - Khu vườn phía sau nhà
+    - Gương mặt người vợ lúc trẻ
+    - Một căn phòng trống không
+  giaiThich: Hai người ấy đứng đúng chỗ người xem. Có thể một người chính là van Eyck.
+
+nguon:
+  - id: ng
+    ten: National Gallery, London
+    url: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait
+  - id: wiki
+    ten: "Wikipedia: Arnolfini Portrait"
+    url: https://en.wikipedia.org/wiki/Arnolfini_Portrait

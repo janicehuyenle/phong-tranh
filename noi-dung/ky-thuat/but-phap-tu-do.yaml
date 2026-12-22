@@ -1,0 +1,15 @@
+ten: Bút pháp tự do
+giaiThich: Họa sĩ để nét cọ nhanh, mạnh và lộ rõ, không vuốt nhẵn. Nhìn gần chỉ thấy vệt sơn, lùi
+  lại thì thành vải, tóc, khói.
+
+dauHieu:
+  - Thấy được đường đi của cọ
+  - Đường viền mềm, có chỗ như chưa vẽ xong
+
+nguon:
+  - id: velazquez
+    ten: "Wikipedia: Diego Velázquez"
+    url: https://en.wikipedia.org/wiki/Diego_Velázquez
+  - id: delacroix
+    ten: "Wikipedia: Eugène Delacroix"
+    url: https://en.wikipedia.org/wiki/Eugène_Delacroix

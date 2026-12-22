@@ -1,0 +1,29 @@
+ten: Thợ săn trong tuyết
+tacGia: Pieter Bruegel Cha
+nam: "1565"
+truongPhai: phuc-hung-bac-au
+truongPhaiGanDung:
+  - phuc-hung
+  - ha-lan
+
+viSao:
+  - "Cả một thế giới nhỏ trong tranh: người trượt băng, mái nhà, con chim, bếp lửa."
+  - Đề tài là đời sống dân làng, không phải thần thoại.
+  - Từng cành cây trụi lá đều được vẽ kỹ.
+luuY: Núi nhọn trong tranh không có ở vùng đất thấp quê ông. Ông thêm vào.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_(Winter)_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg/3840px-Pieter_Bruegel_the_Elder_-_Hunters_in_the_Snow_%28Winter%29_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ba người thợ săn và đàn chó về làng trên đồi tuyết. Phía dưới là hồ đóng băng đông người
+    trượt, xa xa là núi nhọn.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Hunters in the Snow"
+    url: https://en.wikipedia.org/wiki/The_Hunters_in_the_Snow
+  - id: truong-phai
+    ten: "Wikipedia: Early Netherlandish painting"
+    url: https://en.wikipedia.org/wiki/Early_Netherlandish_painting

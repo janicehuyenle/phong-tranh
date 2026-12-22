@@ -1,0 +1,21 @@
+ten: Tiểu họa Ba Tư
+thoiGian: Từ thế kỷ 13, đỉnh cao thế kỷ 15–16, Iran
+nam:
+  tu: 1300
+  den: 1650
+giaiThich: Tranh nhỏ vẽ trong sách, thường minh họa thơ. Người xem cầm trên tay và ngắm thật gần,
+  nên từng chi tiết đều được chăm chút.
+
+dauHieu:
+  - Tranh nhỏ, có khung và dòng chữ bên trong
+  - Màu tươi, sáng đều, không có bóng đổ
+  - Vật ở xa được đặt cao hơn, không nhỏ đi
+  - Đôi khi hình tràn ra ngoài khung
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Persian miniature"
+    url: https://en.wikipedia.org/wiki/Persian_miniature
+  - id: shahnameh
+    ten: "Wikipedia: Shahnameh of Shah Tahmasp"
+    url: https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp

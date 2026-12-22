@@ -1,0 +1,21 @@
+ten: Baroque
+thoiGian: Khoảng 1600–1750, từ Ý lan khắp châu Âu
+nam:
+  tu: 1600
+  den: 1750
+giaiThich: Họa sĩ Baroque chọn đúng lúc kịch tính nhất, khi chuyện đang xảy ra. Màu đậm, sáng tối
+  mạnh, cốt làm người xem xúc động.
+
+dauHieu:
+  - Sáng tối chênh nhau rất mạnh
+  - Bắt đúng khoảnh khắc đang diễn ra
+  - Nhân vật thật như người ngoài đời
+  - Không khí như trên sân khấu
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Baroque painting"
+    url: https://en.wikipedia.org/wiki/Baroque_painting
+  - id: ng-baroque
+    ten: "National Gallery, London: Baroque"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/baroque

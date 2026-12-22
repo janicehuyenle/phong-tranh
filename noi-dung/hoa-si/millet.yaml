@@ -1,0 +1,17 @@
+ten: Jean-François Millet
+nam:
+  sinh: 1814
+  mat: 1875
+sinhTai: Gruchy, Normandy, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: Con cả trong một gia đình nông dân, từ nhỏ đã phụ cha làm đồng. Sau này ông sống ở làng
+      Barbizon gần Paris và vẽ những người làm ruộng quanh mình.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Jean-François Millet"
+    url: https://en.wikipedia.org/wiki/Jean-François_Millet

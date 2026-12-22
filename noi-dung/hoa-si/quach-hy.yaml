@@ -1,0 +1,20 @@
+ten: Quách Hy
+namChu: khoảng 1020–1090
+sinhTai: Ôn huyện, Hà Nam, Trung Quốc
+
+tieuSu:
+  - loai: du-kien
+    chu: 'Tên phiên âm là Guo Xi. Ông là họa sĩ cung đình thời Tống Thần Tông. Cách nghĩ của ông về vẽ núi nước còn lại trong cuốn "Lâm
+      tuyền cao trí". Con trai ông kể: trước khi vẽ, cha rửa tay, đốt hương, đợi lòng thật yên rồi
+      mới đặt bút.'
+    nguon:
+      - wiki
+      - wiki-zh
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Guo Xi"
+    url: https://en.wikipedia.org/wiki/Guo_Xi
+  - id: wiki-zh
+    ten: "Wikipedia tiếng Trung: 郭熙"
+    url: https://zh.wikipedia.org/wiki/郭熙

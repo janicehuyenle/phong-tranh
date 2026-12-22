@@ -1,0 +1,121 @@
+ten: Lữ khách trên biển sương
+tenGoc: Der Wanderer über dem Nebelmeer
+ngonNguGoc: de
+hoaSi: friedrich
+nam:
+  hienThi: khoảng 1818
+  tu: 1817
+  den: 1818
+
+kichThuoc:
+  cao: 94.8
+  rong: 74.8
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Hamburger Kunsthalle, Hamburg, Đức
+truongPhai: lang-man
+
+kyThuat:
+  - phoi-canh-khong-khi
+
+mauTuong: "#33424f"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg/3840px-Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người đàn ông tóc hung, áo khoác xanh thẫm, chống gậy đứng quay lưng trên mỏm đá. Trước
+    mặt là biển sương trắng, vài đỉnh đá nhô lên, núi xanh mờ ở chân trời.
+
+cauMoDau: Ta không thấy mặt ông. Ta thấy cái ông đang thấy.
+
+quanSat:
+  - hoi: Che người đàn ông lại rồi bỏ ra. Bức tranh khác đi thế nào?
+    goiY: Khi không có ông, bạn đứng ở đâu?
+  - hoi: Bạn đoán ông đang vui, sợ, hay cô đơn?
+    goiY: Không thấy mặt thì ta dựa vào đâu?
+
+chiTiet:
+  - id: lung
+    ten: Tấm lưng
+    x: 50
+    y: 46
+    phong: 2.6
+    loi: Nhân vật quay lưng là nét quen của Friedrich. Vì không có gương mặt, ta dễ đứng vào chỗ của
+      ông.
+  - id: mai-toc
+    ten: Mái tóc bay
+    x: 49.5
+    y: 36
+    phong: 5.5
+    loi: Tóc rối trong gió. Đây là chỗ gần như duy nhất cho thấy trời đang có gió.
+  - id: bien-suong
+    ten: Đá nhô trên sương
+    x: 22
+    y: 58
+    phong: 2.8
+    loi: Sương che mất chân núi, nên ta không biết vực sâu bao nhiêu.
+  - id: nui-xa
+    ten: Khối đá ở xa
+    x: 77
+    y: 37
+    phong: 4
+    loi: Đây là núi Zirkelstein, một nơi có thật ở vùng Sachsen, Đức.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Cảnh này có thật mà cũng không có thật. Friedrich đi ký họa nhiều chỗ ở vùng núi đá gần sông
+      Elbe, rồi về xưởng ghép chúng lại thành một.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Không ai biết chắc người trong tranh là ai. Ngay cái tên "Lữ khách trên biển sương" cũng do đời
+      sau đặt.
+    nguon:
+      - wiki
+      - wiki-de
+  - loai: du-kien
+    chu: Bức tranh vào bảo tàng ở Hamburg năm 1970. Ngày nay nó gần như là hình ảnh tiêu biểu cho cả
+      phái Lãng mạn.
+    nguon:
+      - wiki
+      - wiki-de
+
+yNghia:
+  - loai: dien-giai
+    chu: "Nhiều người xem đây là lúc một người dừng lại nghĩ về đời mình: đã lên tới đỉnh, nhưng phía
+      trước vẫn mờ."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: "Cũng có người thấy ý chính trị: tranh nói lên lòng yêu nước và mong muốn tự do của Friedrich."
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  phoi-canh-khong-khi: Tảng đá dưới chân nâu sẫm, rõ từng khe. Càng ra xa, núi càng nhạt và xanh, tới lúc tan vào trời.
+
+kyThuatGanDung:
+  - sfumato
+  - men-son-dau
+  - chiaroscuro
+
+cauHoiNhanh:
+  hoi: Vì sao Friedrich hay vẽ người quay lưng?
+  dung: Để người xem dễ đứng vào chỗ của họ
+  sai:
+    - Vì ông không biết vẽ mặt
+    - Vì người mẫu xin giấu tên
+    - Vì nhà thờ cấm vẽ mặt người
+  giaiThich: Quay lưng lại, nhân vật cùng nhìn một hướng với ta.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Wanderer above the Sea of Fog"
+    url: https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog
+  - id: wiki-de
+    ten: "Wikipedia tiếng Đức: Der Wanderer über dem Nebelmeer"
+    url: https://de.wikipedia.org/wiki/Der_Wanderer_über_dem_Nebelmeer
+  - id: friedrich
+    ten: "Wikipedia: Caspar David Friedrich"
+    url: https://en.wikipedia.org/wiki/Caspar_David_Friedrich

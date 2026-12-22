@@ -1,0 +1,25 @@
+ten: Thần Gió và Thần Sấm
+tacGia: Tawaraya Sōtatsu
+nam: thế kỷ 17
+truongPhai: rinpa
+
+viSao:
+  - Vàng lá phủ kín, hai vị thần dồn về hai mép.
+  - Khoảng trống ở giữa rộng mênh mông.
+  - Mây vẽ bằng mực loang, nhòe vào nhau khi còn ướt.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Wind_God_and_Thunder_God_Screens_by_Tawaraya_Sotatsu_hi-res.png
+  tai: https://upload.wikimedia.org/wikipedia/commons/3/37/Wind_God_and_Thunder_God_Screens_by_Tawaraya_Sotatsu_hi-res.png
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Đôi bình phong vàng. Một bên là thần gió da xanh cầm túi vải căng, bên kia là thần sấm da
+    trắng giữa vòng trống.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Tawaraya Sōtatsu"
+    url: https://en.wikipedia.org/wiki/Tawaraya_Sōtatsu
+  - id: truong-phai
+    ten: "Wikipedia: Rinpa school"
+    url: https://en.wikipedia.org/wiki/Rinpa_school

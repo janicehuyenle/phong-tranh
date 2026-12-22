@@ -1,0 +1,26 @@
+ten: Hoa mận đỏ và trắng
+tacGia: Ogata Kōrin
+nam: khoảng 1714–1715
+truongPhai: rinpa
+
+viSao:
+  - Nền vàng lá, không có chân trời.
+  - Dòng sông biến thành một mảng hoa văn xoáy.
+  - Hai cây mận đối nhau trên đôi bình phong, cây nào cũng bị cắt ở mép.
+luuY: Dòng sông vốn dát bạc. Màu đen là bạc đã phản ứng với lưu huỳnh.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Ogata_Korin_-_RED_AND_WHITE_PLUM_BLOSSOMS_(National_Treasure)_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/77/Ogata_Korin_-_RED_AND_WHITE_PLUM_BLOSSOMS_%28National_Treasure%29_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Đôi bình phong nền vàng. Giữa là dòng nước đen uốn lượn có hoa văn xoáy, hai bên là hai cây
+    mận già.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Red and White Plum Blossoms"
+    url: https://en.wikipedia.org/wiki/Red_and_White_Plum_Blossoms
+  - id: truong-phai
+    ten: "Wikipedia: Rinpa school"
+    url: https://en.wikipedia.org/wiki/Rinpa_school

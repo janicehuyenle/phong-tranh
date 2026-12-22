@@ -1,0 +1,114 @@
+ten: Hội đồng chim
+tenGoc: The Concourse of the Birds
+ngonNguGoc: en
+hoaSi: habiballah
+nam:
+  hienThi: khoảng 1600
+  tu: 1600
+  den: 1600
+
+kichThuoc:
+  cao: 33
+  rong: 20.8
+chatLieu: Mực, màu nước đục, vàng và bạc trên giấy (cả trang; riêng phần tranh 25,4 × 11,4 cm)
+noiTrungBay: Bảo tàng Met, New York, Mỹ
+truongPhai: tieu-hoa-ba-tu
+
+kyThuat:
+  - mau-nuoc-duc
+
+mauTuong: "#2b4a5c"
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/451725
+  tai: https://images.metmuseum.org/CRDImages/is/original/DP234083.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: "Trang sách nền xanh rắc vàng. Trong khung, nhiều loài chim tụ họp bên suối và những tảng đá
+    xanh tím: công xòe đuôi, cò trắng, vẹt, diều hâu. Một cây lớn vươn ra ngoài khung. Góc phải có
+    người thợ săn."
+
+cauMoDau: Bầy chim đi tìm một vị vua, và tìm thấy chính mình.
+
+quanSat:
+  - hoi: Cái gì trong tranh đã tràn ra ngoài khung?
+    goiY: Nhìn phía trên, và mép phải.
+  - hoi: Đếm xem bạn nhận ra được bao nhiêu loài chim.
+    goiY: Có công, vẹt, cò, vịt...
+
+chiTiet:
+  - id: chim-dau-riu
+    ten: Chim đầu rìu
+    x: 75.3
+    y: 51.7
+    phong: 7
+    loi: Con chim có mào, đứng trên tảng đá bên phải. Trong truyện, nó khôn ngoan nhất và là kẻ dẫn
+      đường.
+  - id: con-cong
+    ten: Con công
+    x: 55
+    y: 49
+    phong: 5
+    loi: Xòe đuôi khoe từng con mắt nhỏ. Nhớ rằng cả phần tranh chỉ rộng hơn 11 cm.
+  - id: tho-san
+    ten: Người thợ săn
+    x: 81
+    y: 41
+    phong: 6
+    loi: Nấp sau núi, tay đưa lên miệng, khẩu súng dài thò ra ngoài khung.
+  - id: cay-lon
+    ten: Cây vượt khung
+    x: 50
+    y: 24
+    phong: 2.6
+    loi: Tán lá vươn hẳn ra lề giấy. Tiểu họa thời muộn hay phá khung như vậy.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Tranh minh họa một tập thơ của Attar, nhà thơ Ba Tư. Chim muông khắp nơi họp lại để chọn vua.
+      Chim đầu rìu khuyên cả bầy đi tìm Simorgh, loài chim huyền thoại.
+    nguon:
+      - wiki
+      - met
+  - loai: du-kien
+    chu: Đường đi qua bảy thung lũng. Con thì sợ, con thì kiệt sức. Cuối cùng chỉ còn 30 con tới nơi.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: 'Ở đó chúng nhận ra Simorgh chính là mình. Đây là một lối chơi chữ: trong tiếng Ba Tư, "si
+      morgh" nghĩa là "ba mươi con chim".'
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Mỗi con chim tượng trưng cho một thói xấu giữ chân con người. Chuyến bay là hành trình vượt qua
+      chính mình.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  mau-nuoc-duc: "Đá xanh tím, chim trắng, lá xanh: mỗi mảng màu đều và kín, nên chi tiết nhỏ vẫn sắc nét."
+
+kyThuatGanDung:
+  - vang-la
+
+cauHoiNhanh:
+  hoi: Bầy chim nhận ra điều gì ở cuối chuyến đi?
+  dung: Vị vua chúng tìm chính là chúng
+  sai:
+    - Vị vua đã chết từ lâu
+    - Chim công mới là vua
+    - Chúng đã đi nhầm đường
+  giaiThich: '"Si morgh" vừa nghe như Simorgh, vừa có nghĩa là ba mươi con chim.'
+
+nguon:
+  - id: met
+    ten: "Bảo tàng Met, New York: Hội đồng chim"
+    url: https://www.metmuseum.org/art/collection/search/451725
+  - id: wiki
+    ten: "Wikipedia: The Conference of the Birds"
+    url: https://en.wikipedia.org/wiki/The_Conference_of_the_Birds
+  - id: tieu-hoa
+    ten: "Wikipedia: Persian miniature"
+    url: https://en.wikipedia.org/wiki/Persian_miniature

@@ -1,0 +1,14 @@
+ten: Habiballah xứ Sava
+namChu: hoạt động khoảng 1590–1610
+
+tieuSu:
+  - loai: du-kien
+    chu: Ít ai biết gì về đời ông. Bảo tàng Met ghi ông là họa sĩ Iran, làm việc khoảng những năm 1590
+      đến 1610.
+    nguon:
+      - met
+
+nguon:
+  - id: met
+    ten: "Bảo tàng Met, New York: Hội đồng chim"
+    url: https://www.metmuseum.org/art/collection/search/451725

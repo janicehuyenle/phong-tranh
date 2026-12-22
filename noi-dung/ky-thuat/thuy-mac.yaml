@@ -1,0 +1,17 @@
+ten: Thủy mặc
+nghiaTen: Nước và mực
+giaiThich: Chỉ dùng mực đen pha nước đậm nhạt khác nhau. Một nét bút có thể đi từ đen thẫm tới xám
+  bạc, và đã đặt xuống thì không sửa được.
+
+dauHieu:
+  - Gần như chỉ có một màu mực
+  - Đậm nhạt thay cho màu sắc
+  - Có chỗ mực loang như sương
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ink wash painting"
+    url: https://en.wikipedia.org/wiki/Ink_wash_painting
+  - id: shan-shui
+    ten: "Wikipedia: Shan shui"
+    url: https://en.wikipedia.org/wiki/Shan_shui

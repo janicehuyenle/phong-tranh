@@ -23,7 +23,7 @@ export function tron<T>(a: T[], ngau: () => number) {
 
 /** Nội dung của thẻ còn tồn tại và đủ để đặt câu hỏi không. */
 export const conNoiDung = (t: Pick<The, 'loai' | 'muc'>, k: Kho) =>
-  t.loai === 'truong-phai' ? t.muc in k.truongPhai && Object.values(k.luyenMat).some((l) => l.truongPhai === t.muc) : t.muc in k.tacPham
+  t.loai === 'truong-phai' ? t.muc in k.truongPhai && Object.values(k.luyenMat).some((l) => l.truongPhai === t.muc) : t.muc in k.tacPham && !(t.loai === 'tac-gia' && k.hoaSi[k.tacPham[t.muc].hoaSi].voDanh)
 
 /** Bức lạ chưa từng gặp; hết thì lấy bức gặp lâu nhất. */
 export function chonTranhLa(truongPhai: string, k: Kho, lanOn: LanOn[], ngau: () => number) {
@@ -54,7 +54,10 @@ export function taoCauHoi(t: The, k: Kho, lanOn: LanOn[], daHoc: Set<string>, ng
   if (t.loai === 'chi-tiet')
     return { hoi: 'Chi tiết này nằm trong bức nào?', tranh: t.muc, chiTiet: Math.floor(ngau() * p.chiTiet.length), dung: t.muc, phuongAn: pa(k.tacPham, t.muc, daHoc) }
   if (t.loai === 'tac-gia')
-    return { hoi: 'Ai là tác giả bức này?', tranh: t.muc, dung: p.hoaSi, phuongAn: pa(k.hoaSi, p.hoaSi, new Set(hoc.map((h) => h.hoaSi))) }
+    return {
+      hoi: 'Ai là tác giả bức này?', tranh: t.muc, dung: p.hoaSi,
+      phuongAn: pa(k.hoaSi, p.hoaSi, new Set(hoc.map((h) => h.hoaSi)), Object.keys(k.hoaSi).filter((i) => k.hoaSi[i].voDanh)),
+    }
   const dung = tron(p.kyThuat, ngau)[0]
   return {
     hoi: 'Kỹ thuật nào nổi bật trong bức này?', tranh: t.muc, dung,

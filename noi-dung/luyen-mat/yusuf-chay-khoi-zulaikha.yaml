@@ -1,0 +1,26 @@
+ten: Yusuf chạy khỏi Zulaikha
+tacGia: Kamal ud-Din Behzad
+nam: "1488"
+truongPhai: tieu-hoa-ba-tu
+
+viSao:
+  - Tòa nhà mở ra như mô hình, thấy cả bên trong lẫn bên ngoài.
+  - Gạch men và hoa văn dày đặc, màu tươi, không bóng đổ.
+  - Thơ viết ngay trong tranh.
+luuY: Bảy cánh cửa và những cầu thang ngoằn ngoèo cho thấy chàng khó thoát tới đâu.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Yusuf_fleeing_the_Advances_of_Zulaikha.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/1/17/Yusuf_fleeing_the_Advances_of_Zulaikha.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tòa cung điện nhiều phòng, cầu thang, gạch hoa. Trên cao, Zulaikha áo đỏ níu Yusuf áo xanh
+    đang chạy.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Kamāl ud-Dīn Behzād"
+    url: https://en.wikipedia.org/wiki/Kamāl_ud-Dīn_Behzād
+  - id: truong-phai
+    ten: "Wikipedia: Persian miniature"
+    url: https://en.wikipedia.org/wiki/Persian_miniature

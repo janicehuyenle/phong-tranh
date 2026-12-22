@@ -1,0 +1,30 @@
+ten: Xe chở cỏ khô
+tacGia: John Constable
+nam: "1821"
+truongPhai: lang-man
+truongPhaiGanDung:
+  - hien-thuc
+  - an-tuong
+  - ha-lan
+
+viSao:
+  - Bầu trời lớn, mây như đang trôi.
+  - Tình yêu với quê nhà, vẽ to như tranh lịch sử.
+  - Con người chỉ là một phần nhỏ của cảnh.
+luuY: Lãng mạn không phải lúc nào cũng có bão. Đây là phía yên bình của nó.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:John_Constable_-_The_Hay_Wain_(1821).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/John_Constable_-_The_Hay_Wain_%281821%29.jpg/3840px-John_Constable_-_The_Hay_Wain_%281821%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Chiếc xe ngựa trống lội qua ao cạn cạnh ngôi nhà mái đỏ. Cây xanh um, bầu trời nhiều mây, xa
+    là đồng cỏ.
+
+nguon:
+  - id: ng
+    ten: National Gallery, London
+    url: https://www.nationalgallery.org.uk/paintings/john-constable-the-hay-wain
+  - id: wiki
+    ten: "Wikipedia: The Hay Wain"
+    url: https://en.wikipedia.org/wiki/The_Hay_Wain

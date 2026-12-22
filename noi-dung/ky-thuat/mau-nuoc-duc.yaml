@@ -1,0 +1,16 @@
+ten: Màu nước đục
+nghiaTen: Tiếng Pháp gọi là "gouache"
+giaiThich: Màu pha với nước và keo, nhưng dày và che kín nền, khác màu nước thường vốn trong. Nhờ
+  vậy vẽ được những mảng màu đều và chi tiết rất nhỏ.
+
+dauHieu:
+  - Mảng màu đều, kín, không thấy giấy bên dưới
+  - Chi tiết nhỏ mà sắc nét
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Gouache"
+    url: https://en.wikipedia.org/wiki/Gouache
+  - id: tieu-hoa
+    ten: "Wikipedia: Persian miniature"
+    url: https://en.wikipedia.org/wiki/Persian_miniature

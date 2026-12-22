@@ -1,0 +1,26 @@
+ten: Lữ khách giữa núi và suối
+tacGia: Phạm Khoan (Fan Kuan)
+nam: khoảng năm 1000
+truongPhai: son-thuy
+
+viSao:
+  - Vách núi khổng lồ chiếm gần hết tranh.
+  - Dưới chân núi có đoàn ngựa thồ bé xíu, phải tìm mới thấy.
+  - Sương trắng ngăn cảnh gần với cảnh xa.
+luuY: Chữ ký của họa sĩ nằm khuất trong cảnh. Mãi tới năm 1958 mới có người tìm ra.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/c/c2/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Vách núi đá sừng sững với dòng thác mảnh như sợi chỉ. Phía dưới là rừng cây, con đường và đoàn
+    người ngựa rất nhỏ.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Fan Kuan"
+    url: https://en.wikipedia.org/wiki/Fan_Kuan
+  - id: truong-phai
+    ten: "Wikipedia: Shan shui"
+    url: https://en.wikipedia.org/wiki/Shan_shui

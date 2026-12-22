@@ -1,0 +1,17 @@
+ten: Eugène Delacroix
+nam:
+  sinh: 1798
+  mat: 1863
+sinhTai: Charenton, gần Paris, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: Người dẫn đầu phái Lãng mạn ở Pháp. Ông coi trọng màu sắc và chuyển động hơn đường viền rõ
+      ràng. Năm 1832 ông đi Bắc Phi, và từ chuyến ấy có hơn 100 tranh và ký họa.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Eugène Delacroix"
+    url: https://en.wikipedia.org/wiki/Eugène_Delacroix
