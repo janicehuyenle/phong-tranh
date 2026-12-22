@@ -1,0 +1,21 @@
+ten: Antoine Watteau
+nam:
+  sinh: 1684
+  mat: 1721
+sinhTai: Valenciennes, nay thuộc Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: Con một người thợ lợp mái. Lên Paris, ông làm cho một họa sĩ chuyên vẽ sân khấu và mê các vai hề từ đó. Ông mở ra loại
+      tranh vẽ người trẻ hẹn hò, dạo chơi trong vườn. Ông bệnh nặng và mất năm 36 tuổi.
+    nguon:
+      - wiki
+      - louvre
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Antoine Watteau"
+    url: https://en.wikipedia.org/wiki/Antoine_Watteau
+  - id: louvre
+    ten: "Bảo tàng Louvre: Le Pierrot de Watteau"
+    url: https://www.louvre.fr/expositions-et-evenements/expositions/revoir-watteau/le-pierrot-de-watteau

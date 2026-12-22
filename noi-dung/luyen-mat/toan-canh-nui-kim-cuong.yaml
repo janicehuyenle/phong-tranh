@@ -1,0 +1,25 @@
+ten: Toàn cảnh núi Kim Cương
+tacGia: Jeong Seon
+nam: "1734"
+truongPhai: joseon
+truongPhaiGanDung:
+  - son-thuy
+  - thuy-mac-nhat-ban
+viSao:
+  - Đây là núi có thật ở Triều Tiên, không phải núi tưởng tượng.
+  - Đá nhọn vẽ bằng nét dọc sắc, núi đất vẽ bằng chấm mềm.
+  - Cả dãy núi gom vào một vòng tròn, như nhìn từ trên trời.
+luuY: Sơn thủy Trung Quốc hay để người nhỏ xíu đi giữa núi và nhiều sương. Ở đây núi chen kín, rõ từng ngọn.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Geumgangjeondo.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Geumgangjeondo.jpg/3840px-Geumgangjeondo.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Hàng trăm ngọn núi đá nhọn dựng san sát, gom thành hình tròn. Bên trái là đồi cây sẫm. Góc trên có chữ Hán.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Geumgang jeondo"
+    url: https://en.wikipedia.org/wiki/Geumgangjeondo
+  - id: jeong-seon
+    ten: "Wikipedia: Jeong Seon"
+    url: https://en.wikipedia.org/wiki/Jeong_Seon

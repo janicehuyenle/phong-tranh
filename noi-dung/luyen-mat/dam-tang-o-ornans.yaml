@@ -1,0 +1,25 @@
+ten: Đám tang ở Ornans
+tacGia: Gustave Courbet
+nam: 1849–1850
+truongPhai: hien-thuc
+truongPhaiGanDung:
+  - lang-man
+  - ha-lan
+viSao:
+  - Đám tang bình thường ở một thị trấn nhỏ, không có anh hùng.
+  - Mặt người vẽ đúng như thật, không tô đẹp.
+  - Màu đen, nâu, xám trầm nặng.
+luuY: Tranh to như tranh lịch sử, thứ khổ vốn dành cho anh hùng và chuyện tôn giáo. Chính dân Ornans đứng làm mẫu.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg/3840px-Gustave_Courbet_-_A_Burial_at_Ornans_-_Google_Art_Project_2.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Mấy chục người mặc đồ đen đứng thành hàng ngang quanh một huyệt mở. Bên trái có linh mục và cây thánh giá, bên phải có con chó trắng.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: A Burial at Ornans"
+    url: https://en.wikipedia.org/wiki/A_Burial_at_Ornans
+  - id: hien-thuc
+    ten: "Wikipedia: Realism (art movement)"
+    url: https://en.wikipedia.org/wiki/Realism_(art_movement)

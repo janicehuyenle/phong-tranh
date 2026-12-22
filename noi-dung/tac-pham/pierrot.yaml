@@ -1,0 +1,131 @@
+ten: Pierrot
+tenGoc: Pierrot, dit autrefois Gilles
+ngonNguGoc: fr
+hoaSi: watteau
+nam:
+  hienThi: khoảng 1718–1719
+  tu: 1718
+  den: 1719
+
+kichThuoc:
+  cao: 184.5
+  rong: 149.5
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Louvre, Paris, Pháp
+truongPhai: rococo
+
+kyThuat:
+  - but-phap-tu-do
+
+mauTuong: "#3f4a5e"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Pierrot_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1121_-_apr%C3%A8s_restauration_2024.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Pierrot_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1121_-_apr%C3%A8s_restauration_2024.jpg/3840px-Pierrot_-_Antoine_Watteau_-_Mus%C3%A9e_du_Louvre_Peintures_MI_1121_-_apr%C3%A8s_restauration_2024.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một chàng hề áo trắng rộng thùng thình đứng thẳng, hai tay buông xuôi, nhìn thẳng ra. Phía sau, thấp hơn, có người
+    áo đen cưỡi lừa bên trái và ba diễn viên bên phải. Trời xanh nhạt, cây công viên.
+
+cauMoDau: Chàng hề đứng yên, và không ai cười.
+
+quanSat:
+  - hoi: Nét mặt này là buồn, ngơ ngác hay đang chờ gì đó?
+    goiY: Che nửa mặt dưới, rồi che nửa mặt trên. Bạn thấy có khác không?
+  - hoi: Những người phía sau có nhìn chàng không?
+    goiY: Thử lần theo từng ánh mắt.
+
+chiTiet:
+  - id: khuon-mat
+    ten: Khuôn mặt
+    x: 44.5
+    y: 14.5
+    phong: 4.5
+    loi: Mắt nhìn thẳng, môi hơi hé. Người ta cãi nhau về nét mặt này nhiều nhất.
+  - id: tay-ao
+    ten: Tay áo quá dài
+    x: 45
+    y: 43
+    phong: 2.2
+    loi: Tay áo dồn thành nếp, quần thì cộc trên mắt cá. Bộ đồ lệch cỡ là trang phục của vai hề ngốc nghếch.
+  - id: crispin
+    ten: Người cưỡi lừa
+    x: 14
+    y: 63
+    phong: 4
+    loi: Bảo tàng Louvre cho rằng đây là Crispin, một vai hề khác, đang cười nhạo Pierrot. Đó cũng có thể là mặt của
+      chính Watteau.
+  - id: con-lua
+    ten: Con lừa
+    x: 29
+    y: 77
+    phong: 3.5
+    loi: Chỉ thấy một con mắt đen láy. Trong cả nhóm phía sau, chỉ có nó và người cưỡi nó là hướng về phía bạn.
+  - id: ba-nguoi
+    ten: Ba diễn viên
+    x: 72
+    y: 73
+    phong: 2.8
+    loi: Họ mải chuyện riêng. Chàng áo đỏ ăn mặc vừa vặn, trái hẳn với Pierrot.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Pierrot là một vai hề trong kịch hài Ý, thứ kịch có những nhân vật quen mặt, ai xem cũng nhận ra. Người ta từng
+      nhầm chàng với một vai hề khác, nên suốt một thời gian dài tranh mang tên "Gilles".
+    nguon:
+      - louvre
+      - wiki
+  - loai: du-kien
+    chu: Bức tranh này đầy bí ẩn. Không giấy tờ nào của thế kỷ 18 nhắc tới nó. Lần đầu nó được ghi lại là năm 1826, hơn
+      một trăm năm sau khi vẽ.
+    nguon:
+      - louvre
+  - loai: dien-giai
+    chu: Có người đoán đây là biển hiệu của một quán cà phê, do một diễn viên từng đóng Pierrot mở ra. Louvre thấy tranh
+      vẽ quá tinh tế so với một tấm biển, nên câu hỏi vẫn bỏ ngỏ.
+    nguon:
+      - louvre
+  - loai: giai-thoai
+    chu: Có người buôn tranh mãi không bán được nó. Ông lấy phấn viết lên mặt tranh, đại ý là Pierrot sẽ vui biết mấy nếu
+      được bạn thích.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Nhiều người thấy ở đây một chàng hề buồn, thậm chí là nỗi buồn của chính họa sĩ.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Người khác phản đối. Thời Watteau, Pierrot chỉ là anh chàng khờ. Hình ảnh "chú hề buồn" mãi thế kỷ 19 mới có, và có
+      thể ta đang nhìn bức tranh bằng con mắt của người đời sau.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  but-phap-tu-do: Phóng to cổ áo ren của người cưỡi lừa và chiếc nơ trên giày. Chỉ vài vệt sơn nhanh, lùi ra thì thành ren
+    và lụa.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - men-son-dau
+  - net-co-roi
+  - impasto
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Pierrot là ai?
+  dung: Một vai hề trong kịch hài Ý
+  sai:
+    - Em trai của họa sĩ
+    - Một ông hoàng cải trang
+    - Một người bán bánh ở Paris
+  giaiThich: Bộ đồ trắng rộng thùng thình là trang phục quen thuộc của vai hề này.
+
+nguon:
+  - id: louvre
+    ten: "Bảo tàng Louvre: Le Pierrot de Watteau"
+    url: https://www.louvre.fr/expositions-et-evenements/expositions/revoir-watteau/le-pierrot-de-watteau
+  - id: wiki
+    ten: "Wikipedia: Pierrot (Watteau)"
+    url: https://en.wikipedia.org/wiki/Pierrot_(Watteau)

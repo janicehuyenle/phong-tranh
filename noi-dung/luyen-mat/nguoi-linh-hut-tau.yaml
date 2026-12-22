@@ -1,0 +1,25 @@
+ten: Người lính hút tẩu
+tacGia: Fernand Léger
+nam: "1916"
+truongPhai: lap-the
+truongPhaiGanDung:
+  - truu-tuong
+  - bieu-hien
+viSao:
+  - Thân người ghép từ những ống tròn, như ống kim loại.
+  - Vẫn tìm ra đầu, bàn tay và cái tẩu.
+  - Gần như chỉ có xám và trắng, thêm một mảng đỏ.
+luuY: Vì mê hình ống, tranh ông bị gọi đùa là "ống thể". Léger vẽ bức này khi được nghỉ phép, giữa Thế chiến thứ nhất.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Fernand_L%C3%A9ger,_1916,_Soldier_with_a_pipe_%28Le_Soldat_%C3%A0_la_Pipe%29,_oil_on_canvas,_130_x_97_cm,_Kunstsammlung_Nordrhein-Westfalen,_D%C3%B9sseldorf.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/40/Fernand_L%C3%A9ger%2C_1916%2C_Soldier_with_a_pipe_%28Le_Soldat_%C3%A0_la_Pipe%29%2C_oil_on_canvas%2C_130_x_97_cm%2C_Kunstsammlung_Nordrhein-Westfalen%2C_D%C3%B9sseldorf.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người lính ngồi, thân mình là những ống trụ xám bóng, đầu là quả cầu tròn. Bàn tay ở bên trái, chiếc tẩu trước mặt, có một mảng đỏ sẫm.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Fernand Léger"
+    url: https://en.wikipedia.org/wiki/Fernand_Léger
+  - id: tate
+    ten: "Tate: Cubism"
+    url: https://www.tate.org.uk/art/art-terms/c/cubism

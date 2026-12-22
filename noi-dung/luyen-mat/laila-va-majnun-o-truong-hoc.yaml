@@ -1,0 +1,27 @@
+ten: Laila và Majnun ở trường học
+tacGia: Shaikh Zada
+nam: 1524–1525
+truongPhai: tieu-hoa-ba-tu
+truongPhaiGanDung:
+  - mughal
+viSao:
+  - Trang sách nhỏ, có thơ viết ngay trong khung.
+  - Tường gạch men và thảm đầy hoa văn, màu tươi, không bóng đổ.
+  - Sân và thảm dựng đứng lên. Người ở xa không nhỏ đi.
+luuY: Laila và Majnun quen nhau ở trường rồi yêu nhau, nhưng gia đình ngăn cấm. Cảnh này minh họa thơ của Nizami.
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/446603
+  tai: https://images.metmuseum.org/CRDImages/is/original/DT232547.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Lớp học trong một tòa nhà gạch men xanh. Thầy giáo râu bạc ngồi giữa, học trò quanh thảm đọc sách, viết chữ. Ngoài sân hai cậu bé đùa nghịch cạnh chum nước.
+nguon:
+  - id: met
+    ten: "The Met (API mở): Laila and Majnun in School"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/446603
+  - id: wiki
+    ten: "Wikipedia: Layla and Majnun"
+    url: https://en.wikipedia.org/wiki/Layla_and_Majnun
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:%22Laila_and_Majnun_in_School%22,_Folio_129_from_a_Khamsa_(Quintet)_of_Nizami_MET_DT232547.jpg

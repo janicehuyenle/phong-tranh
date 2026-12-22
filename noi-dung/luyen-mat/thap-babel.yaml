@@ -1,0 +1,25 @@
+ten: Tháp Babel
+tacGia: Pieter Bruegel Cha
+nam: "1563"
+truongPhai: phuc-hung-bac-au
+truongPhaiGanDung:
+  - phuc-hung
+  - ha-lan
+viSao:
+  - Chi tiết nhỏ li ti ở khắp nơi, nhìn mãi không hết.
+  - Chuyện Kinh Thánh, nhưng thành phố và bến cảng lại giống vùng Flanders.
+  - Nhìn từ trên cao, người nhỏ như kiến.
+luuY: Hình tháp lấy ý từ đấu trường Colosseum ở Rome. Mười năm trước đó, Bruegel đã tới tận nơi.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg/3840px-Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ngọn tháp khổng lồ xây dở, nhiều tầng vòm, đỉnh chạm mây. Quanh chân tháp là thành phố và bến cảng. Góc trái dưới, nhà vua tới thăm thợ đá.
+nguon:
+  - id: khm
+    ten: "Bảo tàng Lịch sử Nghệ thuật Vienna: The Tower of Babel"
+    url: https://www.khm.at/en/artworks/the-tower-of-babel-323
+  - id: wiki
+    ten: "Wikipedia: The Tower of Babel (Bruegel)"
+    url: https://en.wikipedia.org/wiki/The_Tower_of_Babel_(Bruegel)

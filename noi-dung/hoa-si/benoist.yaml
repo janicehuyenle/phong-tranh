@@ -1,0 +1,26 @@
+ten: Marie-Guillemine Benoist
+nam:
+  sinh: 1768
+  mat: 1826
+sinhTai: Paris, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: Bà học nữ họa sĩ Vigée Le Brun, rồi học David, người dẫn đầu phái Tân cổ điển. Bà mở xưởng dạy vẽ riêng cho phụ nữ và
+      từng được đặt vẽ Napoléon.
+    nguon:
+      - wiki
+      - louvre
+  - loai: du-kien
+    chu: Khi chồng làm quan lớn cho triều vua mới, bà phải bỏ nghề để khỏi ảnh hưởng tới ông, dù đang nổi tiếng.
+    nguon:
+      - wiki
+      - louvre
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Marie-Guillemine Benoist"
+    url: https://en.wikipedia.org/wiki/Marie-Guillemine_Benoist
+  - id: louvre
+    ten: "Bảo tàng Louvre: Portrait d'une femme noire"
+    url: https://www.louvre.fr/decouvrir/les-parcours-de-visite/chefs-d-oeuvre-du-louvre/portrait-d-une-femme-noire-portrait-de-madeleine

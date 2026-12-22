@@ -1,0 +1,132 @@
+ten: Cảnh Ama-no-Hashidate
+tenGoc: 天橋立図
+ngonNguGoc: ja
+hoaSi: sesshu
+nam:
+  hienThi: khoảng 1501–1506
+  tu: 1501
+  den: 1506
+
+kichThuoc:
+  cao: 90
+  rong: 178.2
+chatLieu: Mực và màu nhạt trên giấy
+noiTrungBay: Bảo tàng Quốc gia Kyoto, Nhật Bản
+truongPhai: thuy-mac-nhat-ban
+
+kyThuat:
+  - thuy-mac
+  - phoi-canh-khong-khi
+
+mauTuong: "#4a443c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Sesshu_-_View_of_Ama-no-Hashidate.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Sesshu_-_View_of_Ama-no-Hashidate.jpg/3840px-Sesshu_-_View_of_Ama-no-Hashidate.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Vịnh biển nhìn từ trên cao, vẽ bằng mực xám. Một dải cát dài mọc đầy thông vắt ngang mặt nước. Phía sau là làng mạc,
+    đền chùa và núi cao trong sương. Mép dưới là một dãy đồi.
+
+cauMoDau: Hơn 80 tuổi, ông vẽ cả một vịnh biển như thể đang bay.
+
+quanSat:
+  - hoi: Họa sĩ phải đứng ở đâu mới thấy được cảnh này?
+    goiY: Bạn đang nhìn xuống hay nhìn lên?
+  - hoi: Tìm những chiếc thuyền.
+    goiY: Chúng chỉ là vài nét mực trên mặt nước.
+
+chiTiet:
+  - id: dai-cat
+    ten: Dải cát mọc thông
+    x: 66
+    y: 66
+    phong: 2.2
+    loi: Đây là Ama-no-Hashidate, nghĩa là "cây cầu lên trời". Từng cây thông chỉ là mấy nét chấm nhanh.
+  - id: chua-tren-nui
+    ten: Chùa trên núi
+    x: 77
+    y: 8
+    phong: 4
+    loi: Chùa Nariai nằm gần đỉnh, mái điểm chút đỏ. Con đường ngoằn ngoèo dẫn lên tận nơi.
+  - id: chua-chion
+    ten: Ngôi chùa giữa rừng thông
+    x: 29
+    y: 63
+    phong: 4
+    loi: Đây là chùa Chion. Tòa tháp của chùa dựng năm 1501, và chính nó giúp người ta đoán tuổi bức tranh.
+  - id: cong-den
+    ten: Cổng đền
+    x: 78
+    y: 56
+    phong: 5
+    loi: Chiếc cổng gỗ kiểu Nhật đứng sát bờ nước. Cạnh đó họa sĩ viết cả tên địa điểm, như trên bản đồ.
+  - id: thuyen
+    ten: Con thuyền
+    x: 16
+    y: 80.5
+    phong: 6
+    loi: Một nét thân thuyền, một nét buồm. Chừng đó là đủ để mặt nước trống trở thành biển.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là nơi có thật, một trong ba thắng cảnh nổi tiếng nhất nước Nhật. Dải cát dài hơn 3 cây số, có khoảng 7.000
+      cây thông.
+    nguon:
+      - bao-tang
+      - dia-danh
+  - loai: du-kien
+    chu: Tranh không ghi năm, nhưng tự nó mách tuổi. Trong tranh có tòa tháp dựng năm 1501, lại còn cả những ngôi nhà của
+      chùa Nariai bị cháy năm 1507. Vậy nó phải ra đời ở giữa hai mốc ấy.
+    nguon:
+      - bao-tang
+  - loai: du-kien
+    chu: Sesshū là một thiền sư. Ông từng sang Trung Quốc ba năm để học vẽ núi sông. Khi vẽ bức này, ông đã ngoài 80.
+    nguon:
+      - sesshu
+      - bao-tang
+  - loai: giai-thoai
+    chu: Người ta kể hồi nhỏ ông bị thầy trói vào cột chùa. Cậu bé khóc, lấy nước mắt vẽ con chuột trên sàn. Con chuột
+      sống dậy và cắn đứt dây trói.
+    nguon:
+      - sesshu
+
+yNghia:
+  - loai: dien-giai
+    chu: Bảo tàng Kyoto coi bức này là đỉnh cao của một đời đi tìm chỗ gặp nhau giữa thiền và hội họa.
+    nguon:
+      - bao-tang
+  - loai: dien-giai
+    chu: So với Rừng thông của Tōhaku, bức này đầy chi tiết. Một bên kể tên từng ngôi chùa, một bên chỉ để lại cây và sương.
+      Cả hai đều chỉ cần mực.
+    canKiemTra: true
+
+kyThuatTrongTranh:
+  thuy-mac: Mực đậm và khô cho cây, nhà và vách đá. Mực loãng và ướt cho núi xa. Cả vịnh hiện ra chỉ nhờ đậm nhạt.
+  phoi-canh-khong-khi: Dãy núi trên cùng nhạt dần rồi tan vào sương. Nhờ vậy bạn thấy nó xa.
+
+kyThuatGanDung:
+  - muc-mau-nhat
+  - khoang-trong
+  - nhieu-goc-nhin
+  - sfumato
+
+cauHoiNhanh:
+  hoi: Nhờ đâu người ta đoán được tuổi bức tranh?
+  dung: Nhờ những ngôi chùa có trong tranh
+  sai:
+    - Nhờ chữ ký có ghi năm
+    - Nhờ bức thư của họa sĩ
+    - Nhờ đếm số cây thông
+  giaiThich: Một tòa tháp dựng năm 1501, một ngôi chùa cháy năm 1507. Tranh có cả hai, nên phải vẽ ở giữa.
+
+nguon:
+  - id: bao-tang
+    ten: "Bảo tàng Quốc gia Kyoto: View of Ama-no-hashidate"
+    url: https://www.kyohaku.go.jp/eng/collection/meihin/suibokuga/item01/
+  - id: sesshu
+    ten: "Wikipedia: Sesshū Tōyō"
+    url: https://en.wikipedia.org/wiki/Sesshū_Tōyō
+  - id: dia-danh
+    ten: "Wikipedia: Amanohashidate"
+    url: https://en.wikipedia.org/wiki/Amanohashidate

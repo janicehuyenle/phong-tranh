@@ -1,0 +1,17 @@
+ten: Paula Modersohn-Becker
+nam:
+  sinh: 1876
+  mat: 1907
+sinhTai: Dresden, Đức
+
+tieuSu:
+  - loai: du-kien
+    chu: Cô chỉ vẽ khoảng mười năm mà để lại hơn 700 bức tranh. Cô là một trong những người đầu tiên của tranh Biểu hiện, và là
+      nữ họa sĩ đầu tiên có hẳn một bảo tàng riêng. Bạn cô, nhà thơ Rilke, viết một bài thơ tưởng nhớ cô.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Paula Modersohn-Becker"
+    url: https://en.wikipedia.org/wiki/Paula_Modersohn-Becker

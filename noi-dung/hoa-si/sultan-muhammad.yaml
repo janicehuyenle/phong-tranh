@@ -1,0 +1,18 @@
+ten: Sultan Muhammad (được cho là)
+namChu: hoạt động đầu thế kỷ 16, mất trước 1555
+
+tieuSu:
+  - loai: du-kien
+    chu: Họa sĩ cung đình ở Tabriz, Iran. Ông là người đầu tiên phụ trách vẽ cuốn Sách của các vua cho vua Tahmasp, và từng dạy
+      nhà vua vẽ khi vua còn là hoàng tử.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Chỉ có hai bức mang chữ ký của ông. Những bức khác, kể cả Lễ hội Sada, được cho là của ông nhờ so phong cách.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Sultan Mohammed"
+    url: https://en.wikipedia.org/wiki/Sultan_Mohammed

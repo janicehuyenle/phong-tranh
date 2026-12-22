@@ -1,0 +1,16 @@
+ten: Suzuki Kiitsu
+nam:
+  sinh: 1796
+  mat: 1858
+
+tieuSu:
+  - loai: du-kien
+    chu: Học trò của Sakai Hōitsu, người làm sống lại lối vẽ Rinpa. Ông hay vẽ lại đề tài của các bậc thầy đi trước theo cách của
+      mình, nhưng được khen nhất là những bình phong tự nghĩ ra, như Hoa bìm bìm.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Suzuki Kiitsu"
+    url: https://en.wikipedia.org/wiki/Suzuki_Kiitsu

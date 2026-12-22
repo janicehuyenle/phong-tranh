@@ -1,0 +1,134 @@
+ten: Đấu vật Ssireum
+tenGoc: 씨름
+ngonNguGoc: ko
+hoaSi: kim-hong-do
+nam:
+  hienThi: cuối thế kỷ 18
+  tu: 1770
+  den: 1800
+
+kichThuoc:
+  cao: 27
+  rong: 22.7
+chatLieu: Mực và màu nhạt trên giấy
+noiTrungBay: Bảo tàng Quốc gia Hàn Quốc, Seoul
+truongPhai: joseon
+
+kyThuat:
+  - muc-mau-nhat
+
+mauTuong: "#4a3b30"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Danwon_Ssireum.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/e/ef/Danwon_Ssireum.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Hai đô vật ôm chặt nhau ở giữa, một người bị nhấc chân khỏi đất. Người xem ngồi thành từng cụm ở bốn góc.
+    Bên trái, một cậu bán kẹo đeo khay đứng quay mặt đi. Nền giấy để trống.
+
+cauMoDau: Ai cũng dán mắt vào trận đấu. Trừ một người.
+
+quanSat:
+  - hoi: Ai là người duy nhất không xem đấu vật?
+    goiY: Tìm người đang đứng.
+  - hoi: Theo bạn, đô vật nào sắp thua?
+    goiY: Xem chân ai đã rời mặt đất.
+
+chiTiet:
+  - id: do-vat
+    ten: Hai đô vật
+    x: 59
+    y: 50
+    phong: 2.2
+    loi: Một người gồng mình nhấc, một người chới với, chân đá lên không. Nét mực ở đây đậm hơn hẳn xung quanh.
+  - id: ban-keo
+    ten: Cậu bán kẹo
+    x: 17
+    y: 56
+    phong: 2.8
+    loi: Cậu đeo khay kẹo kéo trước ngực, mắt nhìn đi chỗ khác. Có lẽ cậu đang tìm khách chứ không xem đấu.
+  - id: giay
+    ten: Giày để lại
+    x: 93
+    y: 64
+    phong: 5
+    loi: Hai đôi giày cởi ra, xếp cạnh sân. Không cần vẽ chủ của chúng, bạn vẫn tự đoán được câu chuyện.
+  - id: quat
+    ten: Người che quạt
+    x: 27
+    y: 13
+    phong: 4
+    loi: Ông đội mũ rộng vành, giơ quạt che nửa mặt. Mỗi người xem một dáng, không ai giống ai.
+  - id: nga-nguoi
+    ten: Hai người há miệng
+    x: 88
+    y: 78
+    phong: 3
+    loi: Một người chống tay ngả ra sau, miệng há hốc. Nhìn họ là biết trận đấu đang tới lúc gay cấn.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Ssireum là môn vật cổ truyền của Triều Tiên. Người ta hay thi vào tết Đoan Ngọ, và giải thưởng truyền thống
+      là một con bò.
+    nguon:
+      - ssireum
+  - loai: du-kien
+    chu: Đô vật ngày nay quấn đai ở hông và đùi. Hai người trong tranh không đeo đai ở hông. Họ chỉ quấn một dải vải
+      gai quanh cánh tay rồi vòng qua đùi đối thủ.
+    nguon:
+      - seoul
+  - loai: du-kien
+    chu: Xem vật vui, nhưng hay sinh ẩu đả. Năm 1771, vua Yeongjo ra lệnh phạt 100 trượng ai đấu vật ở chợ. Lệnh cấm
+      chẳng mấy tác dụng.
+    nguon:
+      - seoul
+  - loai: du-kien
+    chu: Bức này nằm trong một tập 25 tranh vẽ đời thường, có cả lớp học, thợ rèn, đám cưới. Năm 1918, viện bảo
+      tàng thời đó mua lại cả tập.
+    nguon:
+      - ency
+
+yNghia:
+  - loai: dien-giai
+    chu: Vòng người kéo mắt bạn vào giữa. Cậu bán kẹo, mấy cái mũ và đôi giày thì kéo ra ngoài, nên tranh không bị
+      đều đều.
+    nguon:
+      - itwiki
+  - loai: dien-giai
+    chu: Trong đám đông có người đội mũ rộng vành, có người để đầu trần, có cả trẻ con. Đứng quanh sân vật, ai cũng như
+      ai.
+    canKiemTra: true
+
+kyThuatTrongTranh:
+  muc-mau-nhat: Mọi thứ dựng bằng nét mực. Màu chỉ là chút nâu hồng ở da mặt và cái khay. Nền không vẽ gì, nên bạn
+    chỉ còn nhìn người.
+
+kyThuatGanDung:
+  - thuy-mac
+  - khoang-trong
+  - net-co-roi
+  - but-phap-tu-do
+
+cauHoiNhanh:
+  hoi: Cậu đứng bên trái đang làm gì?
+  dung: Bán kẹo
+  sai:
+    - Làm trọng tài
+    - Chờ tới lượt vào đấu
+    - Đánh trống cổ vũ
+  giaiThich: Cậu đeo khay kẹo và nhìn ra chỗ khác, người duy nhất không theo dõi trận đấu.
+
+nguon:
+  - id: ency
+    ten: "Bách khoa Văn hóa Hàn Quốc: Tập tranh phong tục của Kim Hong-do (tiếng Hàn)"
+    url: https://encykorea.aks.ac.kr/Article/E0013639
+  - id: seoul
+    ten: "Báo Seoul Shinmun: Sân vật ngày Đoan Ngọ (tiếng Hàn)"
+    url: https://www.seoul.co.kr/news/2008/09/01/20080901026001
+  - id: ssireum
+    ten: "Wikipedia: Ssireum"
+    url: https://en.wikipedia.org/wiki/Ssireum
+  - id: itwiki
+    ten: "IT Wiki (tiếng Hàn): Ssireum (Kim Hong-do)"
+    url: https://itwiki.kr/w/%EC%94%A8%EB%A6%84_(%EA%B9%80%ED%99%8D%EB%8F%84)

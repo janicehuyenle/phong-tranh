@@ -1,0 +1,22 @@
+ten: Sóng ở Matsushima
+tacGia: Tawaraya Sōtatsu
+nam: khoảng thập niên 1620
+truongPhai: rinpa
+viSao:
+  - Bình phong nhiều tấm, dùng nhiều vàng và bạc.
+  - Sóng lặp đi lặp lại thành hoa văn.
+  - Đảo và cây thông giản lược thành mảng màu.
+luuY: Cái tên Matsushima mãi đầu thế kỷ 20 mới có. Có lẽ tranh không vẽ một nơi cụ thể nào.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:SotatsuScreen1.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/SotatsuScreen1.jpg/3840px-SotatsuScreen1.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Bình phong sáu tấm. Sóng trắng và vàng cuộn khắp mặt tranh. Góc phải trên có cây thông xanh, bên trái là một hòn đảo viền nâu.
+nguon:
+  - id: smithsonian
+    ten: "Smithsonian (API mở): Waves at Matsushima"
+    url: https://api.si.edu/openaccess/api/v1.0/content/edanmdm:fsg_F1906.231-232?api_key=DEMO_KEY
+  - id: wiki
+    ten: "Wikipedia: Waves at Matsushima"
+    url: https://en.wikipedia.org/wiki/Waves_at_Matsushima

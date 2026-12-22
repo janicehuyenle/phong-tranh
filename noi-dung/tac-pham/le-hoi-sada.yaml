@@ -1,0 +1,137 @@
+ten: Lễ hội Sada
+tenGoc: The Feast of Sada
+ngonNguGoc: en
+hoaSi: sultan-muhammad
+nam:
+  hienThi: khoảng 1525
+  tu: 1525
+  den: 1525
+
+kichThuoc:
+  cao: 24.1
+  rong: 23
+chatLieu: Màu nước đục, mực, bạc và vàng trên giấy (kích thước phần tranh; cả trang 47 × 31,8 cm)
+noiTrungBay: Bảo tàng Met, New York, Mỹ
+truongPhai: tieu-hoa-ba-tu
+
+kyThuat:
+  - mau-nuoc-duc
+
+mauTuong: "#3b3566"
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/452111
+  tai: https://images.metmuseum.org/CRDImages/is/original/DP107689.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Trang sách rắc vàng. Trong khung, nhà vua ngồi trên thảm giữa bãi cỏ, quanh ông là khách dự tiệc và một đống lửa đỏ
+    rực. Núi đá tím, xanh, hồng trào lên khỏi khung. Phía dưới có dê, hươu, bò và bốn cột chữ Ba Tư.
+
+cauMoDau: Bữa tiệc mừng ngọn lửa đầu tiên của loài người.
+
+quanSat:
+  - hoi: Mọi người đang tụ quanh cái gì?
+    goiY: Tìm chỗ đỏ cam rực nhất.
+  - hoi: Đếm xem có bao nhiêu loài vật.
+    goiY: Nhìn cả trên đỉnh núi, ngoài khung tranh.
+
+chiTiet:
+  - id: ngon-lua
+    ten: Ngọn lửa
+    x: 49
+    y: 61
+    phong: 4.5
+    loi: Mỗi lưỡi lửa là một nét nhỏ. Theo truyện, đây là lần đầu con người biết nhóm lửa.
+  - id: nha-vua
+    ten: Vua Hushang
+    x: 46
+    y: 45
+    phong: 4
+    loi: Ông đội mũ cắm lông, ngồi trên tấm thảm đẹp nhất. Ai cũng quây quanh ông và ngọn lửa.
+  - id: nui-da
+    ten: Núi đá trào khỏi khung
+    x: 48
+    y: 12
+    phong: 3
+    loi: Đá tím, hồng, xanh cuộn lên như đang sống. Khung tranh không giữ nổi chúng.
+  - id: dan-vat
+    ten: Người và đàn vật
+    x: 47
+    y: 73
+    phong: 3.5
+    loi: Truyện cũng kể vua Hushang là người dạy dân nuôi thú. Dê, bò, hươu ở đây đều hiền và ở sát bên người.
+  - id: khach
+    ten: Vị khách áo lông
+    x: 68
+    y: 48
+    phong: 4
+    loi: Áo viền lông thú, tay cầm một quả nhỏ màu đỏ. Từng sợi lông đều được vẽ.
+
+cauChuyen:
+  - loai: giai-thoai
+    chu: Truyện kể rằng vua Hushang gặp một con rắn trên núi. Ông ném đá, đá trượt con rắn, đập vào tảng đá khác và tóe lửa.
+      Thế là con người biết tạo ra lửa.
+    nguon:
+      - sadeh
+      - hushang
+  - loai: du-kien
+    chu: Từ chuyện ấy có lễ hội Sada, mừng lửa giữa mùa đông, 50 ngày trước năm mới của người Iran. Ngày nay vẫn có nơi tổ
+      chức.
+    nguon:
+      - sadeh
+  - loai: du-kien
+    chu: Tranh là một trang trong Sách của các vua (Shahnameh), bộ sử thi lớn của Iran. Cuốn này làm cho vua Tahmasp, có tới
+      258 tranh. Nhiều họa sĩ giỏi nhất triều đình phải cùng làm.
+    nguon:
+      - sach
+      - met
+  - loai: du-kien
+    chu: Năm 1568, cuốn sách được đem tặng vua Ottoman. Tới thế kỷ 20 nó bị tách rời, nên các trang tranh nay tản mác ở nhiều
+      nơi.
+    nguon:
+      - sach
+
+yNghia:
+  - loai: dien-giai
+    chu: Lửa ở đây không chỉ để sưởi. Với người Iran xưa, nó là quà của trời, thắng bóng tối và giá lạnh.
+    nguon:
+      - sadeh
+  - loai: dien-giai
+    chu: Tranh không ký tên. Người ta cho là của Sultan Muhammad vì phong cách giống ông. Các nhà nghiên cứu hay nhắc tới
+      những tảng đá của ông, trông như có mặt người. Thử tìm xem.
+    nguon:
+      - hoa-si
+
+kyThuatTrongTranh:
+  mau-nuoc-duc: Mỗi mảng màu dày và kín, nên áo đỏ, thảm xanh, đá tím nằm sát nhau mà không lem. Người ở xa vẫn rõ như người
+    ở gần.
+
+kyThuatGanDung:
+  - vang-la
+  - nhieu-goc-nhin
+
+cauHoiNhanh:
+  hoi: Trong truyện, lửa được tìm ra như thế nào?
+  dung: Một hòn đá ném trượt con rắn làm tóe lửa
+  sai:
+    - Sét đánh xuống một cái cây
+    - Một con chim mang lửa tới
+    - Nhà vua cọ hai thanh gỗ
+  giaiThich: Vua Hushang ném trượt, hai hòn đá đập vào nhau. Một cú ném hỏng đã đổi đời con người.
+
+nguon:
+  - id: met
+    ten: "The Met (API mở): The Feast of Sada"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/452111
+  - id: sadeh
+    ten: "Wikipedia: Sadeh"
+    url: https://en.wikipedia.org/wiki/Sadeh
+  - id: hushang
+    ten: "Wikipedia: Hushang"
+    url: https://en.wikipedia.org/wiki/Hushang
+  - id: sach
+    ten: "Wikipedia: Shahnameh of Shah Tahmasp"
+    url: https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp
+  - id: hoa-si
+    ten: "Wikipedia: Sultan Mohammed"
+    url: https://en.wikipedia.org/wiki/Sultan_Mohammed

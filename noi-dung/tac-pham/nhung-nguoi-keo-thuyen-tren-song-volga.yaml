@@ -1,0 +1,139 @@
+ten: Những người kéo thuyền trên sông Volga
+tenGoc: Бурлаки на Волге
+ngonNguGoc: ru
+hoaSi: repin
+nam:
+  hienThi: 1870–1873
+  tu: 1870
+  den: 1873
+
+kichThuoc:
+  cao: 131.5
+  rong: 281
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Nga, Saint Petersburg, Nga
+truongPhai: hien-thuc
+
+kyThuat:
+  - phoi-canh-tuyen-tinh
+
+mauTuong: "#5a4630"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg/3840px-Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Mười một người đàn ông rách rưới đi thành hàng trên bãi cát, dây da quàng qua ngực, kéo một chiếc thuyền buồm phía sau.
+    Giữa hàng, một cậu trai áo hồng đứng thẳng lên. Trời sáng, sông rộng.
+
+cauMoDau: Mười một người đàn ông làm thay việc của động cơ.
+
+quanSat:
+  - hoi: Trong hàng người này, ai khác hẳn những người còn lại?
+    goiY: Tìm chỗ sáng màu nhất.
+  - hoi: Phía xa có một thứ có thể làm thay việc của họ. Đó là gì?
+    goiY: Nhìn sát chân trời bên phải, có một vệt khói.
+
+chiTiet:
+  - id: kanin
+    ten: Người dẫn đầu
+    x: 21
+    y: 37
+    phong: 4
+    loi: Tên ông là Kanin, từng là linh mục. Repin quý ông nhất và thấy ở ông vẻ điềm tĩnh của một vị thánh.
+  - id: cau-trai
+    ten: Cậu trai áo hồng
+    x: 43
+    y: 39
+    phong: 3.5
+    loi: Mọi người cúi, cậu ngẩng. Tay cậu níu dây da trên ngực như muốn gỡ nó ra.
+  - id: nguoi-cuoi
+    ten: Người cuối hàng
+    x: 65
+    y: 52
+    phong: 3.5
+    loi: Đầu gục, tay buông thõng. Người này như sắp rời hẳn khỏi hàng.
+  - id: tau-hoi
+    ten: Con tàu hơi nước
+    x: 92
+    y: 46
+    phong: 6
+    loi: Nhỏ xíu, có khói. Máy móc đã có rồi, mà người vẫn phải kéo.
+  - id: la-co
+    ten: Lá cờ
+    x: 78.5
+    y: 7
+    phong: 6
+    loi: Cờ Nga treo ngược trên đỉnh cột buồm. Chi tiết nhỏ ấy làm cảnh tượng thêm bất an.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Tiếng Nga gọi họ là "burlak", người kéo thuyền thuê theo mùa. Họ kéo thuyền ngược dòng bằng dây quàng qua người. Đầu
+      thế kỷ 19, sông Volga và sông Oka có chừng 600.000 người làm nghề này.
+    nguon:
+      - burlak
+      - wiki
+  - loai: du-kien
+    chu: Repin thấy họ lần đầu ở gần Saint Petersburg. Năm 1870 ông tới tận sông Volga, sống gần họ và vẽ phác từng người.
+      Trong số đó có một cựu lính, một cựu linh mục và một họa sĩ.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tìm người chịu làm mẫu không dễ, dù có trả tiền. Nhiều người tin rằng hình bị vẽ lên giấy thì hồn sẽ lìa khỏi xác.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Lúc đầu ông định vẽ người đi chơi vui vẻ bên cạnh những người kéo thuyền. Càng quen họ, ông càng bỏ dần ý ấy và chỉ
+      giữ lại họ.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Người mua bức tranh về cảnh khổ này lại là một hoàng tử, con trai của Sa hoàng.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Nhà văn Dostoyevsky mừng vì trong tranh không ai kêu lên "hãy thương tôi". Họ chỉ là những người kéo thuyền. Chính
+      vì thế mà người xem thấy mình mắc nợ họ.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Cậu trai áo hồng được xem là người duy nhất chưa chịu khuất phục.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Không phải ai cũng khen. Có họa sĩ cùng thời nói một chiếc thuyền phải cần tới hàng trăm người kéo, chứ không phải
+      mười một.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  phoi-canh-tuyen-tinh: Người đi đầu cao gần nửa bức tranh, người cuối nhỏ hẳn. Đường nối các mái đầu dắt mắt bạn từ trái
+    sang phải, tới tận chiếc thuyền.
+
+kyThuatGanDung:
+  - phoi-canh-khong-khi
+  - chiaroscuro
+  - but-phap-tu-do
+
+cauHoiNhanh:
+  hoi: Chi tiết nào cho thấy việc kéo thuyền bằng sức người đã lỗi thời?
+  dung: Con tàu hơi nước ở phía xa
+  sai:
+    - Chiếc giỏ nằm trên bãi cát
+    - Cánh buồm trắng bên trái
+    - Tảng đá giữa bãi
+  giaiThich: Repin vẽ nó nhỏ xíu ở chân trời, nhưng vệt khói thì không lẫn được.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Barge Haulers on the Volga"
+    url: https://en.wikipedia.org/wiki/Barge_Haulers_on_the_Volga
+  - id: burlak
+    ten: "Wikipedia: Burlak"
+    url: https://en.wikipedia.org/wiki/Burlak
+  - id: repin
+    ten: "Wikipedia: Ilya Repin"
+    url: https://en.wikipedia.org/wiki/Ilya_Repin

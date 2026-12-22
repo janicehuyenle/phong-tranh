@@ -1,0 +1,135 @@
+ten: Chân dung Madeleine
+tenGoc: Portrait d'une femme noire
+ngonNguGoc: fr
+hoaSi: benoist
+nam:
+  hienThi: "1800"
+  tu: 1800
+  den: 1800
+
+kichThuoc:
+  cao: 81
+  rong: 65
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Louvre, Paris, Pháp
+truongPhai: tan-co-dien
+
+kyThuat:
+  - chiaroscuro
+
+mauTuong: "#26364a"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Portrait_d%27une_femme_noire_-_Marie-Guillemine_Benoist_Mus%C3%A9e_du_Louvre_Peintures_INV_2508.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Portrait_d%27une_femme_noire_-_Marie-Guillemine_Benoist_Mus%C3%A9e_du_Louvre_Peintures_INV_2508.jpg/3840px-Portrait_d%27une_femme_noire_-_Marie-Guillemine_Benoist_Mus%C3%A9e_du_Louvre_Peintures_INV_2508.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ da đen ngồi trên ghế phủ vải xanh, quay đầu nhìn thẳng vào người xem. Cô đội khăn trắng, đeo khuyên tai
+    vàng. Váy trắng thắt dây đỏ, trễ xuống để lộ một bên ngực. Nền trống màu be.
+
+cauMoDau: Cô nhìn thẳng vào bạn. Người ta mất hơn 200 năm mới hỏi tên cô.
+
+quanSat:
+  - hoi: Bạn đọc được gì trong ánh mắt này?
+    goiY: Cô không cười, cũng không tránh đi.
+  - hoi: Tìm ba màu xanh, trắng, đỏ.
+    goiY: Ghế, váy, và dây thắt lưng.
+
+chiTiet:
+  - id: anh-mat
+    ten: Ánh mắt
+    x: 43
+    y: 24
+    phong: 4
+    loi: Người cô nghiêng sang bên, mắt lại nhìn thẳng. Vệt sáng nhẹ trên trán và sống mũi làm khuôn mặt có khối.
+  - id: khan
+    ten: Khăn đội đầu
+    x: 41
+    y: 12
+    phong: 3
+    loi: Khăn trắng gấp nhiều lớp, sáng nhất trong tranh. Nó làm nổi hẳn màu da của cô.
+  - id: khuyen-tai
+    ten: Khuyên tai
+    x: 29.5
+    y: 28
+    phong: 7
+    loi: Một vòng vàng mảnh. Theo bảo tàng Louvre, nó có lẽ nhắc rằng cô từng là nô lệ.
+  - id: day-do
+    ten: Sợi dây đỏ
+    x: 47
+    y: 74
+    phong: 4.5
+    loi: Chỉ một chút đỏ. Cùng váy trắng và vải xanh, nó gợi tới ba màu cờ của Cách mạng Pháp.
+  - id: chu-ky
+    ten: Chữ ký
+    x: 95
+    y: 75.5
+    phong: 6
+    loi: Họa sĩ ký cả họ cha mẹ lẫn họ chồng, "Laville Leroulx, f. Benoist". Chữ "f." là "vợ của".
+
+cauChuyen:
+  - loai: du-kien
+    chu: Pháp bãi bỏ chế độ nô lệ năm 1794. Năm 1802, Napoléon cho lập lại. Bức này ra đời năm 1800, đúng vào khoảng ngắn
+      ngủi ở giữa.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Khi ra mắt ở Salon, triển lãm lớn của Paris, tranh chỉ mang tên "Chân dung một phụ nữ da đen", bằng một từ nay bị coi
+      là miệt thị. Không ai ghi tên cô.
+    nguon:
+      - wiki
+      - frwiki
+  - loai: du-kien
+    chu: Tên "Madeleine" mới được gắn vào năm 2019. Em chồng của họa sĩ từng đưa một người hầu tên này từ đảo Guadeloupe về
+      Pháp.
+    nguon:
+      - wiki
+      - frwiki
+  - loai: du-kien
+    chu: Nhưng chưa ai chắc cô gái trong tranh chính là Madeleine. Một chuyên gia của Louvre nghi ngờ điều đó, nên bảo tàng
+      vẫn giữ tên "Chân dung một phụ nữ da đen".
+    nguon:
+      - frwiki
+      - louvre
+
+yNghia:
+  - loai: dien-giai
+    chu: Thời ấy, phụ nữ da đen thường chỉ xuất hiện như người hầu bên cạnh một bà chủ da trắng. Ở đây cô ngồi một mình, trên
+      ghế sang, theo đúng kiểu chân dung của người giàu. Louvre thấy trong đó vẻ đẹp và phẩm giá.
+    nguon:
+      - wiki
+      - louvre
+  - loai: dien-giai
+    chu: Người khác lại thấy khó xử. Cô không có tên, và bên ngực trần là điều không ai vẽ trong chân dung một quý bà. Bức
+      tranh tôn vinh cô, hay dùng cô để khoe tài? Tới nay vẫn còn tranh cãi.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  chiaroscuro: Sáng tối đi rất êm trên vai, cánh tay và gò má, nên thân hình tròn đầy như tượng. Nền sáng trơn làm đường viền
+    càng rõ.
+
+kyThuatGanDung:
+  - men-son-dau
+  - sfumato
+  - khoang-trong
+
+cauHoiNhanh:
+  hoi: Bức tranh được vẽ vào thời điểm nào?
+  dung: Giữa lúc nước Pháp vừa bỏ chế độ nô lệ và trước khi lập lại
+  sai:
+    - Một trăm năm trước Cách mạng Pháp
+    - Sau khi Napoléon qua đời
+    - Trong Thế chiến thứ nhất
+  giaiThich: Chế độ nô lệ bị bỏ năm 1794 và lập lại năm 1802. Tranh vẽ năm 1800.
+
+nguon:
+  - id: louvre
+    ten: "Bảo tàng Louvre: Portrait d'une femme noire"
+    url: https://www.louvre.fr/decouvrir/les-parcours-de-visite/chefs-d-oeuvre-du-louvre/portrait-d-une-femme-noire-portrait-de-madeleine
+  - id: wiki
+    ten: "Wikipedia: Portrait of Madeleine"
+    url: https://en.wikipedia.org/wiki/Portrait_of_Madeleine
+  - id: frwiki
+    ten: "Wikipedia (tiếng Pháp): Portrait de Madeleine"
+    url: https://fr.wikipedia.org/wiki/Portrait_de_Madeleine

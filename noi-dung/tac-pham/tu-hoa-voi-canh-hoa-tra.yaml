@@ -1,0 +1,131 @@
+ten: Tự họa với cành hoa trà
+tenGoc: Selbstbildnis mit Kamelienzweig
+ngonNguGoc: de
+hoaSi: modersohn-becker
+nam:
+  hienThi: 1906–1907
+  tu: 1906
+  den: 1907
+
+kichThuoc:
+  cao: 61.5
+  rong: 30.5
+chatLieu: Sơn dầu
+noiTrungBay: Bảo tàng Folkwang, Essen, Đức
+truongPhai: bieu-hien
+
+kyThuat:
+  - but-phap-tu-do
+
+mauTuong: "#1f4a50"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Paula_Modersohn-Becker_-_Selbstbildnis_mit_Kamelienzweig_%28ca._1907%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/7c/Paula_Modersohn-Becker_-_Selbstbildnis_mit_Kamelienzweig_%28ca._1907%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Chân dung hẹp và cao của một phụ nữ tóc nâu, mắt to thẫm, môi đỏ hơi cười, đeo chuỗi hạt lớn. Trước ngực cô là một
+    cành lá xanh. Mặt chìm trong bóng, nền xanh ngọc sáng.
+
+cauMoDau: Cô mỉm cười, tay giữ một cành lá xanh, vài tháng trước khi mất.
+
+quanSat:
+  - hoi: Phần nào sáng hơn, khuôn mặt hay nền phía sau?
+    goiY: Chân dung thường làm ngược lại.
+  - hoi: Tìm bông hoa trên cành hoa trà.
+    goiY: Đếm lá trước đã.
+
+chiTiet:
+  - id: doi-mat
+    ten: Đôi mắt
+    x: 60
+    y: 24
+    phong: 3
+    loi: Mắt vẽ to hơn thật, quầng đỏ sẫm quanh mắt. Hai mắt không hẳn đều nhau, nên gương mặt có vẻ sống.
+  - id: canh-la
+    ten: Cành hoa trà
+    x: 51
+    y: 68
+    phong: 2
+    loi: Chỉ có sáu chiếc lá, không có hoa nào. Lá dày, xanh thẫm, mỗi chiếc chỉ vài nhát cọ.
+  - id: chuoi-hat
+    ten: Chuỗi hạt
+    x: 48
+    y: 52
+    phong: 2.8
+    loi: Những hạt to và tròn, vẽ gọn như trẻ con vẽ. Cô bỏ bớt chi tiết để chỉ còn hình khối.
+  - id: nen-xanh
+    ten: Nền xanh
+    x: 91
+    y: 24
+    phong: 3
+    loi: Vệt cọ xanh ngọc còn nguyên. Ánh sáng dường như tới từ phía sau lưng cô.
+  - id: chu-ky
+    ten: Ba chữ cái
+    x: 12
+    y: 96.5
+    phong: 4.5
+    loi: P.M.B., tên viết tắt của cô. Năm 1906 cô từng viết rằng không biết phải ký tên mình thế nào nữa.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Paula Modersohn-Becker là người Đức. Năm 1906, cô để chồng ở lại quê, một mình sang Paris vẽ. Cô viết cho chị rằng mình
+      đang trở thành một ai đó, và đây là quãng đời hạnh phúc nhất.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Ở bảo tàng Louvre, cô mê những bức chân dung xác ướp Ai Cập, vẽ gương mặt người chết với đôi mắt mở to. Các tranh tự
+      họa sau đó của cô mang dấu vết ấy.
+    nguon:
+      - dewiki
+      - obelisk
+  - loai: du-kien
+    chu: Tháng 11 năm 1907 cô sinh con gái. Mười tám ngày sau cô mất, mới 31 tuổi. Đây được coi là bức tự họa cuối cùng.
+    nguon:
+      - wiki
+      - dewiki
+  - loai: du-kien
+    chu: Lúc sống cô bán được rất ít tranh. Thời Đức Quốc xã, tranh của cô bị coi là "suy đồi" và bị gỡ khỏi các bảo tàng. Ngày
+      nay cô được xem là người mở đường cho tranh Biểu hiện.
+    nguon:
+      - wiki
+      - dewiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Có người đọc cành lá xanh là vòng đời, nở rồi tàn, sống rồi chết.
+    nguon:
+      - obelisk
+  - loai: dien-giai
+    chu: Đừng vội đọc đây là lời từ biệt. Khi vẽ, cô không thể biết mình sắp mất. Nụ cười nhẹ kia có thể chỉ là của một người
+      vừa tìm thấy mình.
+    canKiemTra: true
+
+kyThuatTrongTranh:
+  but-phap-tu-do: Nhìn nền xanh và mép áo. Nét cọ thô, để lộ, không vuốt nhẵn. Cô còn hay cào lên lớp sơn ướt cho mặt tranh
+    ráp hơn.
+
+kyThuatGanDung:
+  - impasto
+  - net-co-roi
+  - tempera
+
+cauHoiNhanh:
+  hoi: Loại tranh cổ nào đã ảnh hưởng tới những bức tự họa như thế này?
+  dung: Chân dung xác ướp Ai Cập
+  sai:
+    - Bích họa trên trần nhà thờ
+    - Tranh mực Trung Quốc
+    - Tranh khắc gỗ Đông Hồ
+  giaiThich: Cô vẽ lại chúng ở Louvre. Đôi mắt to, cái nhìn thẳng là dấu vết còn lại.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Paula Modersohn-Becker"
+    url: https://en.wikipedia.org/wiki/Paula_Modersohn-Becker
+  - id: dewiki
+    ten: "Wikipedia (tiếng Đức): Paula Modersohn-Becker"
+    url: https://de.wikipedia.org/wiki/Paula_Modersohn-Becker
+  - id: obelisk
+    ten: "Obelisk Art History: Self-portrait with a camellia branch"
+    url: https://www.arthistoryproject.com/artists/paula-modersohn-becker/self-portrait-with-a-camellia-branch/

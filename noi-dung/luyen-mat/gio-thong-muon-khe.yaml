@@ -1,0 +1,25 @@
+ten: Gió thông muôn khe
+tacGia: Lý Đường (Li Tang)
+nam: "1124"
+truongPhai: son-thuy
+truongPhaiGanDung:
+  - thuy-mac-nhat-ban
+  - joseon
+viSao:
+  - Ngọn núi lớn đứng giữa, choán gần hết tranh.
+  - Mặt đá đầy những vết như bị rìu chém.
+  - Mây quấn ngang sườn núi, suối chảy dưới rừng thông.
+luuY: Lối vẽ đá này gọi là "nét rìu bổ". Lý Đường giấu chữ ký trên một ngọn núi nhỏ.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/f3/Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ngọn núi đá đồ sộ giữa tranh, cây rậm trên đỉnh, mây sáng vắt ngang sườn. Dưới chân núi là rừng thông và dòng suối. Lụa đã ngả nâu sẫm.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Li Tang (painter)"
+    url: https://en.wikipedia.org/wiki/Li_Tang_(painter)
+  - id: son-thuy
+    ten: "Wikipedia: Shan shui"
+    url: https://en.wikipedia.org/wiki/Shan_shui

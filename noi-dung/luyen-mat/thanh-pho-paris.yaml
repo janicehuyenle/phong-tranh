@@ -1,0 +1,25 @@
+ten: Thành phố Paris
+tacGia: Robert Delaunay
+nam: 1910–1912
+truongPhai: lap-the
+truongPhaiGanDung:
+  - truu-tuong
+  - bieu-hien
+viSao:
+  - Người, nhà và trời đều vỡ thành những ô nhỏ.
+  - Vẫn nhận ra tháp Eiffel đỏ bên phải và chiếc cầu bên trái.
+  - Người và nền trộn vào nhau, không rõ ai đứng trước.
+luuY: Ba người phụ nữ ở giữa nhắc tới Ba nữ thần duyên dáng, đề tài rất cổ. Delaunay đặt họ vào một thành phố hiện đại.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Robert_Delaunay,_1912,_La_Ville_de_Paris,_oil_on_canvas,_267_%C3%97_406_cm,_Mus%C3%A9e_National_d%27Art_Moderne.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Robert_Delaunay%2C_1912%2C_La_Ville_de_Paris%2C_oil_on_canvas%2C_267_%C3%97_406_cm%2C_Mus%C3%A9e_National_d%27Art_Moderne.jpg/3840px-Robert_Delaunay%2C_1912%2C_La_Ville_de_Paris%2C_oil_on_canvas%2C_267_%C3%97_406_cm%2C_Mus%C3%A9e_National_d%27Art_Moderne.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ba phụ nữ khỏa thân đứng giữa những ô màu xanh, hồng, trắng. Bên phải là tháp Eiffel đỏ vỡ mảnh, bên trái là sông, cầu và thuyền.
+nguon:
+  - id: frwiki
+    ten: "Wikipedia (tiếng Pháp): La Ville de Paris"
+    url: https://fr.wikipedia.org/wiki/La_Ville_de_Paris
+  - id: wiki
+    ten: "Wikipedia: Robert Delaunay"
+    url: https://en.wikipedia.org/wiki/Robert_Delaunay

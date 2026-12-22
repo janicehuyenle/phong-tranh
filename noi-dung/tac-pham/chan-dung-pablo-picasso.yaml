@@ -1,0 +1,126 @@
+ten: Chân dung Pablo Picasso
+tenGoc: Portrait of Pablo Picasso
+ngonNguGoc: en
+hoaSi: juan-gris
+nam:
+  hienThi: "1912"
+  tu: 1912
+  den: 1912
+
+kichThuoc:
+  cao: 93.3
+  rong: 74.3
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Viện Nghệ thuật Chicago, Mỹ
+truongPhai: lap-the
+
+kyThuat:
+  - hinh-hoc
+  - nhieu-goc-nhin
+
+mauTuong: "#2c4560"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg/3840px-Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người đàn ông ngồi, dựng bằng những mảng xanh, xám, nâu cắt cạnh. Khuôn mặt vỡ thành nhiều mặt phẳng. Tay
+    ông cầm bảng màu có bốn vệt xanh, vàng, đen, đỏ.
+
+cauMoDau: Một họa sĩ trẻ vẽ thần tượng, bằng chính cách vẽ của thần tượng.
+
+quanSat:
+  - hoi: Bạn có tìm được hai con mắt không?
+    goiY: Chúng không nằm ngang nhau.
+  - hoi: Nghề của người này là gì?
+    goiY: Nhìn vật ông cầm trong tay.
+
+chiTiet:
+  - id: khuon-mat
+    ten: Khuôn mặt
+    x: 28
+    y: 24
+    phong: 3
+    loi: Mỗi nửa mặt như được nhìn từ một chỗ đứng khác. Ghép lại thì vẫn ra một người đang nhìn bạn.
+  - id: bang-mau
+    ten: Bảng màu
+    x: 79
+    y: 65
+    phong: 3
+    loi: Bốn vệt xanh, vàng, đỏ, đen. Đây là chỗ màu tươi nhất trong cả bức.
+  - id: cuc-ao
+    ten: Hàng cúc áo
+    x: 32
+    y: 57
+    phong: 3
+    loi: Mỗi chiếc cúc nửa tròn nửa nhọn. Tới cả cái cúc cũng bị bẻ góc.
+  - id: loi-de-tang
+    ten: Lời đề tặng
+    x: 92
+    y: 95.5
+    phong: 5
+    loi: Góc này ghi "Hommage à Pablo Picasso", nghĩa là "Kính tặng Pablo Picasso", rồi tới chữ ký Juan Gris.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Pablo Picasso và Georges Braque là hai người khởi xướng Lập thể. Juan Gris cũng là người Tây Ban Nha sang Paris,
+      kết bạn với Picasso và coi ông là thầy.
+    nguon:
+      - gris
+      - tate
+  - loai: du-kien
+    chu: Gris mới vẽ nghiêm túc từ năm 1911, trước đó ông vẽ tranh châm biếm cho báo. Năm 1912, ông lần đầu gửi tranh dự
+      một triển lãm lớn ở Paris, và đó là bức này.
+    nguon:
+      - gris
+  - loai: giai-thoai
+    chu: Tình cảm ấy có vẻ không trọn vẹn. Nhà văn Gertrude Stein, bạn của cả hai, kể rằng Gris là người duy nhất mà
+      Picasso mong cho biến đi.
+    nguon:
+      - gris
+
+yNghia:
+  - loai: dien-giai
+    chu: Gris vẽ Picasso ngồi ngay ngắn, cài cúc cổ cao, choán gần hết bức tranh. Ông không mặc cho Picasso áo choàng
+      của thợ vẽ. Có người xem đó là dấu hiệu của sự kính trọng.
+    nguon:
+      - artstory
+  - loai: dien-giai
+    chu: Tranh của Picasso và Braque hồi đó khó nhận ra hình. Gris thì rõ ràng, ngăn nắp hơn. Ông vừa cảm ơn thầy, vừa
+      cho thấy mình có lối đi riêng.
+    nguon:
+      - gris
+      - artstory
+
+kyThuatTrongTranh:
+  hinh-hoc: Những đường chéo chạy khắp tranh, từ nền tường qua vai xuống tay áo. Người và nền như cùng cắt ra từ một tấm.
+  nhieu-goc-nhin: Mắt, mũi, miệng nằm trên các mặt phẳng nghiêng khác nhau, như thể bạn vừa đi vừa nhìn ông.
+
+kyThuatGanDung:
+  - net-co-roi
+  - chiaroscuro
+  - but-phap-tu-do
+
+cauHoiNhanh:
+  hoi: Vì sao Juan Gris vẽ bức này?
+  dung: Để tỏ lòng kính trọng Picasso
+  sai:
+    - Để chế giễu Picasso
+    - Vì Picasso đặt ông vẽ
+    - Để dạy học trò về Lập thể
+  giaiThich: Ở góc dưới bên phải, ông viết rõ lời đề tặng Picasso.
+
+nguon:
+  - id: amica
+    ten: "Thư viện AMICA: hồ sơ do Viện Nghệ thuật Chicago cung cấp"
+    url: https://amica.davidrumsey.com/amico449586-5537.html
+  - id: gris
+    ten: "Wikipedia: Juan Gris"
+    url: https://en.wikipedia.org/wiki/Juan_Gris
+  - id: artstory
+    ten: "The Art Story: Juan Gris"
+    url: https://www.theartstory.org/artist/gris-juan/
+  - id: tate
+    ten: "Tate: Cubism"
+    url: https://www.tate.org.uk/art/art-terms/c/cubism

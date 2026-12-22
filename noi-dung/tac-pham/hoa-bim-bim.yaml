@@ -1,0 +1,129 @@
+ten: Hoa bìm bìm
+tenGoc: 朝顔図屏風
+ngonNguGoc: ja
+hoaSi: suzuki-kiitsu
+nam:
+  hienThi: đầu thế kỷ 19
+  tu: 1800
+  den: 1833
+
+kichThuoc:
+  cao: 178.3
+  rong: 379.7
+chatLieu: Mực, màu và vàng lá trên giấy, một trong hai bình phong sáu tấm
+noiTrungBay: Bảo tàng Met, New York, Mỹ
+truongPhai: rinpa
+
+kyThuat:
+  - vang-la
+
+mauTuong: "#1d2f6b"
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/48982
+  tai: https://images.metmuseum.org/CRDImages/as/original/DT1588.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Bình phong sáu tấm nền vàng. Dây bìm bìm lá xanh, hoa xanh lam thẫm bò thành những vòng cong khắp mặt tranh. Không có
+    giàn, không có đất.
+
+cauMoDau: Hoa chỉ nở một buổi sáng, ở đây thì nở mãi.
+
+quanSat:
+  - hoi: Dây hoa này bám vào đâu?
+    goiY: Tìm cái giàn. Tìm mặt đất.
+  - hoi: Các bông hoa có giống hệt nhau không?
+    goiY: So màu xanh của chúng, rồi so hướng chúng quay mặt.
+
+chiTiet:
+  - id: bong-hoa
+    ten: Một bông nở
+    x: 28.7
+    y: 59.5
+    phong: 7
+    loi: Giữa hoa trắng, từ đó tỏa ra những vệt sáng như ngôi sao. Mép hoa tròn, gần như không có viền.
+  - id: hoa-nghieng
+    ten: Bông nhìn nghiêng
+    x: 57.8
+    y: 44
+    phong: 6
+    loi: Quay ngang ra thì thấy cả cái ống trắng dài. Bông thì ngửa, bông thì nghiêng, nên cả khóm như đang cựa mình.
+  - id: tua-day
+    ten: Tua dây leo
+    x: 8
+    y: 80
+    phong: 4.5
+    loi: Lá nhỏ dần, tua cuốn mảnh như sợi chỉ. Ngoài rìa thưa thớt để phần giữa càng rậm.
+  - id: nu-hoa
+    ten: Nụ hoa
+    x: 61.8
+    y: 44
+    phong: 8
+    loi: Nụ xoắn nhọn như đầu cây bút. Có lẽ sáng mai sẽ tới lượt nó.
+  - id: chu-ky
+    ten: Chữ ký
+    x: 97.7
+    y: 54
+    phong: 6
+    loi: Chữ ký và con dấu đỏ của Kiitsu nằm nép ở mép phải.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Người Nhật gọi bìm bìm là "asagao", tức "gương mặt buổi sáng". Hoa nở từ sớm, tới chiều đã khép.
+    nguon:
+      - hoa
+      - ten-hoa
+  - loai: du-kien
+    chu: Thời Kiitsu sống, dân thành phố mê trồng bìm bìm trong chậu. Người ta thi nhau tìm màu lạ, cỡ lạ. Tới nay mùa hè ở
+      Tokyo vẫn có chợ hoa bìm bìm.
+    nguon:
+      - hoa
+  - loai: du-kien
+    chu: Kiitsu nối dòng Rinpa, lối vẽ đã có trước ông hai trăm năm. Rất lâu người ta chỉ coi ông là một họa sĩ nhỏ của phái
+      này. Gần đây ông mới được nhìn nhận lại.
+    nguon:
+      - kiitsu
+  - loai: du-kien
+    chu: Đây là một cặp bình phong, mỗi cái rộng gần 3,8 mét. Ảnh bạn đang xem là một cái.
+    nguon:
+      - met
+
+yNghia:
+  - loai: dien-giai
+    chu: Nhớ Hoa diên vĩ của Kōrin không? Cũng nền vàng, hoa xanh, lá xanh, cũng không có đất. Nhưng diên vĩ đứng thẳng thành
+      hàng, còn bìm bìm thì xoáy cuộn khắp nơi.
+    canKiemTra: true
+  - loai: dien-giai
+    chu: Một loài hoa mau tàn đặt trên nền vàng, thứ không phai. Cái chóng qua được giữ lại.
+    canKiemTra: true
+
+kyThuatTrongTranh:
+  vang-la: Vàng lá phủ kín, không có trời hay tường. Trên nền ấy, màu xanh lam gần như bật ra khỏi bình phong.
+
+kyThuatGanDung:
+  - mau-nuoc-duc
+  - khoang-trong
+  - muc-mau-nhat
+
+cauHoiNhanh:
+  hoi: Tên tiếng Nhật của hoa bìm bìm có nghĩa là gì?
+  dung: Gương mặt buổi sáng
+  sai:
+    - Ngôi sao xanh
+    - Chiếc kèn vàng
+    - Dây leo nhà chùa
+  giaiThich: Hoa nở từ sáng sớm rồi khép lại trong ngày.
+
+nguon:
+  - id: met
+    ten: "The Met (API mở): Morning Glories"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/48982
+  - id: kiitsu
+    ten: "Wikipedia: Suzuki Kiitsu"
+    url: https://en.wikipedia.org/wiki/Suzuki_Kiitsu
+  - id: hoa
+    ten: "Wikipedia: Ipomoea nil"
+    url: https://en.wikipedia.org/wiki/Ipomoea_nil
+  - id: ten-hoa
+    ten: "Wiktionary: 朝顔"
+    url: https://en.wiktionary.org/wiki/朝顔

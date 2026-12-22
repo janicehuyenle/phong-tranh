@@ -1,0 +1,25 @@
+ten: Đời sống vợ chồng
+tacGia: Roger de La Fresnaye
+nam: "1913"
+truongPhai: lap-the
+truongPhaiGanDung:
+  - bieu-hien
+  - hau-an-tuong
+viSao:
+  - Người và đồ vật đều gọt thành khối có cạnh.
+  - Ngón tay trông giống hệt chồng sách.
+  - Mặt bàn và tờ giấy dựng lên, như sắp trượt khỏi tranh.
+luuY: Chồng mặc com lê, có tờ báo trên đùi. Vợ thì khỏa thân, nằm mơ màng. Bảo tàng Barnes nhận xét rằng tranh gói gọn khuôn mẫu nam nữ thời ấy.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Roger_de_La_Fresnaye_-_Married_Life_%28La_Vie_conjugale%29_-_BF971_-_Barnes_Foundation.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Roger_de_La_Fresnaye_-_Married_Life_%28La_Vie_conjugale%29_-_BF971_-_Barnes_Foundation.jpg/3840px-Roger_de_La_Fresnaye_-_Married_Life_%28La_Vie_conjugale%29_-_BF971_-_Barnes_Foundation.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Người đàn ông mặc com lê sẫm màu ngồi cạnh một phụ nữ khỏa thân nằm dựa. Quanh họ là sách, giấy, mấy quả màu vàng xanh và chiếc bàn tròn, đều gọt thành khối.
+nguon:
+  - id: barnes
+    ten: "Barnes Foundation: Married Life"
+    url: https://prints.barnesfoundation.org/detail/513782/de-la-fresnaye-married-life-la-vie-conjugale-1913
+  - id: wiki
+    ten: "Wikipedia: Roger de La Fresnaye"
+    url: https://en.wikipedia.org/wiki/Roger_de_La_Fresnaye

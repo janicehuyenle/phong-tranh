@@ -1,0 +1,18 @@
+ten: Kim Hong-do
+namChu: 1745 – sau 1805
+
+tieuSu:
+  - loai: du-kien
+    chu: Bút hiệu Danwon. Ông học vẽ từ nhỏ, 21 tuổi đã vào viện họa của triều đình Joseon và từng vẽ chân dung cho vua. Nhưng
+      người đời sau nhớ ông nhất nhờ tranh vẽ người thường làm lụng, vui chơi.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Cuối đời ông nghèo và cô đơn. Không ai biết chắc ông mất năm nào.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Kim Hongdo"
+    url: https://en.wikipedia.org/wiki/Kim_Hong-do

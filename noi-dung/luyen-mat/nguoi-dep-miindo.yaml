@@ -1,0 +1,24 @@
+ten: Người đẹp (Miindo)
+tacGia: Không rõ tác giả
+nam: thế kỷ 19
+truongPhai: joseon
+truongPhaiGanDung:
+  - ukiyo-e
+viSao:
+  - Áo ngắn, váy phồng rộng là hanbok, trang phục Triều Tiên.
+  - Nét mực mảnh, màu nhạt trên nền để trống.
+  - Chỉ dải nơ đỏ và tóc đen là đậm.
+luuY: Tranh mỹ nhân Nhật thường mặc kimono có hoa văn dày, tay áo dài. Ở đây váy gần như trơn. "Miindo" nghĩa là tranh người đẹp, nên nhiều bức cùng mang tên này.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Miindo_%28Standing_Beauty%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/3/3c/Miindo_%28Standing_Beauty%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ đứng nghiêng đầu, hai tay sửa búi tóc đen lớn. Áo ngắn màu vàng, dải nơ đỏ, váy trắng ngà phồng rộng.
+nguon:
+  - id: commons
+    ten: "Wikimedia Commons: hồ sơ bức tranh"
+    url: https://commons.wikimedia.org/wiki/File:Miindo_(Standing_Beauty).jpg
+  - id: hoi-hoa
+    ten: "Wikipedia: Korean painting"
+    url: https://en.wikipedia.org/wiki/Korean_painting
