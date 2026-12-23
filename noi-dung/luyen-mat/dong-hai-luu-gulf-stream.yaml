@@ -1,0 +1,33 @@
+ten: Dòng hải lưu Gulf Stream
+tacGia: Winslow Homer
+nam: 1899, sửa thêm đến 1906
+
+truongPhai: hien-thuc
+truongPhaiGanDung:
+  - lang-man
+
+viSao:
+  - Người lao động bình thường gặp nạn, không phải anh hùng hay thần thánh.
+  - Biển, thuyền và cá mập đúng như người từng đi biển thấy.
+  - "Cảm xúc nén lại: người đàn ông nằm chống tay, không kêu cứu."
+luuY: Biển động dễ làm bạn nghĩ tới Lãng mạn. Hãy nhìn thái độ của người trong tranh. Khi có người
+  hỏi chuyện gì xảy ra tiếp, Homer bực mình đáp rằng anh ấy sẽ được cứu.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Gulf_Stream_MET_DP140858.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/The_Gulf_Stream_MET_DP140858.jpg/3840px-The_Gulf_Stream_MET_DP140858.jpg
+  giayPhep: CC0
+  ghiCong: The Metropolitan Museum of Art, Wikimedia Commons
+  moTa: Một người đàn ông da đen nằm chống tay trên chiếc thuyền nhỏ gãy cột buồm, giữa sóng xanh
+    thẫm. Cá mập bơi quanh. Xa bên phải là vòi rồng, xa bên trái là bóng một con tàu.
+
+nguon:
+  - id: met
+    ten: The Metropolitan Museum of Art (dữ liệu mở)
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/11122
+  - id: wiki
+    ten: "Wikipedia: The Gulf Stream (painting)"
+    url: https://en.wikipedia.org/wiki/The_Gulf_Stream_(painting)
+  - id: homer
+    ten: "Wikipedia: Winslow Homer"
+    url: https://en.wikipedia.org/wiki/Winslow_Homer

@@ -1,0 +1,22 @@
+ten: J. M. W. Turner
+nam:
+  sinh: 1775
+  mat: 1851
+sinhTai: London, Anh
+
+tieuSu:
+  - loai: du-kien
+    chu: Con một người thợ cắt tóc. Cha ông treo tranh của cậu con trai trong cửa tiệm để bán, giá một
+      shilling. 14 tuổi ông đã vào học Viện Hàn lâm Hoàng gia.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Càng về già ông vẽ càng nhòe, chỉ còn ánh sáng và hơi nước. Nhiều người thời đó không ưa. Monet
+      và các họa sĩ Ấn tượng thì học được nhiều từ ông.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: J. M. W. Turner"
+    url: https://en.wikipedia.org/wiki/J._M._W._Turner

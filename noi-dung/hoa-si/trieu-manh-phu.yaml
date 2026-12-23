@@ -1,0 +1,26 @@
+ten: Triệu Mạnh Phủ (Zhao Mengfu)
+nam:
+  sinh: 1254
+  mat: 1322
+sinhTai: Ngô Hưng (nay là Hồ Châu), Trung Quốc
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông thuộc dòng dõi vua nhà Tống, nhưng lại ra làm quan cho nhà Nguyên của người Mông Cổ. Ông
+      nổi tiếng cả về chữ viết, tranh ngựa và tranh phong cảnh.
+    nguon:
+      - wiki
+      - chinese-moment
+  - loai: du-kien
+    chu: Vợ ông, Quản Đạo Thăng, cũng là nhà thơ, họa sĩ và người viết chữ đẹp. Cháu ngoại họ là Vương
+      Mông, một họa sĩ lớn khác.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Zhao Mengfu"
+    url: https://en.wikipedia.org/wiki/Zhao_Mengfu
+  - id: chinese-moment
+    ten: "Chinese Moment: Autumn Colors on the Que and Hua Mountains"
+    url: https://chinesemoment.com/?p=6117

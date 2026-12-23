@@ -1,0 +1,32 @@
+ten: Mariana
+tacGia: John Everett Millais
+nam: "1851"
+
+truongPhai: tien-raphael
+truongPhaiGanDung:
+  - hien-thuc
+  - lang-man
+  - phuc-hung-bac-au
+
+viSao:
+  - "Màu rực và trong: váy xanh thẫm, ghế cam, kính màu."
+  - Lá rơi, đường thêu, con chuột nhỏ trên sàn đều vẽ tỉ mỉ.
+  - "Chuyện lấy từ kịch Shakespeare và thơ Tennyson: một người phụ nữ chờ đợi."
+luuY: Mariana bị hôn phu bỏ rơi vì mất của hồi môn trong vụ đắm tàu. Cô đứng dậy vươn lưng sau nhiều
+  giờ ngồi thêu.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Mariana_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/c/c8/John_Everett_Millais_-_Mariana_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ mặc váy nhung xanh thẫm đứng chống tay ra sau lưng, ngửa cổ mỏi mệt, trước cửa sổ
+    kính màu. Trên bàn là tấm vải thêu và lá khô.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Mariana (Millais)"
+    url: https://en.wikipedia.org/wiki/Mariana_(Millais)
+  - id: millais
+    ten: "Wikipedia: John Everett Millais"
+    url: https://en.wikipedia.org/wiki/John_Everett_Millais

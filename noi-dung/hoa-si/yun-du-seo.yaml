@@ -1,0 +1,25 @@
+ten: Yun Du-seo (Doãn Đẩu Tự)
+nam:
+  sinh: 1668
+  mat: 1715
+
+tieuSu:
+  - loai: du-kien
+    chu: Học giả và họa sĩ, bút hiệu Gongjae. Chắt của nhà thơ lớn Yun Seon-do. Ông vẽ người, thú vật,
+      phong cảnh, và cả bản đồ.
+    nguon:
+      - wiki-ko
+      - korea-herald
+  - loai: du-kien
+    chu: Con trai và cháu nội ông cũng thành họa sĩ. Ông còn là ông cố ngoại của học giả nổi tiếng Jeong
+      Yak-yong.
+    nguon:
+      - wiki-ko
+
+nguon:
+  - id: wiki-ko
+    ten: "Wikipedia tiếng Hàn: 윤두서"
+    url: https://ko.wikipedia.org/wiki/%EC%9C%A4%EB%91%90%EC%84%9C
+  - id: korea-herald
+    ten: "The Korea Herald (bản đăng lại): Gongjae Yun Du-seo"
+    url: https://devnewsblogs.blogspot.com/2022/03/visual-history-of-korea-gongjae-yun-du.html

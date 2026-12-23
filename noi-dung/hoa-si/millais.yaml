@@ -1,0 +1,26 @@
+ten: John Everett Millais
+nam:
+  sinh: 1829
+  mat: 1896
+sinhTai: Southampton, Anh
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông vào trường của Viện Hàn lâm Hoàng gia lúc 11 tuổi, trẻ nhất trong lịch sử trường. Năm 1848,
+      nhóm Tiền Raphael ra đời ngay tại nhà cha mẹ ông ở London.
+    nguon:
+      - wiki
+      - nhom
+  - loai: du-kien
+    chu: Về sau ông vẽ thoáng hơn và trở thành một trong những họa sĩ giàu nhất thời mình. Vài bạn cũ
+      chê ông bán mình, vì có bức còn được dùng để quảng cáo xà phòng.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: John Everett Millais"
+    url: https://en.wikipedia.org/wiki/John_Everett_Millais
+  - id: nhom
+    ten: "Wikipedia: Pre-Raphaelite Brotherhood"
+    url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood

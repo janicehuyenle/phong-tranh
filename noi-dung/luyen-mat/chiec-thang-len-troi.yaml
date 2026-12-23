@@ -1,0 +1,30 @@
+ten: Chiếc thang lên trời
+tacGia: Không rõ tác giả
+nam: thế kỷ 12
+
+truongPhai: byzantine
+truongPhaiGanDung:
+  - gothic
+
+viSao:
+  - Nền vàng phủ gần kín, không có trời đất thật.
+  - Các tu sĩ cùng một kiểu mặt, xếp hàng theo đường chéo.
+  - Hình phẳng, rõ như dấu hiệu, để đọc chứ không để ngắm cảnh.
+luuY: Thang có 30 bậc, ứng với 30 chương trong sách của tu sĩ John Climacus. Quỷ đen bắn tên và kéo
+  người xuống. Chúa đón ở góc trên bên phải.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Ladder_of_Divine_Ascent-Sinai.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/The_Ladder_of_Divine_Ascent-Sinai.jpg/3840px-The_Ladder_of_Divine_Ascent-Sinai.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Chiếc thang bắc chéo từ góc dưới trái lên góc trên phải trên nền vàng. Các tu sĩ leo lên, vài
+    người bị những con quỷ đen nhỏ kéo rơi xuống. Góc trên trái có các thiên thần.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ladder of Divine Ascent (icon)"
+    url: https://en.wikipedia.org/wiki/Ladder_of_Divine_Ascent_(icon)
+  - id: medievalists
+    ten: "Medievalists.net: The Ladder to Heaven"
+    url: https://www.medievalists.net/2026/06/ladder-to-heaven-medieval-masterpiece/

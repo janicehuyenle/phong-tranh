@@ -1,0 +1,138 @@
+ten: Bò vàng
+tenGoc: Die gelbe Kuh
+ngonNguGoc: de
+hoaSi: franz-marc
+nam:
+  hienThi: "1911"
+  tu: 1911
+  den: 1911
+kichThuoc:
+  cao: 140.5
+  rong: 189.2
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Solomon R. Guggenheim, New York
+
+truongPhai: bieu-hien
+
+kyThuat:
+  - hinh-hoc
+
+mauTuong: "#2b4a5c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Marc_die-gelbe-kuh.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/3/32/Marc_die-gelbe-kuh.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một con bò vàng rực nhảy chồm ngang tranh, chân sau tung lên, đầu ngửa, mắt nhắm. Sau lưng là
+    núi xanh lam, đồi cam và đỏ, vài thân cây đen xiên. Góc trái có mấy con bò đỏ nhỏ đang gặm cỏ.
+
+cauMoDau: Bạn đã bao giờ thấy một con bò vui tới vậy chưa?
+
+quanSat:
+  - hoi: Con bò đang nhảy lên hay sắp đáp xuống?
+    goiY: Xem chân trước và chân sau.
+  - hoi: Màu nào trong tranh giống ngoài đời?
+    goiY: Thử so bò, núi và đồi với bò, núi, đồi bạn từng thấy.
+
+chiTiet:
+  - id: dau
+    ten: Đầu bò
+    x: 80
+    y: 42
+    phong: 3.5
+    loi: Đầu ngửa, cổ duỗi hết cỡ, mắt như nhắm lại vì sướng.
+  - id: nui-xanh
+    ten: Núi xanh
+    x: 45
+    y: 13
+    phong: 3
+    loi: Với Marc, xanh lam là màu của tinh thần. Có người cho rằng dãy núi chính là ông.
+  - id: dom-xanh
+    ten: Đốm xanh trên mình bò
+    x: 38
+    y: 50
+    phong: 4
+    loi: Màu của núi nằm ngay trên thân bò, như hai màu đã hòa vào nhau.
+  - id: bo-do
+    ten: Mấy con bò đỏ
+    x: 8
+    y: 47
+    phong: 4
+    loi: Chúng bình thản gặm cỏ, gần như lẫn vào đất.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Franz Marc vẽ gần như toàn thú vật. Ông tin chúng trong sạch hơn con người, sống hòa với thiên
+      nhiên. Khi vẽ, ông cố tưởng tượng con vật cảm thấy gì.
+    nguon:
+      - wiki-de
+      - marc
+  - loai: du-kien
+    chu: "Năm 1910, ông viết cho một người bạn họa sĩ: xanh lam là nam tính và tinh thần, vàng là nữ
+      tính, dịu dàng và vui, đỏ là vật chất, nặng nề."
+    nguon:
+      - mental-floss
+      - wiki
+  - loai: du-kien
+    chu: Hè năm 1911 ông vẽ con bò này, ngay sau chuyến đi Anh cùng Maria Franck, cũng là họa sĩ. Hai
+      người muốn làm đám cưới ở đó. Giấy tờ chính thức thì mãi tới 1913 mới xong.
+    nguon:
+      - wiki-de
+      - mental-floss
+  - loai: du-kien
+    chu: Cuối năm đó, tranh có mặt ở triển lãm đầu tiên của nhóm Kỵ sĩ Xanh (Der Blaue Reiter) do Marc
+      và Kandinsky lập ra ở Munich.
+    nguon:
+      - wiki-de
+      - ky-si-xanh
+
+yNghia:
+  - loai: dien-giai
+    chu: "Nhà nghiên cứu Mark Rosenthal coi đây là bức tranh cưới kín đáo: con bò vàng là Maria, núi
+      xanh là Marc. Đây là một cách đọc, Marc không nói vậy."
+    nguon:
+      - wiki
+      - mental-floss
+  - loai: dien-giai
+    chu: Màu ở đây không tả con bò trông thế nào, mà tả con bò cảm thấy thế nào. Đó là cốt lõi của tranh
+      Biểu hiện.
+    nguon:
+      - wiki-de
+
+kyThuatTrongTranh:
+  hinh-hoc: "Tranh vẫn có bò có núi, nhưng được dựng bằng hình đơn giản: núi là tam giác, đá và đồi là
+    hình bầu dục, thân cây là đường chéo. Con bò lao theo một đường chéo, mấy thân cây xiên ngược
+    lại để giữ thăng bằng."
+
+kyThuatGanDung:
+  - but-phap-tu-do
+  - nhieu-goc-nhin
+  - net-co-roi
+
+cauHoiNhanh:
+  hoi: Với Franz Marc, màu vàng nghĩa là gì?
+  dung: Nữ tính, dịu dàng và vui
+  sai:
+    - Tinh thần và nam tính
+    - Vật chất, nặng nề
+    - Ghen tị và bệnh tật
+  giaiThich: "Marc cho mỗi màu một ý: vàng là nữ tính và vui, xanh lam là tinh thần và nam tính, đỏ là
+    vật chất nặng nề."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Yellow Cow"
+    url: https://en.wikipedia.org/wiki/Yellow_Cow
+  - id: wiki-de
+    ten: "Wikipedia tiếng Đức: Die gelbe Kuh"
+    url: https://de.wikipedia.org/wiki/Die_gelbe_Kuh
+  - id: marc
+    ten: "Wikipedia: Franz Marc"
+    url: https://en.wikipedia.org/wiki/Franz_Marc
+  - id: ky-si-xanh
+    ten: "Wikipedia: Der Blaue Reiter"
+    url: https://en.wikipedia.org/wiki/Der_Blaue_Reiter
+  - id: mental-floss
+    ten: "Mental Floss: Franz Marc's Yellow Cow"
+    url: https://www.mentalfloss.com/article/501956/15-facts-about-franz-marcs-yellow-cow

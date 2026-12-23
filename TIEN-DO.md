@@ -7,15 +7,16 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Đang ở đâu
 
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
-- Giai đoạn 5 (thêm nội dung) đã viết xong cả 5 đợt.
-- App có 60 bài học, 104 tranh luyện mắt, 24 trường phái, 20 kỹ thuật và 23 cặp so sánh.
+- Giai đoạn 5 (thêm nội dung) đã viết xong 6 đợt. Đợt 1–5 đã lên mạng, **đợt 6 mới commit trên máy, chưa đưa lên mạng**.
+- Bản trên máy có 70 bài học, 114 tranh luyện mắt, 26 trường phái, 20 kỹ thuật và 25 cặp so sánh.
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 
 ## Việc còn lại
 
-1. Viết đợt 6 theo danh sách đã duyệt (mục "Danh sách đợt 6: đã duyệt, chưa viết" bên dưới): 10 bài học, 10 tranh luyện mắt, 2 trường phái mới, 2 cặp so sánh. Xong thì commit và dừng để chủ dự án thử, chưa đưa lên mạng.
+1. Chủ dự án thử đợt 6 trên điện thoại. Thấy ổn và đồng ý thì mới đưa lên mạng.
+2. Sau đó, nếu muốn thêm nội dung: soạn danh sách đợt 7 cho chủ dự án duyệt.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -42,47 +43,28 @@ Các ảnh này rộng từ 1.100 điểm trở xuống nên phóng to sẽ mề
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt.
 
-## Danh sách đợt 6: đã duyệt, chưa viết
+## Thay đổi so với danh sách đợt 6 đã duyệt
 
-Soạn và được chủ dự án duyệt ngày 23/12/2026. Chưa viết bài. Năm và tác giả ghi theo trang nguồn ảnh, khi viết sẽ đối chiếu lại với nguồn bảo tàng.
+Không đổi bức nào. Chỉ sửa ảnh và năm theo nguồn đã đọc:
 
-### Bài học đợt 6 (10 bức)
+- Sắc thu trên núi Thước và núi Hoa: dùng ảnh khác của cùng bức tranh, cắt từ ảnh cả cuộn (15868 × 900), vì ảnh cũ bị nén mạnh. Năm ghi "cuối 1295 – đầu 1296" vì các nguồn ghi khác nhau.
+- Tự họa của Yun Du-seo: khoảng 1710, theo Wikipedia tiếng Hàn. Nguồn khác chỉ nói cuối đời ông.
+- Tự họa với mũ rơm: khoảng 1782, theo National Gallery.
+- Tranh khảm Deesis: khoảng 1261. Đức Mẹ Vladimir: đầu thế kỷ 12.
+- Ophelia: không ghi kích thước, vì chưa thấy ở nguồn nào đọc được.
+- Lộ trình xếp xen kẽ thời kỳ và vùng đất, không theo thứ tự trong danh sách duyệt.
+- `truongPhaiGanDung` của tranh cũ: thêm Byzantine cho Đức Mẹ Rucellai, Đức Mẹ Santa Trinita, Tranh đôi Wilton, Ba vua thờ lạy.
+- Dự phòng Beata Beatrix (Rossetti) chưa dùng.
 
-| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép | Cỡ ảnh |
-|---|---|---|---|---|---|---|---|
-| 1 | Phú Sĩ đỏ | Hokusai | khoảng 1830–1832 | Ukiyo-e | [Commons](https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Fuji_in_Clear_Weather_%28from_the_series_Thirty-six_Views_of_Mt._Fuji%29_-_1930.189_-_Cleveland_Museum_of_Art.tif) | CC0 | 7567 × 5175 |
-| 2 | Ophelia | John Everett Millais | 1851–1852 | **Tiền Raphael** (mới) | [Commons](https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg) | Public domain | 7087 × 4820 |
-| 3 | Ba Ngôi | Andrei Rublev | đầu thế kỷ 15 | **Byzantine và tranh thánh** (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg) | Public domain | 3231 × 4000 |
-| 4 | Sắc thu trên núi Thước và núi Hoa | Triệu Mạnh Phủ | 1295 | Sơn thủy | [Commons](https://commons.wikimedia.org/wiki/File:%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2%E5%9C%96.jpg) | Public domain | 2717 × 786 |
-| 5 | Madalena sám hối | Georges de La Tour | khoảng 1640 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:The_Penitent_Magdalen_MET_DT7252.jpg) | CC0 | 2515 × 3633 |
-| 6 | Tự họa của Yun Du-seo | Yun Du-seo | khoảng 1700–1715 | Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Yun_Du-seo.jpg) | Public domain | 2027 × 3795 |
-| 7 | Tự họa với mũ rơm | Élisabeth Vigée Le Brun | sau 1782 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vig%C3%A9e-Lebrun_%282%29.jpg) | Public domain | 4344 × 6022 |
-| 8 | Mưa, hơi nước và tốc độ | J. M. W. Turner | 1844 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg) | Public domain | 14429 × 10833 |
-| 9 | Chúng ta từ đâu đến? Chúng ta là gì? Chúng ta đi về đâu? | Paul Gauguin | 1897–1898 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg) | Public domain | 5400 × 1987 |
-| 10 | Bò vàng | Franz Marc | 1911 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Marc_die-gelbe-kuh.jpg) | Public domain | 2390 × 1767 |
+Nguồn còn yếu: trang của Tate, Britannica, Smarthistory, Art UK, Cố cung Đài Bắc, MFA Boston và Guggenheim không đọc tự động được. Vì vậy các tranh Tiền Raphael, Gauguin và Franz Marc dựa nhiều vào Wikipedia. Yun Du-seo dựa vào hội bạn của bảo tàng Cernuschi, một blog đăng lại bài Korea Herald và Wikipedia tiếng Hàn. Sắc thu dựa vào Wikipedia và trang Chinese Moment.
 
-### Tranh luyện mắt đợt 6 (10 bức)
+Ảnh đã cắt viền trước khi chạy `npm run anh` (trái, trên, phải, dưới):
 
-| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép | Cỡ ảnh |
-|---|---|---|---|---|---|---|---|
-| 1 | Mariana | John Everett Millais | 1851 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Mariana_-_Google_Art_Project.jpg) | Public domain | 2260 × 2771 |
-| 2 | Lương tâm thức tỉnh | William Holman Hunt | 1853 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Awakening_Conscience_-_Google_Art_Project.jpg) | Public domain | 4402 × 6040 |
-| 3 | Proserpine | Dante Gabriel Rossetti | 1882 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project_%28JQFW5c2ZLfpmbw%29.jpg) | Public domain | 3293 × 6497 |
-| 4 | Tiểu thư xứ Shalott | John William Waterhouse | 1888 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg) | Public domain | 4180 × 3208 |
-| 5 | Đức Mẹ Vladimir | Không rõ tác giả | thế kỷ 12 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Virgin_of_Vladimir.jpg) | Public domain | 4384 × 6384 |
-| 6 | Truyền tin Ustyug | Không rõ tác giả | thế kỷ 12 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A3%D1%81%D1%82%D1%8E%D0%B6%D1%81%D0%BA%D0%BE%D0%B5_-_Google_Art_Project.jpg) | Public domain | 3536 × 4985 |
-| 7 | Chiếc thang lên trời | Không rõ tác giả | thế kỷ 12 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:The_Ladder_of_Divine_Ascent-Sinai.jpg) | Public domain | 9400 × 13200 |
-| 8 | Tranh khảm Deesis ở Hagia Sophia | Không rõ tác giả | thế kỷ 13 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Deesis_mosaic_Hagia_Sophia.jpg) | Public domain | 4176 × 2429 |
-| 9 | Dòng hải lưu Gulf Stream | Winslow Homer | 1899, sửa thêm đến 1906 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:The_Gulf_Stream_MET_DP140858.jpg) | CC0 | 3881 × 2372 |
-| 10 | Samson và Delilah | Peter Paul Rubens | khoảng 1609–1610 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:Samson_and_Delilah_by_Rubens.jpg) | Public domain | 6000 × 5431 |
+- `phu-si-do`: 63, 58, 3775, 2555 (cắt từ bản 3840px)
+- `bo-vang`: 18, 20, 2380, 1742
+- `sac-thu-nui-thuoc-nui-hoa`: 9196, 0, 12164, 896 (cắt từ ảnh cả cuộn)
 
-### Đi kèm đợt 6
-
-- Trường phái mới: Tiền Raphael, Byzantine và tranh thánh. Mỗi trường phái có 4 tranh luyện mắt.
-- Cặp so sánh mới: Tiền Raphael và Lãng mạn; Byzantine và Gothic.
-- Phải xem lại `truongPhaiGanDung` của tranh cũ, nhất là các tranh Gothic nền vàng.
-- Ảnh cần lưu ý: Sắc thu trên núi Thước và núi Hoa chỉ cao 786 điểm nên phóng to sẽ mềm (Commons có bản cả cuộn cao 900 điểm, có thể cắt ra).
-- Dự phòng: Beata Beatrix (Rossetti, 4737 × 6118, Public domain).
+Vị trí các chi tiết phóng to của ba bức này tính theo ảnh đã cắt. Ảnh gốc rộng hơn 3840 điểm thì dùng bản 3840px.
 
 ## Thay đổi so với danh sách đợt 5 đã duyệt
 
@@ -180,9 +162,9 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 164 bức: 149 ảnh Public domain, 15 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 184 bức: 166 ảnh Public domain, 18 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
-## Bài học (60 bức, xếp theo lộ trình)
+## Bài học (70 bức, xếp theo lộ trình)
 
 ### Bức mẫu, giai đoạn 1 (10 bức)
 
@@ -274,7 +256,22 @@ Tổng cộng 164 bức: 149 ảnh Public domain, 15 ảnh CC0. Giấy phép ghi
 | 9 | Ván cờ<br>`van-co` | Sofonisba Anguissola | 1555 | Phục Hưng Ý | [Commons](https://commons.wikimedia.org/wiki/File:The_Chess_Game_%28Sofonisba_Anguissola%29_1555_%284096x3236px%29.jpg) | Public domain |
 | 10 | Quang cảnh Toledo<br>`quang-canh-toledo` | El Greco | khoảng 1599–1600 | Kiểu cách (Mannerism) | [Commons](https://commons.wikimedia.org/wiki/File:View_of_Toledo_MET_DP349564.jpg) | CC0 |
 
-## Tranh luyện mắt (104 bức)
+### Giai đoạn 5, đợt 6 (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Phú Sĩ đỏ<br>`phu-si-do` | Katsushika Hokusai | khoảng 1830–1832 | Ukiyo-e (phù thế hội) | [Commons](https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Fuji_in_Clear_Weather_%28from_the_series_Thirty-six_Views_of_Mt._Fuji%29_-_1930.189_-_Cleveland_Museum_of_Art.tif) | CC0 |
+| 2 | Ba Ngôi<br>`ba-ngoi` | Andrei Rublev | đầu thế kỷ 15 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_Св._Троица_-_Google_Art_Project.jpg) | Public domain |
+| 3 | Ophelia<br>`ophelia` | John Everett Millais | 1851–1852 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg) | Public domain |
+| 4 | Tự họa của Yun Du-seo<br>`tu-hoa-yun-du-seo` | Yun Du-seo (Doãn Đẩu Tự) | khoảng 1710 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Yun_Du-seo.jpg) | Public domain |
+| 5 | Madalena sám hối<br>`madalena-sam-hoi` | Georges de La Tour | khoảng 1640 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:The_Penitent_Magdalen_MET_DT7252.jpg) | CC0 |
+| 6 | Mưa, hơi nước và tốc độ<br>`mua-hoi-nuoc-va-toc-do` | J. M. W. Turner | 1844 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Rain,_Steam_and_Speed_–_The_Great_Western_Railway.jpg) | Public domain |
+| 7 | Sắc thu trên núi Thước và núi Hoa<br>`sac-thu-nui-thuoc-nui-hoa` | Triệu Mạnh Phủ (Zhao Mengfu) | cuối 1295 – đầu 1296 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:2_Zhao_Mengfu_Autumn_Colors_on_the_Qiao_and_Hua_Mountains_Handscroll,_ink_and_colors_on_paper,_28.4_x_93.2_cm_National_Palace_Museum,_Taipei..jpg) | Public domain |
+| 8 | Tự họa với mũ rơm<br>`tu-hoa-voi-mu-rom` | Élisabeth Vigée Le Brun | khoảng 1782 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vigée-Lebrun_%282%29.jpg) | Public domain |
+| 9 | Bò vàng<br>`bo-vang` | Franz Marc | 1911 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Marc_die-gelbe-kuh.jpg) | Public domain |
+| 10 | Chúng ta từ đâu đến? Chúng ta là gì? Chúng ta đi về đâu?<br>`chung-ta-tu-dau-den` | Paul Gauguin | 1897–1898 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg) | Public domain |
+
+## Tranh luyện mắt (114 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -411,3 +408,18 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 6 | Eleonora xứ Toledo và con trai<br>`eleonora-xu-toledo-va-con-trai` | Bronzino | khoảng 1545 | Kiểu cách (Mannerism) | [Commons](https://commons.wikimedia.org/wiki/File:Bronzino_-_Eleonora_di_Toledo_col_figlio_Giovanni_-_Google_Art_Project.jpg) | Public domain |
 | 7 | Vertumnus<br>`vertumnus` | Giuseppe Arcimboldo | khoảng 1590–1591 | Kiểu cách (Mannerism) | [Commons](https://commons.wikimedia.org/wiki/File:Giuseppe_Arcimboldo_-_Rudolf_II_of_Habsburg_as_Vertumnus_-_Google_Art_Project.jpg) | Public domain |
 | 8 | Đám tang Bá tước Orgaz<br>`dam-tang-ba-tuoc-orgaz` | El Greco | 1586–1588 | Kiểu cách (Mannerism) | [Commons](https://commons.wikimedia.org/wiki/File:El_entierro_del_señor_de_Orgaz_-_El_Greco.jpg) | Public domain |
+
+### Giai đoạn 5, đợt 6 (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Mariana<br>`mariana` | John Everett Millais | 1851 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Mariana_-_Google_Art_Project.jpg) | Public domain |
+| 2 | Lương tâm thức tỉnh<br>`luong-tam-thuc-tinh` | William Holman Hunt | 1853 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Awakening_Conscience_-_Google_Art_Project.jpg) | Public domain |
+| 3 | Proserpine<br>`proserpine` | Dante Gabriel Rossetti | 1882 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project_%28JQFW5c2ZLfpmbw%29.jpg) | Public domain |
+| 4 | Tiểu thư xứ Shalott<br>`tieu-thu-xu-shalott` | John William Waterhouse | 1888 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg) | Public domain |
+| 5 | Đức Mẹ Vladimir<br>`duc-me-vladimir` | Không rõ tác giả, có lẽ ở Constantinople | đầu thế kỷ 12 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Virgin_of_Vladimir.jpg) | Public domain |
+| 6 | Truyền tin Ustyug<br>`truyen-tin-ustyug` | Không rõ tác giả, ở Novgorod | thế kỷ 12 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Благовещение_Устюжское_-_Google_Art_Project.jpg) | Public domain |
+| 7 | Chiếc thang lên trời<br>`chiec-thang-len-troi` | Không rõ tác giả | thế kỷ 12 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:The_Ladder_of_Divine_Ascent-Sinai.jpg) | Public domain |
+| 8 | Tranh khảm Deesis ở Hagia Sophia<br>`deesis-hagia-sophia` | Không rõ tác giả | khoảng 1261 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Deesis_mosaic_Hagia_Sophia.jpg) | Public domain |
+| 9 | Dòng hải lưu Gulf Stream<br>`dong-hai-luu-gulf-stream` | Winslow Homer | 1899, sửa thêm đến 1906 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:The_Gulf_Stream_MET_DP140858.jpg) | CC0 |
+| 10 | Samson và Delilah<br>`samson-va-delilah` | Peter Paul Rubens | khoảng 1609–1610 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:Samson_and_Delilah_by_Rubens.jpg) | Public domain |

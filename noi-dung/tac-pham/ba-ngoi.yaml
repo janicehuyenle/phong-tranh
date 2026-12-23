@@ -1,0 +1,143 @@
+ten: Ba Ngôi
+tenGoc: Троица
+ngonNguGoc: ru
+hoaSi: andrei-rublev
+nam:
+  hienThi: đầu thế kỷ 15
+  tu: 1408
+  den: 1427
+kichThuoc:
+  cao: 141.5
+  rong: 114
+chatLieu: Tempera trên ván gỗ đoạn
+noiTrungBay: Tu viện Ba Ngôi Thánh Sergius, Sergiyev Posad, Nga
+
+truongPhai: byzantine
+
+kyThuat:
+  - tempera
+
+mauTuong: "#4a3a1e"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_Св._Троица_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/1/1d/Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ba thiên thần có cánh, tóc xoăn, ngồi quanh một chiếc bàn trắng, đầu nghiêng về nhau. Giữa bàn
+    có một chiếc chén. Phía sau là ngôi nhà, cái cây và ngọn núi, trên nền vàng nhạt đã sờn.
+
+cauMoDau: Ba người ngồi quanh bàn, không ai nói, mà như đang trò chuyện.
+
+quanSat:
+  - hoi: Mắt bạn đi theo đường nào khi nhìn ba người?
+    goiY: Đi theo vai, đầu và lưng họ. Bạn có đi thành vòng tròn không?
+  - hoi: Quanh bàn còn chỗ trống cho ai?
+    goiY: Nhìn phía trước bàn, phía gần bạn nhất.
+
+chiTiet:
+  - id: chen
+    ten: Chiếc chén
+    x: 52.5
+    y: 64
+    phong: 3.5
+    loi: Trong chén là đầu con bê, món đãi khách trong Kinh Thánh. Nó gợi tới sự hy sinh của Chúa Jesus.
+  - id: giua
+    ten: Thiên thần ở giữa
+    x: 47
+    y: 26
+    phong: 3.5
+    loi: Nhiều người cho đây là Chúa Con. Đầu nghiêng về phía người bên trái, như nhận lời.
+  - id: nha
+    ten: Ngôi nhà
+    x: 20
+    y: 16
+    phong: 3.5
+    loi: Nhà của ông Abraham, chủ tiệc. Trong tranh chỉ còn ngôi nhà, chủ nhà không có mặt.
+  - id: cay
+    ten: Cái cây
+    x: 60
+    y: 16
+    phong: 3.5
+    loi: Cây sồi nơi ba vị khách ghé lại. Có người đọc nó thành cây sự sống, hay cây thập giá.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là một icon, tức tranh thánh để cầu nguyện của Chính Thống giáo. Chuyện kể ông Abraham gặp
+      ba người lạ giữa trưa nắng, mời họ ngồi dưới gốc cây và dọn tiệc. Ba người ấy là thiên thần.
+    nguon:
+      - wiki
+      - icon
+  - loai: du-kien
+    chu: Các họa sĩ trước thường vẽ cả vợ chồng Abraham và cảnh làm thịt bê. Rublev bỏ gần hết. Ông chỉ
+      giữ ba thiên thần, cái bàn và chiếc chén.
+    nguon:
+      - wiki
+      - rublev
+  - loai: du-kien
+    chu: Năm vẽ thì chưa ai chắc, các nhà nghiên cứu đoán trong khoảng 1408 đến 1427. Tên Rublev cũng là
+      theo sách vở viết sau đó hơn một trăm năm.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Suốt mấy thế kỷ, tranh bị bọc trong áo kim loại quý, chỉ hở mặt và tay. Dầu phủ đã đen, lại bị
+      vẽ đè nhiều lần. Năm 1904, người ta tháo lớp bọc và bắt đầu lau sạch. Ai cũng sững sờ vì màu
+      bên dưới.
+    nguon:
+      - wiki
+      - wiki-ru
+  - loai: du-kien
+    chu: Từ 1929 tranh ở bảo tàng Tretyakov, Moscow. Vài năm gần đây tranh được trao lại cho nhà thờ, dù
+      chuyên gia lo gỗ và màu sẽ hỏng khi di chuyển.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: "Ba thiên thần chỉ Ba Ngôi: Chúa Cha, Chúa Con và Chúa Thánh Thần, ba mà là một. Rublev không
+      viết điều đó ra. Ông xếp ba thân người thành một vòng tròn."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Theo cách đọc quen nhất, từ trái sang phải là Cha, Con và Thánh Thần. Cả ba đều có màu xanh lam
+      trên áo, màu của trời.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Vào thời Rublev, hình ảnh Ba Ngôi cũng nói về hòa thuận và yêu thương.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  tempera: Bột màu từ khoáng vật, trộn lòng đỏ trứng. Áo xanh ở giữa tươi như vậy một phần nhờ bột đá
+    quý màu lam (lapis lazuli). Nếp áo vẽ bằng nét mảnh và những vệt sáng nhọn, không vuốt mềm.
+
+kyThuatGanDung:
+  - vang-la
+  - fresco
+  - mau-nuoc-duc
+  - hinh-hoc
+
+cauHoiNhanh:
+  hoi: Rublev đã bỏ ai ra khỏi câu chuyện?
+  dung: Vợ chồng ông Abraham
+  sai:
+    - Thiên thần thứ tư
+    - Đức Mẹ và Chúa Hài Đồng
+    - Thánh Sergius
+  giaiThich: Trong chuyện, Abraham và Sarah là chủ nhà đãi khách. Rublev bỏ họ đi, chỉ để lại ngôi
+    nhà, nên tranh nói về Ba Ngôi hơn là về một bữa tiệc.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Trinity (Andrei Rublev)"
+    url: https://en.wikipedia.org/wiki/Trinity_(Andrei_Rublev)
+  - id: wiki-ru
+    ten: "Wikipedia tiếng Nga: Троица (икона Рублёва)"
+    url: https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_(%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%A0%D1%83%D0%B1%D0%BB%D1%91%D0%B2%D0%B0)
+  - id: rublev
+    ten: "Wikipedia: Andrei Rublev"
+    url: https://en.wikipedia.org/wiki/Andrei_Rublev
+  - id: icon
+    ten: "Wikipedia: Icon"
+    url: https://en.wikipedia.org/wiki/Icon

@@ -1,0 +1,30 @@
+ten: Truyền tin Ustyug
+tacGia: Không rõ tác giả, ở Novgorod
+nam: thế kỷ 12
+
+truongPhai: byzantine
+truongPhaiGanDung:
+  - gothic
+
+viSao:
+  - Hai người đứng lặng trên nền trống, không nhà cửa, không cây cối.
+  - Tóc và áo thiên thần kẻ bằng những sợi vàng.
+  - Mắt to, mặt nghiêm, dáng thẳng như cột.
+luuY: "Nhìn kỹ ngực Đức Mẹ: có hình Chúa Hài Đồng mờ mờ màu đỏ. Tay bà cầm cuộn sợi đỏ, vì chuyện kể
+  bà đang se chỉ khi thiên thần tới."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Благовещение_Устюжское_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/3/3b/%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A3%D1%81%D1%82%D1%8E%D0%B6%D1%81%D0%BA%D0%BE%D0%B5_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Thiên thần cánh nâu vàng giơ tay về phía Đức Mẹ áo choàng đỏ rượu, váy xanh thẫm. Cả hai đứng
+    thẳng trên nền vàng nhạt đã mòn. Trên cao là nửa vòng tròn có hình Chúa.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ustyug Annunciation"
+    url: https://en.wikipedia.org/wiki/Ustyug_Annunciation
+  - id: wiki-ru
+    ten: "Wikipedia tiếng Nga: Устюжское Благовещение"
+    url: https://ru.wikipedia.org/wiki/%D0%A3%D1%81%D1%82%D1%8E%D0%B6%D1%81%D0%BA%D0%BE%D0%B5_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5

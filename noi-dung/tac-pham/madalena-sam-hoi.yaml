@@ -1,0 +1,127 @@
+ten: Madalena sám hối
+tenGoc: La Madeleine pénitente
+ngonNguGoc: fr
+hoaSi: georges-de-la-tour
+nam:
+  hienThi: khoảng 1640
+  tu: 1635
+  den: 1645
+kichThuoc:
+  cao: 133.4
+  rong: 102.2
+chatLieu: Sơn dầu trên vải
+noiTrungBay: The Metropolitan Museum of Art, New York
+
+truongPhai: baroque
+
+kyThuat:
+  - tenebrism
+
+mauTuong: "#2a1a10"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Penitent_Magdalen_MET_DT7252.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/73/The_Penitent_Magdalen_MET_DT7252.jpg
+  giayPhep: CC0
+  ghiCong: The Metropolitan Museum of Art, Wikimedia Commons
+  moTa: Trong phòng tối, một phụ nữ tóc dài ngồi nghiêng, mặt quay đi. Tay cô đan lại trên một chiếc
+    đầu lâu đặt trên đùi. Trước mặt là cây nến cháy và bóng của nó trong gương khung vàng.
+
+cauMoDau: Hai ngọn lửa, nhưng chỉ có một cây nến.
+
+quanSat:
+  - hoi: Ánh sáng tới từ đâu?
+    goiY: Chỉ có một nguồn sáng. Theo nó xem chạm tới những gì.
+  - hoi: Vì sao họa sĩ không cho ta thấy rõ mặt cô?
+    goiY: Cô đang nhìn đi đâu? Có phải nhìn ta không?
+
+chiTiet:
+  - id: nen
+    ten: Nến và gương
+    x: 72
+    y: 34
+    phong: 3.2
+    loi: Cây nến sẫm ở trước là nến thật. Cây sáng hơn phía sau là bóng trong gương.
+  - id: dau-lau
+    ten: Đầu lâu
+    x: 56
+    y: 45
+    phong: 3.5
+    loi: Hai bàn tay đan lại đặt trên đầu lâu, nhẹ như đặt lên một con vật quen. Đầu lâu nhắc rằng ai
+      rồi cũng chết.
+  - id: ngoc-trai
+    ten: Chuỗi ngọc trên bàn
+    x: 91
+    y: 49
+    phong: 4.5
+    loi: Ngọc trai bị bỏ lại bên gương. Cô không cần nữa.
+  - id: trang-suc
+    ten: Trang sức dưới sàn
+    x: 78
+    y: 94
+    phong: 4
+    loi: Vài món nữ trang nằm lẫn trong bóng tối. Phải nhìn lâu mới thấy.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Maria Madalena là người theo Chúa Jesus. Ngày xưa, nhà thờ kể rằng cô từng sống sa ngã rồi hối
+      cải. Ở đây là đêm cô bỏ lại đời cũ.
+    nguon:
+      - wiki
+      - khoi-lua
+  - loai: du-kien
+    chu: "Thế kỷ 17, người Công giáo rất mến vị thánh này. La Tour vẽ cô nhiều lần bên ánh nến, mỗi bức
+      đổi một chút: có bức có gương, có bức không."
+    nguon:
+      - khoi-lua
+      - wiki
+  - loai: du-kien
+    chu: Khi còn sống ông là họa sĩ của vua Pháp. Sau khi mất, ông bị quên hơn hai trăm năm mươi năm.
+      Mãi tới 1915 một nhà nghiên cứu người Đức mới tìm ra ông.
+    nguon:
+      - la-tour
+
+yNghia:
+  - loai: dien-giai
+    chu: "Nến cháy sẽ tàn, đầu lâu là cái chết, ngọc trai là của cải. Ba thứ cùng nói: những gì ta giữ
+      đều không ở lại."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Caravaggio dùng bóng tối cho cảnh dữ dội. La Tour dùng bóng tối cho sự im lặng. Cùng một cách
+      chiếu sáng, hai tâm trạng khác hẳn.
+    nguon:
+      - la-tour
+      - khoi-lua
+
+kyThuatTrongTranh:
+  tenebrism: Quá nửa bức tranh là bóng tối. Ngọn nến chỉ đủ soi cổ, ngực áo, bàn tay và mép váy đỏ.
+    Hình được giản lược thành những mảng lớn, trơn.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - men-son-dau
+  - sfumato
+
+cauHoiNhanh:
+  hoi: Ngọn lửa thứ hai trong tranh là gì?
+  dung: Bóng của cây nến trong gương
+  sai:
+    - Cây nến của người đứng sau
+    - Ánh trăng ngoài cửa sổ
+    - Ngọn đèn trên bàn thờ
+  giaiThich: Khung vàng trên bàn là một tấm gương. Trong phòng chỉ có một cây nến.
+
+nguon:
+  - id: met
+    ten: The Metropolitan Museum of Art (dữ liệu mở)
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/436839
+  - id: wiki
+    ten: "Wikipedia: Magdalene with Two Flames"
+    url: https://en.wikipedia.org/wiki/Magdalene_with_Two_Flames
+  - id: khoi-lua
+    ten: "Wikipedia: Magdalene with the Smoking Flame"
+    url: https://en.wikipedia.org/wiki/Magdalene_with_the_Smoking_Flame
+  - id: la-tour
+    ten: "Wikipedia: Georges de La Tour"
+    url: https://en.wikipedia.org/wiki/Georges_de_La_Tour

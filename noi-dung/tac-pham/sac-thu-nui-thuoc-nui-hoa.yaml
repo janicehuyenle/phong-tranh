@@ -1,0 +1,138 @@
+ten: Sắc thu trên núi Thước và núi Hoa
+tenGoc: 鵲華秋色圖
+ngonNguGoc: zh-Hant
+hoaSi: trieu-manh-phu
+nam:
+  hienThi: cuối 1295 – đầu 1296
+  tu: 1295
+  den: 1296
+kichThuoc:
+  cao: 28.4
+  rong: 93.2
+chatLieu: Mực và màu trên giấy, tranh cuộn ngang
+noiTrungBay: Bảo tàng Cố cung Quốc gia, Đài Bắc
+
+truongPhai: son-thuy
+
+kyThuat:
+  - muc-mau-nhat
+
+mauTuong: "#2f4a4c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:2_Zhao_Mengfu_Autumn_Colors_on_the_Qiao_and_Hua_Mountains_Handscroll,_ink_and_colors_on_paper,_28.4_x_93.2_cm_National_Palace_Museum,_Taipei..jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/9/99/2_Zhao_Mengfu_Autumn_Colors_on_the_Qiao_and_Hua_Mountains_Handscroll%2C_ink_and_colors_on_paper%2C_28.4_x_93.2_cm_National_Palace_Museum%2C_Taipei..jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh cuộn ngang vẽ vùng đồng nước mùa thu. Bên trái là quả núi tròn như ổ bánh, bên phải là
+    ngọn núi nhọn màu xanh lam. Ở giữa có cây cối, vài mái nhà đỏ, thuyền nhỏ. Quanh mép đầy chữ và
+    dấu đỏ.
+
+cauMoDau: Một người bạn chưa từng thấy quê mình. Họa sĩ vẽ quê cho bạn xem.
+
+quanSat:
+  - hoi: Hai ngọn núi khác nhau thế nào?
+    goiY: Một quả như ổ bánh, một quả như mũi giáo.
+  - hoi: Dấu hiệu nào cho biết đang là mùa thu?
+    goiY: Tìm lá đỏ, lá cam và những cây trụi lá.
+
+chiTiet:
+  - id: nui-hoa
+    ten: Núi Hoa
+    x: 74
+    y: 27
+    phong: 3
+    loi: Ngọn núi nhọn, tô xanh lam, sườn đầy những nét khô chạy dọc.
+  - id: nui-thuoc
+    ten: Núi Thước
+    x: 17
+    y: 28
+    phong: 3.2
+    loi: Quả núi tròn dẹt. "Thước" ở đây là chim khách, một loài chim đen trắng.
+  - id: de
+    ten: Đàn dê
+    x: 19
+    y: 57
+    phong: 5.5
+    loi: Mấy đốm vàng cam nhỏ xíu gần nhà là đàn dê đang gặm cỏ.
+  - id: loi-de
+    ten: Lời đề của họa sĩ
+    x: 36
+    y: 15
+    phong: 4
+    loi: Triệu Mạnh Phủ ghi tặng tranh cho ai, và ghi ngày tháng. Bốn đoạn chữ còn lại là của vua Càn
+      Long, viết thêm hơn bốn trăm năm sau.
+  - id: la-do
+    ten: Cây lá đỏ
+    x: 40
+    y: 58
+    phong: 4
+    loi: Vài chấm đỏ cam trên cành gần trụi. Cả mùa thu nằm trong mấy chấm đó.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Triệu Mạnh Phủ từng làm quan mấy năm ở Tế Nam, miền bắc Trung Quốc, nơi có hai ngọn núi này.
+      Rồi ông về quê ở miền nam. Bạn ông là Chu Mật có gốc gác ở vùng Sơn Đông ấy, nhưng chưa từng
+      được tới.
+    nguon:
+      - wiki
+      - chinese-moment
+  - loai: du-kien
+    chu: Ông kể cho bạn nghe về cảnh đẹp ở đó, rồi vẽ bức này làm quà.
+    nguon:
+      - wiki
+      - chinese-moment
+  - loai: du-kien
+    chu: Lời đề ghi tháng Chạp năm Nguyên Trinh thứ nhất. Tính theo lịch ngày nay thì rơi vào khoảng đầu
+      năm 1296, nên có sách ghi 1295, có sách ghi 1296.
+    nguon:
+      - wiki
+      - chinese-moment
+  - loai: du-kien
+    chu: Về sau tranh vào cung nhà Thanh. Vua Càn Long rất mê, tự viết bốn chữ lớn "Thước Hoa thu sắc" ở
+      đầu cuộn, rồi đề thêm mấy đoạn ngay lên trời trong tranh.
+    nguon:
+      - wiki
+      - chinese-moment
+
+yNghia:
+  - loai: dien-giai
+    chu: Tranh sơn thủy thời trước hay có núi cao ngất, đè lên con người. Ở đây mọi thứ thấp, thoáng và
+      yên, có người đánh cá, có mái nhà.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: "Ông cố tình vẽ theo lối cổ của các bậc thầy thế kỷ 10. Vì vậy cây, nhà và núi to nhỏ không
+      thật cân nhau. Ông không vụng: ông muốn tranh có vẻ xưa."
+    nguon:
+      - wiki
+      - wiki-zh
+
+kyThuatTrongTranh:
+  muc-mau-nhat: "Nét mực khô, mảnh, chồng lên nhau thành đất, cỏ và sườn núi. Màu phủ rất ít: xanh lam
+    cho núi, vài chấm đỏ cam cho lá. Bỏ màu đi, tranh vẫn đứng được."
+
+kyThuatGanDung:
+  - thuy-mac
+  - khoang-trong
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Triệu Mạnh Phủ vẽ bức này để làm gì?
+  dung: Tặng một người bạn chưa từng thấy quê gốc
+  sai:
+    - Mừng thọ vua Càn Long
+    - Làm bản đồ vùng Tế Nam
+    - Dự thi vào làm quan
+  giaiThich: Chu Mật có gốc ở Sơn Đông nhưng sống ở miền nam. Vua Càn Long thì sống sau đó hơn bốn trăm năm.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Autumn Colors on the Que and Hua Mountains"
+    url: https://en.wikipedia.org/wiki/Autumn_Colors_on_the_Que_and_Hua_Mountains
+  - id: wiki-zh
+    ten: "Wikipedia tiếng Trung: 趙孟頫"
+    url: https://zh.wikipedia.org/wiki/%E8%B6%99%E5%AD%9F%E9%A0%AB
+  - id: chinese-moment
+    ten: "Chinese Moment: Autumn Colors on the Que and Hua Mountains"
+    url: https://chinesemoment.com/?p=6117

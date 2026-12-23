@@ -1,0 +1,137 @@
+ten: Ophelia
+tenGoc: Ophelia
+ngonNguGoc: en
+hoaSi: millais
+nam:
+  hienThi: 1851–1852
+  tu: 1851
+  den: 1852
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Tate Britain, London
+
+truongPhai: tien-raphael
+
+kyThuat:
+  - men-son-dau
+
+mauTuong: "#26402f"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg/3840px-John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một cô gái mặc váy thêu bạc nằm ngửa trên dòng suối, mắt mở, miệng hé, hai tay giơ khỏi mặt
+    nước. Quanh cô là hoa trôi. Bờ suối rậm rạp cây liễu, hoa hồng dại và cỏ nước.
+
+cauMoDau: Cô đang chìm, mà vẫn còn hát.
+
+quanSat:
+  - hoi: "Bạn nhìn vào đâu trước: cô gái, hay cây cỏ?"
+    goiY: Thử tìm một chiếc lá vẽ qua loa. Khó lắm.
+  - hoi: Cô có đang vùng vẫy không?
+    goiY: Nhìn hai bàn tay.
+
+chiTiet:
+  - id: khuon-mat
+    ten: Khuôn mặt
+    x: 26
+    y: 60
+    phong: 4.5
+    loi: Mắt mở mà không nhìn gì. Miệng hé vì cô đang hát.
+  - id: hoa-anh-tuc
+    ten: Bông hoa đỏ
+    x: 41
+    y: 74
+    phong: 4.5
+    loi: Đây là hoa anh túc, loài hoa chỉ giấc ngủ và cái chết. Shakespeare không nhắc tới nó. Millais
+      tự thêm vào.
+  - id: vay
+    ten: Chiếc váy
+    x: 70
+    y: 71
+    phong: 2.8
+    loi: Vải còn giữ không khí nên phồng lên, đỡ cô nổi được một lúc. Rồi nó sẽ ngấm nước và kéo cô
+      xuống.
+  - id: chim
+    ten: Con chim trong bụi liễu
+    x: 4
+    y: 28
+    phong: 5
+    loi: Một chú chim ức đỏ đậu ở mép trái, rất dễ bỏ qua. Nơi này vẫn sống như thường.
+  - id: hong-dai
+    ten: Hoa hồng dại
+    x: 67
+    y: 16
+    phong: 3
+    loi: Từng bông, từng lá đều vẽ theo cây thật ngoài bờ sông.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Ophelia là nhân vật trong vở kịch Hamlet của Shakespeare. Đau khổ tới mất trí, cô trèo lên cây
+      liễu treo vòng hoa. Cành gãy, cô rơi xuống suối và cứ thế hát, như không biết mình gặp nguy.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Trên sân khấu, thường bạn không thấy cảnh này. Trong kịch, nó chỉ được hoàng hậu kể lại.
+      Millais vẽ ra điều khán giả phải tự tưởng tượng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: "Ông vẽ phong cảnh trước, ngay bên bờ sông Hogsmill ở miền nam nước Anh: tới 11 tiếng mỗi ngày,
+      6 ngày mỗi tuần, suốt 5 tháng. Ông than ruồi ở đó cắn quá đau. Trời trở lạnh thì ông dựng một
+      túp lều phủ rơm để vẽ tiếp."
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Cô gái được vẽ sau, trong xưởng ở London. Người mẫu là Elizabeth Siddal, bản thân cũng là họa
+      sĩ. Cô mặc nguyên váy nằm trong bồn tắm, bên dưới có đèn dầu giữ ấm nước. Đèn tắt mà Millais
+      mải vẽ không hay. Cô ốm nặng, và cha cô gửi thư đòi ông trả tiền thuốc.
+    nguon:
+      - wiki
+      - siddal
+
+yNghia:
+  - loai: dien-giai
+    chu: "Hai tay mở, mắt ngước lên: dáng này giống các vị thánh tử đạo trong tranh thờ."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Người Anh thời đó thích "ngôn ngữ của hoa", mỗi loài hoa mang một ý. Vì vậy vòng hoa trôi quanh
+      cô có thể đọc như một lá thư.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Cây cỏ vừa mọc vừa tàn, chen nhau sống ngay cạnh một người sắp chết. Thiên nhiên đẹp, và không
+      dừng lại vì ai.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  men-son-dau: Millais và bạn ông phết những lớp màu mỏng, trong, lên nền trắng còn ướt. Ánh sáng
+    xuyên qua màu rồi dội lại từ nền trắng, nên lá cây xanh rực như đá quý.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - impasto
+
+cauHoiNhanh:
+  hoi: Người mẫu của bức tranh bị ốm vì sao?
+  dung: Nằm trong bồn tắm nguội lạnh khi đèn sưởi tắt
+  sai:
+    - Ngã xuống sông Hogsmill
+    - Bị ruồi ngoài đồng cắn
+    - Ngồi vẽ ngoài trời tuyết
+  giaiThich: Elizabeth Siddal nằm mẫu trong bồn tắm ở xưởng vẽ, giữa mùa đông. Chỉ có họa sĩ mới phải
+    chịu ruồi và gió ngoài bờ sông.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ophelia (Millais)"
+    url: https://en.wikipedia.org/wiki/Ophelia_(Millais)
+  - id: siddal
+    ten: "Wikipedia: Elizabeth Siddal"
+    url: https://en.wikipedia.org/wiki/Elizabeth_Siddal
+  - id: nhom
+    ten: "Wikipedia: Pre-Raphaelite Brotherhood"
+    url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood

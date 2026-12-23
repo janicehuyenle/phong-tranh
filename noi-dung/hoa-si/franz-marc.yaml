@@ -1,0 +1,26 @@
+ten: Franz Marc
+nam:
+  sinh: 1880
+  mat: 1916
+sinhTai: Munich, Đức
+
+tieuSu:
+  - loai: du-kien
+    chu: Con một họa sĩ phong cảnh. Hồi trẻ ông định học thần học, rồi đổi sang vẽ. Cùng Kandinsky, ông
+      lập nhóm Kỵ sĩ Xanh.
+    nguon:
+      - wiki
+      - ky-si-xanh
+  - loai: du-kien
+    chu: Ông tử trận ở Verdun năm 1916, lúc 36 tuổi. Tên ông đã có trong danh sách họa sĩ được rút khỏi
+      mặt trận, nhưng lệnh tới quá muộn.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Franz Marc"
+    url: https://en.wikipedia.org/wiki/Franz_Marc
+  - id: ky-si-xanh
+    ten: "Wikipedia: Der Blaue Reiter"
+    url: https://en.wikipedia.org/wiki/Der_Blaue_Reiter

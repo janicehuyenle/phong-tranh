@@ -1,0 +1,142 @@
+ten: Chúng ta từ đâu đến? Chúng ta là gì? Chúng ta đi về đâu?
+tenGoc: D'où venons-nous ? Que sommes-nous ? Où allons-nous ?
+ngonNguGoc: fr
+hoaSi: gauguin
+nam:
+  hienThi: 1897–1898
+  tu: 1897
+  den: 1898
+kichThuoc:
+  cao: 139
+  rong: 374
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Mỹ thuật Boston, Mỹ
+
+truongPhai: hau-an-tuong
+
+kyThuat:
+  - but-phap-tu-do
+
+mauTuong: "#1f3b5c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_(1897-98).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg/3840px-Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Tranh ngang rất dài, tông xanh lam và vàng. Từ phải sang trái: em bé nằm ngủ cạnh ba phụ nữ,
+    một người đứng giơ tay hái quả ở giữa, một pho tượng xanh, rồi một bà cụ ôm đầu bên con chim
+    trắng. Hai góc trên màu vàng."
+
+cauMoDau: "Bức tranh này đọc ngược: bắt đầu từ bên phải."
+
+quanSat:
+  - hoi: Tìm người trẻ nhất và người già nhất trong tranh.
+    goiY: Mỗi người ở một đầu.
+  - hoi: Có bao nhiêu con vật?
+    goiY: Có mèo, chó, dê và chim. Vài con nằm lẫn trong màu tối.
+
+chiTiet:
+  - id: em-be
+    ten: Em bé
+    x: 88
+    y: 89
+    phong: 4.5
+    loi: "Câu hỏi thứ nhất: chúng ta từ đâu đến? Cuộc đời bắt đầu ở góc phải."
+  - id: hai-qua
+    ten: Người hái quả
+    x: 56
+    y: 30
+    phong: 2.6
+    loi: "Câu hỏi thứ hai: chúng ta là gì? Dáng này gợi chuyện bà Eva hái trái cấm."
+  - id: ba-cu
+    ten: Bà cụ
+    x: 6
+    y: 62
+    phong: 3.5
+    loi: "Câu hỏi thứ ba: chúng ta đi về đâu? Gauguin nói bà đã chấp nhận cái chết."
+  - id: chim
+    ten: Con chim trắng
+    x: 2.5
+    y: 88
+    phong: 6
+    loi: Chân nó giữ một con thằn lằn. Gauguin nói con chim chỉ sự vô ích của lời nói.
+  - id: tuong
+    ten: Pho tượng xanh
+    x: 27
+    y: 25
+    phong: 3.2
+    loi: Một vị thần, có lẽ là nữ thần mặt trăng Hina. Gauguin gọi đây là "cõi bên kia".
+
+cauChuyen:
+  - loai: du-kien
+    chu: "Gauguin rời Pháp tới Tahiti, một hòn đảo giữa Thái Bình Dương, để tìm một cuộc sống giản dị
+      hơn. Năm 1897 mọi thứ sụp đổ: ông bệnh, mắc nợ, và nhận tin con gái mất ở châu Âu."
+    nguon:
+      - wiki
+      - gauguin
+  - loai: du-kien
+    chu: Ông viết cho bạn rằng mình không còn muốn sống, và muốn vẽ một bức thật lớn trước đã. Ông nói
+      đã làm ngày đêm suốt một tháng. Sau bức này ông vẫn sống và vẽ thêm mấy năm nữa.
+    nguon:
+      - wiki
+      - wiki-fr
+      - gauguin
+  - loai: du-kien
+    chu: Ba câu hỏi trong tên tranh có gốc từ hồi đi học. Trường đạo của cậu bé Gauguin có một cuốn sách
+      giáo lý hỏi gần như vậy.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Khi tranh được trưng bày ở Paris năm 1898, các nhà phê bình bối rối. Có người nói nếu không có
+      dòng chữ ở góc thì không ai hiểu nổi.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: "Từ phải sang trái là một đời người: sinh ra, lớn lên, già đi. Pho tượng đứng ngoài vòng đó."
+    nguon:
+      - wiki
+      - wiki-fr
+  - loai: dien-giai
+    chu: Gauguin không thích giải thích tranh cho rành mạch. Ông muốn màu và hình tự gây cảm xúc, như âm
+      nhạc không lời. Vì vậy không có đáp án cuối cùng.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Đây là Tahiti trong trí tưởng tượng của ông, không phải ảnh chụp đời sống trên đảo. Hòn đảo lúc
+      ấy là thuộc địa của Pháp.
+    nguon:
+      - wiki-fr
+      - gauguin
+
+kyThuatTrongTranh:
+  but-phap-tu-do: Gauguin tự nhận tranh trông thô, như chưa xong, và ông vẽ thẳng, không sửa. Nhìn
+    gần, màu phết thành mảng, có viền sẫm bao quanh thân người. Da vàng cam nổi bật trên nền xanh.
+
+kyThuatGanDung:
+  - impasto
+  - net-co-roi
+  - fresco
+  - nhieu-goc-nhin
+
+cauHoiNhanh:
+  hoi: Nên đọc bức tranh theo chiều nào?
+  dung: Từ phải sang trái
+  sai:
+    - Từ trái sang phải
+    - Từ giữa ra hai bên
+    - Từ trên xuống dưới
+  giaiThich: Em bé nằm ở bên phải, bà cụ ngồi ở bên trái. Cuộc đời đi từ phải sang trái.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Where Do We Come From? What Are We? Where Are We Going?"
+    url: https://en.wikipedia.org/wiki/Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F
+  - id: wiki-fr
+    ten: "Wikipedia tiếng Pháp: D'où venons-nous ? Que sommes-nous ? Où allons-nous ?"
+    url: https://fr.wikipedia.org/wiki/D'o%C3%B9_venons-nous_%3F_Que_sommes-nous_%3F_O%C3%B9_allons-nous_%3F
+  - id: gauguin
+    ten: "Wikipedia: Paul Gauguin"
+    url: https://en.wikipedia.org/wiki/Paul_Gauguin

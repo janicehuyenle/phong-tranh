@@ -1,0 +1,31 @@
+ten: Lương tâm thức tỉnh
+tacGia: William Holman Hunt
+nam: "1853"
+
+truongPhai: tien-raphael
+truongPhaiGanDung:
+  - hien-thuc
+  - phuc-hung-bac-au
+
+viSao:
+  - Mọi thứ trong phòng đều nét và rực màu, từ thảm tới khăn.
+  - "Đồ vật nào cũng có ý: con mèo vờn chim, chiếc găng vứt trên sàn."
+  - Tranh kể một bài học về đạo đức, đúng ý thích của nhóm này.
+luuY: "Tìm nhẫn cưới trên tay cô: không có. Cô là người tình được bao nuôi, và vừa chợt muốn đổi
+  đời. Khu vườn sáng ngoài cửa hiện ra trong gương sau lưng."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Awakening_Conscience_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/William_Holman_Hunt_-_The_Awakening_Conscience_-_Google_Art_Project.jpg/3840px-William_Holman_Hunt_-_The_Awakening_Conscience_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Trong căn phòng bày biện chật kín, một phụ nữ váy trắng đứng bật dậy khỏi lòng một người đàn
+    ông ngồi bên đàn piano, mắt mở to nhìn ra ngoài.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Awakening Conscience"
+    url: https://en.wikipedia.org/wiki/The_Awakening_Conscience
+  - id: truong-phai
+    ten: "Wikipedia: Pre-Raphaelite Brotherhood"
+    url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood

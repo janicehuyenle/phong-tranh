@@ -1,0 +1,133 @@
+ten: Mưa, hơi nước và tốc độ
+tenGoc: Rain, Steam, and Speed – The Great Western Railway
+ngonNguGoc: en
+hoaSi: turner
+nam:
+  hienThi: "1844"
+  tu: 1844
+  den: 1844
+kichThuoc:
+  cao: 91
+  rong: 121.8
+chatLieu: Sơn dầu trên vải
+noiTrungBay: National Gallery, London
+
+truongPhai: lang-man
+
+kyThuat:
+  - impasto
+  - phoi-canh-tuyen-tinh
+
+mauTuong: "#4a4334"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Rain,_Steam_and_Speed_–_The_Great_Western_Railway.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg/3840px-J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Đoàn tàu hơi nước đen lao chéo về phía người xem trên một cây cầu nâu sẫm. Trời, mưa và sông
+    nhòe vào nhau thành màu vàng và xám xanh. Xa bên trái là một cây cầu vòm khác.
+
+cauMoDau: Làm sao vẽ được tốc độ, khi tranh đứng yên?
+
+quanSat:
+  - hoi: Thứ gì trong tranh rõ nét nhất?
+    goiY: Tìm vệt đen thẳng đứng.
+  - hoi: Đâu là trời, đâu là nước, đâu là mưa?
+    goiY: Không phân được cũng không sao. Đó là chủ ý.
+
+chiTiet:
+  - id: dau-may
+    ten: Đầu máy
+    x: 66
+    y: 61
+    phong: 4
+    loi: Ống khói đen là chỗ sắc nét nhất. Đốm đỏ và trắng phía trước là lửa trong lò, thật ra không
+      nhìn thấy được từ phía trước.
+  - id: toa-tau
+    ten: Các toa tàu
+    x: 60
+    y: 57
+    phong: 5
+    loi: Hành khách vé rẻ ngồi toa không mui, giữa mưa.
+  - id: cau-cu
+    ten: Cầu đường bộ cũ
+    x: 9
+    y: 64
+    phong: 3.5
+    loi: Cây cầu đá từ thập niên 1770. Cũ và mới đứng hai bên bức tranh.
+  - id: thuyen
+    ten: Chiếc thuyền nhỏ
+    x: 15
+    y: 79
+    phong: 5
+    loi: Người trên thuyền vẫn thong thả, trong khi đoàn tàu lao qua.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là cầu đường sắt Maidenhead bắc qua sông Thames, dùng từ năm 1839. Tàu hỏa lúc ấy còn rất
+      mới. Đoạn bằng phẳng, tàu có thể chạy gần 100 km một giờ, nhanh hơn mọi con ngựa.
+    nguon:
+      - ng
+  - loai: giai-thoai
+    chu: Một phụ nữ kể rằng trong một đêm bão năm 1843, có ông khách cùng toa thò đầu ra cửa sổ gần mười
+      phút để ngắm mưa. Khi thấy bức này, cô tin chắc người đó là Turner.
+    nguon:
+      - ng
+  - loai: du-kien
+    chu: Turner từng vẽ thêm một con thỏ rừng chạy trước đầu tàu. Lớp sơn ấy đã trong đi theo thời gian,
+      nay mắt thường không còn thấy. Ta biết vì có bản khắc năm 1859 chép lại.
+    nguon:
+      - ng
+  - loai: du-kien
+    chu: Có tạp chí đùa rằng hãy xem nhanh lên, kẻo tàu lao ra khỏi tranh. Vài người khác thì chê đầu
+      máy là đề tài không xứng với sơn dầu.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Turner sợ hay mê máy móc? National Gallery nghĩ ông thích thú với thời mới, vì ông hay vẽ tàu
+      thuyền chạy hơi nước.
+    nguon:
+      - ng
+  - loai: dien-giai
+    chu: "Có nhà nghiên cứu lại đọc con thỏ là lời cảnh báo: máy móc đang đuổi theo thiên nhiên."
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Phái Lãng mạn thường cho ta choáng ngợp trước núi cao, biển động. Ở đây Turner tìm được cảm
+      giác ấy ở một cỗ máy.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  impasto: "Phóng to bầu trời: sơn sáng màu đắp dày, có chỗ gạt bằng dao. Bên dưới là những lớp màu
+    loãng, nên trời như phát sáng từ trong ra."
+  phoi-canh-tuyen-tinh: Hai mép cầu chạy xiên và chụm lại rất nhanh ở xa. Turner cố ý làm cho gắt hơn
+    thật, nên con tàu như lao thẳng vào bạn.
+
+kyThuatGanDung:
+  - but-phap-tu-do
+  - phoi-canh-khong-khi
+  - net-co-roi
+  - men-son-dau
+  - sfumato
+
+cauHoiNhanh:
+  hoi: Con vật nào từng có trong tranh, nay không còn thấy?
+  dung: Con thỏ rừng
+  sai:
+    - Con ngựa kéo xe
+    - Con chó săn
+    - Đàn cừu
+  giaiThich: Con thỏ chạy trên đường ray, trước đầu tàu. Lớp sơn mỏng đã trong đi, nên chỉ còn biết
+    qua bản khắc năm 1859.
+
+nguon:
+  - id: ng
+    ten: National Gallery, London
+    url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway
+  - id: wiki
+    ten: "Wikipedia: Rain, Steam and Speed – The Great Western Railway"
+    url: https://en.wikipedia.org/wiki/Rain,_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway

@@ -1,0 +1,21 @@
+ten: Georges de La Tour
+nam:
+  sinh: 1593
+  mat: 1652
+sinhTai: Vic-sur-Seille, Pháp ngày nay
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông là con một người thợ làm bánh ở vùng Lorraine. Ông nổi tiếng nhất với những cảnh đêm chỉ có
+      một ngọn nến, nhưng cũng vẽ cảnh cờ bạc bịp và người ăn xin đánh nhau.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Năm 1652, ông và gia đình mất trong một trận dịch.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Georges de La Tour"
+    url: https://en.wikipedia.org/wiki/Georges_de_La_Tour

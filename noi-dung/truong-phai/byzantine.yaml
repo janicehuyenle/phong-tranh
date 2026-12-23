@@ -1,0 +1,24 @@
+ten: Byzantine và tranh thánh
+thoiGian: Khoảng thế kỷ 4–15, từ Constantinople (nay là Istanbul); nối tiếp ở Nga và Đông Âu
+nam:
+  tu: 330
+  den: 1453
+giaiThich: Nghệ thuật của đế quốc Byzantine, phần phía đông của La Mã xưa. Tranh thánh, gọi là icon,
+  làm ra để cầu nguyện. Họa sĩ theo mẫu có sẵn và giữ rất kỹ, không cố vẽ cho giống đời thật.
+
+dauHieu:
+  - Nền vàng phẳng, không có cảnh phía sau
+  - Người nhìn thẳng, mắt to, nét mặt nghiêm và lặng
+  - Nếp áo là những đường nét, có khi kẻ bằng vàng
+  - Có chữ Hy Lạp hoặc chữ Slav cạnh đầu các thánh
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Byzantine art"
+    url: https://en.wikipedia.org/wiki/Byzantine_art
+  - id: icon
+    ten: "Wikipedia: Icon"
+    url: https://en.wikipedia.org/wiki/Icon
+  - id: ng
+    ten: "National Gallery, London: Byzantine"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/byzantine

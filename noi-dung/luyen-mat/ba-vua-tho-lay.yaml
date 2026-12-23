@@ -3,6 +3,7 @@ tacGia: Gentile da Fabriano
 nam: '1423'
 truongPhai: gothic
 truongPhaiGanDung:
+  - byzantine
   - phuc-hung
 
 viSao:

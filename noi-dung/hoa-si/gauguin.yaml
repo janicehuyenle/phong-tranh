@@ -1,0 +1,23 @@
+ten: Paul Gauguin
+nam:
+  sinh: 1848
+  mat: 1903
+sinhTai: Paris, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: Hồi nhỏ ông sống mấy năm ở Peru. Lớn lên ông làm nghề môi giới chứng khoán và vẽ lúc rảnh.
+      Khủng hoảng năm 1882 làm ông mất việc, và ông chuyển hẳn sang vẽ.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Từ 1891 ông sống nhiều năm ở Tahiti, rồi mất ở quần đảo Marquesas. Ở Tahiti ông chung sống với
+      những cô gái mới 13, 14 tuổi. Ngày nay nhiều người vẫn quý tranh ông, nhưng nhìn đời ông
+      nghiêm khắc hơn.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Paul Gauguin"
+    url: https://en.wikipedia.org/wiki/Paul_Gauguin

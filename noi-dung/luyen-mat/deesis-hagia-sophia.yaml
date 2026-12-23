@@ -1,0 +1,30 @@
+ten: Tranh khảm Deesis ở Hagia Sophia
+tacGia: Không rõ tác giả
+nam: khoảng 1261
+
+truongPhai: byzantine
+truongPhaiGanDung:
+  - gothic
+
+viSao:
+  - Ghép từ vô số mảnh nhỏ, nền vàng lấp lánh.
+  - Chúa ở giữa, nhìn thẳng, tay ban phước.
+  - Có chữ Hy Lạp cạnh đầu từng người.
+luuY: Đức Mẹ và thánh John Tẩy Giả đang xin Chúa thương loài người. Nét mặt mềm và rất người, nên
+  nhiều người coi đây là bức khảm đẹp nhất ở Hagia Sophia. Phần dưới đã mất.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Deesis_mosaic_Hagia_Sophia.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Deesis_mosaic_Hagia_Sophia.jpg/3840px-Deesis_mosaic_Hagia_Sophia.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh khảm nền vàng trên tường, phần dưới đã bong hết. Ở giữa là Chúa áo xanh lam, bên trái là
+    Đức Mẹ, bên phải là một người râu tóc rối, cả hai cúi đầu về phía Chúa.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Hagia Sophia"
+    url: https://en.wikipedia.org/wiki/Hagia_Sophia
+  - id: deesis
+    ten: "Wikipedia: Deesis"
+    url: https://en.wikipedia.org/wiki/Deesis

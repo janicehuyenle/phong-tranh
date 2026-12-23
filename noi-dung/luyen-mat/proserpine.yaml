@@ -1,0 +1,31 @@
+ten: Proserpine
+tacGia: Dante Gabriel Rossetti
+nam: "1882"
+
+truongPhai: tien-raphael
+truongPhaiGanDung:
+  - ly-khai
+  - lang-man
+
+viSao:
+  - "Một phụ nữ tóc dày, môi đỏ, cổ dài, vẻ buồn: kiểu người đẹp của Rossetti."
+  - Chuyện từ thần thoại, kèm bài thơ viết ngay trên tranh.
+  - Từng nếp lụa và chiếc lá thường xuân đều vẽ kỹ.
+luuY: Proserpine bị thần âm phủ bắt đi. Vì lỡ ăn vài hạt lựu nên mỗi năm nàng phải ở lại đó nửa năm.
+  Rossetti vẽ cảnh này ít nhất tám lần. Bức quen thuộc hơn, có mái tóc đen, vẽ năm 1874.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project_(JQFW5c2ZLfpmbw).jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/9/97/Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project_%28JQFW5c2ZLfpmbw%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ tóc đỏ dày, áo lụa xanh lục, đứng nghiêng, một tay cầm quả lựu bổ dở, tay kia giữ
+    cổ tay mình. Sau lưng là nhánh thường xuân, trước mặt là lư hương.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Proserpine (Rossetti)"
+    url: https://en.wikipedia.org/wiki/Proserpine_(Rossetti)
+  - id: truong-phai
+    ten: "Wikipedia: Pre-Raphaelite Brotherhood"
+    url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood

@@ -1,0 +1,22 @@
+ten: Tiền Raphael
+thoiGian: Từ 1848, Anh; ảnh hưởng tới cuối thế kỷ 19
+nam:
+  tu: 1848
+  den: 1900
+giaiThich: "Bảy người trẻ ở London lập một nhóm kín năm 1848. Họ chê lối vẽ theo khuôn học từ
+  Raphael, và muốn quay về trước ông: màu rực, chi tiết dày, vẽ đúng thiên nhiên. Nhóm tan sau
+  khoảng năm năm, nhưng nhiều người vẽ theo tới cuối thế kỷ."
+
+dauHieu:
+  - Từng chiếc lá, sợi tóc, nếp vải đều rõ nét
+  - Màu rực và trong như đá quý
+  - Chuyện lấy từ thơ, kịch Shakespeare, truyền thuyết hoặc Kinh Thánh
+  - Hay có một phụ nữ tóc dài, buồn, đang chờ hoặc gặp số phận
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Pre-Raphaelite Brotherhood"
+    url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood
+  - id: millais
+    ten: "Wikipedia: John Everett Millais"
+    url: https://en.wikipedia.org/wiki/John_Everett_Millais

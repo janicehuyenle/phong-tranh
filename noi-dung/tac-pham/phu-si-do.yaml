@@ -1,0 +1,123 @@
+ten: Phú Sĩ đỏ
+tenGoc: 凱風快晴
+ngonNguGoc: ja
+hoaSi: hokusai
+nam:
+  hienThi: khoảng 1830–1832
+  tu: 1830
+  den: 1832
+kichThuoc:
+  cao: 25.6
+  rong: 37.5
+chatLieu: Tranh khắc gỗ in màu trên giấy
+noiTrungBay: Nhiều bản in, ảnh này là bản của Bảo tàng Nghệ thuật Cleveland, Mỹ
+
+truongPhai: ukiyo-e
+
+kyThuat:
+  - khac-go-mau
+  - bokashi
+
+mauTuong: "#5b2a20"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Fuji_in_Clear_Weather_(from_the_series_Thirty-six_Views_of_Mt._Fuji)_-_1930.189_-_Cleveland_Museum_of_Art.tif
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Katsushika_Hokusai_-_Fuji_in_Clear_Weather_%28from_the_series_Thirty-six_Views_of_Mt._Fuji%29_-_1930.189_-_Cleveland_Museum_of_Art.tif/lossy-page1-3840px-Katsushika_Hokusai_-_Fuji_in_Clear_Weather_%28from_the_series_Thirty-six_Views_of_Mt._Fuji%29_-_1930.189_-_Cleveland_Museum_of_Art.tif.jpg
+  giayPhep: CC0
+  ghiCong: The Cleveland Museum of Art, Wikimedia Commons
+  moTa: Núi Phú Sĩ màu đỏ gạch chiếm nửa phải tranh, đỉnh nâu sẫm còn vài vệt tuyết. Trời xanh, trên
+    cùng xanh thẫm, đầy những dải mây trắng mỏng. Chân núi phủ rừng xanh đậm.
+
+cauMoDau: Không người, không nhà, không thuyền. Chỉ có một ngọn núi đổi màu.
+
+quanSat:
+  - hoi: Bạn đếm được mấy màu chính?
+    goiY: Ít hơn bạn tưởng. Thử gộp các sắc xanh lại.
+  - hoi: Trời đang lặng hay có gió?
+    goiY: Nhìn hình dạng những dải mây.
+
+chiTiet:
+  - id: tuyet
+    ten: Vệt tuyết trên đỉnh
+    x: 77
+    y: 27
+    phong: 3.2
+    loi: Vài dải trắng còn sót lại, chảy xuống như rễ cây. Đó là phần giấy để trống, không in màu.
+  - id: may
+    ten: Mây như vảy cá
+    x: 34
+    y: 36
+    phong: 2.6
+    loi: Những dải mây mỏng xếp lớp ở bên trái, giữ thăng bằng với khối núi nặng ở bên phải.
+  - id: rung
+    ten: Rừng dưới chân núi
+    x: 40
+    y: 76
+    phong: 3.2
+    loi: Hàng trăm chấm nhọn là ngọn cây. Càng lên cao cây càng thưa, rồi hết hẳn.
+  - id: ten-tranh
+    ten: Ô tên tranh
+    x: 7
+    y: 20
+    phong: 4
+    loi: 'Trong ô là tên bộ tranh và tên bức tranh: "gió nam, trời quang". Hàng chữ bên cạnh là chữ ký
+      của Hokusai.'
+
+cauChuyen:
+  - loai: du-kien
+    chu: Tranh cùng bộ "Ba mươi sáu cảnh núi Phú Sĩ" với Sóng lừng ngoài khơi Kanagawa. Ở bức kia, ngọn
+      núi bé xíu sau con sóng. Ở đây, nó chiếm gần hết chỗ.
+    nguon:
+      - wiki
+      - cleveland
+  - loai: du-kien
+    chu: Cuối hè đầu thu, khi gió nam thổi và trời quang, nắng sớm có thể nhuộm đỏ ngọn núi. Hokusai vẽ
+      đúng lúc ấy. Nhưng khác với các bức khác trong bộ, ông không ghi mình đứng nhìn từ đâu.
+    nguon:
+      - wiki
+      - cleveland
+  - loai: du-kien
+    chu: Những bản in sớm nhất có màu nhạt hơn nhiều, nay gọi là "Phú Sĩ hồng" và rất hiếm. Các bản in
+      sau dùng màu đỏ đậm hơn, từ đó mới có tên "Phú Sĩ đỏ".
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Ở nước ngoài, con sóng nổi tiếng hơn. Ở Nhật, bức núi đỏ này lại được quý hơn.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Cả bức chỉ có vài hình lớn và ba sắc xanh, ba sắc đỏ nâu soi nhau. Có người gọi đây là một
+      trong những bức tranh in Nhật đơn giản nhất mà xuất sắc nhất.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  khac-go-mau: "Mỗi màu in bằng một ván riêng. Phóng to sườn núi, bạn sẽ thấy những vân mảnh: đó là
+    vân của ván gỗ anh đào hằn lên giấy cùng với màu."
+  bokashi: Trời xanh thẫm ở mép trên rồi nhạt dần. Màu đỏ của núi cũng tan dần vào màu rừng. Những chỗ
+    chuyển màu mềm như vậy phải quét mực bằng tay lên ván trước mỗi lần in.
+
+kyThuatGanDung:
+  - khoang-trong
+  - phoi-canh-khong-khi
+  - hinh-hoc
+
+cauHoiNhanh:
+  hoi: Vì sao ngọn núi có màu đỏ?
+  dung: Nắng sớm chiếu vào lúc cuối hè đầu thu
+  sai:
+    - Núi lửa đang phun
+    - Lá phong đỏ phủ kín sườn núi
+    - Bản in cũ bị phai màu
+  giaiThich: Tên gốc là "gió nam, trời quang". Vào mùa ấy, buổi sớm trời quang, nắng có thể nhuộm đỏ
+    núi Phú Sĩ.
+
+nguon:
+  - id: cleveland
+    ten: The Cleveland Museum of Art
+    url: https://clevelandart.org/art/1930.189
+  - id: wiki
+    ten: "Wikipedia: Fine Wind, Clear Morning"
+    url: https://en.wikipedia.org/wiki/Fine_Wind,_Clear_Morning

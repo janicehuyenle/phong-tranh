@@ -1,0 +1,39 @@
+haiBen:
+  - byzantine
+  - gothic
+tranh:
+  - ba-ngoi
+  - truyen-tin
+viSaoNham: Đều là tranh thờ, hay có nền vàng và vòng hào quang. Họa sĩ Ý thế kỷ 13 còn học thẳng từ
+  tranh Byzantine, nên có bức nằm ngay ở giữa.
+
+tieuChi:
+  - ten: Tư thế
+    trai: Lặng, trang nghiêm, theo mẫu có sẵn
+    phai: Uốn lượn, có cử chỉ, có phản ứng
+  - ten: Nét mặt
+    trai: Xa cách, như ở cõi khác
+    phai: "Gần người hơn: ngại ngùng, âu yếm, đau buồn"
+  - ten: Nếp áo
+    trai: Nét gãy, vệt sáng như kẻ
+    phai: Chảy mềm thành đường cong
+  - ten: Khung và chữ
+    trai: Ván chữ nhật, chữ Hy Lạp hoặc Slav
+    phai: Khung vòm nhọn, chữ Latin
+
+meo: "Nhìn khung và chữ trước. Vòm nhọn, chữ Latin thì nghĩ tới Gothic. Nếu vẫn phân vân, hỏi: nhân
+  vật đang phản ứng, hay đang lặng yên để ta cầu nguyện?"
+
+nguon:
+  - id: wiki-byzantine
+    ten: "Wikipedia: Byzantine art"
+    url: https://en.wikipedia.org/wiki/Byzantine_art
+  - id: wiki-gothic
+    ten: "Wikipedia: Gothic art"
+    url: https://en.wikipedia.org/wiki/Gothic_art
+  - id: italo
+    ten: "Wikipedia: Italo-Byzantine"
+    url: https://en.wikipedia.org/wiki/Italo-Byzantine
+  - id: icon
+    ten: "Wikipedia: Icon"
+    url: https://en.wikipedia.org/wiki/Icon

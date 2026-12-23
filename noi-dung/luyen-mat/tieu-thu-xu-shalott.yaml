@@ -1,0 +1,31 @@
+ten: Tiểu thư xứ Shalott
+tacGia: John William Waterhouse
+nam: "1888"
+
+truongPhai: tien-raphael
+truongPhaiGanDung:
+  - lang-man
+  - hien-thuc
+
+viSao:
+  - Chuyện từ thơ Tennyson, về thời vua Arthur.
+  - Cô gái tóc dài một mình đi tới số phận buồn.
+  - Tấm thảm thêu và cây cỏ ven sông được tả kỹ.
+luuY: "Waterhouse vẽ bức này khi nhóm Tiền Raphael đã tan từ lâu, nét cọ cũng thoáng hơn. Ba cây nến
+  ở mũi thuyền đã tắt hai: cô sắp chết."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg/3840px-John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một cô gái váy trắng, tóc đỏ dài, ngồi trên chiếc thuyền phủ thảm thêu giữa lau sậy. Mũi
+    thuyền có đèn lồng, thánh giá và ba cây nến.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Lady of Shalott (Waterhouse)"
+    url: https://en.wikipedia.org/wiki/The_Lady_of_Shalott_(Waterhouse)
+  - id: waterhouse
+    ten: "Wikipedia: John William Waterhouse"
+    url: https://en.wikipedia.org/wiki/John_William_Waterhouse

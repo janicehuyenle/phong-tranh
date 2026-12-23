@@ -1,0 +1,30 @@
+ten: Đức Mẹ Vladimir
+tacGia: Không rõ tác giả, có lẽ ở Constantinople
+nam: đầu thế kỷ 12
+
+truongPhai: byzantine
+truongPhaiGanDung:
+  - gothic
+
+viSao:
+  - Đức Mẹ nhìn ra ngoài, mắt to và buồn, nét mặt lặng.
+  - Áo Chúa Hài Đồng kẻ bằng những vệt vàng.
+  - Mũi dài, miệng nhỏ, theo đúng mẫu tranh thánh.
+luuY: Kiểu mẹ con áp má này là một mẫu có sẵn, gọi là Eleusa. Tranh được gửi từ Constantinople sang
+  Kiev khoảng năm 1131. Chỉ hai khuôn mặt còn là nét vẽ gốc.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Virgin_of_Vladimir.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Virgin_of_Vladimir.jpg/3840px-Virgin_of_Vladimir.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Đức Mẹ khăn sẫm màu viền vàng nghiêng đầu, má áp má Chúa Hài Đồng mặc áo vàng đang ôm cổ mẹ.
+    Nền vàng đã bong tróc nhiều chỗ.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Virgin of Vladimir"
+    url: https://en.wikipedia.org/wiki/Virgin_of_Vladimir
+  - id: icon
+    ten: "Wikipedia: Icon"
+    url: https://en.wikipedia.org/wiki/Icon

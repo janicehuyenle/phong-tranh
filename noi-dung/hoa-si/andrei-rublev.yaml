@@ -1,0 +1,24 @@
+ten: Andrei Rublev
+namChu: khoảng 1360–1430
+
+tieuSu:
+  - loai: du-kien
+    chu: Người ta biết rất ít về ông, kể cả nơi sinh. Tên ông xuất hiện lần đầu năm 1405, đứng cuối danh
+      sách những người vẽ một nhà thờ ở điện Kremlin, cùng với Theophanes, bậc thầy từ Byzantine
+      sang.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Ba Ngôi là tác phẩm được tin chắc nhất là của ông. Năm 1988, nhà thờ Chính Thống Nga phong ông
+      làm thánh.
+    nguon:
+      - wiki
+      - ba-ngoi
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Andrei Rublev"
+    url: https://en.wikipedia.org/wiki/Andrei_Rublev
+  - id: ba-ngoi
+    ten: "Wikipedia: Trinity (Andrei Rublev)"
+    url: https://en.wikipedia.org/wiki/Trinity_(Andrei_Rublev)

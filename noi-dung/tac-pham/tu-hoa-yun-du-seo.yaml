@@ -1,0 +1,139 @@
+ten: Tự họa của Yun Du-seo
+tenGoc: 윤두서 자화상
+ngonNguGoc: ko
+hoaSi: yun-du-seo
+nam:
+  hienThi: khoảng 1710
+  tu: 1710
+  den: 1715
+kichThuoc:
+  cao: 38.5
+  rong: 20.5
+chatLieu: Mực và màu nhạt trên giấy
+noiTrungBay: Dòng họ Yun ở Haenam, Hàn Quốc
+
+truongPhai: joseon
+
+kyThuat:
+  - muc-mau-nhat
+
+mauTuong: "#4d3420"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Yun_Du-seo.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/a7/Yun_Du-seo.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Khuôn mặt một người đàn ông nhìn thẳng, mắt sáng, môi dày, ria và râu dài vẽ từng sợi. Mũ đen
+    bị cắt ở mép trên. Không thấy tai, cổ hay thân, chỉ có nền giấy nâu.
+
+cauMoDau: Một khuôn mặt lơ lửng, không cổ, không tai, nhìn thẳng vào bạn.
+
+quanSat:
+  - hoi: Bạn nhìn vào mắt ông được bao lâu?
+    goiY: Thử đếm. Rồi nghĩ xem ông đang giận, buồn hay chỉ đang soi gương.
+  - hoi: Có gì thiếu trong bức chân dung này?
+    goiY: Nhìn hai bên mặt và phía dưới râu.
+
+chiTiet:
+  - id: mat
+    ten: Đôi mắt
+    x: 49
+    y: 26.5
+    phong: 2.6
+    loi: Con ngươi là một chấm đen đậm nằm trong vòng nhạt hơn. Chỉ vậy mà đôi mắt như đang sống.
+  - id: rau
+    ten: Từng sợi râu
+    x: 32
+    y: 72
+    phong: 3.2
+    loi: Mỗi sợi là một nét bút cong, mảnh chưa tới nửa milimét.
+  - id: toc-mai
+    ten: Tóc mai
+    x: 14
+    y: 35
+    phong: 4
+    loi: Râu tóc hai bên xòe ra như tia sáng, đúng chỗ đáng lẽ có tai.
+  - id: mu
+    ten: Chiếc mũ
+    x: 49
+    y: 8
+    phong: 2.6
+    loi: Mũ bị mép tranh cắt ngang. Ở Joseon thời đó, chân dung hiếm khi cắt cúp như vậy.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Yun Du-seo sinh trong một gia đình học thức và giàu có. Ông thi đỗ nhưng không ra làm quan, vì
+      triều đình đang chia phe đấu nhau. Ông ở nhà đọc sách, vẽ, và học cả toán lẫn thiên văn.
+    nguon:
+      - wiki-ko
+      - cernuschi
+  - loai: du-kien
+    chu: Ở Joseon rất ít họa sĩ tự vẽ mình. Chân dung thường vẽ người khác, mặc áo mũ chỉnh tề, để treo
+      thờ sau khi mất.
+    nguon:
+      - cernuschi
+      - korea-herald
+  - loai: du-kien
+    chu: Thật ra tranh từng có thân người. Soi bằng tia đặc biệt, các nhà nghiên cứu thấy ông đã phác cả
+      áo. Nay phần áo gần như không còn thấy bằng mắt thường.
+    nguon:
+      - cernuschi
+      - wiki-ko-tranh
+  - loai: du-kien
+    chu: Ông vẽ cả mặt trước và mặt sau tờ giấy. Màu ở mặt sau ẩn hiện qua giấy, giúp màu da có độ đậm nhạt như ý.
+    nguon:
+      - korea-herald
+      - cernuschi
+  - loai: du-kien
+    chu: Tranh là Quốc bảo số 240 của Hàn Quốc.
+    nguon:
+      - wiki-ko
+      - korea-herald
+
+yNghia:
+  - loai: dien-giai
+    chu: Không áo mũ quan, không đồ vật, không chữ. Ông không khoe mình là ai, chỉ còn một người tự nhìn
+      mình.
+    nguon:
+      - cernuschi
+  - loai: dien-giai
+    chu: Có người thấy ở đây sự tự tin rất lớn. Có người lại thấy một tâm hồn giằng xé. Khuôn mặt cho
+      phép cả hai.
+    nguon:
+      - cernuschi
+      - korea-herald
+
+kyThuatTrongTranh:
+  muc-mau-nhat: "Nét mực mảnh làm gần hết công việc: lông mày, ria, râu. Quanh mắt và cạnh mũi, nhiều
+    nét nhỏ chụm lại thành bóng, nên mặt có khối. Màu chỉ phớt rất nhẹ."
+
+kyThuatGanDung:
+  - thuy-mac
+  - khoang-trong
+  - sfumato
+  - chiaroscuro
+
+cauHoiNhanh:
+  hoi: Nghiên cứu bằng tia đặc biệt đã tìm ra điều gì?
+  dung: Phần áo từng được phác, nay gần như mất
+  sai:
+    - Một khuôn mặt khác bên dưới
+    - Chữ ký của con trai ông
+    - Đôi tai bị người sau xóa đi
+  giaiThich: Khuôn mặt trông lơ lửng, nhưng ban đầu ông có phác áo ở dưới. Theo thời gian, phần đó
+    không còn thấy rõ.
+
+nguon:
+  - id: cernuschi
+    ten: "Hội Bạn của Bảo tàng Cernuschi, Paris: Yun Duseo"
+    url: https://amis-musee-cernuschi.org/en/?p=8799
+  - id: korea-herald
+    ten: "The Korea Herald (bản đăng lại): Gongjae Yun Du-seo"
+    url: https://devnewsblogs.blogspot.com/2022/03/visual-history-of-korea-gongjae-yun-du.html
+  - id: wiki-ko
+    ten: "Wikipedia tiếng Hàn: 윤두서"
+    url: https://ko.wikipedia.org/wiki/%EC%9C%A4%EB%91%90%EC%84%9C
+  - id: wiki-ko-tranh
+    ten: "Wikipedia tiếng Hàn: 윤두서 자화상"
+    url: https://ko.wikipedia.org/wiki/%EC%9C%A4%EB%91%90%EC%84%9C_%EC%9E%90%ED%99%94%EC%83%81

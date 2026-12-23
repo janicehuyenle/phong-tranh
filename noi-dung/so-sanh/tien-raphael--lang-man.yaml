@@ -1,0 +1,39 @@
+haiBen:
+  - tien-raphael
+  - lang-man
+tranh:
+  - ophelia
+  - mua-hoi-nuoc-va-toc-do
+viSaoNham: Cả hai đều mê thiên nhiên, thơ ca và cảm xúc mạnh. Nhóm Tiền Raphael cũng chịu ảnh hưởng
+  của phái Lãng mạn.
+
+tieuChi:
+  - ten: Độ nét
+    trai: Rõ từng chiếc lá, gần cũng như xa
+    phai: Hay nhòe trong sương, khói, ánh sáng
+  - ten: Thiên nhiên
+    trai: Gần, tỉ mỉ, như soi kính lúp
+    phai: Mênh mông, dữ dội, lấn át con người
+  - ten: Màu
+    trai: Trong, rực, vẽ trên nền trắng
+    phai: Tương phản mạnh, hòa vào nhau
+  - ten: Cảm xúc
+    trai: Lặng, dồn vào một nhân vật
+    phai: Trào ra cả bầu trời, cả đám đông
+
+meo: Lại gần và thử gọi tên một loài hoa. Gọi được thì nghĩ tới Tiền Raphael. Chỉ thấy vệt sơn thì
+  nghĩ tới Lãng mạn.
+
+nguon:
+  - id: wiki-tien-raphael
+    ten: "Wikipedia: Pre-Raphaelite Brotherhood"
+    url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood
+  - id: wiki-lang-man
+    ten: "Wikipedia: Romanticism"
+    url: https://en.wikipedia.org/wiki/Romanticism
+  - id: ophelia
+    ten: "Wikipedia: Ophelia (Millais)"
+    url: https://en.wikipedia.org/wiki/Ophelia_(Millais)
+  - id: ng
+    ten: "National Gallery, London: Rain, Steam, and Speed"
+    url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway

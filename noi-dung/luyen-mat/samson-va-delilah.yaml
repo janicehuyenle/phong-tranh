@@ -1,0 +1,30 @@
+ten: Samson và Delilah
+tacGia: Peter Paul Rubens
+nam: khoảng 1609–1610
+
+truongPhai: baroque
+truongPhaiGanDung:
+  - ha-lan
+
+viSao:
+  - "Đúng khoảnh khắc căng nhất: nhát kéo đầu tiên trên lọn tóc."
+  - Ánh nến, ánh lửa rọi lên da thịt giữa căn phòng tối.
+  - Thân người lớn, cuộn xoắn, vải lụa đỏ ào ra như sóng.
+luuY: Sức mạnh của Samson nằm ở mái tóc. Người anh yêu đã nhận tiền để bán bí mật đó. Lính đang chờ
+  ngoài cửa.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Samson_and_Delilah_by_Rubens.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Samson_and_Delilah_by_Rubens.jpg/3840px-Samson_and_Delilah_by_Rubens.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người đàn ông vạm vỡ ngủ gục trên đùi một phụ nữ váy đỏ. Một người khác cúi xuống cắt tóc
+    anh, bà lão cầm nến soi. Ngoài cửa có mấy người lính.
+
+nguon:
+  - id: ng
+    ten: National Gallery, London
+    url: https://www.nationalgallery.org.uk/paintings/peter-paul-rubens-samson-and-delilah
+  - id: wiki
+    ten: "Wikipedia: Samson and Delilah (Rubens)"
+    url: https://en.wikipedia.org/wiki/Samson_and_Delilah_(Rubens)

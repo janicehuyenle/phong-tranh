@@ -1,0 +1,131 @@
+ten: Tự họa với mũ rơm
+tenGoc: Autoportrait au chapeau de paille
+ngonNguGoc: fr
+hoaSi: vigee-le-brun
+nam:
+  hienThi: khoảng 1782
+  tu: 1782
+  den: 1782
+kichThuoc:
+  cao: 97.8
+  rong: 70.5
+chatLieu: Sơn dầu trên vải
+noiTrungBay: National Gallery, London
+
+truongPhai: rococo
+
+kyThuat:
+  - chiaroscuro
+
+mauTuong: "#28405a"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vigée-Lebrun_(2).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vig%C3%A9e-Lebrun_%282%29.jpg/3840px-Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vig%C3%A9e-Lebrun_%282%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ trẻ đứng trước trời xanh có mây, nhìn thẳng, môi hé cười. Cô đội mũ rơm rộng vành
+    cài hoa và lông đà điểu, mặc váy hồng cổ xếp trắng, khăn choàng đen, tay cầm bảng màu và cọ.
+
+cauMoDau: Thời ít ai tin phụ nữ làm được họa sĩ, bà đưa ngay bảng màu ra trước mặt bạn.
+
+quanSat:
+  - hoi: Nửa mặt trên và cổ, chỗ nào sáng hơn?
+    goiY: Vành mũ đang che nắng.
+  - hoi: Cô này là tiểu thư đi dạo hay người đang đi làm?
+    goiY: Nhìn mũ, rồi nhìn bàn tay trái.
+
+chiTiet:
+  - id: mat
+    ten: Bóng của vành mũ
+    x: 50
+    y: 31
+    phong: 3.5
+    loi: Trán và mắt nằm trong bóng râm nhưng vẫn trong trẻo, vì có ánh sáng hắt lên. Cổ thì được nắng
+      chiếu thẳng.
+  - id: bang-mau
+    ten: Bảng màu
+    x: 83
+    y: 71
+    phong: 3.2
+    loi: "Màu trên bảng cũng là màu của tranh: trắng, vàng, đỏ, xanh."
+  - id: hoa
+    ten: Hoa trên mũ
+    x: 48
+    y: 20
+    phong: 3.5
+    loi: Hoa đồng nội tươi và một chiếc lông đà điểu. Kiểu ăn mặc giả làm cô thôn nữ đang là mốt.
+  - id: ban-tay
+    ten: Bàn tay mở
+    x: 61
+    y: 93
+    phong: 3.5
+    loi: Tay phải đưa ra như đang nói chuyện với bạn.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Khoảng 1781–1782, bà đi Bỉ và Hà Lan, gặp một bức chân dung của Rubens. Người trong tranh đội
+      mũ rộng vành, mặt ở trong bóng râm mà vẫn sáng. Bà mê tới mức tự vẽ mình theo cách ấy.
+    nguon:
+      - ng
+      - wiki
+      - rubens
+  - loai: du-kien
+    chu: Bức của Rubens có biệt danh "Mũ rơm", nhưng mũ trong đó làm bằng nỉ. Vigée Le Brun thì đội mũ
+      rơm thật.
+    nguon:
+      - ng
+  - loai: du-kien
+    chu: Bức đầu tiên vẽ ở Brussels và nay thuộc sở hữu tư nhân. Bức bạn đang xem là bản bà tự vẽ lại,
+      có ký tên. Bà đổi váy tím nhạt thành hồng, thêm mây lên trời, và cho mình cười rõ hơn.
+    nguon:
+      - ng
+  - loai: du-kien
+    chu: Bức chân dung làm bà nổi tiếng hơn. Năm 1783, bà vào Viện Hàn lâm Hoàng gia Pháp, nơi cả thế kỷ
+      chỉ nhận bốn phụ nữ.
+    nguon:
+      - ng
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Trông như tình cờ, nhưng mọi thứ đều có tính toán. Bà đặt mình cạnh Rubens, vừa là người đẹp
+      trong tranh, vừa là người cầm cọ.
+    nguon:
+      - ng
+  - loai: dien-giai
+    chu: Không tóc giả, không rắc phấn, không áo nịt. Với thời đó, vẻ tự nhiên này là mới mẻ.
+    nguon:
+      - wiki
+      - ng
+
+kyThuatTrongTranh:
+  chiaroscuro: "Sáng tối ở đây dịu, không gắt như Caravaggio. Vành mũ cắt ánh sáng làm hai: bóng râm
+    trên trán, nắng trên cổ và ngực. Nhờ vậy khuôn mặt nổi khối."
+
+kyThuatGanDung:
+  - men-son-dau
+  - sfumato
+  - but-phap-tu-do
+  - tenebrism
+
+cauHoiNhanh:
+  hoi: Bức tranh lấy ý từ tranh của ai?
+  dung: Rubens
+  sai:
+    - Rembrandt
+    - Vermeer
+    - Raphael
+  giaiThich: Bà gặp bức chân dung một phụ nữ đội mũ rộng vành của Rubens trong chuyến đi Bỉ và Hà Lan,
+    rồi mượn cách chiếu sáng của ông.
+
+nguon:
+  - id: ng
+    ten: National Gallery, London
+    url: https://www.nationalgallery.org.uk/paintings/elisabeth-louise-vigee-le-brun-self-portrait-in-a-straw-hat
+  - id: wiki
+    ten: "Wikipedia: Self-Portrait in a Straw Hat"
+    url: https://en.wikipedia.org/wiki/Self-Portrait_in_a_Straw_Hat
+  - id: rubens
+    ten: "Wikipedia: Portrait of Susanna Lunden"
+    url: https://en.wikipedia.org/wiki/Portrait_of_Susanna_Lunden
