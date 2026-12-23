@@ -13,8 +13,8 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 6 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
-- Trang chính mới "Đêm ở bảo tàng": chủ dự án chọn ngày 23/12/2026 trong 3 phương án, đã làm xong và commit trên máy. Chủ dự án đã thử, thấy ổn (23/12/2026). **Chưa đưa lên mạng**.
-- Ôn tập có thêm 4 kiểu câu hỏi (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+- Trang chính mới "Đêm ở bảo tàng": chủ dự án chọn ngày 23/12/2026 trong 3 phương án, đã làm xong và commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
+- Ôn tập có thêm 4 kiểu câu hỏi (23/12/2026): đã đưa lên mạng cùng ngày, **chờ chủ dự án thử trên điện thoại**.
 
 ### Trang chính "Đêm ở bảo tàng"
 
@@ -45,7 +45,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 
 ## Việc còn lại
 
-1. Chủ dự án thử các kiểu câu hỏi mới, chọn trò chơi muốn làm. Đồng ý thì mới đưa lên mạng (cùng với trang chính mới).
+1. Chủ dự án thử các kiểu câu hỏi mới, chọn trò chơi muốn làm (gợi ý: Thám tử tranh trước).
 2. Nếu muốn thêm nội dung: soạn danh sách đợt 7 cho chủ dự án duyệt.
 
 ### Trường phái còn ít tranh luyện mắt
