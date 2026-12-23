@@ -11,12 +11,11 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - App có 60 bài học, 104 tranh luyện mắt, 24 trường phái, 20 kỹ thuật và 23 cặp so sánh.
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
-- Đợt 5 viết xong và commit ngày 23/12/2026. **Chưa đưa lên mạng**, đang chờ chủ dự án thử trên điện thoại.
+- Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 
 ## Việc còn lại
 
-1. Chủ dự án thử đợt 5 trên điện thoại. Ổn thì đưa lên mạng (push).
-2. Muốn làm tiếp thì soạn danh sách đợt mới, gửi duyệt trước khi viết. Gợi ý dự phòng: Phú Sĩ đỏ (Hokusai, ảnh CC0 của The Met, 3865 × 2665); Ophelia (Millais, phải mở thêm trường phái Tiền Raphael).
+1. Muốn làm tiếp thì soạn danh sách đợt mới, gửi duyệt trước khi viết. Gợi ý dự phòng: Phú Sĩ đỏ (Hokusai, ảnh CC0 của The Met, 3865 × 2665); Ophelia (Millais, phải mở thêm trường phái Tiền Raphael).
 
 ### Trường phái còn ít tranh luyện mắt
 
