@@ -20,9 +20,9 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Trò Thám tử tranh và trộn kiểu câu hỏi từ lần ôn đầu (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Trò Ghép đôi và Tìm trong tranh (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Khám phá làm lại giao diện (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
-- Trò Dòng thời gian (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
-- Trang Của tôi làm lại thành mảng tường (23/12/2026): đã commit trên máy, chủ dự án đã xem và thấy ổn, **chưa đưa lên mạng**.
-- Phần số liệu trong Của tôi làm lại theo "Đêm trong bảo tàng" (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+- Trò Dòng thời gian (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026.
+- Trang Của tôi làm lại thành mảng tường (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026.
+- Phần số liệu trong Của tôi làm lại theo "Đêm trong bảo tàng" (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026.
 
 ### Của tôi "mảng tường"
 
@@ -99,7 +99,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 
 ## Việc còn lại
 
-1. Chủ dự án thử trò Dòng thời gian và trang Của tôi mới. Đồng ý thì đưa lên mạng.
+1. Chủ dự án dùng thử bản trên mạng (trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nếu muốn thêm nội dung: soạn danh sách đợt 9 để chủ dự án duyệt trước.
 
 ### Trường phái còn ít tranh luyện mắt
