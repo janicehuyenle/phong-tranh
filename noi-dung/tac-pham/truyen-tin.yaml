@@ -1,0 +1,138 @@
+ten: Truyền tin
+tenGoc: Annunciazione tra i santi Ansano e Margherita
+ngonNguGoc: it
+hoaSi: simone-martini
+nam:
+  hienThi: '1333'
+  tu: 1333
+  den: 1333
+kichThuoc:
+  cao: 265
+  rong: 305
+chatLieu: Tempera và vàng trên ván gỗ
+noiTrungBay: Bảo tàng Uffizi, Florence, Ý
+truongPhai: gothic
+
+kyThuat:
+  - vang-la
+  - tempera
+
+mauTuong: '#5c4413'
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Simone_Martini_—_Annunciation_with_St._Margaret_and_St._Ansanus.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg/3840px-Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg
+  giayPhep: CC0
+  ghiCong: Wikimedia Commons
+  moTa: Khung gỗ dát vàng nhiều vòm nhọn. Ở giữa, thiên thần quỳ, cánh dựng cao, cầm nhánh ô liu. Đức
+    Mẹ áo xanh đậm ngồi trên ghế, nghiêng người lùi lại. Giữa hai người là bình hoa loa kèn. Hai bên có
+    hai vị thánh đứng.
+
+cauMoDau: Rất lâu trước khi có truyện tranh, lời nói đã bay ra khỏi miệng nhân vật.
+
+quanSat:
+  - hoi: Đức Mẹ đang vui, sợ hay ngại? Bạn đoán từ đâu?
+    goiY: Che khuôn mặt đi, chỉ nhìn vai và bàn tay giữ áo.
+  - hoi: Thiên thần tới đã lâu hay vừa đáp xuống?
+    goiY: Nhìn vạt áo sau lưng.
+
+chiTiet:
+  - id: loi-noi
+    ten: Dòng chữ vàng
+    x: 51
+    y: 60
+    phong: 4
+    loi: 'Chữ nổi chạy từ miệng thiên thần tới tai Đức Mẹ. Tiếng Latin, nghĩa là: "Kính chào bà đầy ơn
+      phước, Chúa ở cùng bà".'
+  - id: duc-me
+    ten: Đức Mẹ co người lại
+    x: 69
+    y: 56
+    phong: 3.5
+    loi: Bà đang đọc sách thì bị cắt ngang. Một tay khép áo choàng, tay kia còn giữ trang sách.
+  - id: ao-choang
+    ten: Vạt áo còn bay
+    x: 25
+    y: 64
+    phong: 4
+    loi: Tấm áo kẻ ô vẫn cuộn trên không, cánh còn dựng. Thiên thần vừa chạm đất.
+  - id: hoa-loa-ken
+    ten: Bình hoa loa kèn
+    x: 50
+    y: 69
+    phong: 3.2
+    loi: Hoa loa kèn trắng chỉ sự trong sạch, hay đi cùng Đức Mẹ trong tranh.
+  - id: bo-cau
+    ten: Chim bồ câu
+    x: 50.5
+    y: 35.5
+    phong: 4
+    loi: Chúa Thánh Thần hiện ra là chim bồ câu, có các thiên thần nhỏ quây tròn chung quanh.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Thiên thần Gabriel báo cho Maria biết bà sẽ sinh Chúa Jesus. Cảnh này gọi là Truyền tin, một
+      trong những đề tài hay gặp nhất của tranh châu Âu.
+    nguon:
+      - uffizi
+      - wiki
+  - loai: du-kien
+    chu: Tranh làm cho bàn thờ thánh Ansanus trong nhà thờ lớn Siena. Thánh Ansanus đứng bên trái, cầm
+      cờ của thành phố. Vị nữ thánh bên phải thì chưa chắc là ai, có thể là thánh Maxima hoặc thánh Margaret.
+    nguon:
+      - uffizi
+  - loai: du-kien
+    chu: Trên khung còn dòng chữ ghi hai người vẽ, Simone Martini và Lippo Memmi, cùng năm 1333. Không
+      ai biết chắc ai vẽ phần nào. Nhiều người nghĩ phần giữa là của Simone.
+    nguon:
+      - uffizi
+      - wiki
+  - loai: du-kien
+    chu: Khung gỗ bạn thấy phần lớn làm lại vào thế kỷ 19. Chỉ một mảnh có chữ ký là còn từ khung xưa.
+    nguon:
+      - wiki
+      - wiki-it
+
+yNghia:
+  - loai: dien-giai
+    chu: Nền vàng xóa mất căn phòng. Không còn tường, không còn giờ giấc, chỉ còn hai người trong một
+      nơi thiêng liêng.
+    nguon:
+      - wiki-it
+  - loai: dien-giai
+    chu: 'Ghế chạm khắc, vải quý, sàn đá, cuốn sách: đều là đồ của nhà giàu thế kỷ 14. Họa sĩ kể chuyện
+      Kinh Thánh bằng thứ người thời ông nhận ra.'
+    nguon:
+      - uffizi
+
+kyThuatTrongTranh:
+  vang-la: Vàng dát kín nền rồi được đóng hoa văn li ti, rõ nhất ở vòng hào quang. Áo và cánh thiên thần
+    có màu phủ trên vàng, rồi cạo bớt cho vàng lộ ra.
+  tempera: Màu trộn lòng đỏ trứng khô rất nhanh, nên họa sĩ vẽ bằng nét mảnh. Vì vậy đường viền áo Đức
+    Mẹ sắc và liền một đường.
+
+kyThuatGanDung:
+  - mau-nuoc-duc
+  - khoang-trong
+  - phoi-canh-tuyen-tinh
+
+cauHoiNhanh:
+  hoi: Dòng chữ vàng giữa hai nhân vật là gì?
+  dung: Lời chào của thiên thần
+  sai:
+    - Tên hai họa sĩ
+    - Lời cầu nguyện của người đặt tranh
+    - Đoạn sách Đức Mẹ đang đọc
+  giaiThich: Đó là lời Gabriel chào Đức Mẹ, viết thẳng lên nền vàng từ miệng thiên thần tới tai bà. Tên
+    họa sĩ thì ghi ở khung.
+
+nguon:
+  - id: uffizi
+    ten: Bảo tàng Uffizi, Florence
+    url: https://www.uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus
+  - id: wiki
+    ten: 'Wikipedia: Annunciation with Saint Margaret and Saint Ansanus'
+    url: https://en.wikipedia.org/wiki/Annunciation_with_Saint_Margaret_and_Saint_Ansanus
+  - id: wiki-it
+    ten: 'Wikipedia tiếng Ý: Annunciazione tra i santi Ansano e Margherita'
+    url: https://it.wikipedia.org/wiki/Annunciazione_tra_i_santi_Ansano_e_Margherita

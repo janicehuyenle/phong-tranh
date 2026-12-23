@@ -1,0 +1,28 @@
+ten: Eleonora xứ Toledo và con trai
+tacGia: Bronzino
+nam: khoảng 1545
+truongPhai: kieu-cach
+truongPhaiGanDung:
+  - phuc-hung
+
+viSao:
+  - Da nhẵn như sứ, gương mặt lạnh và xa cách.
+  - Chiếc áo gấm được tả kỹ tới mức lấn cả người mặc.
+  - Thân người cứng và phẳng dưới lớp áo, đẹp theo khuôn chứ không tự nhiên.
+luuY: Chân dung Phục Hưng thường cho thấy một con người đang nghĩ ngợi. Ở đây ta thấy một địa vị.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Bronzino_-_Eleonora_di_Toledo_col_figlio_Giovanni_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/f0/Bronzino_-_Eleonora_di_Toledo_col_figlio_Giovanni_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Người phụ nữ quý tộc mặc áo gấm trắng hoa văn đen và vàng, đeo ngọc trai, đặt tay lên vai một
+    cậu bé. Nền xanh đậm.
+
+nguon:
+  - id: uffizi
+    ten: Bảo tàng Uffizi, Florence
+    url: https://www.uffizi.it/en/artworks/eleonora-di-toledo
+  - id: wiki-it
+    ten: 'Wikipedia tiếng Ý: Ritratto di Eleonora di Toledo col figlio Giovanni'
+    url: https://it.wikipedia.org/wiki/Ritratto_di_Eleonora_di_Toledo_col_figlio_Giovanni

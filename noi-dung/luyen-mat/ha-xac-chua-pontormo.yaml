@@ -1,0 +1,29 @@
+ten: Đưa Chúa rời thập giá
+tacGia: Pontormo
+nam: 1525–1528
+truongPhai: kieu-cach
+truongPhaiGanDung:
+  - phuc-hung
+
+viSao:
+  - Hồng, xanh lơ, cam nhạt đứng cạnh nhau, không giống màu đời thường.
+  - Người xoắn vào nhau, có người đỡ xác Chúa mà chỉ đứng bằng đầu ngón chân.
+  - Không thấy thập giá, gần như không có mặt đất. Không gian khó hiểu.
+luuY: Đề tài này còn có tên là Hạ xác Chúa. So với bức của van der Weyden, ở đây không ai đứng vững trên
+  đất.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Jacopo_Pontormo_-_Kreuzabnahme_Christi.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/5/58/Jacopo_Pontormo_-_Kreuzabnahme_Christi.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một nhóm người áo hồng, xanh, cam quấn quanh nhau đỡ xác Chúa. Đức Mẹ áo xanh đang ngả ra sau.
+    Trên trời xám chỉ có một đám mây.
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: The Deposition from the Cross (Pontormo)'
+    url: https://en.wikipedia.org/wiki/The_Deposition_from_the_Cross_(Pontormo)
+  - id: pontormo
+    ten: 'Wikipedia: Pontormo'
+    url: https://en.wikipedia.org/wiki/Pontormo

@@ -1,0 +1,24 @@
+ten: An Gyeon (An Kiên)
+namChu: sống ở thế kỷ 15
+sinhTai: Seosan, Hàn Quốc
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông là họa sĩ cung đình đầu triều Joseon. Hoàng tử Anpyeong, người mê thư pháp và tranh, là người
+      bảo trợ thân thiết của ông.
+    nguon:
+      - ency
+      - wiki
+  - loai: du-kien
+    chu: Ông và những người theo ông lập nên trường phái tranh núi non có ảnh hưởng nhất đầu triều Joseon.
+      Lối vẽ ấy còn lan sang Nhật Bản.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: An Kyŏn'
+    url: https://en.wikipedia.org/wiki/An_Kyŏn
+  - id: ency
+    ten: 'Bách khoa Văn hóa Hàn Quốc: Mộng du Đào Nguyên đồ (tiếng Hàn)'
+    url: https://encykorea.aks.ac.kr/Article/E0018824

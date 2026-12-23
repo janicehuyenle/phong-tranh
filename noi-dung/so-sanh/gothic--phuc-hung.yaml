@@ -1,0 +1,39 @@
+haiBen:
+  - gothic
+  - phuc-hung
+tranh:
+  - truyen-tin
+  - bua-tiec-ly
+viSaoNham: 'Cả hai có rất nhiều tranh thờ ở Ý, cùng vẽ Đức Mẹ, Chúa và các thánh. Ranh giới cũng không
+  rõ: Giotto đứng ngay ở giữa.'
+
+tieuChi:
+  - ten: Nền phía sau
+    trai: Hay dát vàng, không có nơi chốn
+    phai: Phòng ốc, bầu trời, núi đồi có thật
+  - ten: Chiều sâu
+    trai: Nông, có khi khó hiểu
+    phai: Tính toán kỹ, đường nét gặp nhau ở một điểm
+  - ten: Thân người
+    trai: Mảnh, uốn cong dưới nếp áo
+    phai: Có khối, có xương thịt, học từ tượng cổ
+  - ten: Hào quang
+    trai: Vòng vàng to, dập hoa văn
+    phai: Mỏng dần, có khi bỏ hẳn
+
+meo: 'Hỏi: nhân vật đang đứng ở đâu? Nếu câu trả lời là "trong một mảng vàng", hãy nghĩ tới Gothic. Nếu
+  bạn có thể bước vào căn phòng đó, hãy nghĩ tới Phục Hưng.'
+
+nguon:
+  - id: ng-gothic
+    ten: 'National Gallery, London: Gothic'
+    url: https://www.nationalgallery.org.uk/paintings/glossary/gothic
+  - id: ng-gothic-quoc-te
+    ten: 'National Gallery, London: International Gothic'
+    url: https://www.nationalgallery.org.uk/paintings/glossary/international-gothic
+  - id: wiki-gothic
+    ten: 'Wikipedia: Gothic art'
+    url: https://en.wikipedia.org/wiki/Gothic_art
+  - id: wiki-y
+    ten: 'Wikipedia: Italian Renaissance painting'
+    url: https://en.wikipedia.org/wiki/Italian_Renaissance_painting

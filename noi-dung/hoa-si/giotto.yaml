@@ -1,0 +1,20 @@
+ten: Giotto
+namChu: khoảng 1267–1337
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông là họa sĩ và kiến trúc sư người Florence. Nhà nguyện Scrovegni ở Padua là tác phẩm lớn nhất
+      của ông. Năm 1334, thành Florence giao ông thiết kế tháp chuông nhà thờ lớn. Ngoài những việc ấy,
+      đời ông có rất ít điều chắc chắn.
+    nguon:
+      - wiki
+  - loai: giai-thoai
+    chu: Chuyện kể rằng họa sĩ Cimabue gặp một cậu bé chăn cừu đang vẽ cừu lên đá, giống tới mức ông nhận
+      cậu làm học trò. Cậu bé là Giotto. Nhiều học giả ngày nay cho đây chỉ là truyền thuyết.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: Giotto'
+    url: https://en.wikipedia.org/wiki/Giotto

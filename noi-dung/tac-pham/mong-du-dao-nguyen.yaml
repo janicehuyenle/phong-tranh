@@ -1,0 +1,133 @@
+ten: Mộng du Đào Nguyên
+tenGoc: 몽유도원도
+ngonNguGoc: ko
+hoaSi: an-gyeon
+nam:
+  hienThi: '1447'
+  tu: 1447
+  den: 1447
+kichThuoc:
+  cao: 38.7
+  rong: 106.5
+chatLieu: Mực và màu nhạt trên lụa
+noiTrungBay: Thư viện Đại học Tenri, Nhật Bản
+truongPhai: joseon
+
+kyThuat:
+  - muc-mau-nhat
+
+mauTuong: '#4d3420'
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Mongyudowondo.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Mongyudowondo.jpg/3840px-Mongyudowondo.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Bức tranh lụa dài ngang màu nâu vàng. Bên trái là đồi đất thấp. Ở giữa là những vách đá dựng đứng,
+    hình thù kỳ lạ. Bên phải, núi vây quanh một thung lũng đầy cây đào hoa hồng nhạt, có hai mái nhà nhỏ.
+
+cauMoDau: Một hoàng tử nằm mơ. Ba ngày sau, giấc mơ đã thành tranh.
+
+quanSat:
+  - hoi: Đi từ trái sang phải. Tới chỗ nào thì bạn thấy mình không còn ở đời thật?
+    goiY: So những ngọn đồi đầu tiên với các vách đá ở giữa.
+  - hoi: Thử tìm một bóng người.
+    goiY: Tìm kỹ quanh hai mái nhà bên phải. Có ai không?
+
+chiTiet:
+  - id: doi-thuong
+    ten: Đời thường
+    x: 7
+    y: 62
+    phong: 2.6
+    loi: Đồi đất tròn và thấp, cây cối bình thường. Giấc mơ bắt đầu từ đây, ở góc trái.
+  - id: vach-da
+    ten: Vách đá kỳ lạ
+    x: 30
+    y: 62
+    phong: 2.4
+    loi: Đá xoắn lại, chìa ra, có chỗ rỗng như hang. Muốn tới Đào Nguyên phải qua quãng này.
+  - id: thac-nuoc
+    ten: Thác nước
+    x: 62.5
+    y: 62
+    phong: 5
+    loi: Hai tầng thác nhỏ trắng mờ giữa đá.
+  - id: rung-dao
+    ten: Rừng đào
+    x: 79
+    y: 46
+    phong: 3
+    loi: Thung lũng mở ra, sương nằm giữa các gốc cây. Hoa là những chấm hồng đỏ rất nhỏ.
+  - id: nha-trong
+    ten: Nhà không người
+    x: 89
+    y: 29
+    phong: 5
+    loi: Hai mái nhà nép dưới vách núi, không có ai.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đêm 20 tháng 4 năm 1447, hoàng tử Anpyeong mơ thấy mình đi vào xứ hoa đào. Ông kể lại cho An
+      Gyeon. Theo lời hoàng tử viết kèm tranh, họa sĩ vẽ xong chỉ trong ba ngày.
+    nguon:
+      - ency
+      - wiki
+  - loai: du-kien
+    chu: Đào Nguyên là chuyện của nhà thơ Trung Quốc Đào Uyên Minh. Một người đánh cá đi theo con suối
+      đầy hoa đào, chui qua hang và gặp một ngôi làng yên bình, nơi người ta trốn chiến tranh đã nhiều
+      đời.
+    nguon:
+      - wiki
+      - ency
+  - loai: du-kien
+    chu: Hơn hai mươi người bạn của hoàng tử viết thơ văn khen tranh, chữ còn nguyên tới nay. Sáu năm
+      sau, anh trai hoàng tử cướp quyền. Anpyeong bị đày rồi bị xử chết. Vài người từng đề thơ cũng chết
+      vì chống lại người anh ấy.
+    nguon:
+      - wiki
+      - ency
+  - loai: du-kien
+    chu: Tranh hiện ở Nhật và là quốc bảo của Nhật. Người ta cho rằng nó bị lấy đi trong cuộc chiến cuối
+      thế kỷ 16. Năm 2009, tranh được đưa về Seoul trưng bày một thời gian ngắn.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Đời thật nằm bên trái, vẽ như nhìn ngang. Cõi mơ nằm bên phải, vẽ như nhìn từ trên cao, nên thung
+      lũng vừa kín vừa rộng.
+    nguon:
+      - ency
+  - loai: dien-giai
+    chu: Tranh cuộn thường xem từ phải sang trái. Bức này đi ngược, từ góc dưới bên trái lên góc trên
+      bên phải. Tranh Đào Nguyên của Trung Quốc thường có người, còn ở đây thì không một ai.
+    nguon:
+      - ency
+
+kyThuatTrongTranh:
+  muc-mau-nhat: Núi đá dựng bằng mực, nét bút nối liền nhau, chỗ đậm chỗ nhạt như có ánh sáng rọi vào.
+    Màu chỉ phớt qua, thấy rõ nhất ở mấy chấm hoa đào.
+
+kyThuatGanDung:
+  - thuy-mac
+  - phoi-canh-khong-khi
+  - khoang-trong
+  - nhieu-goc-nhin
+
+cauHoiNhanh:
+  hoi: Giấc mơ trong tranh đi theo hướng nào?
+  dung: Từ dưới bên trái lên trên bên phải
+  sai:
+    - Từ phải sang trái như tranh cuộn thường thấy
+    - Từ giữa tỏa ra hai bên
+    - Từ trên cao xuống thẳng phía dưới
+  giaiThich: Đời thường ở góc trái, xứ hoa đào ở bên phải. Hướng này ngược với tranh cuộn thông thường.
+
+nguon:
+  - id: ency
+    ten: 'Bách khoa Văn hóa Hàn Quốc: Mộng du Đào Nguyên đồ (tiếng Hàn)'
+    url: https://encykorea.aks.ac.kr/Article/E0018824
+  - id: wiki
+    ten: 'Wikipedia: Mongyudowondo'
+    url: https://en.wikipedia.org/wiki/Mongyudowondo

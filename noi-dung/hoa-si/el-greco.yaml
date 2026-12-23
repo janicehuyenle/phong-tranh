@@ -1,0 +1,22 @@
+ten: El Greco
+nam:
+  sinh: 1541
+  mat: 1614
+sinhTai: Đảo Crete, Hy Lạp
+
+tieuSu:
+  - loai: du-kien
+    chu: Tên thật là Doménikos Theotokópoulos. "El Greco" nghĩa là "người Hy Lạp". Ông học vẽ tranh thánh
+      ở Crete, qua Venice và Rome, rồi năm 1577 tới Toledo, Tây Ban Nha và ở lại đó tới cuối đời.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Người cùng thời thấy tranh ông khó hiểu. Phải tới thế kỷ 20 ông mới được quý trọng, và được xem
+      là người đi trước của Biểu hiện và Lập thể.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: El Greco'
+    url: https://en.wikipedia.org/wiki/El_Greco

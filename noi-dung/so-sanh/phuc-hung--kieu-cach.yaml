@@ -1,0 +1,39 @@
+haiBen:
+  - phuc-hung
+  - kieu-cach
+tranh:
+  - mona-lisa
+  - duc-me-co-dai
+viSaoNham: Kiểu cách sinh ra từ chính Phục Hưng. Họa sĩ cùng ở Ý, cùng vẽ sơn dầu nhẵn mịn, và cùng học
+  Raphael, Michelangelo.
+
+tieuChi:
+  - ten: Tỉ lệ cơ thể
+    trai: Cân đối, giống người thật
+    phai: Cổ, tay, thân kéo dài có chủ ý
+  - ten: Dáng
+    trai: Vững, thoải mái
+    phai: Xoắn, chông chênh, khó giữ lâu
+  - ten: Bố cục
+    trai: Cân bằng, mắt có chỗ nghỉ
+    phai: Lệch, chỗ chen chúc, chỗ bỏ trống
+  - ten: Màu
+    trai: Hài hòa, gần tự nhiên
+    phai: Lạ, gắt hoặc nhạt như phấn
+  - ten: Cảm giác
+    trai: Yên ổn, rõ ràng
+    phai: Đẹp mà hơi bất an
+
+meo: Thử bắt chước dáng của nhân vật. Ngồi thoải mái được thì nghĩ tới Phục Hưng. Mỏi ngay hoặc làm không
+  nổi thì nghĩ tới Kiểu cách.
+
+nguon:
+  - id: ng-mannerism
+    ten: 'National Gallery, London: Mannerist'
+    url: https://www.nationalgallery.org.uk/paintings/glossary/mannerism
+  - id: wiki-kieu-cach
+    ten: 'Wikipedia: Mannerism'
+    url: https://en.wikipedia.org/wiki/Mannerism
+  - id: ng-renaissance
+    ten: 'National Gallery, London: Renaissance'
+    url: https://www.nationalgallery.org.uk/paintings/glossary/renaissance

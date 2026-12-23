@@ -1,0 +1,135 @@
+ten: Ván cờ
+tenGoc: Partita a scacchi
+ngonNguGoc: it
+hoaSi: sofonisba-anguissola
+nam:
+  hienThi: '1555'
+  tu: 1555
+  den: 1555
+kichThuoc:
+  cao: 72
+  rong: 97
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Quốc gia Poznań, Ba Lan
+truongPhai: phuc-hung
+
+kyThuat:
+  - phoi-canh-khong-khi
+
+mauTuong: '#26402f'
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Chess_Game_(Sofonisba_Anguissola)_1555_(4096x3236px).jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/The_Chess_Game_%28Sofonisba_Anguissola%29_1555_%284096x3236px%29.jpg/3840px-The_Chess_Game_%28Sofonisba_Anguissola%29_1555_%284096x3236px%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Ba chị em gái mặc áo thêu quanh bàn cờ phủ thảm hoa. Cô bên trái đang đi quân và nhìn ra ngoài.
+    Cô bé ở giữa cười. Cô bên phải giơ tay, miệng hé mở. Một người hầu già ghé nhìn từ mép phải. Phía
+    sau là cây sồi và núi xanh xa.
+
+cauMoDau: Ai vừa thắng ván này? Nhìn mặt ba chị em là đoán được.
+
+quanSat:
+  - hoi: 'Đi theo ánh mắt: ai nhìn ai?'
+    goiY: Bắt đầu từ người hầu, rồi sang phải, sang giữa, sang trái. Cuối cùng ánh mắt tới đâu?
+  - hoi: Cô bên phải giơ tay để làm gì?
+    goiY: Chào thua, phản đối, hay sắp nói điều gì?
+
+chiTiet:
+  - id: lucia
+    ten: Lucia
+    x: 22
+    y: 23
+    phong: 3
+    loi: Tay đi quân mà mắt nhìn thẳng ra ngoài, nơi chị cô đang đứng vẽ. Môi hơi mỉm.
+  - id: europa
+    ten: Europa
+    x: 42.5
+    y: 35
+    phong: 3.6
+    loi: Cô em nhỏ cười rạng rỡ khi thấy chị mình gặp nước khó. Mắt cô bé hướng về Minerva.
+  - id: minerva
+    ten: Minerva
+    x: 76
+    y: 35
+    phong: 2.8
+    loi: Tay giơ lên, miệng hé ra như sắp kêu lên một tiếng.
+  - id: nguoi-hau
+    ten: Người hầu
+    x: 94.5
+    y: 22
+    phong: 3.8
+    loi: Bà không đeo trang sức, trán có nếp nhăn. Bà cũng chăm chú theo dõi ván cờ.
+  - id: chu-ky
+    ten: Chữ ký trên bàn cờ
+    x: 35
+    y: 92.5
+    phong: 4
+    loi: Họa sĩ ghi tên mình lên cạnh bàn cờ, nói rõ bà vẽ ba em gái và người hầu theo người thật, năm
+      1555.
+
+cauChuyen:
+  - loai: du-kien
+    chu: 'Họa sĩ khi ấy khoảng 23 tuổi. Ba cô gái là em ruột bà: Lucia bên trái, Europa ở giữa, Minerva
+      bên phải.'
+    nguon:
+      - wiki
+      - utpictura
+  - loai: du-kien
+    chu: Nhà viết tiểu sử Vasari thấy bức này ở nhà cha bà tại Cremona. Ông khen các nhân vật sống động
+      tới mức chỉ còn thiếu tiếng nói.
+    nguon:
+      - wiki
+      - daily
+  - loai: du-kien
+    chu: Bà được cha cho học vẽ từ năm mười bốn tuổi. Nhưng con gái nhà nền nếp không được vẽ theo người
+      mẫu khỏa thân như nam giới. Người trong nhà thì lúc nào cũng có sẵn để vẽ.
+    nguon:
+      - sofo
+
+yNghia:
+  - loai: dien-giai
+    chu: Cờ vua thời đó được coi là trò của đàn ông, để khoe trí mưu. Ở đây không có người đàn ông nào.
+      Ba cô gái tự chơi, tự nghĩ, tự cười.
+    nguon:
+      - wiki
+      - daily
+  - loai: dien-giai
+    chu: Áo thêu, ngọc trai và tấm thảm quý cho thấy gia đình có dòng dõi. Người hầu ăn mặc giản dị càng
+      làm điều đó rõ hơn.
+    nguon:
+      - wiki
+      - daily
+
+kyThuatTrongTranh:
+  phoi-canh-khong-khi: 'Nhìn qua kẽ lá: núi và thành phố phía xa nhạt dần và ngả xanh lơ, trong khi áo
+    của các cô rực và rõ từng đường thêu.'
+
+kyThuatGanDung:
+  - men-son-dau
+  - sfumato
+  - chiaroscuro
+  - phoi-canh-tuyen-tinh
+
+cauHoiNhanh:
+  hoi: Ba cô gái trong tranh là ai?
+  dung: Em gái của họa sĩ
+  sai:
+    - Ba công chúa Tây Ban Nha
+    - Học trò của họa sĩ
+    - Ba nữ thần Hy Lạp
+  giaiThich: Họa sĩ ghi ngay trên cạnh bàn cờ rằng bà vẽ ba em gái và người hầu của mình.
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: The Game of Chess (Sofonisba Anguissola)'
+    url: https://en.wikipedia.org/wiki/The_Game_of_Chess_(Sofonisba_Anguissola)
+  - id: sofo
+    ten: 'Wikipedia: Sofonisba Anguissola'
+    url: https://en.wikipedia.org/wiki/Sofonisba_Anguissola
+  - id: daily
+    ten: 'DailyArt Magazine: The Game of Chess'
+    url: https://www.dailyartmagazine.com/game-of-chess-by-sofonisba-anguissola/
+  - id: utpictura
+    ten: Utpictura18, Đại học Aix-Marseille (tiếng Pháp)
+    url: https://utpictura18.univ-amu.fr/en/notice/8305-chess-players-sofonisba-anguissola

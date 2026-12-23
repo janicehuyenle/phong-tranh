@@ -1,0 +1,138 @@
+ten: Quang cảnh Toledo
+tenGoc: Vista de Toledo
+ngonNguGoc: es
+hoaSi: el-greco
+nam:
+  hienThi: khoảng 1599–1600
+  tu: 1599
+  den: 1600
+kichThuoc:
+  cao: 121.3
+  rong: 108.6
+chatLieu: Sơn dầu trên vải
+noiTrungBay: The Metropolitan Museum of Art, New York, Mỹ
+truongPhai: kieu-cach
+
+kyThuat:
+  - but-phap-tu-do
+
+mauTuong: '#1f3038'
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:View_of_Toledo_MET_DP349564.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/1/17/View_of_Toledo_MET_DP349564.jpg
+  giayPhep: CC0
+  ghiCong: Wikimedia Commons
+  moTa: Thành phố màu xám bạc trên đỉnh đồi xanh, dưới bầu trời giông tối với những đám mây rách trắng.
+    Một cây cầu đá bắc qua sông. Bên trái, trên ngọn đồi thấp hơn, có một lâu đài.
+
+cauMoDau: Đây là một thành phố thật, nhưng bạn sẽ không tìm thấy góc nhìn này ở Toledo.
+
+quanSat:
+  - hoi: Lúc này là ngày hay đêm?
+    goiY: Tìm xem ánh sáng tới từ đâu. Có thấy mặt trời không?
+  - hoi: Trong tranh có người không?
+    goiY: Nhìn thật kỹ quanh khúc sông và bãi đất gần đó.
+
+chiTiet:
+  - id: bau-troi
+    ten: Bầu trời rách
+    x: 82
+    y: 12
+    phong: 2.4
+    loi: Mây trắng xé toạc nền xanh đen. Trời chiếm gần nửa tranh và như đang chuyển động.
+  - id: nha-tho
+    ten: Tháp nhà thờ lớn
+    x: 68.5
+    y: 36
+    phong: 4.5
+    loi: Tháp nhọn vươn lên giữa chỗ trời tối nhất. Ngoài đời, nhà thờ không đứng ở vị trí này.
+  - id: cay-cau
+    ten: Cây cầu
+    x: 37
+    y: 59
+    phong: 3.4
+    loi: Cầu đá bắc qua sông, dẫn vào thành. Đá trắng lên như bị chớp rọi.
+  - id: nguoi
+    ten: Người bên sông
+    x: 56
+    y: 80
+    phong: 5.5
+    loi: Những nét phẩy nhỏ xíu là người, ở dưới nước và trên bờ. Vài vệt cọ là đủ.
+  - id: lau-dai
+    ten: Lâu đài San Servando
+    x: 14.5
+    y: 48.5
+    phong: 4
+    loi: Khác với nhiều nơi khác trong tranh, lâu đài này được đặt đúng chỗ.
+
+cauChuyen:
+  - loai: du-kien
+    chu: El Greco sinh ở Crete, Hy Lạp, và sống ở Toledo, Tây Ban Nha, từ năm 1577 tới khi mất. Tranh
+      phong cảnh của ông nay chỉ còn hai bức, và cả hai đều vẽ thành phố này.
+    nguon:
+      - wiki
+      - greco
+  - loai: du-kien
+    chu: Thời ấy ở Tây Ban Nha hầu như không ai vẽ phong cảnh riêng một mình. Đây có thể là một trong
+      những bức đầu tiên.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Nhiều công trình bị dời khỏi chỗ thật. Họa sĩ giữ những nơi tiêu biểu, rồi xếp lại theo ý mình.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Năm vẽ còn được bàn cãi. Bảo tàng The Met, nơi giữ tranh, ghi khoảng 1599–1600.
+    nguon:
+      - met
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Thành phố đứng trên cao nhất, sát với trời. Có người hiểu đây là một Toledo của tinh thần, không
+      phải tấm bản đồ.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Vì sao phong cảnh này lại là Kiểu cách? Vì màu gắt, ánh sáng lạ, và thành phố bị kéo lên, xếp
+      lại theo cảm xúc. Nhưng El Greco rất riêng, nhiều học giả không muốn xếp ông vào trường phái nào.
+    nguon:
+      - wiki
+      - greco
+      - kieu-cach
+
+kyThuatTrongTranh:
+  but-phap-tu-do: Nhìn mây và bụi cỏ phía trước. Nét cọ dài, nhanh, để lộ rõ. Lùi lại thì thành gió và
+    cỏ rạp.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - tenebrism
+  - men-son-dau
+  - net-co-roi
+  - impasto
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: El Greco đã làm gì với thành phố Toledo trong tranh?
+  dung: Dời chỗ nhiều công trình
+  sai:
+    - Vẽ đúng từng căn nhà như bản đồ
+    - Vẽ lại cảnh thành phố bị cháy
+    - Vẽ theo lời kể vì chưa từng tới
+  giaiThich: Ông sống ở Toledo gần bốn mươi năm nên biết rất rõ. Việc xếp lại là do ông muốn vậy.
+
+nguon:
+  - id: met
+    ten: The Metropolitan Museum of Art (dữ liệu mở)
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/436575
+  - id: wiki
+    ten: 'Wikipedia: View of Toledo'
+    url: https://en.wikipedia.org/wiki/View_of_Toledo
+  - id: greco
+    ten: 'Wikipedia: El Greco'
+    url: https://en.wikipedia.org/wiki/El_Greco
+  - id: kieu-cach
+    ten: 'Wikipedia: Mannerism'
+    url: https://en.wikipedia.org/wiki/Mannerism

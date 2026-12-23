@@ -1,0 +1,29 @@
+ten: Ba vua thờ lạy
+tacGia: Gentile da Fabriano
+nam: '1423'
+truongPhai: gothic
+truongPhaiGanDung:
+  - phuc-hung
+
+viSao:
+  - Khung gỗ mạ vàng chạm như mặt tiền nhà thờ, có vòm nhọn.
+  - Áo và vương miện dát vàng thật, có chỗ nổi hẳn lên.
+  - Đoàn người chen kín, phía xa kể thêm những đoạn khác của cùng câu chuyện.
+luuY: Tranh vẽ ở Florence, đúng lúc Phục Hưng bắt đầu. Đây là lối Gothic Quốc tế, lối vẽ sang trọng của
+  các cung đình châu Âu.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_ProjectFXD.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/8/8b/Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_ProjectFXD.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh bàn thờ khung vàng ba vòm. Ba vị vua áo gấm lần lượt quỳ trước Đức Mẹ và Chúa Hài Đồng ở
+    bên trái. Bên phải là đoàn tùy tùng đông đúc với ngựa và chó.
+
+nguon:
+  - id: uffizi
+    ten: Bảo tàng Uffizi, Florence
+    url: https://www.uffizi.it/en/artworks/adoration-of-the-magi
+  - id: wiki
+    ten: 'Wikipedia: Adoration of the Magi (Gentile da Fabriano)'
+    url: https://en.wikipedia.org/wiki/Adoration_of_the_Magi_(Gentile_da_Fabriano)

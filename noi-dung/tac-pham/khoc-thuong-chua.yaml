@@ -1,0 +1,133 @@
+ten: Khóc thương Chúa
+tenGoc: Compianto sul Cristo morto
+ngonNguGoc: it
+hoaSi: giotto
+nam:
+  hienThi: khoảng 1304–1306
+  tu: 1304
+  den: 1306
+kichThuoc:
+  cao: 185
+  rong: 200
+chatLieu: Bích họa (fresco)
+noiTrungBay: Nhà nguyện Scrovegni, Padua, Ý
+truongPhai: gothic
+
+kyThuat:
+  - fresco
+
+mauTuong: '#2f4766'
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Compianto_sul_Cristo_morto.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Compianto_sul_Cristo_morto.jpg/3840px-Compianto_sul_Cristo_morto.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Xác Chúa nằm trên đất, Đức Mẹ ôm lấy, nhiều người vây quanh khóc. Một người dang hai tay ra sau.
+    Trên trời xanh, mười thiên thần nhỏ bay và khóc. Bên phải có một cây trụi lá trên triền đá.
+
+cauMoDau: Hơn bảy trăm năm trước, có người đã vẽ nỗi đau thật tới mức ta vẫn nhận ra ngay.
+
+quanSat:
+  - hoi: Mọi người trong tranh đang nhìn về đâu?
+    goiY: Thử đi theo triền đá, từ cái cây xuống.
+  - hoi: Có hai người quay lưng hẳn về phía bạn. Vì sao họa sĩ lại vẽ họ?
+    goiY: Tưởng tượng họ biến mất. Bạn thấy mình đứng gần hơn hay xa hơn?
+
+chiTiet:
+  - id: me-va-con
+    ten: Mẹ áp mặt vào con
+    x: 21.5
+    y: 71
+    phong: 4
+    loi: Đức Mẹ ôm lấy con, hai gương mặt gần chạm nhau. Đây là chỗ cả bức tranh dồn về, dù nó nằm lệch
+      xuống góc trái.
+  - id: john
+    ten: Người dang tay
+    x: 58
+    y: 53
+    phong: 3
+    loi: Thánh John cúi tới, hai tay bật ra sau. Bạn hiểu ông đau thế nào mà không cần thấy rõ mặt.
+  - id: thien-than
+    ten: Thiên thần khóc
+    x: 46
+    y: 20
+    phong: 2.8
+    loi: 'Mỗi thiên thần đau một kiểu: người chắp tay, người ngửa mặt, người lao xuống. Cả trời cũng khóc.'
+  - id: quay-lung
+    ten: Người quay lưng
+    x: 47
+    y: 83
+    phong: 2.6
+    loi: Chỉ là một khối áo xanh lớn, không thấy mặt. Vậy mà nhờ khối này, bạn tin rằng có khoảng không
+      thật phía sau.
+  - id: cay-kho
+    ten: Cái cây trụi lá
+    x: 87
+    y: 22
+    phong: 2.8
+    loi: Một mình trên đỉnh triền đá. Đường đá chạy từ gốc cây xuống thẳng chỗ hai mẹ con.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Chúa Jesus vừa được hạ khỏi thập giá. Đức Mẹ ôm đầu con, bà Maria Mađalêna đỡ đôi chân. Bên phải,
+      Nicôđêmô và Giuse người Arimathê đứng chờ để lo việc chôn cất.
+    nguon:
+      - wiki
+      - wiki-it
+  - loai: du-kien
+    chu: Tranh nằm trong nhà nguyện của Enrico Scrovegni, một người giàu ở Padua. Giotto cùng khoảng 40
+      người phụ vẽ kín tường và trần. Người ta đếm được 625 phần vữa, mỗi phần vẽ trong một ngày.
+    nguon:
+      - scrovegni
+  - loai: du-kien
+    chu: Nhà nguyện rất dễ hư vì hơi ẩm. Khách vào xem ngày nay phải ngồi 15 phút trong một phòng riêng,
+      chờ hơi ẩm trên người giảm bớt.
+    nguon:
+      - scrovegni
+
+yNghia:
+  - loai: dien-giai
+    chu: Cái cây khô như cũng chịu tang. Nhưng cây trụi lá mùa đông rồi sẽ xanh lại vào mùa xuân, nên
+      nó còn gợi việc Chúa sống lại.
+    nguon:
+      - wiki-it
+  - loai: dien-giai
+    chu: 'Trước Giotto, tranh thánh ở Ý theo lối Byzantine, tức lối vẽ của đế quốc Đông La Mã: người dẹt
+      và trang nghiêm. Giotto cho họ thân hình nặng và cảm xúc. Vì vậy có sách xếp ông vào Gothic, có
+      sách gọi ông là người mở đường cho Phục Hưng.'
+    nguon:
+      - wiki
+      - giotto
+
+kyThuatTrongTranh:
+  fresco: 'Vẽ lên vữa ướt nên phải làm từng phần, trước khi vữa khô. Hãy nhìn nền trời: chỗ xanh đậm,
+    chỗ bạc, vết quét còn thấy rõ trên mặt tường.'
+
+kyThuatGanDung:
+  - tempera
+  - mau-nuoc-duc
+  - chiaroscuro
+
+cauHoiNhanh:
+  hoi: Đường triền đá trong tranh dẫn mắt bạn tới đâu?
+  dung: Gương mặt hai mẹ con
+  sai:
+    - Cái cây trụi lá
+    - Thiên thần bay cao nhất
+    - Hai người đàn ông đứng bên phải
+  giaiThich: Triền đá chạy chéo từ cái cây xuống góc trái, đúng chỗ Đức Mẹ ôm lấy con.
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: Lamentation (The Mourning of Christ)'
+    url: https://en.wikipedia.org/wiki/Lamentation_(The_Mourning_of_Christ)
+  - id: wiki-it
+    ten: 'Wikipedia tiếng Ý: Compianto sul Cristo morto'
+    url: https://it.wikipedia.org/wiki/Compianto_sul_Cristo_morto_(Giotto)
+  - id: scrovegni
+    ten: 'Wikipedia: Scrovegni Chapel'
+    url: https://en.wikipedia.org/wiki/Scrovegni_Chapel
+  - id: giotto
+    ten: 'Wikipedia: Giotto'
+    url: https://en.wikipedia.org/wiki/Giotto

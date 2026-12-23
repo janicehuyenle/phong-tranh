@@ -1,0 +1,23 @@
+ten: Simone Martini
+namChu: khoảng 1284–1344
+sinhTai: Siena, Ý
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông là họa sĩ hàng đầu của thành Siena. Nét vẽ mềm, trang trí nhiều và có vẻ quý phái, một phần
+      nhờ ông học từ sách vẽ tay của Pháp. Ông qua đời khi đang làm việc cho triều đình Giáo hoàng ở Avignon.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Lippo Memmi, người cùng ký tên trên bức Truyền tin, là anh em vợ với ông. Hai người chung một
+      xưởng vẽ. Ông cũng là bạn của nhà thơ Petrarch.
+    nguon:
+      - uffizi
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: Simone Martini'
+    url: https://en.wikipedia.org/wiki/Simone_Martini
+  - id: uffizi
+    ten: 'Bảo tàng Uffizi: Truyền tin'
+    url: https://www.uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus

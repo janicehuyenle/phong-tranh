@@ -1,0 +1,26 @@
+ten: Thẩm Chu (Shen Zhou)
+nam:
+  sinh: 1427
+  mat: 1509
+sinhTai: Tô Châu, Trung Quốc
+
+tieuSu:
+  - loai: du-kien
+    chu: Ông sinh trong một nhà giàu gần Tô Châu và cả đời không đi thi làm quan. Ông ở nhà vẽ, làm thơ
+      và chăm mẹ góa. Ông mở đầu Ngô phái, nhóm họa sĩ văn nhân ở vùng Tô Châu.
+    nguon:
+      - wiki
+      - wiki-zh
+  - loai: giai-thoai
+    chu: Người ta kể ông hiền tới mức ai xin tranh cũng cho, kể cả người buôn bán, trẻ chăn trâu. Có kẻ
+      làm tranh giả rồi nhờ ông đề chữ, ông cũng vui vẻ nhận lời.
+    nguon:
+      - wiki-zh
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: Shen Zhou'
+    url: https://en.wikipedia.org/wiki/Shen_Zhou
+  - id: wiki-zh
+    ten: 'Wikipedia tiếng Trung: Thẩm Chu'
+    url: https://zh.wikipedia.org/wiki/沈周

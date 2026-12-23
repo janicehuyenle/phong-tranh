@@ -1,0 +1,128 @@
+ten: Bà Triệu cưỡi voi
+tenGoc: Bà Triệu cưỡi voi
+ngonNguGoc: vi
+hoaSi: nghe-nhan-dong-ho
+nam:
+  hienThi: không rõ năm khắc ván
+chatLieu: In ván gỗ, màu tự nhiên trên giấy điệp
+noiTrungBay: Tranh in nhiều bản, thuộc dòng tranh làng Đông Hồ, Bắc Ninh
+truongPhai: dan-gian-viet-nam
+
+kyThuat:
+  - khac-go-mau
+
+mauTuong: '#4a3a1e'
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Ba_trieu_cuoi_voi.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/e/ef/Ba_trieu_cuoi_voi.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh in nền vàng. Một người phụ nữ áo xanh, tóc búi cao cài hoa, ngồi trên bành voi, hai tay
+    cầm hai dải lụa. Con voi trắng khoác vải đỏ, đang bước, vòi cong về phía sau. Dưới chân có hai khóm
+    cỏ.
+
+cauMoDau: Ra trận mà tay không gươm giáo, chỉ có hai dải lụa.
+
+quanSat:
+  - hoi: Nếu không biết tên tranh, bạn có đoán đây là một nữ tướng không? Dựa vào đâu?
+    goiY: Nhìn chỗ ngồi, rồi so bà với con voi.
+  - hoi: Con voi đang đứng yên hay đang đi?
+    goiY: Xem bốn chân và cái đuôi.
+
+chiTiet:
+  - id: khuon-mat
+    ten: Khuôn mặt
+    x: 45.5
+    y: 14
+    phong: 3.4
+    loi: Mặt tròn, mắt nhỏ, bình thản. Vài nét đen là xong, không cần bóng đổ.
+  - id: dai-lua
+    ten: Dải lụa
+    x: 75
+    y: 33
+    phong: 3.2
+    loi: Lụa bay theo tay, làm cả bức tranh như đang có gió.
+  - id: mat-voi
+    ten: Mặt voi
+    x: 63
+    y: 55
+    phong: 3
+    loi: Mắt có hàng mi, trán có nếp nhăn. Voi trông hiền và khôn hơn là dữ.
+  - id: banh-voi
+    ten: Bành voi
+    x: 40
+    y: 45
+    phong: 3.4
+    loi: Chỗ ngồi trên lưng voi, trang trí xoắn ốc và hoa văn gấp khúc.
+  - id: hoa-tron
+    ten: Bông hoa trên mình voi
+    x: 27.5
+    y: 66.5
+    phong: 4
+    loi: Một bông hoa tròn đỏ thẫm ngay trên đùi voi. Nghệ nhân không để mảng trống nào bị buồn.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Năm 248, Bà Triệu dẫn dân Cửu Chân, nay thuộc Thanh Hóa, nổi dậy chống nhà Ngô. Cuộc khởi nghĩa
+      bị dập tắt sau vài tháng, bà mất khi còn rất trẻ.
+    nguon:
+      - wiki-vi
+      - wiki
+  - loai: du-kien
+    chu: Chuyện bà cưỡi voi ra trận đã có trong sách sử xưa.
+    nguon:
+      - wiki
+  - loai: giai-thoai
+    chu: Theo truyền thuyết, bà mặc áo giáp vàng, đi guốc ngà, cưỡi voi trắng một ngà. Trong tranh, voi
+      cũng trắng, nhưng nghệ nhân vẽ cho nó đủ hai ngà.
+    nguon:
+      - wiki-vi
+  - loai: giai-thoai
+    chu: Câu "Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ" ai cũng thuộc. Nhưng người ta mới thấy nó
+      trong một cuốn sách thế kỷ 19, nên không chắc bà đã nói vậy.
+    nguon:
+      - wiki-vi
+
+yNghia:
+  - loai: du-kien
+    chu: 'Tranh Đông Hồ có hẳn một nhóm tranh lịch sử: Bà Triệu, Hai Bà Trưng, Trần Hưng Đạo. Xưa kia
+      người ta mua tranh dán tường dịp Tết, hết năm thì thay tranh mới.'
+    nguon:
+      - thanhtra
+      - dong-ho
+  - loai: du-kien
+    chu: Tranh khắc gỗ dân gian hay vẽ những anh hùng được dân thờ. Bảo tàng Văn minh châu Á ở Singapore
+      cũng giữ một bản tranh Bà Triệu cưỡi voi, in ở làng Đông Hồ năm 2001.
+    nguon:
+      - roots
+
+kyThuatTrongTranh:
+  khac-go-mau: 'Mỗi màu in bằng một ván: xanh, đỏ, trắng, rồi nét đen. Màu nằm thành từng mảng phẳng.
+    Hãy tìm những chỗ trắng bị rỗ trên mình voi, dấu của việc in tay.'
+
+cauHoiNhanh:
+  hoi: Trong tranh, Bà Triệu cầm gì trên tay?
+  dung: Hai dải lụa
+  sai:
+    - Một thanh gươm
+    - Cây cung và mũi tên
+    - Lá cờ lệnh
+  giaiThich: Không có vũ khí nào. Chỗ ngồi trên lưng voi trận đã đủ cho biết bà là ai.
+
+nguon:
+  - id: wiki-vi
+    ten: 'Wikipedia tiếng Việt: Bà Triệu'
+    url: https://vi.wikipedia.org/wiki/Bà_Triệu
+  - id: wiki
+    ten: 'Wikipedia: Lady Triệu'
+    url: https://en.wikipedia.org/wiki/Lady_Triệu
+  - id: dong-ho
+    ten: 'Wikipedia tiếng Việt: Tranh Đông Hồ'
+    url: https://vi.wikipedia.org/wiki/Tranh_Đông_Hồ
+  - id: thanhtra
+    ten: 'Báo Thanh tra: Nghề tranh Đông Hồ đã thành di sản'
+    url: https://thanhtra.com.vn/van-hoa-the-thao-BE2162E3A/nghe-tranh-dong-ho-da-thanh-di-san-EC2AD972.html
+  - id: roots
+    ten: 'Bảo tàng Văn minh châu Á, Singapore: Lady Trieu Riding on an Elephant'
+    url: https://www.roots.gov.sg/Collection-Landing/listing/1139956

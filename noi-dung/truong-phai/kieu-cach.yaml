@@ -1,0 +1,22 @@
+ten: Kiểu cách (Mannerism)
+thoiGian: Khoảng 1520–1600, từ Ý lan khắp châu Âu
+nam:
+  tu: 1520
+  den: 1600
+giaiThich: 'Ra đời ngay sau đỉnh cao Phục Hưng. Họa sĩ trẻ thấy sự cân đối đã được làm tới nơi rồi, nên
+  cố ý đi hướng khác: kéo dài thân người, uốn dáng, dùng màu lạ. Tên gọi từ chữ Ý "maniera", nghĩa là
+  phong cách.'
+
+dauHieu:
+  - Cổ, tay, thân người dài hơn thật
+  - Dáng uốn éo, khó giữ thăng bằng
+  - Màu lạ, không giống ngoài đời
+  - Bố cục lệch hoặc chen chúc, không gian khó hiểu
+
+nguon:
+  - id: ng-mannerism
+    ten: 'National Gallery, London: Mannerist'
+    url: https://www.nationalgallery.org.uk/paintings/glossary/mannerism
+  - id: wiki
+    ten: 'Wikipedia: Mannerism'
+    url: https://en.wikipedia.org/wiki/Mannerism

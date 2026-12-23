@@ -1,0 +1,29 @@
+ten: Đức Mẹ Santa Trinita
+tacGia: Cimabue
+nam: khoảng 1290–1300
+truongPhai: gothic
+truongPhaiGanDung:
+  - phuc-hung
+
+viSao:
+  - Nền vàng phủ kín, không có trời đất gì phía sau.
+  - Thiên thần xếp chồng hai bên, đều đặn như hoa văn.
+  - Nếp áo Đức Mẹ kẻ bằng tia vàng, đẹp nhưng chưa ra khối.
+luuY: Tranh còn rất gần lối Byzantine của đế quốc Đông La Mã. Nhưng chiếc ngai đã có chiều sâu, điều khá
+  mới lúc đó.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Cimabue_-_Maestà_di_Santa_Trinita_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/4a/Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Đức Mẹ áo sẫm ngồi trên ngai lớn, bế Chúa Hài Đồng, tám thiên thần đứng hai bên trên nền vàng.
+    Dưới ngai có bốn nhà tiên tri cầm cuộn giấy.
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: Santa Trinita Maestà'
+    url: https://en.wikipedia.org/wiki/Santa_Trinita_Maestà
+  - id: cimabue
+    ten: 'Wikipedia: Cimabue'
+    url: https://en.wikipedia.org/wiki/Cimabue

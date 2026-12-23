@@ -1,0 +1,28 @@
+ten: Đức Mẹ Rucellai
+tacGia: Duccio
+nam: khoảng 1285
+truongPhai: gothic
+truongPhaiGanDung:
+  - phuc-hung
+
+viSao:
+  - Nền dát vàng và khung hình mái nhọn.
+  - Viền áo vàng uốn lượn như một nét chữ.
+  - Thiên thần quỳ lơ lửng bên ngai, không có sàn dưới chân.
+luuY: Suốt mấy thế kỷ, người ta tưởng tranh này của Cimabue. Tới cuối thế kỷ 19 mới trả lại tên cho Duccio.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Duccio_-_Rucellai_Madonna.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/f0/Duccio_-_Rucellai_Madonna.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh khung mái nhọn. Đức Mẹ áo xanh đậm bế con trên ngai gỗ, sáu thiên thần quỳ hai bên, tất
+    cả trên nền vàng.
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: Rucellai Madonna'
+    url: https://en.wikipedia.org/wiki/Rucellai_Madonna
+  - id: duccio
+    ten: 'Wikipedia: Duccio'
+    url: https://en.wikipedia.org/wiki/Duccio

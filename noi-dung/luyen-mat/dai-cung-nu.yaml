@@ -5,6 +5,7 @@ truongPhai: tan-co-dien
 truongPhaiGanDung:
   - lang-man
   - phuc-hung
+  - kieu-cach
 
 viSao:
   - Đường viền dài, mềm và rất rõ.

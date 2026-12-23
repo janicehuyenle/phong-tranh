@@ -1,0 +1,30 @@
+ten: Vertumnus
+tacGia: Giuseppe Arcimboldo
+nam: khoảng 1590–1591
+truongPhai: kieu-cach
+truongPhaiGanDung:
+  - phuc-hung-bac-au
+  - phuc-hung
+
+viSao:
+  - 'Khuôn mặt ghép bằng rau quả: mũi là quả lê, má là quả táo.'
+  - Lạ và dí dỏm có chủ ý, kiểu câu đố cho giới cung đình.
+  - Từng quả tả rất thật, nhưng cả hình thì không thể có thật.
+luuY: Đây là chân dung hoàng đế Rudolf II trong vai Vertumnus, vị thần La Mã của các mùa. Lập thể cũng
+  ghép hình, nhưng bằng mảng góc cạnh chứ không bằng đồ vật tả thật.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Giuseppe_Arcimboldo_-_Rudolf_II_of_Habsburg_as_Vertumnus_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/74/Giuseppe_Arcimboldo_-_Rudolf_II_of_Habsburg_as_Vertumnus_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: 'Chân dung nửa người làm hoàn toàn bằng rau, quả và hoa: tóc là nho và lúa mì, mũi là quả lê,
+    má là táo đỏ, vai là lá bắp cải.'
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: Vertumnus (Arcimboldo)'
+    url: https://en.wikipedia.org/wiki/Vertumnus_(Arcimboldo)
+  - id: skokloster
+    ten: Lâu đài Skokloster, Thụy Điển (tiếng Thụy Điển)
+    url: https://skoklostersslott.se/en/explore/vertumnus/

@@ -1,5 +1,5 @@
 ten: Phục Hưng Bắc Âu
-thoiGian: Thế kỷ 15–16, vùng Bỉ và Hà Lan ngày nay
+thoiGian: Thế kỷ 15–16, vùng Bỉ, Hà Lan và Đức ngày nay
 nam:
   tu: 1420
   den: 1566
@@ -19,3 +19,6 @@ nguon:
   - id: son-dau
     ten: "Wikipedia: Oil painting"
     url: https://en.wikipedia.org/wiki/Oil_painting
+  - id: durer
+    ten: "Wikipedia: Albrecht Dürer"
+    url: https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer

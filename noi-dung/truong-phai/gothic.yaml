@@ -1,0 +1,24 @@
+ten: Gothic
+thoiGian: Thế kỷ 12–15, từ Pháp lan khắp Tây Âu
+nam:
+  tu: 1150
+  den: 1430
+giaiThich: 'Nghệ thuật của thời nhà thờ lớn. Phần nhiều là tranh thờ, nền dát vàng, dáng người thon và
+  nếp áo uốn lượn. Tên "Gothic" lúc đầu là lời chê: người Ý thời Phục Hưng coi đó là lối của dân man rợ.'
+
+dauHieu:
+  - Nền vàng, vòng hào quang quanh đầu
+  - Dáng người thon dài, nếp áo chảy thành đường cong
+  - Khung và vòm nhọn
+  - Không gian nông, người quan trọng có khi vẽ to hơn
+
+nguon:
+  - id: ng-gothic
+    ten: 'National Gallery, London: Gothic'
+    url: https://www.nationalgallery.org.uk/paintings/glossary/gothic
+  - id: ng-gothic-quoc-te
+    ten: 'National Gallery, London: International Gothic'
+    url: https://www.nationalgallery.org.uk/paintings/glossary/international-gothic
+  - id: wiki
+    ten: 'Wikipedia: Gothic art'
+    url: https://en.wikipedia.org/wiki/Gothic_art

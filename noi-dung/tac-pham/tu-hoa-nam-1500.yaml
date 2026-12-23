@@ -1,0 +1,131 @@
+ten: Tự họa năm 1500
+tenGoc: Selbstbildnis im Pelzrock
+ngonNguGoc: de
+hoaSi: durer
+nam:
+  hienThi: '1500'
+  tu: 1500
+  den: 1500
+kichThuoc:
+  cao: 67.1
+  rong: 48.9
+chatLieu: Sơn dầu trên ván gỗ đoạn
+noiTrungBay: Alte Pinakothek, Munich, Đức
+truongPhai: phuc-hung-bac-au
+
+kyThuat:
+  - men-son-dau
+
+mauTuong: '#2a1a10'
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Dürer_Alte_Pinakothek.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/40/D%C3%BCrer_Alte_Pinakothek.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Người đàn ông tóc xoăn dài tới vai, có râu, nhìn thẳng ra trước trên nền đen. Ông mặc áo nâu cổ
+    lông thú, một tay đặt trước ngực. Hai bên đầu có chữ màu vàng.
+
+cauMoDau: Thoạt nhìn, bạn nghĩ đây là ai?
+
+quanSat:
+  - hoi: Bức này khác một tấm chân dung bình thường ở chỗ nào?
+    goiY: Thử gấp đôi khuôn mặt theo chiều dọc. Hai nửa có khớp nhau không?
+  - hoi: Bàn tay kia đang làm gì?
+    goiY: Cầm cổ áo, hay còn giống cử chỉ nào khác?
+
+chiTiet:
+  - id: doi-mat
+    ten: Đôi mắt
+    x: 50
+    y: 23.7
+    phong: 4.5
+    loi: Nhìn thẳng, không né. Dù bạn đứng ở đâu cũng khó tránh được.
+  - id: ban-tay
+    ten: Bàn tay
+    x: 46
+    y: 88
+    phong: 3
+    loi: Ngón tay thon, chạm vào cổ áo lông. Đây cũng là bàn tay đã vẽ nên bức tranh.
+  - id: chu-ky
+    ten: Năm và chữ ký
+    x: 9
+    y: 23.5
+    phong: 5.5
+    loi: Số 1500, bên dưới là chữ D nằm trong chữ A. Dürer dùng dấu này như một nhãn hiệu.
+  - id: dong-chu
+    ten: Dòng chữ Latin
+    x: 86
+    y: 25
+    phong: 4.5
+    loi: 'Đại ý: tôi, Albrecht Dürer người Nuremberg, tự vẽ mình ở tuổi hai mươi tám.'
+  - id: toc
+    ten: Từng lọn tóc
+    x: 20
+    y: 50
+    phong: 3.5
+    loi: Mỗi lọn có đường sáng riêng, có sợi mảnh như thật.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Dürer vẽ bức này đầu năm 1500, ngay trước sinh nhật 29 tuổi. Đây là bức cuối trong ba bức tự
+      họa bằng sơn của ông. Hai bức trước vẽ một chàng trai ăn diện, còn bức này thì nghiêm hẳn.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Vào năm 1500, người ta hầu như không vẽ chân dung người thường nhìn thẳng chính diện. Tư thế
+      ấy dành cho hình Chúa. Người khác thì quay nghiêng, hoặc quay ba phần tư.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tranh có lẽ được treo ở Nuremberg từ gần lúc ông mất cho tới năm 1805. Năm đó tranh được bán
+      cho hoàng gia Bavaria.
+    nguon:
+      - wiki
+      - pinakothek
+
+yNghia:
+  - loai: dien-giai
+    chu: 'Mặt chính diện, tóc rẽ giữa, tay như ban phước: ông vẽ mình theo khuôn của tranh Chúa. Có người
+      coi là kiêu ngạo. Có người hiểu là lời nhận rằng tài năng do Chúa ban.'
+    nguon:
+      - wiki
+      - pinakothek
+  - loai: dien-giai
+    chu: 'Ánh nhìn và bàn tay là hai thứ một họa sĩ cần nhất: nhìn và làm. Bức tranh đặt cả hai ngay trước
+      mặt bạn.'
+    nguon:
+      - pinakothek
+  - loai: dien-giai
+    chu: Chữ A và D là tên ông, nhưng đứng dưới số 1500 thì còn đọc được là "Anno Domini", tức "năm của
+      Chúa".
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  men-son-dau: Nhìn mái tóc và cổ lông thú. Màu nâu sâu và trong, nét cọ gần như biến mất, chỉ còn những
+    sợi sáng rất mảnh nằm trên cùng.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - sfumato
+  - tenebrism
+  - khoang-trong
+
+cauHoiNhanh:
+  hoi: Vì sao tư thế nhìn thẳng này gây ngạc nhiên vào năm 1500?
+  dung: Vì nó thường dành cho hình Chúa
+  sai:
+    - Vì chỉ vua mới được vẽ như vậy
+    - Vì đó là tư thế của người bị xử tội
+    - Vì chưa có gương để tự soi
+  giaiThich: Chân dung người thường khi ấy hay quay nghiêng hoặc ba phần tư. Nhìn thẳng gợi ngay tới tranh
+    Chúa.
+
+nguon:
+  - id: pinakothek
+    ten: Alte Pinakothek, Munich
+    url: https://www.sammlung.pinakothek.de/en/artwork/Qlx2QpQ4Xq
+  - id: wiki
+    ten: 'Wikipedia: Self-Portrait (Dürer, Munich)'
+    url: https://en.wikipedia.org/wiki/Self-Portrait_(Dürer,_Munich)

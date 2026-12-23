@@ -1,0 +1,30 @@
+ten: Đám tang Bá tước Orgaz
+tacGia: El Greco
+nam: 1586–1588
+truongPhai: kieu-cach
+truongPhaiGanDung:
+  - phuc-hung
+  - baroque
+
+viSao:
+  - Người trên trời dài và mảnh như ngọn lửa.
+  - Mây như băng, màu lạnh và ánh sáng lạ.
+  - Hàng mặt người xếp ngang, chen sát, gần như không có chiều sâu.
+luuY: Nửa dưới vẽ các vị quý tộc Toledo rất giống thật, nửa trên thì như giấc mơ. Tranh Baroque ra đời
+  sau, sáng tối mạnh hơn nhưng thân người chắc nặng hơn.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:El_entierro_del_señor_de_Orgaz_-_El_Greco.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/El_entierro_del_se%C3%B1or_de_Orgaz_-_El_Greco.jpg/3840px-El_entierro_del_se%C3%B1or_de_Orgaz_-_El_Greco.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Phía dưới, hai vị thánh áo thêu vàng đỡ một người mặc giáp xuống mộ, sau lưng là hàng quý tộc
+    áo đen cổ trắng. Phía trên, mây cuộn mở ra cảnh thiên đàng.
+
+nguon:
+  - id: santo-tome
+    ten: Nhà thờ Santo Tomé, Toledo (tiếng Tây Ban Nha)
+    url: https://santotome.org/en/el-greco/
+  - id: wiki
+    ten: 'Wikipedia: The Burial of the Count of Orgaz'
+    url: https://en.wikipedia.org/wiki/The_Burial_of_the_Count_of_Orgaz

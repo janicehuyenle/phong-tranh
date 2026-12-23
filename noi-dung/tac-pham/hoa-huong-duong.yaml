@@ -1,0 +1,135 @@
+ten: Hoa hướng dương
+tenGoc: Tournesols
+ngonNguGoc: fr
+hoaSi: van-gogh
+nam:
+  hienThi: tháng 8/1888
+  tu: 1888
+  den: 1888
+kichThuoc:
+  cao: 92
+  rong: 73
+chatLieu: Sơn dầu trên vải
+noiTrungBay: National Gallery, London, Anh
+truongPhai: hau-an-tuong
+
+kyThuat:
+  - impasto
+
+mauTuong: '#28405a'
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/46/Vincent_Willem_van_Gogh_127.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Bó hoa hướng dương trong chiếc bình hai màu vàng và kem, đặt trên mặt bàn vàng, trước bức tường
+    vàng nhạt. Có bông đang nở, có bông rụng hết cánh, có bông rũ xuống. Trên bình ghi chữ Vincent.
+
+cauMoDau: Hoa vàng, bình vàng, bàn vàng, tường vàng. Vậy mà không hề đơn điệu.
+
+quanSat:
+  - hoi: Bạn đếm được mấy sắc vàng khác nhau?
+    goiY: So tường với bàn, rồi so cánh hoa với nhụy.
+  - hoi: Bông nào còn trẻ, bông nào đã già?
+    goiY: Tìm nụ ở góc dưới bên trái, rồi tìm những bông trụi cánh.
+
+chiTiet:
+  - id: nhuy-hoa
+    ten: Bông trụi cánh
+    x: 58
+    y: 11
+    phong: 3
+    loi: Cánh đã rụng, chỉ còn đầu hạt. Sơn chấm thành từng hạt nhỏ, nổi lên như sờ được.
+  - id: nu-hoa
+    ten: Nụ hoa
+    x: 21.5
+    y: 71
+    phong: 3.8
+    loi: Bông trẻ nhất, vẫn còn xanh, mà đầu đã trĩu xuống.
+  - id: dang-no
+    ten: Bông đang nở
+    x: 57.5
+    y: 35
+    phong: 3.6
+    loi: Mỗi cánh là một vệt cọ dài đi theo đúng chiều cánh hoa.
+  - id: chu-ky
+    ten: Chữ Vincent
+    x: 40
+    y: 80
+    phong: 4
+    loi: Ông chỉ ký tên riêng, vì nhiều người khó đọc họ của ông.
+  - id: duong-xanh
+    ten: Đường xanh
+    x: 86
+    y: 82
+    phong: 4
+    loi: Một nét xanh mảnh tách bàn khỏi tường. Nhờ nó, màu vàng càng rực.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Tháng 8 năm 1888, van Gogh ở Arles, miền nam nước Pháp, chờ bạn là họa sĩ Paul Gauguin tới ở
+      cùng. Ông vẽ hoa để trang trí nhà đón bạn, và treo hai bức vào phòng của khách.
+    nguon:
+      - ng
+      - vgm
+  - loai: du-kien
+    chu: 'Hoa mau tàn nên ông phải vẽ thật nhanh: bốn bức chỉ trong một tuần. Viết cho em trai, ông nói
+      mình vẽ hăng như người Marseille ăn món súp cá.'
+    nguon:
+      - ng
+      - wiki
+  - loai: du-kien
+    chu: Bó hoa trong bình có bảy bức cả thảy, vẽ năm 1888 và 1889. Một bức cháy ở Nhật trong Thế chiến
+      thứ hai, một bức nằm trong tay tư nhân. Năm bức còn lại treo ở năm bảo tàng. Bạn đang xem bức ở
+      London.
+    nguon:
+      - ng
+      - wiki
+  - loai: du-kien
+    chu: Gauguin tới vào tháng 10. Hai tháng sau, hai người cãi nhau dữ dội, van Gogh tự cắt tai mình,
+      và Gauguin bỏ đi. Họ không gặp lại nhau, nhưng vẫn viết thư.
+    nguon:
+      - ng
+
+yNghia:
+  - loai: dien-giai
+    chu: Van Gogh từng viết rằng những bức hoa hướng dương có thể nói lên lòng biết ơn. Chúng cũng là
+      lời chào một tình bạn mà ông mong đợi.
+    nguon:
+      - ng
+      - vgm
+  - loai: dien-giai
+    chu: 'Nụ, hoa nở, hoa tàn cùng nằm trong một bình. Tranh hoa Hà Lan xưa hay nhắc như vậy: cái gì đẹp
+      rồi cũng qua.'
+    nguon:
+      - ng
+
+kyThuatTrongTranh:
+  impasto: Phóng to vào nhụy hoa. Sơn đặc chấm thành từng cục nhỏ như hạt thật. Cánh hoa thì là những
+    vệt dày, có cả rãnh của lông cọ.
+
+kyThuatGanDung:
+  - net-co-roi
+  - but-phap-tu-do
+
+cauHoiNhanh:
+  hoi: Ban đầu van Gogh vẽ loạt tranh này để làm gì?
+  dung: Trang trí nhà đón Gauguin
+  sai:
+    - Bán cho một tiệm hoa ở Paris
+    - Dự một cuộc thi tranh tĩnh vật
+    - Tặng bác sĩ chữa bệnh cho ông
+  giaiThich: Ông mơ lập một nhóm họa sĩ sống và vẽ cùng nhau ở miền nam. Gauguin là người đầu tiên ông
+    mời tới.
+
+nguon:
+  - id: ng
+    ten: National Gallery, London
+    url: https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers
+  - id: vgm
+    ten: Bảo tàng Van Gogh, Amsterdam
+    url: https://www.vangoghmuseum.nl/en/collection/s0031V1962
+  - id: wiki
+    ten: 'Wikipedia: Sunflowers (Van Gogh series)'
+    url: https://en.wikipedia.org/wiki/Sunflowers_(Van_Gogh_series)

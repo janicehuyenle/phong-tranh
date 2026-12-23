@@ -1,0 +1,30 @@
+ten: Tranh đôi Wilton
+tacGia: Không rõ tác giả, người Anh hoặc Pháp
+nam: khoảng 1395–1399
+truongPhai: gothic
+truongPhaiGanDung:
+  - phuc-hung
+  - phuc-hung-bac-au
+
+viSao:
+  - Nền vàng được đóng hoa văn li ti.
+  - Dáng người mảnh, cổ cao, cử chỉ tao nhã của cung đình.
+  - Hoa cỏ, lông cánh tả rất kỹ, còn không gian thì phẳng.
+luuY: Người quỳ là vua Anh Richard II. Các thiên thần đeo huy hiệu con hươu trắng, dấu hiệu riêng của
+  nhà vua.
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Wilton_Diptych.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Wilton_Diptych.jpg/3840px-Wilton_Diptych.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Hai tấm tranh ghép. Bên trái, một vị vua trẻ quỳ, sau lưng là ba vị thánh. Bên phải, Đức Mẹ bế
+    con giữa đám thiên thần áo xanh, cánh dựng cao, đứng trên cỏ hoa.
+
+nguon:
+  - id: ng
+    ten: National Gallery, London
+    url: https://www.nationalgallery.org.uk/paintings/english-or-french-the-wilton-diptych
+  - id: wiki
+    ten: 'Wikipedia: Wilton Diptych'
+    url: https://en.wikipedia.org/wiki/Wilton_Diptych

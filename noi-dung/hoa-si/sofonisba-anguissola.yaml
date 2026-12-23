@@ -1,0 +1,23 @@
+ten: Sofonisba Anguissola
+namChu: khoảng 1532–1625
+sinhTai: Cremona, Ý
+
+tieuSu:
+  - loai: du-kien
+    chu: Bà là chị cả trong nhà bảy anh chị em, sáu gái một trai. Cha mẹ cho bà học vẽ với họa sĩ địa
+      phương, điều hiếm có với con gái thời ấy. Michelangelo từng xem tranh và nhận ra tài của bà.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Năm 1559, bà sang Tây Ban Nha dạy vẽ cho hoàng hậu và vẽ chân dung hoàng gia. Bà sống tới ngoài
+      90 tuổi.
+    nguon:
+      - wiki
+
+nguon:
+  - id: wiki
+    ten: 'Wikipedia: Sofonisba Anguissola'
+    url: https://en.wikipedia.org/wiki/Sofonisba_Anguissola
+  - id: utpictura
+    ten: 'Utpictura18, Đại học Aix-Marseille: Ván cờ (tiếng Pháp)'
+    url: https://utpictura18.univ-amu.fr/en/notice/8305-chess-players-sofonisba-anguissola
