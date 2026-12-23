@@ -10,7 +10,7 @@ import { catO } from '../trinh-xem/phep-tinh.ts'
 import { TrinhXem } from '../trinh-xem/TrinhXem.tsx'
 import { KhongThay } from './Phu.tsx'
 
-const NHAN = { 'du-kien': '', 'dien-giai': 'Cách diễn giải', 'giai-thoai': 'Giai thoại' }
+export const NHAN = { 'du-kien': '', 'dien-giai': 'Cách diễn giải', 'giai-thoai': 'Giai thoại' }
 
 export function TrangTacPham() {
   const { id = '' } = useParams()

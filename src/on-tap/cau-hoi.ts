@@ -65,8 +65,8 @@ export function taoCauHoi(t: The, k: Kho, lanOn: LanOn[], daHoc: Set<string>, ng
     }
   }
   const p = k.tacPham[t.muc]
-  // Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn.
-  const doi = t.fsrs.reps % 2 === 1
+  // Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn. Nửa số thẻ bắt đầu bằng cách thứ hai, để ngày nào cũng gặp nhiều kiểu.
+  const doi = (t.fsrs.reps + [...`${t.loai}:${t.muc}`].reduce((a, c) => a + c.charCodeAt(0), 0)) % 2 === 1
   const chonTranh = (bo: string[] = []) => pa(k.tacPham, t.muc, daHoc, bo).map((a) => ({ ...a, tranh: a.id }))
 
   if (t.loai === 'cau-chuyen') {

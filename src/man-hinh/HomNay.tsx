@@ -66,6 +66,11 @@ export function HomNay() {
             <p className="mo-nhat">{xong ? 'Hôm nay không còn thẻ nào phải ôn.' : 'Học xong bức đầu tiên, hôm sau sẽ có thẻ để ôn.'}</p>
           </section>
         )}
+        <section aria-labelledby="tt">
+          <h2 id="tt">Thám tử tranh</h2>
+          <p className="mo-nhat">Đọc manh mối, tìm đúng bức tranh. Chơi bao nhiêu ván cũng được.</p>
+          <Link className="nut vien-den" to="/tham-tu">Chơi một ván</Link>
+        </section>
         <section aria-labelledby="den">
           <h2 id="den">{!xong ? 'Chưa phòng nào sáng đèn' : chua.length ? `${xong} phòng đã sáng đèn` : `Cả ${xong} phòng đã sáng đèn`}</h2>
           <p className="mo-nhat">Mỗi bức học xong thắp một ô cửa.{chua.length > 0 && ` Còn ${chua.length} ô nữa.`}</p>

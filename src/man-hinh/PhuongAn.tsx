@@ -17,7 +17,7 @@ export function PhuongAn({ c, chon, traLoi, nhan }: { c: CauHoi; chon?: string; 
   )
 }
 
-function O({ tranh, chiTiet }: { tranh: string; chiTiet?: number }) {
+export function O({ tranh, chiTiet }: { tranh: string; chiTiet?: number }) {
   const t = tacPham[tranh], r = tiLe[tranh]
   if (chiTiet !== undefined) {
     const ct = t.chiTiet[chiTiet]

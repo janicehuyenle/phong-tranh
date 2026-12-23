@@ -11,22 +11,29 @@ const lanThu = (t: The, reps: number): The => ({ ...t, fsrs: { ...t.fsrs, reps }
 
 describe('đổi cách hỏi theo số lần ôn', () => {
   const tatCa = new Set(Object.keys(kho.tacPham))
-  const hoi = (id: string, reps: number, hoc = tatCa) => taoCauHoi(lanThu(the.find((t) => t.id === id)!, reps), kho, [], hoc)
+  const lan = (id: string, reps: number, hoc = tatCa) => taoCauHoi(lanThu(the.find((t) => t.id === id)!, reps), kho, [], hoc)
+  // Lần 0 hay lần 1 hỏi bằng ảnh là tùy thẻ; ở đây lấy đúng lần hỏi bằng ảnh.
+  const hoi = (id: string, hoc = tatCa) => lan(id, [0, 1].find((r) => lan(id, r).chonAnh) ?? 1, hoc)
   it('chi tiết, tác giả, câu chuyện đều có hai cách hỏi', () => {
     for (const id of ['chi-tiet:mona-lisa', 'tac-gia:mona-lisa', 'cau-chuyen:mona-lisa']) {
-      expect(hoi(id, 0).chonAnh, id).toBeFalsy()
-      expect(hoi(id, 1).chonAnh, id).toBe(true)
+      for (const r of [0, 1, 2]) expect(!!lan(id, r).chonAnh, id).toBe(!lan(id, r + 1).chonAnh)
+    }
+  })
+  it('ngay lần ôn đầu đã có cả hai cách hỏi', () => {
+    for (const loai of ['chi-tiet', 'tac-gia', 'cau-chuyen']) {
+      const ds = the.filter((t) => t.loai === loai), n = ds.filter((t) => lan(t.id, 0).chonAnh).length / ds.length
+      expect(n, loai).toBeGreaterThan(0.25); expect(n, loai).toBeLessThan(0.75)
     }
   })
   it('chọn tranh của một họa sĩ: không có hai bức cùng đúng', () => {
-    for (let i = 0; i < 200; i++) expect(hoi('tac-gia:dem-day-sao', 1).phuongAn.filter((p) => kho.tacPham[p.id].hoaSi === 'van-gogh')).toHaveLength(1)
+    for (let i = 0; i < 200; i++) expect(hoi('tac-gia:dem-day-sao').phuongAn.filter((p) => kho.tacPham[p.id].hoaSi === 'van-gogh')).toHaveLength(1)
   })
   it('chọn chi tiết chỉ dùng tranh đã học; chưa đủ thì hỏi kiểu cũ', () => {
     const hoc = new Set(['mona-lisa', 'dem-day-sao', 'tuan-dem', 'nu-hon'])
-    expect(hoi('chi-tiet:mona-lisa', 1, hoc).phuongAn.map((p) => p.id).sort()).toEqual([...hoc].sort())
-    expect(hoi('chi-tiet:mona-lisa', 1, new Set(['mona-lisa', 'nu-hon'])).chonAnh).toBeFalsy()
+    expect(hoi('chi-tiet:mona-lisa', hoc).phuongAn.map((p) => p.id).sort()).toEqual([...hoc].sort())
+    expect(hoi('chi-tiet:mona-lisa', new Set(['mona-lisa', 'nu-hon'])).chonAnh).toBeFalsy()
   })
-  it('câu mở đầu đúng với nhiều bức thì không đem ra hỏi', () => expect(hoi('cau-chuyen:tu-hoa-nam-1500', 1).trich).toBeUndefined())
+  it('câu mở đầu đúng với nhiều bức thì không đem ra hỏi', () => { for (const r of [0, 1]) expect(lan('cau-chuyen:tu-hoa-nam-1500', r).trich).toBeUndefined() })
 })
 
 describe('câu hỏi', () => {
@@ -51,7 +58,7 @@ describe('câu hỏi', () => {
   })
   it('phương án sai ưu tiên những gì đã học', () => {
     const t = the.find((x) => x.id === 'tac-gia:mona-lisa') as The
-    const c = taoCauHoi(t, kho, [], new Set(['mona-lisa', 'dem-day-sao', 'tuan-dem', 'nu-hon']))
+    const c = [0, 1].map((r) => taoCauHoi(lanThu(t, r), kho, [], new Set(['mona-lisa', 'dem-day-sao', 'tuan-dem', 'nu-hon']))).find((x) => !x.chonAnh)!
     expect(c.phuongAn.map((p) => p.id).sort()).toEqual(['klimt', 'leonardo-da-vinci', 'rembrandt', 'van-gogh'])
   })
 })

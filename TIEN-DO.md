@@ -14,7 +14,8 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 6 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Trang chính mới "Đêm ở bảo tàng": chủ dự án chọn ngày 23/12/2026 trong 3 phương án, đã làm xong và commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
-- Ôn tập có thêm 4 kiểu câu hỏi (23/12/2026): đã đưa lên mạng cùng ngày, **chờ chủ dự án thử trên điện thoại**.
+- Ôn tập có thêm 4 kiểu câu hỏi (23/12/2026): đã đưa lên mạng cùng ngày, chủ dự án đã thử và muốn đa dạng hơn, có trò chơi.
+- Trò Thám tử tranh và trộn kiểu câu hỏi từ lần ôn đầu (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
 
 ### Trang chính "Đêm ở bảo tàng"
 
@@ -26,9 +27,9 @@ App: https://janicehuyenle.github.io/phong-tranh/
 
 ### Các kiểu câu hỏi ôn tập
 
-Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src/on-tap/cau-hoi.ts`):
+Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src/on-tap/cau-hoi.ts`). Khoảng nửa số thẻ bắt đầu bằng cách A, nửa kia bằng cách B, nên ngay lần ôn đầu đã gặp nhiều kiểu:
 
-| Thẻ | Lần 1, 3, 5... | Lần 2, 4, 6... |
+| Thẻ | Cách A | Cách B |
 |---|---|---|
 | Chi tiết | Chi tiết này nằm trong bức nào? | Chi tiết nào nằm trong bức X? (4 ô ảnh, cần học ít nhất 4 bức) |
 | Tác giả | Ai là tác giả bức này? | Bức nào của X? (4 tranh) |
@@ -39,13 +40,20 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 - 5 bức có câu mở đầu quá chung nên không đem ra đố (`hoiCauMoDau: false`): Ấn tượng mặt trời mọc, Đức Mẹ cổ dài, Tự họa năm 1500, Vườn lạc thú trần tục, Chúng ta từ đâu đến.
 - Dữ liệu học lên bản 3, file sao lưu lên bản 2. File sao lưu cũ vẫn nhập được.
 
-### Trò chơi đã đề xuất, chưa chọn
+### Trò Thám tử tranh
 
-Đều dùng nội dung sẵn có, chơi thêm ngoài giờ ôn và không ảnh hưởng lịch ôn: Thám tử tranh (gợi ý mở dần), Tìm trong tranh (chạm đúng chỗ), Dòng thời gian (xếp thứ tự năm), Ghép đôi (tranh với tác giả hoặc câu chuyện).
+- Vào từ trang chính hoặc màn hình ôn xong (`#/tham-tu`). Mã: `src/tro-choi/tham-tu.ts`, `src/man-hinh/ThamTu.tsx`.
+- Một ván 5 vụ. Mỗi vụ 6 bức tranh và 5 manh mối mở dần: thời gian, chất liệu và kỹ thuật, câu chuyện, ý nghĩa, một góc tranh. Phá án sớm được nhiều điểm; đoán sai mất 1 điểm và mở thêm manh mối.
+- Manh mối lấy thẳng từ bài học, app tự bôi đen tên tranh và tên họa sĩ. Thêm bức mới không phải viết gì thêm.
+- Ưu tiên bức đã học; học chưa đủ 5 bức thì thêm bức sắp học. Không lưu điểm, không ảnh hưởng lịch ôn.
+
+### Trò chơi đã đề xuất, chưa làm
+
+Đều dùng nội dung sẵn có, chơi thêm ngoài giờ ôn và không ảnh hưởng lịch ôn: Tìm trong tranh (chạm đúng chỗ), Dòng thời gian (xếp thứ tự năm), Ghép đôi (tranh với tác giả hoặc câu chuyện).
 
 ## Việc còn lại
 
-1. Chủ dự án thử các kiểu câu hỏi mới, chọn trò chơi muốn làm (gợi ý: Thám tử tranh trước).
+1. Chủ dự án thử Thám tử tranh. Đồng ý thì đưa lên mạng, rồi chọn trò tiếp theo (gợi ý: Ghép đôi tranh với câu chuyện).
 2. Nếu muốn thêm nội dung: soạn danh sách đợt 7 cho chủ dự án duyệt.
 
 ### Trường phái còn ít tranh luyện mắt
