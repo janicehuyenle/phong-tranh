@@ -55,6 +55,11 @@ describe('bắt lỗi nội dung', () => {
     ['năm không thuộc mốc nào', (d) => { d.thoiKy.pop() }, /chưa có mốc cho năm 1908/],
   ])('so sánh và thời kỳ: %s', (_, f, mong) => expect(sua(f)).toMatch(mong))
 
+  it('ảnh minh họa trường phái, kỹ thuật', () => {
+    expect(sua((d) => { d.kyThuat.sfumato.minhHoa.tranh = 'tuan-dem' })).toMatch(/không phải tác phẩm thuộc mục này/)
+    expect(sua((d) => { d.truongPhai['an-tuong'].minhHoa = { tranh: 'mona-lisa', chiTiet: 'nu-cuoi' } })).toMatch(/không phải tác phẩm thuộc mục này/)
+    expect(sua((d) => { d.kyThuat.sfumato.minhHoa.chiTiet = 'khong-co' })).toMatch(/minhHoa có chi tiết/)
+  })
   it('họa sĩ không có năm sinh–mất lẫn lời thay thế', () => expect(sua((d) => { delete d.hoaSi.klimt.nam })).toMatch(/nam hoặc namChu/))
   it('thiếu ảnh', () => expect(kiemTra(that, (i) => i !== 'mona-lisa').loi.join()).toMatch(/chưa có ảnh/))
   it('lộ trình thiếu tác phẩm', () => expect(sua((d) => d.loTrinh.pop())).toMatch(/lo-trinh\.yaml: thiếu tác phẩm/))

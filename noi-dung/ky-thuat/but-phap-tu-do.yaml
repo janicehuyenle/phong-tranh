@@ -6,6 +6,8 @@ dauHieu:
   - Thấy được đường đi của cọ
   - Đường viền mềm, có chỗ như chưa vẽ xong
 
+minhHoa: { tranh: nguoi-dan-ba-doi-mu, chiTiet: chiec-mu }
+
 nguon:
   - id: velazquez
     ten: "Wikipedia: Diego Velázquez"

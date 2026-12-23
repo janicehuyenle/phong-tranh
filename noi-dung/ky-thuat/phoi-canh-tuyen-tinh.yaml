@@ -6,6 +6,8 @@ dauHieu:
   - Mép trần, sàn, tường cùng hướng về một điểm
   - Người và vật nhỏ dần theo khoảng cách
 
+minhHoa: { tranh: bua-tiec-ly, chiTiet: chua-jesus }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Perspective (graphical)"

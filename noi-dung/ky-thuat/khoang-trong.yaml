@@ -8,6 +8,8 @@ dauHieu:
   - Hình dồn về một bên hoặc vài cụm nhỏ
   - Chỗ trống đọc ra được thành sương, trời, nước
 
+minhHoa: { tranh: rung-thong, chiTiet: cay-mo }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Ma (negative space)"

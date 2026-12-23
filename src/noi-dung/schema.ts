@@ -87,6 +87,8 @@ export const TruongPhai = z.strictObject({
   nam: z.strictObject({ tu: z.int(), den: z.int() }),
   giaiThich: chu,
   dauHieu: z.array(chu).min(2, 'cần ít nhất 2 dấu hiệu nhận biết'),
+  /** Ảnh ở Khám phá, cắt quanh chi tiết này. Bỏ trống thì lấy bức đầu tiên trong lộ trình. */
+  minhHoa: z.strictObject({ tranh: id, chiTiet: id }).optional(),
   nguon: dsNguon(1),
 })
 
@@ -95,6 +97,8 @@ export const KyThuat = z.strictObject({
   nghiaTen: chu.optional(),
   giaiThich: chu,
   dauHieu: z.array(chu).min(1),
+  /** Chi tiết thấy rõ kỹ thuật nhất, dùng làm ảnh ở Khám phá. */
+  minhHoa: z.strictObject({ tranh: id, chiTiet: id }).optional(),
   nguon: dsNguon(1),
 })
 

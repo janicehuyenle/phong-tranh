@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { loTrinh, soSanh, thoiKy, truongPhai } from './index.ts'
-import { locTranh, soSanhCua, timSoSanh } from './loc.ts'
+import { kyThuat, loTrinh, soSanh, thoiKy, truongPhai } from './index.ts'
+import { locTranh, minhHoa, soSanhCua, timSoSanh, xepSoSanh } from './loc.ts'
 
 describe('lọc tranh', () => {
   it('không lọc: đủ mọi bức, đúng thứ tự lộ trình', () => expect(locTranh({})).toEqual(loTrinh))
@@ -26,6 +26,15 @@ describe('so sánh', () => {
   it('tìm được cặp theo cả hai chiều', () => {
     expect(timSoSanh('hau-an-tuong', 'an-tuong')).toBe('an-tuong--hau-an-tuong')
     expect(timSoSanh('an-tuong', 'ukiyo-e')).toBeUndefined()
+  })
+  it('danh sách đủ mọi cặp, hai cặp liền nhau không chung tranh', () => {
+    const ds = xepSoSanh()
+    expect([...ds].sort()).toEqual(Object.keys(soSanh).sort())
+    ds.slice(1).forEach((i, n) => expect(soSanh[i].tranh.some((t) => soSanh[ds[n]].tranh.includes(t)), i).toBe(false))
+  })
+  it('trường phái, kỹ thuật nào cũng có ảnh', () => {
+    for (const k of Object.keys(kyThuat)) expect(minhHoa('ky-thuat', k)?.diem, k).toBeDefined()
+    for (const p of Object.keys(truongPhai)) expect(minhHoa('truong-phai', p), p).toBeDefined()
   })
   it('trường phái nào cũng có trong ít nhất một cặp', () => {
     for (const p of Object.keys(truongPhai)) expect(soSanhCua(p).length, p).toBeGreaterThan(0)

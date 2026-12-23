@@ -7,6 +7,8 @@ dauHieu:
   - Tranh nằm ngay trên tường hoặc trần
   - Bề mặt lì, đôi khi thấy vết nứt của vữa
 
+minhHoa: { tranh: su-tao-dung-adam, chiTiet: hai-ngon-tay }
+
 nguon:
   - id: ng-fresco
     ten: "National Gallery, London: Fresco"

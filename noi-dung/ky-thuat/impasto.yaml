@@ -6,6 +6,8 @@ dauHieu:
   - Vệt sơn nổi lên khỏi mặt vải
   - Thấy được hướng đi của cọ
 
+minhHoa: { tranh: hoa-huong-duong, chiTiet: nhuy-hoa }
+
 nguon:
   - id: ng-impasto
     ten: "National Gallery, London: Impasto"

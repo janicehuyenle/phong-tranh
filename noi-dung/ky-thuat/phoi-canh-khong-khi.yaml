@@ -6,6 +6,8 @@ dauHieu:
   - Núi xa mờ và ngả xanh
   - Cảnh gần đậm màu và rõ nét hơn cảnh xa
 
+minhHoa: { tranh: lu-khach-tren-bien-suong, chiTiet: bien-suong }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Aerial perspective"

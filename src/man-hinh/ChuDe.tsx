@@ -3,17 +3,17 @@ import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'reac
 import { useDuLieu } from '../luu-tru/db.ts'
 import { NutLui } from '../NutLui.tsx'
 import { anh, hoaSi, kyThuat, luyenMat, soSanh, tacPham, tiLe, truongPhai } from '../noi-dung/index.ts'
-import { laTranhLa, locTranh, soSanhCua } from '../noi-dung/loc.ts'
+import { laTranhLa, locTranh, minhHoa, soSanhCua } from '../noi-dung/loc.ts'
 import { TrinhXem } from '../trinh-xem/TrinhXem.tsx'
-import { LuoiTranh } from './HomNay.tsx'
 import { KhongThay, useTen } from './Phu.tsx'
+import { Cat, LuoiDang } from './Tranh.tsx'
 
-function Khung({ ten, phu, mau, ve, children }: { ten: string; phu?: string; mau?: string; ve: string; children: ReactNode }) {
+function Khung({ ten, phu, bia, ve, children }: { ten: string; phu?: string; bia?: ReactNode; ve: string; children: ReactNode }) {
   useTen(ten)
   return (
-    <article style={{ '--tuong': mau ?? '#5c1a2e' } as React.CSSProperties}>
+    <article className="dem chu-de">
       <div className="tuong dau-trang"><NutLui ve={`/kham-pha?muc=${ve}`} /></div>
-      <header className="tuong"><div className="cot"><h1>{ten}</h1>{phu && <p>{phu}</p>}</div></header>
+      <header>{bia}<div className="cot"><h1>{ten}</h1>{phu && <p className="mo-nhat">{phu}</p>}</div></header>
       <div className="cot than">{children}</div>
     </article>
   )
@@ -33,18 +33,18 @@ export function TrangTruongPhai() {
 }
 
 function TruongPhai({ id }: { id: string }) {
-  const p = truongPhai[id], tranh = locTranh({ 'truong-phai': id }), nham = soSanhCua(id)
+  const p = truongPhai[id], tranh = locTranh({ 'truong-phai': id }), nham = soSanhCua(id), m = minhHoa('truong-phai', id)
   const kt = [...new Set(tranh.flatMap((i) => tacPham[i].kyThuat))]
   const [d] = useDuLieu()
   // Chỉ hiện tranh lạ đã gặp khi ôn, để những bức còn lại vẫn là tranh lạ.
   const la = [...new Set((d?.lanOn ?? []).map((l) => l.tranh))].filter((i): i is string => !!i && luyenMat[i]?.truongPhai === id)
   const [q] = useSearchParams(), di = useNavigate(), noi = useLocation(), xem = q.get('xem')
   return (
-    <Khung ten={p.ten} phu={p.thoiGian} mau={tacPham[tranh[0]]?.mauTuong} ve="truong-phai">
+    <Khung ten={p.ten} phu={p.thoiGian} bia={m && <Cat {...m} khung={1.5} rong="min(100vw, 680px)" />} ve="truong-phai">
       <p className="mo-dau">{p.giaiThich}</p>
       <DauHieu ds={p.dauHieu} />
       <section aria-labelledby="vd"><h2 id="vd">Tranh ví dụ</h2>
-        {tranh.length ? <LuoiTranh ds={tranh} /> : <p className="mo-nhat">Chưa có bài học nào thuộc trường phái này.</p>}
+        {tranh.length ? <LuoiDang ds={tranh} /> : <p className="mo-nhat">Chưa có bài học nào thuộc trường phái này.</p>}
       </section>
       {la.length > 0 && (
         <section aria-labelledby="tl"><h2 id="tl">Tranh lạ bạn đã gặp</h2>
@@ -76,9 +76,9 @@ function TruongPhai({ id }: { id: string }) {
 export function TrangKyThuat() {
   const { id = '' } = useParams(), k = kyThuat[id]
   if (!k) return <KhongThay />
-  const tranh = locTranh({ 'ky-thuat': id })
+  const tranh = locTranh({ 'ky-thuat': id }), m = minhHoa('ky-thuat', id)
   return (
-    <Khung key={id} ten={k.ten} phu={k.nghiaTen} mau={tacPham[tranh[0]]?.mauTuong} ve="ky-thuat">
+    <Khung key={id} ten={k.ten} phu={k.nghiaTen} bia={m && <Cat {...m} khung={1.5} rong="min(100vw, 680px)" />} ve="ky-thuat">
       <p className="mo-dau">{k.giaiThich}</p>
       <DauHieu ds={k.dauHieu} />
       <section aria-labelledby="vd"><h2 id="vd">Tìm trong tranh</h2>

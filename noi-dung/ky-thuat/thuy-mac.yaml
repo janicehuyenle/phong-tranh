@@ -8,6 +8,8 @@ dauHieu:
   - Đậm nhạt thay cho màu sắc
   - Có chỗ mực loang như sương
 
+minhHoa: { tranh: dau-xuan, chiTiet: dinh-nui }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Ink wash painting"

@@ -49,6 +49,13 @@ export function kiemTra(tho: DuLieuTho, coAnh: (id: string) => boolean = () => t
   }
   for (const [id, h] of Object.entries(nd.hoaSi)) kiemNguon(`hoa-si/${id}.yaml`, h.nguon, h.tieuSu, loi)
 
+  for (const loai of ['truongPhai', 'kyThuat'] as const) for (const [id, { minhHoa: m }] of Object.entries(nd[loai])) {
+    if (!m) continue
+    const file = `${THU_MUC[loai]}/${id}.yaml`, t = nd.tacPham[m.tranh]
+    if (!t || !(loai === 'kyThuat' ? t.kyThuat.includes(id) : t.truongPhai === id)) loi.push(`${file}: minhHoa có "${m.tranh}" không phải tác phẩm thuộc mục này`)
+    else if (!t.chiTiet.some((c) => c.id === m.chiTiet)) loi.push(`${file}: minhHoa có chi tiết "${m.chiTiet}" không nằm trong "${m.tranh}"`)
+  }
+
   for (const [id, s] of Object.entries(nd.soSanh)) {
     const file = `so-sanh/${id}.yaml`, [a, b] = s.haiBen
     if (id !== `${a}--${b}`) loi.push(`${file}: tên file phải là "${a}--${b}.yaml"`)

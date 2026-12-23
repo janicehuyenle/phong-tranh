@@ -8,6 +8,8 @@ dauHieu:
   - Các màu đối nhau nằm sát nhau, như cam cạnh xanh lam
   - Hình người đơn giản, viền gọn, hơi cứng
 
+minhHoa: { tranh: rap-xiec, chiTiet: co-gai }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Pointillism"

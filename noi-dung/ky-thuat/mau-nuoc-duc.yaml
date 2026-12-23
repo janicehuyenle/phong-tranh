@@ -7,6 +7,8 @@ dauHieu:
   - Mảng màu đều, kín, không thấy giấy bên dưới
   - Chi tiết nhỏ mà sắc nét
 
+minhHoa: { tranh: soc-tren-cay-tieu-huyen, chiTiet: soc-me }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Gouache"

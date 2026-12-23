@@ -6,6 +6,8 @@ dauHieu:
   - Một phần được chiếu sáng, phần còn lại chìm trong tối
   - Ánh sáng dẫn mắt tới chỗ quan trọng
 
+minhHoa: { tranh: thieu-nu-deo-hoa-tai-ngoc-trai, chiTiet: anh-mat }
+
 nguon:
   - id: ng-chiaroscuro
     ten: "National Gallery, London: Chiaroscuro"

@@ -7,6 +7,8 @@ dauHieu:
   - Bầu trời hay mặt nước chuyển màu mềm mại
   - Mảng chuyển màu nằm cạnh những mảng phẳng
 
+minhHoa: { tranh: phu-si-do, chiTiet: tuyet }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Bokashi (printing)"

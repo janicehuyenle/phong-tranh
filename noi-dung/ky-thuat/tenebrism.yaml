@@ -8,6 +8,8 @@ dauHieu:
   - Ánh sáng gắt, như chiếu bằng một ngọn đèn
   - Sáng chuyển sang tối đột ngột
 
+minhHoa: { tranh: thanh-matthew-duoc-goi, chiTiet: tay-chua }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Tenebrism"

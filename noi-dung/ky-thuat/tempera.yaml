@@ -5,6 +5,8 @@ dauHieu:
   - Bề mặt lì, ít bóng
   - Đường nét thanh và rõ, màu ít hòa vào nhau
 
+minhHoa: { tranh: su-ra-doi-cua-than-ve-nu, chiTiet: guong-mat }
+
 nguon:
   - id: ng-tempera
     ten: "National Gallery, London: Tempera"

@@ -12,6 +12,7 @@ const V = {
   het: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5',
   tim: 'M12 20C6 15.5 3.5 12.3 3.5 9A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8.5 2c0 3.3-2.5 6.5-8.5 11z',
   but: 'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3',
+  loc: 'M4 7h16M7 12h10M10 17h4',
   denTrang: 'M12 4a8 8 0 1 0 0 16zM12 4a8 8 0 0 1 0 16',
 }
 export const Hinh = ({ ten, day }: { ten: keyof typeof V; day?: boolean }) => (

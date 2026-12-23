@@ -6,6 +6,8 @@ dauHieu:
   - Hình có cạnh rõ, như vẽ bằng thước và compa
   - Không có chiều sâu như cảnh thật
 
+minhHoa: { tranh: composition-viii, chiTiet: tam-giac }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Geometric abstraction"

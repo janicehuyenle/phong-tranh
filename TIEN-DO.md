@@ -19,6 +19,15 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Ôn tập có thêm 4 kiểu câu hỏi (23/12/2026): đã đưa lên mạng cùng ngày, chủ dự án đã thử và muốn đa dạng hơn, có trò chơi.
 - Trò Thám tử tranh và trộn kiểu câu hỏi từ lần ôn đầu (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy khá ổn. **Chưa đưa lên mạng.**
 - Trò Ghép đôi và Tìm trong tranh (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+- Khám phá làm lại giao diện (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+
+### Khám phá "đi qua các phòng"
+
+- Luôn nền tối, chữ vàng như trang chính, kể cả các trang trường phái, kỹ thuật, so sánh.
+- Tranh: mỗi thời kỳ là một phòng, có một bức lớn mở đầu và một hàng tranh vuốt ngang. "Xem cả … bức" mở cả phòng thành hai cột, tranh giữ dáng dọc ngang. Bức mở đầu là bức đầu tiên của thời kỳ đó trong lộ trình.
+- Bộ lọc gom vào nút Lọc; đang lọc gì thì hiện thành thẻ, chạm để bỏ. Đã học thì có dấu tích vàng ở góc ảnh.
+- Trường phái: ảnh rộng, xếp theo thời kỳ bắt đầu. Kỹ thuật: ảnh phóng gần. Chọn ảnh bằng `minhHoa` trong file nội dung.
+- So sánh: thứ tự tự xếp để hai cặp liền nhau không chung một bức. Không đổi tranh của cặp nào.
 
 ### Trang chính "Đêm ở bảo tàng"
 
@@ -72,7 +81,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 ## Việc còn lại
 
 1. Chủ dự án thử Ghép đôi và Tìm trong tranh. Đồng ý thì đưa cả ba trò lên mạng. Trò còn lại đã đề xuất: Dòng thời gian.
-2. Chủ dự án thử đợt 7 và đợt 8. Đồng ý thì đưa lên mạng cùng ba trò chơi.
+2. Chủ dự án thử giao diện Khám phá mới, đợt 7 và đợt 8. Đồng ý thì đưa lên mạng cùng ba trò chơi.
 3. Nếu muốn thêm nội dung: soạn danh sách đợt 9 để chủ dự án duyệt trước.
 
 ### Trường phái còn ít tranh luyện mắt

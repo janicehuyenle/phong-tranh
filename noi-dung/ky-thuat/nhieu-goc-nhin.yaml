@@ -7,6 +7,8 @@ dauHieu:
   - Mặt bàn dựng lên, đồ vật như sắp trượt xuống
   - Nhiều mảng chồng lên nhau, khó nói cái nào ở trước
 
+minhHoa: { tranh: chan-dung-pablo-picasso, chiTiet: khuon-mat }
+
 nguon:
   - id: tate
     ten: "Tate: Cubism"

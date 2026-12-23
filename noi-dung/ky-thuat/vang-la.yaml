@@ -6,6 +6,8 @@ dauHieu:
   - Mảng vàng sáng lên khi đổi góc nhìn
   - Nền phẳng, không có chiều sâu
 
+minhHoa: { tranh: nu-hon, chiTiet: ao-cua-chang }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Gold leaf"

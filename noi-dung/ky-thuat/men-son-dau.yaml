@@ -7,6 +7,8 @@ dauHieu:
   - Màu sâu, trong như thủy tinh
   - Bề mặt nhẵn, gần như không thấy nét cọ
 
+minhHoa: { tranh: vo-chong-arnolfini, chiTiet: guong }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Oil painting"

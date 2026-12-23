@@ -8,6 +8,8 @@ dauHieu:
   - Màu đổi từng nấc, không chuyển mịn như sơn
   - Hay nằm trên tường, trần hoặc sàn
 
+minhHoa: { tranh: hoang-hau-theodora, chiTiet: guong-mat }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Mosaic"

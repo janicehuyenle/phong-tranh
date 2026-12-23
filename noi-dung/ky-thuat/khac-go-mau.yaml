@@ -6,6 +6,8 @@ dauHieu:
   - Đường viền rõ, màu thành từng mảng phẳng
   - In trên giấy, thường có khung chữ và chữ ký
 
+minhHoa: { tranh: song-lung-ngoai-khoi-kanagawa, chiTiet: mong-vuot-song }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Woodblock printing in Japan"

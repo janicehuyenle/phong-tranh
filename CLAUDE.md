@@ -39,6 +39,7 @@ Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong a
 - Bản mới chỉ thay khi người học bấm nút cập nhật hoặc tắt hẳn app; không tự tải lại trang giữa chừng.
 - Trình duyệt trong app Claude không chạy được service worker: thử offline bằng bản dựng (`npm run build`) trên Chrome thật, hồ sơ tạm.
 - Trang chính (`src/man-hinh/HomNay.tsx`, lớp `.dem`) luôn nền tối. Ảnh lớn cắt quanh chi tiết đầu tiên; muốn chọn chi tiết khác thì ghi `chiTietTrangChinh` trong file tác phẩm.
+- Khám phá và các trang con (`KhamPha.tsx`, `ChuDe.tsx`) cũng luôn nền tối. Ảnh của trường phái, kỹ thuật chọn bằng `minhHoa: { tranh, chiTiet }` trong file của mục đó; bỏ trống thì lấy bức đầu tiên trong lộ trình.
 - Trong trang, một ngón luôn cuộn trang. Phóng và kéo chỉ có trong trình xem phủ kín màn hình.
 - Điện thoại 360–430 px trước; vùng chạm ≥ 44 px; có chế độ tối; dùng được với trình đọc màn hình; tôn trọng giảm chuyển động.
 - Commit dùng email ẩn danh của GitHub.

@@ -6,6 +6,8 @@ dauHieu:
   - Lại gần thì hình tan thành nét cọ
   - Màu tươi, viền mờ hoặc không có viền
 
+minhHoa: { tranh: dem-day-sao, chiTiet: vong-xoay }
+
 nguon:
   - id: ng-impressionism
     ten: "National Gallery, London: Impressionism"

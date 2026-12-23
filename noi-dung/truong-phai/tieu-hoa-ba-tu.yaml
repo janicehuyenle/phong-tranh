@@ -12,6 +12,8 @@ dauHieu:
   - Vật ở xa được đặt cao hơn, không nhỏ đi
   - Đôi khi hình tràn ra ngoài khung
 
+minhHoa: { tranh: rustam-ngu, chiTiet: rakhsh }
+
 nguon:
   - id: wiki
     ten: "Wikipedia: Persian miniature"
