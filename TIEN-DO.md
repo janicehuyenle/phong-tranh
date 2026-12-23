@@ -15,7 +15,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 
 ## Việc còn lại
 
-1. Muốn làm tiếp thì soạn danh sách đợt mới, gửi duyệt trước khi viết. Gợi ý dự phòng: Phú Sĩ đỏ (Hokusai, ảnh CC0 của The Met, 3865 × 2665); Ophelia (Millais, phải mở thêm trường phái Tiền Raphael).
+1. Viết đợt 6 theo danh sách đã duyệt (mục "Danh sách đợt 6: đã duyệt, chưa viết" bên dưới): 10 bài học, 10 tranh luyện mắt, 2 trường phái mới, 2 cặp so sánh. Xong thì commit và dừng để chủ dự án thử, chưa đưa lên mạng.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -41,6 +41,48 @@ Các ảnh này rộng từ 1.100 điểm trở xuống nên phóng to sẽ mề
 - Người đẹp (Miindo): 820 × 1996 (luyện mắt)
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt.
+
+## Danh sách đợt 6: đã duyệt, chưa viết
+
+Soạn và được chủ dự án duyệt ngày 23/12/2026. Chưa viết bài. Năm và tác giả ghi theo trang nguồn ảnh, khi viết sẽ đối chiếu lại với nguồn bảo tàng.
+
+### Bài học đợt 6 (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép | Cỡ ảnh |
+|---|---|---|---|---|---|---|---|
+| 1 | Phú Sĩ đỏ | Hokusai | khoảng 1830–1832 | Ukiyo-e | [Commons](https://commons.wikimedia.org/wiki/File:Katsushika_Hokusai_-_Fuji_in_Clear_Weather_%28from_the_series_Thirty-six_Views_of_Mt._Fuji%29_-_1930.189_-_Cleveland_Museum_of_Art.tif) | CC0 | 7567 × 5175 |
+| 2 | Ophelia | John Everett Millais | 1851–1852 | **Tiền Raphael** (mới) | [Commons](https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Ophelia_-_Google_Art_Project.jpg) | Public domain | 7087 × 4820 |
+| 3 | Ba Ngôi | Andrei Rublev | đầu thế kỷ 15 | **Byzantine và tranh thánh** (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Andrey_Rublev_-_%D0%A1%D0%B2._%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_-_Google_Art_Project.jpg) | Public domain | 3231 × 4000 |
+| 4 | Sắc thu trên núi Thước và núi Hoa | Triệu Mạnh Phủ | 1295 | Sơn thủy | [Commons](https://commons.wikimedia.org/wiki/File:%E9%B5%B2%E8%8F%AF%E7%A7%8B%E8%89%B2%E5%9C%96.jpg) | Public domain | 2717 × 786 |
+| 5 | Madalena sám hối | Georges de La Tour | khoảng 1640 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:The_Penitent_Magdalen_MET_DT7252.jpg) | CC0 | 2515 × 3633 |
+| 6 | Tự họa của Yun Du-seo | Yun Du-seo | khoảng 1700–1715 | Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Yun_Du-seo.jpg) | Public domain | 2027 × 3795 |
+| 7 | Tự họa với mũ rơm | Élisabeth Vigée Le Brun | sau 1782 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vig%C3%A9e-Lebrun_%282%29.jpg) | Public domain | 4344 × 6022 |
+| 8 | Mưa, hơi nước và tốc độ | J. M. W. Turner | 1844 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg) | Public domain | 14429 × 10833 |
+| 9 | Chúng ta từ đâu đến? Chúng ta là gì? Chúng ta đi về đâu? | Paul Gauguin | 1897–1898 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg) | Public domain | 5400 × 1987 |
+| 10 | Bò vàng | Franz Marc | 1911 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Marc_die-gelbe-kuh.jpg) | Public domain | 2390 × 1767 |
+
+### Tranh luyện mắt đợt 6 (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép | Cỡ ảnh |
+|---|---|---|---|---|---|---|---|
+| 1 | Mariana | John Everett Millais | 1851 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:John_Everett_Millais_-_Mariana_-_Google_Art_Project.jpg) | Public domain | 2260 × 2771 |
+| 2 | Lương tâm thức tỉnh | William Holman Hunt | 1853 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:William_Holman_Hunt_-_The_Awakening_Conscience_-_Google_Art_Project.jpg) | Public domain | 4402 × 6040 |
+| 3 | Proserpine | Dante Gabriel Rossetti | 1882 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Proserpine_-_Google_Art_Project_%28JQFW5c2ZLfpmbw%29.jpg) | Public domain | 3293 × 6497 |
+| 4 | Tiểu thư xứ Shalott | John William Waterhouse | 1888 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:John_William_Waterhouse_-_The_Lady_of_Shalott_-_Google_Art_Project_edit.jpg) | Public domain | 4180 × 3208 |
+| 5 | Đức Mẹ Vladimir | Không rõ tác giả | thế kỷ 12 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Virgin_of_Vladimir.jpg) | Public domain | 4384 × 6384 |
+| 6 | Truyền tin Ustyug | Không rõ tác giả | thế kỷ 12 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B2%D0%B5%D1%89%D0%B5%D0%BD%D0%B8%D0%B5_%D0%A3%D1%81%D1%82%D1%8E%D0%B6%D1%81%D0%BA%D0%BE%D0%B5_-_Google_Art_Project.jpg) | Public domain | 3536 × 4985 |
+| 7 | Chiếc thang lên trời | Không rõ tác giả | thế kỷ 12 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:The_Ladder_of_Divine_Ascent-Sinai.jpg) | Public domain | 9400 × 13200 |
+| 8 | Tranh khảm Deesis ở Hagia Sophia | Không rõ tác giả | thế kỷ 13 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Deesis_mosaic_Hagia_Sophia.jpg) | Public domain | 4176 × 2429 |
+| 9 | Dòng hải lưu Gulf Stream | Winslow Homer | 1899, sửa thêm đến 1906 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:The_Gulf_Stream_MET_DP140858.jpg) | CC0 | 3881 × 2372 |
+| 10 | Samson và Delilah | Peter Paul Rubens | khoảng 1609–1610 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:Samson_and_Delilah_by_Rubens.jpg) | Public domain | 6000 × 5431 |
+
+### Đi kèm đợt 6
+
+- Trường phái mới: Tiền Raphael, Byzantine và tranh thánh. Mỗi trường phái có 4 tranh luyện mắt.
+- Cặp so sánh mới: Tiền Raphael và Lãng mạn; Byzantine và Gothic.
+- Phải xem lại `truongPhaiGanDung` của tranh cũ, nhất là các tranh Gothic nền vàng.
+- Ảnh cần lưu ý: Sắc thu trên núi Thước và núi Hoa chỉ cao 786 điểm nên phóng to sẽ mềm (Commons có bản cả cuộn cao 900 điểm, có thể cắt ra).
+- Dự phòng: Beata Beatrix (Rossetti, 4737 × 6118, Public domain).
 
 ## Thay đổi so với danh sách đợt 5 đã duyệt
 
