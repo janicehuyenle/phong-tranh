@@ -1,0 +1,27 @@
+ten: Dung Khê trai
+tacGia: Nghê Toản (Ni Zan)
+nam: "1372"
+truongPhai: son-thuy
+truongPhaiGanDung:
+  - thuy-mac-nhat-ban
+  - joseon
+viSao:
+  - Chỉ có mực, nét bút khô và thưa.
+  - Hai bờ cách nhau một khoảng nước rộng để trống.
+  - Có thơ văn và nhiều con dấu đỏ ngay trên tranh.
+luuY: Có cây, có ngôi đình, nhưng không một bóng người. Đó là dấu riêng của Nghê Toản. Bố cục này gần như lần
+  nào ông cũng lặp lại.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Ni_Zan._The_Rongxi_Studio.1372._74,7x35,3._National_Palace_Museum,_Taipei.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/0/09/Ni_Zan._The_Rongxi_Studio.1372._74%2C7x35%2C3._National_Palace_Museum%2C_Taipei.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh dọc bằng mực. Phía gần có mấy cây gầy trên gò đá và một ngôi đình trống. Giữa tranh là khoảng nước
+    để trắng. Phía xa là dãy núi thấp. Trên cùng có chữ viết và nhiều con dấu đỏ.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Ni Zan"
+    url: https://en.wikipedia.org/wiki/Ni_Zan
+  - id: wiki-zh
+    ten: "Wikipedia tiếng Trung: 倪瓒"
+    url: https://zh.wikipedia.org/wiki/倪瓒

@@ -1,0 +1,112 @@
+ten: Cô gái du mục ngủ
+tenGoc: La Bohémienne endormie
+ngonNguGoc: fr
+hoaSi: rousseau
+nam:
+  hienThi: "1897"
+  tu: 1897
+  den: 1897
+kichThuoc:
+  cao: 129.5
+  rong: 200.7
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Nghệ thuật Hiện đại (MoMA), New York, Mỹ
+truongPhai: hau-an-tuong
+kyThuat:
+  - men-son-dau
+mauTuong: "#1d4358"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/La_Boh%C3%A9mienne_endormie.jpg/3840px-La_Boh%C3%A9mienne_endormie.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Đêm trăng tròn trên sa mạc. Một phụ nữ da đen mặc áo sọc nhiều màu nằm ngủ, tay cầm gậy, bên cạnh có cây
+    đàn và bình nước. Một con sư tử đứng sau, cúi ngửi vai cô.
+cauMoDau: Con sư tử ngửi thấy cô, mà không ăn thịt cô.
+quanSat:
+  - hoi: Con sư tử định làm gì?
+    goiY: Nhìn mắt, mũi, rồi nhìn cái đuôi.
+  - hoi: Trên cát còn thiếu dấu gì?
+    goiY: Cả hai đã đi tới đây bằng chân.
+chiTiet:
+  - id: su-tu
+    ten: Con sư tử
+    x: 66
+    y: 47
+    phong: 3
+    loi: Mắt tròn xoe, mũi chạm gần vai cô gái. Cái bờm vẽ từng sợi, như được chải.
+  - id: guong-mat
+    ten: Gương mặt đang ngủ
+    x: 79
+    y: 63
+    phong: 4.4
+    loi: Miệng hé, hàm răng trắng, ngủ rất say. Cô không hay biết gì.
+  - id: cay-dan
+    ten: Cây đàn
+    x: 75
+    y: 83
+    phong: 3.6
+    loi: Cô là người chơi đàn mandolin đi lang thang. Đàn và bình nước là tất cả những gì cô có.
+  - id: mat-trang
+    ten: Mặt trăng
+    x: 84
+    y: 8
+    phong: 5
+    loi: Trăng có cả mắt mũi, hình như đang mỉm cười.
+cauChuyen:
+  - loai: du-kien
+    chu: "Rousseau tự kể: một cô gái lang thang chơi đàn, mệt quá nên ngủ say. Sư tử tình cờ đi ngang, đánh hơi
+      thấy cô nhưng không ăn. Có ánh trăng, rất thơ."
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tên tranh gọi cô là “bohémienne”, tức người Digan. Trong tranh, cô mặc áo kiểu phương Đông.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Ông làm nhân viên thu thuế ở cửa ô Paris, ngoài bốn mươi tuổi mới vẽ nghiêm túc, không qua trường lớp
+      nào. Người ta cười ông vẽ như trẻ con.
+    nguon:
+      - rousseau
+  - loai: du-kien
+    chu: Ông ngỏ ý bán bức này cho thị trưởng quê nhà Laval mà không được. Nó nằm trong nhà một người buôn than ở
+      Paris tới năm 1924 mới được tìm ra. Lúc ấy lại có người ngờ là tranh giả.
+    nguon:
+      - wiki
+      - artstory
+yNghia:
+  - loai: dien-giai
+    chu: Nguy hiểm và bình yên nằm chung một chỗ. Bức tranh không nói đây là chuyện thật hay là giấc mơ của cô.
+    nguon:
+      - artstory
+  - loai: dien-giai
+    chu: Rousseau thường được gọi là họa sĩ “ngây thơ” (Naïve), nghĩa là tự học, vẽ theo cách riêng. Ông được xếp
+      vào Hậu Ấn tượng vì sống cùng thời và cũng bỏ lối vẽ giống thật, chứ không vẽ giống Van Gogh hay
+      Cézanne.
+    nguon:
+      - rousseau
+kyThuatTrongTranh:
+  men-son-dau: Mặt tranh nhẵn, màu chuyển êm từ trời xanh sáng sang xanh sẫm, gần như không thấy nét cọ. Vì vậy
+    cảnh lạ mà lại rõ như thật.
+kyThuatGanDung:
+  - khoang-trong
+  - hinh-hoc
+  - phoi-canh-khong-khi
+cauHoiNhanh:
+  hoi: Trước khi vẽ toàn thời gian, Rousseau làm nghề gì?
+  dung: Nhân viên thu thuế
+  sai:
+    - Người trông sở thú
+    - Thủy thủ
+    - Thầy giáo dạy đàn
+  giaiThich: Bạn bè gọi đùa ông là “Le Douanier”, nghĩa là người thu thuế quan.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Sleeping Gypsy"
+    url: https://en.wikipedia.org/wiki/The_Sleeping_Gypsy
+  - id: rousseau
+    ten: "Wikipedia: Henri Rousseau"
+    url: https://en.wikipedia.org/wiki/Henri_Rousseau
+  - id: artstory
+    ten: "The Art Story: Henri Rousseau"
+    url: https://www.theartstory.org/artist/rousseau-henri/

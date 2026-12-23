@@ -1,0 +1,18 @@
+ten: Anh em nhà Limbourg
+namChu: sinh khoảng 1385–1388, mất 1416
+sinhTai: Nijmegen, nay thuộc Hà Lan
+tieuSu:
+  - loai: du-kien
+    chu: Ba anh em tên là Herman, Paul và Jean. Hai người được gửi sang Paris học nghề kim hoàn. Trên đường về nhà
+      tránh dịch, họ bị bắt giữ ở Brussels nửa năm, tới khi công tước Bourgogne trả tiền chuộc.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Sau đó họ vẽ sách cho công tước Berry, được ông tặng nhẫn, tiền và cả nhà. Cả ba mất năm 1416, khi chưa
+      ai tới 30 tuổi.
+    nguon:
+      - wiki
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Limbourg brothers"
+    url: https://en.wikipedia.org/wiki/Limbourg_brothers

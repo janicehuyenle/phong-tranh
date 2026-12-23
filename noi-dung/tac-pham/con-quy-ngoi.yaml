@@ -1,0 +1,117 @@
+ten: Con quỷ ngồi
+tenGoc: Демон сидящий
+ngonNguGoc: ru
+hoaSi: vrubel
+nam:
+  hienThi: "1890"
+  tu: 1890
+  den: 1890
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Tretyakov, Moskva, Nga
+truongPhai: tuong-trung
+kyThuat:
+  - impasto
+mauTuong: "#3d2a3f"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Vrubel_Demon.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/9/9f/Vrubel_Demon.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một chàng trai vạm vỡ, tóc đen, mình trần, quấn vải xanh, ngồi bó gối, hai bàn tay đan vào nhau. Mắt
+    buồn nhìn sang trái, nơi mặt trời đang lặn đỏ. Bên phải là những bông hoa xám như đá vỡ.
+cauMoDau: Một con quỷ không có sừng, không có lửa. Chỉ có nỗi buồn.
+quanSat:
+  - hoi: Thân hình khỏe như vậy, sao trông vẫn yếu?
+    goiY: Nhìn vai, lưng, rồi hai bàn tay.
+  - hoi: Chỗ nào là hoa, chỗ nào là đá?
+    goiY: Nhìn cả mảng bên phải, đứng xa rồi lại gần.
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt
+    x: 41
+    y: 14
+    phong: 3.4
+    loi: Mắt to, buồn, nhìn đi rất xa. Vrubel muốn gương mặt này có cả nét đàn ông lẫn đàn bà.
+  - id: ban-tay
+    ten: Hai bàn tay đan nhau
+    x: 44
+    y: 76
+    phong: 3.4
+    loi: Cánh tay đầy sức mà các ngón cứ khóa chặt. Bao nhiêu sức cũng không biết dùng vào đâu.
+  - id: hoang-hon
+    ten: Hoàng hôn
+    x: 6
+    y: 68
+    phong: 3.4
+    loi: Dải sáng vàng và hồng cuối ngày. Đây là chỗ ấm nhất trong tranh, và nó ở xa.
+  - id: hoa-pha-le
+    ten: Những bông hoa như đá
+    x: 83
+    y: 24
+    phong: 2.6
+    timDuoc: false
+    loi: Từng mảng màu phẳng, cạnh sắc như đá vỡ. Hoa nở mà lạnh và cứng.
+cauChuyen:
+  - loai: du-kien
+    chu: Con quỷ này bước ra từ thơ. Nhà thơ Nga Lermontov kể về một con quỷ lang thang, đem lòng yêu một công
+      chúa xứ Gruzia. Nụ hôn của nó làm nàng chết.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Đang vẽ minh họa cho sách Lermontov, Vrubel làm luôn bức tranh lớn này, trong nhà của ông bầu nghệ thuật
+      Savva Mamontov ở Moskva. Tranh bị chê gay gắt.
+    nguon:
+      - wiki
+      - vrubel
+      - wiki-ru
+  - loai: du-kien
+    chu: Trước đó ở Kiev, ông vừa vẽ tranh thánh trong nhà thờ, vừa vẽ thử con quỷ. Cha ông xem bản đầu thì ghê
+      sợ. Ông hủy bản ấy.
+    nguon:
+      - vrubel
+  - loai: du-kien
+    chu: Hình ảnh con quỷ theo ông hơn mười năm. Năm 1902, sau khi vẽ xong Con quỷ gục ngã, ông phải vào viện vì
+      bệnh tâm thần.
+    nguon:
+      - vrubel
+yNghia:
+  - loai: dien-giai
+    chu: Vrubel nói con quỷ của ông không hẳn là ác. Đó là một linh hồn đau khổ và buồn bã, nhưng vẫn mạnh và uy
+      nghi.
+    nguon:
+      - wiki
+      - wiki-ru
+  - loai: dien-giai
+    chu: Khung tranh như ép xuống đầu con quỷ. Nó to lớn mà không có chỗ để đứng lên.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: "Cũng có người coi đây là tâm hồn con người: nhiều khát khao, nhiều nghi ngờ, và bị nhốt lại."
+    nguon:
+      - wiki-ru
+kyThuatTrongTranh:
+  impasto: Vrubel dùng dao vẽ đặt từng mảng sơn phẳng cạnh nhau. Các mảng có cạnh sắc như pha lê, nên nhiều
+    người thấy tranh giống kính màu nhà thờ.
+kyThuatGanDung:
+  - net-co-roi
+  - but-phap-tu-do
+  - hinh-hoc
+  - kham
+cauHoiNhanh:
+  hoi: Con quỷ trong tranh bước ra từ đâu?
+  dung: Một bài thơ dài của Lermontov
+  sai:
+    - Một câu chuyện trong Kinh Thánh
+    - Một vở kịch của Shakespeare
+    - Một giấc mơ thời thơ ấu của họa sĩ
+  giaiThich: Trong thơ, con quỷ yêu một công chúa Gruzia và mất nàng.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Demon Seated"
+    url: https://en.wikipedia.org/wiki/The_Demon_Seated
+  - id: vrubel
+    ten: "Wikipedia: Mikhail Vrubel"
+    url: https://en.wikipedia.org/wiki/Mikhail_Vrubel
+  - id: wiki-ru
+    ten: "Wikipedia tiếng Nga: Демон сидящий"
+    url: https://ru.wikipedia.org/wiki/Демон_сидящий

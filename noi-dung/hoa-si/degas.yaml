@@ -1,0 +1,19 @@
+ten: Edgar Degas
+nam:
+  sinh: 1834
+  mat: 1917
+sinhTai: Paris, Pháp
+tieuSu:
+  - loai: du-kien
+    chu: Ông là một trong những người lập ra nhóm Ấn tượng, nhưng không thích cái tên ấy, chỉ nhận mình là họa sĩ
+      hiện thực. Ông cũng ít vẽ ngoài trời. Hơn nửa số tranh của ông vẽ vũ công.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Ông nổi tiếng dí dỏm mà cay nghiệt, sống một mình cả đời. Cuối đời ông gần như mù.
+    nguon:
+      - wiki
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Edgar Degas"
+    url: https://en.wikipedia.org/wiki/Edgar_Degas

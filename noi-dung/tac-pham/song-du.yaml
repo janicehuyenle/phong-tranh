@@ -1,0 +1,108 @@
+ten: Sóng dữ
+tenGoc: 波濤図屏風
+ngonNguGoc: ja
+hoaSi: korin
+nam:
+  hienThi: khoảng 1704–1709
+  tu: 1704
+  den: 1709
+kichThuoc:
+  cao: 146.5
+  rong: 165.4
+chatLieu: Mực, màu và vàng lá trên giấy, bình phong hai tấm
+noiTrungBay: Bảo tàng Met, New York, Mỹ
+truongPhai: rinpa
+kyThuat:
+  - vang-la
+mauTuong: "#3a3a2a"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%E6%B3%A2%E6%BF%A4%E5%9B%B3%E5%B1%8F%E9%A2%A8-Rough_Waves_MET_DT1615.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/af/%E6%B3%A2%E6%BF%A4%E5%9B%B3%E5%B1%8F%E9%A2%A8-Rough_Waves_MET_DT1615.jpg
+  giayPhep: CC0
+  ghiCong: The Metropolitan Museum of Art, qua Wikimedia Commons
+  moTa: Bình phong hai tấm, nền vàng cũ. Những con sóng viền mực cuộn lên, đầu sóng xòe ra như móng vuốt trên
+    mặt nước xanh sẫm. Không có thuyền, không có người.
+cauMoDau: Những con sóng có móng vuốt.
+quanSat:
+  - hoi: Đầu ngọn sóng giống cái gì?
+    goiY: Nhìn phần bọt đang chồm sang bên phải, ở nửa dưới bên trái.
+  - hoi: Bức này khác sóng của Hokusai ở chỗ nào?
+    goiY: Thử tìm thuyền, người và núi.
+chiTiet:
+  - id: mong-vuot
+    ten: Bọt sóng như móng vuốt
+    x: 28
+    y: 60
+    phong: 2.8
+    timDuoc: false
+    loi: Bọt sóng vươn dài, cong lại như ngón tay hay vuốt rồng.
+  - id: ngon-song-lon
+    ten: Ngọn sóng dài nhất
+    x: 52
+    y: 31
+    phong: 2.2
+    loi: Con sóng này băng qua cả hai tấm bình phong. Các đường mực chạy song song làm nó như đang trườn.
+  - id: chu-ky
+    ten: Chữ ký và con dấu
+    x: 94
+    y: 37
+    phong: 4.6
+    loi: Kōrin ký tên kèm tước hiệu của mình. Con dấu tròn ghi “Dōsū”, tên ông dùng từ năm 1704. Nhờ nó mà đoán
+      được năm vẽ.
+cauChuyen:
+  - loai: du-kien
+    chu: Khoảng năm 1704, Kōrin rời Kyoto lên Edo, nay là Tokyo, vì ở đó dễ có khách đặt tranh. Bức này ra đời
+      trong những năm ấy.
+    nguon:
+      - korin
+      - met
+  - loai: du-kien
+    chu: Ở Edo ông học thêm từ tranh mực của các họa sĩ đời trước, như Sesshū và Sesson. Sesson từng vẽ những con
+      sóng dữ dội và bí ẩn. Có lẽ Kōrin lấy ý từ đó.
+    nguon:
+      - wiki
+      - korin
+  - loai: du-kien
+    chu: Theo một nguồn, ông cầm hai cây bút trong một tay để kéo những đường song song. Đó là một lối vẽ cũ của
+      Trung Quốc.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Đúng một trăm năm sau, năm 1805, họa sĩ Sakai Hōitsu mê bức này tới mức vẽ một bức sóng của riêng mình
+      trên nền bạc.
+    nguon:
+      - wiki
+yNghia:
+  - loai: dien-giai
+    chu: Kōrin hiếm khi vẽ dữ dội như thế này. Biển ở đây như một con vật sống.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Trước Hokusai hơn một trăm năm, đây là hình ảnh mạnh nhất về biển dữ trong hội họa Nhật.
+    nguon:
+      - wiki
+kyThuatTrongTranh:
+  vang-la: Nền dán vàng lá, nay đã xỉn. Trên cái nền phẳng ấy, sóng không ở gần cũng không ở xa, chỉ còn đường nét.
+kyThuatGanDung:
+  - thuy-mac
+  - khoang-trong
+  - muc-mau-nhat
+  - mau-nuoc-duc
+cauHoiNhanh:
+  hoi: Nhờ đâu người ta đoán được tranh vẽ từ năm 1704 trở đi?
+  dung: Nhờ tên trên con dấu của Kōrin
+  sai:
+    - Nhờ ngày tháng ghi sau tranh
+    - Nhờ một trận sóng thần có trong sử sách
+    - Nhờ lá thư ông gửi cho Hokusai
+  giaiThich: Con dấu ghi “Dōsū”, cái tên ông bắt đầu dùng năm 1704.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Rough Waves"
+    url: https://en.wikipedia.org/wiki/Rough_Waves
+  - id: met
+    ten: "The Met: Rough Waves"
+    url: https://www.metmuseum.org/art/collection/search/44918
+  - id: korin
+    ten: "Wikipedia: Ogata Kōrin"
+    url: https://en.wikipedia.org/wiki/Ogata_Kōrin

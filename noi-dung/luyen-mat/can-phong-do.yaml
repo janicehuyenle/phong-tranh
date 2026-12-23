@@ -1,0 +1,26 @@
+ten: Căn phòng đỏ
+tacGia: Henri Matisse
+nam: 1908, sửa màu 1909
+truongPhai: da-thu
+truongPhaiGanDung:
+  - hau-an-tuong
+  - bieu-hien
+viSao:
+  - Một màu đỏ phủ kín cả tường lẫn khăn bàn, gần như không thấy ranh giới.
+  - Căn phòng phẳng như tấm vải hoa, chiều sâu gần như mất.
+  - Hoa văn uốn lượn quan trọng ngang với người và đồ ăn.
+luuY: Lúc đầu nền màu lục, rồi Matisse đổi sang lam. Tranh bán xong, ông lại sơn thành đỏ.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_The_Dessert,_Harmony_in_Red_%28The_Red_Room%29_1908.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/9/9c/Henri_Matisse_-_The_Dessert%2C_Harmony_in_Red_%28The_Red_Room%29_1908.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Căn phòng đỏ rực, tường và khăn bàn cùng một hoa văn xanh sẫm. Người hầu áo đen xếp trái cây lên đĩa.
+    Bên trái là cửa sổ nhìn ra vườn xanh có cây nở trắng.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Dessert: Harmony in Red (The Red Room)"
+    url: https://en.wikipedia.org/wiki/The_Dessert:_Harmony_in_Red_(The_Red_Room)
+  - id: matisse
+    ten: "Wikipedia: Henri Matisse"
+    url: https://en.wikipedia.org/wiki/Henri_Matisse

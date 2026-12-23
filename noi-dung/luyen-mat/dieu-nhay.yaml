@@ -1,0 +1,27 @@
+ten: Điệu nhảy
+tacGia: Henri Matisse
+nam: "1910"
+truongPhai: da-thu
+truongPhaiGanDung:
+  - bieu-hien
+  - hau-an-tuong
+  - truu-tuong
+viSao:
+  - "Chỉ ba màu: người đỏ, trời xanh lam, đồi xanh lục."
+  - Hình người giản lược, viền gọn, không tả cơ bắp hay bóng đổ.
+  - Cảm giác vui và tự do, không có gì lo âu.
+luuY: Matisse vẽ bức này cho cầu thang nhà một thương gia Nga, Sergei Shchukin. Bản thử năm 1909, màu nhạt
+  hơn, nằm ở New York.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg/3840px-Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Năm người khỏa thân màu đỏ nắm tay nhau nhảy thành vòng trên ngọn đồi xanh lục, dưới nền trời xanh lam đậm.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Dance (Matisse)"
+    url: https://en.wikipedia.org/wiki/Dance_(Matisse)
+  - id: matisse
+    ten: "Wikipedia: Henri Matisse"
+    url: https://en.wikipedia.org/wiki/Henri_Matisse

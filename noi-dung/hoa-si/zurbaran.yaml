@@ -1,0 +1,19 @@
+ten: Francisco de Zurbarán
+nam:
+  sinh: 1598
+  mat: 1664
+sinhTai: Fuente de Cantos, Tây Ban Nha
+tieuSu:
+  - loai: du-kien
+    chu: Ông chuyên vẽ thầy tu, nữ tu và các thánh cho những tu viện ở Seville. Ông vẽ vải trắng giỏi tới mức
+      thành dấu hiệu riêng.
+    nguon:
+      - wiki
+  - loai: giai-thoai
+    chu: "Người ta kể vua Philip IV từng đặt tay lên vai ông mà nói: họa sĩ của vua, vua của các họa sĩ."
+    nguon:
+      - wiki
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Francisco de Zurbarán"
+    url: https://en.wikipedia.org/wiki/Francisco_de_Zurbarán

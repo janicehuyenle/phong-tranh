@@ -1,0 +1,127 @@
+ten: Tháng Hai
+tenGoc: "Les Très Riches Heures du duc de Berry: Février"
+ngonNguGoc: fr
+hoaSi: limbourg
+nam:
+  hienThi: khoảng 1412–1416
+  tu: 1412
+  den: 1416
+kichThuoc:
+  cao: 29
+  rong: 21
+chatLieu: Màu và vàng trên da bê thuộc, trang sách (kích thước cả trang)
+noiTrungBay: Bảo tàng Condé, lâu đài Chantilly, Pháp
+truongPhai: gothic
+kyThuat:
+  - mau-nuoc-duc
+mauTuong: "#1e2f63"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_f%C3%A9vrier.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/0/02/Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_f%C3%A9vrier.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Trang lịch có vòm xanh lam ở trên, vẽ sao, người đổ nước, đôi cá và cỗ xe chở mặt trời. Bên dưới là
+    nông trại phủ tuyết: ba người ngồi sưởi trong nhà, đàn cừu trong chuồng, người đốn củi, người dắt lừa đi
+    về phía ngôi làng xa."
+cauMoDau: Sáu trăm năm trước, có người vẽ được cả cái lạnh.
+quanSat:
+  - hoi: Có những dấu hiệu nào cho biết trời rất lạnh?
+    goiY: Ngoài tuyết, hãy nhìn người, khói bếp và lũ chim.
+  - hoi: Ai đang ấm, ai đang rét?
+    goiY: So trong nhà với ngoài sân.
+chiTiet:
+  - id: nguoi-dat-lua
+    ten: Người dắt lừa
+    x: 48
+    y: 47
+    phong: 4
+    loi: Bác nông dân lùa con lừa chở củi lên dốc, về phía ngôi làng. Đường còn xa và toàn tuyết.
+  - id: nguoi-suoi-tay
+    ten: Người thổi tay cho ấm
+    x: 93
+    y: 73
+    phong: 4.4
+    loi: Người này trùm khăn kín đầu, đưa tay lên miệng hà hơi. Chỉ một cử chỉ là bạn thấy rét.
+  - id: dan-cuu
+    ten: Chuồng cừu
+    x: 57
+    y: 77
+    phong: 3.4
+    loi: Đàn cừu đứng ép sát vào nhau. Mái chuồng thủng một lỗ mà chưa ai sửa.
+  - id: to-ong
+    ten: Dãy tổ ong
+    x: 71
+    y: 66
+    phong: 4.6
+    loi: Bốn tổ ong đan bằng rơm, mỗi tổ đội một chỏm tuyết.
+  - id: xe-mat-troi
+    ten: Cỗ xe chở mặt trời
+    x: 50
+    y: 25
+    phong: 2.8
+    loi: "Vòm trên là lịch. Mặt trời đi trên cỗ xe, quanh vòm có các ngày và hai chòm sao của tháng: người đổ nước
+      và đôi cá."
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là một trang lịch trong sách kinh cầu nguyện của công tước Berry, em vua Pháp. Tên sách nghĩa là
+      “Những giờ kinh rất giàu sang”. Ba anh em nhà Limbourg vẽ cho ông.
+    nguon:
+      - wiki
+      - limbourg
+  - loai: du-kien
+    chu: Năm 1416, cả ba anh em lẫn công tước đều qua đời, có lẽ vì dịch hạch. Cuốn sách dở dang. Nhiều chục năm
+      sau, họa sĩ khác mới vẽ nốt.
+    nguon:
+      - wiki
+      - limbourg
+  - loai: du-kien
+    chu: Ai vẽ trang tháng Hai thì các nhà nghiên cứu chưa thống nhất. Có người cho là Paul, một trong ba anh em.
+      Có người cho là một họa sĩ đến sau.
+    nguon:
+      - wiki-fr
+  - loai: du-kien
+    chu: Hai người ngồi trong cùng vén áo sát lửa, lộ cả thân dưới. Người vẽ không hề giấu chuyện ấy.
+    nguon:
+      - wiki-fr
+yNghia:
+  - loai: dien-giai
+    chu: Trang tháng Giêng trước đó vẽ công tước mở tiệc linh đình. Lật sang tháng Hai là nông dân trong tuyết.
+      Hai trang đứng cạnh nhau thành hai thế giới.
+    nguon:
+      - wiki-fr
+  - loai: dien-giai
+    chu: Nhà sử học nghệ thuật Panofsky gọi đây là phong cảnh tuyết đầu tiên trong lịch sử hội họa. Vài cuốn sách
+      cùng thời cũng có cảnh mùa đông, nhưng không bức nào công phu bằng.
+    nguon:
+      - wiki-fr
+  - loai: dien-giai
+    chu: Nông dân ở đây trông thật, nhưng là qua mắt nhà quý tộc. Có nhà nghiên cứu cho rằng họ bị vẽ thô kệch một
+      cách cố ý.
+    nguon:
+      - wiki-fr
+kyThuatTrongTranh:
+  mau-nuoc-duc: Màu dày, kín, vẽ trên da bê mỏng. Màu xanh ở vòm làm từ đá lapis lazuli rất đắt. Trang giấy chỉ
+    cao 29 cm mà đếm được từng tổ ong.
+kyThuatGanDung:
+  - tempera
+  - vang-la
+  - phoi-canh-khong-khi
+  - khoang-trong
+cauHoiNhanh:
+  hoi: Bức tranh này nằm ở đâu?
+  dung: Trên một trang lịch trong sách kinh
+  sai:
+    - Trên tường một nhà thờ
+    - Trên nắp rương của hồi môn
+    - Trên cửa một lâu đài
+  giaiThich: Sách kinh của người giàu thường mở đầu bằng 12 tháng, mỗi tháng một công việc.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Très Riches Heures du Duc de Berry"
+    url: https://en.wikipedia.org/wiki/Très_Riches_Heures_du_Duc_de_Berry
+  - id: wiki-fr
+    ten: "Wikipedia tiếng Pháp: Les Très Riches Heures du duc de Berry"
+    url: https://fr.wikipedia.org/wiki/Les_Très_Riches_Heures_du_duc_de_Berry
+  - id: limbourg
+    ten: "Wikipedia: Limbourg brothers"
+    url: https://en.wikipedia.org/wiki/Limbourg_brothers

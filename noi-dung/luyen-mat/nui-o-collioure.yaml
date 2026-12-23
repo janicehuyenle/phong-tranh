@@ -1,0 +1,26 @@
+ten: Núi ở Collioure
+tacGia: André Derain
+nam: "1905"
+truongPhai: da-thu
+truongPhaiGanDung:
+  - hau-an-tuong
+  - bieu-hien
+viSao:
+  - Núi cam và xanh coban, thân cây đỏ. Màu rực mà không theo màu thật.
+  - Núi là những mảng phẳng, cây cỏ là những nét dài song song.
+  - Cả bức tranh sáng và náo nhiệt.
+luuY: Nét cọ dài rất giống Van Gogh, vì Derain mê Van Gogh. Mùa hè 1905, ông và Matisse cùng vẽ ở làng chài này.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Montagnes_%C3%A0_Collioure,_par_Andr%C3%A9_Derain.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Montagnes_%C3%A0_Collioure%2C_par_Andr%C3%A9_Derain.jpg/3840px-Montagnes_%C3%A0_Collioure%2C_par_Andr%C3%A9_Derain.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Hàng cây thân đỏ, lá xanh lục và xanh lam vẽ bằng nét dài. Phía sau là dãy núi cam, hồng, xanh coban
+    dưới trời xanh ngọc.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Mountains at Collioure"
+    url: https://en.wikipedia.org/wiki/Mountains_at_Collioure
+  - id: derain
+    ten: "Wikipedia: André Derain"
+    url: https://en.wikipedia.org/wiki/André_Derain

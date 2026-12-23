@@ -1,0 +1,20 @@
+ten: Mikhail Vrubel
+nam:
+  sinh: 1856
+  mat: 1910
+sinhTai: Omsk, Nga
+tieuSu:
+  - loai: du-kien
+    chu: Ông mồ côi mẹ từ năm ba tuổi. Ông từng vẽ tranh tường trong nhà thờ ở Kiev, và học được vẻ lấp lánh của
+      tranh khảm Byzantine.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Vợ ông là ca sĩ opera Nadezhda Zabela, người mẫu quen thuộc của ông. Những năm cuối đời ông bệnh nặng và
+      bị mù.
+    nguon:
+      - wiki
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Mikhail Vrubel"
+    url: https://en.wikipedia.org/wiki/Mikhail_Vrubel

@@ -1,0 +1,110 @@
+ten: Chiên Thiên Chúa
+tenGoc: Agnus Dei
+ngonNguGoc: la
+hoaSi: zurbaran
+nam:
+  hienThi: khoảng 1635–1640
+  tu: 1635
+  den: 1640
+kichThuoc:
+  cao: 38
+  rong: 62
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Prado, Madrid, Tây Ban Nha
+truongPhai: baroque
+kyThuat:
+  - tenebrism
+mauTuong: "#2b2620"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_006.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/e/ef/Francisco_de_Zurbar%C3%A1n_006.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một con cừu lông xoăn dày, có sừng, nằm trên bệ đá xám, bốn chân bị trói chụm lại. Ánh sáng rọi vào nó,
+    còn lại tất cả đều đen.
+cauMoDau: Con cừu còn sống, và nó nằm yên.
+quanSat:
+  - hoi: Nó đang ngủ, đã chết hay đang chờ?
+    goiY: Tìm mắt nó. Mắt nhắm hẳn chưa?
+  - hoi: Trong tranh thiếu những gì?
+    goiY: Thử tìm người, cây cối, ngôi nhà.
+chiTiet:
+  - id: dau-cuu
+    ten: Đầu con cừu
+    x: 18
+    y: 58
+    phong: 3.6
+    loi: Mắt hé, mũi ửng hồng, cằm đặt lên phiến đá. Không vùng vẫy.
+  - id: chan-bi-troi
+    ten: Bốn chân bị trói
+    x: 68
+    y: 79
+    phong: 3.6
+    loi: Sợi dây mảnh buộc bốn chân chụm lại, đúng giữa vùng sáng.
+  - id: bo-long
+    ten: Bộ lông xoăn
+    x: 62
+    y: 32
+    phong: 3.4
+    timDuoc: false
+    loi: Từng lọn lông xoắn, chỗ sạch chỗ lấm. Bạn gần như sờ được.
+  - id: cap-sung
+    ten: Cặp sừng
+    x: 25
+    y: 53
+    phong: 5
+    loi: Sừng cong thành vòng. Vì cặp sừng này mà có người cho rằng đây chỉ là một con cừu, không phải biểu tượng.
+cauChuyen:
+  - loai: du-kien
+    chu: "“Chiên Thiên Chúa” là tên Kinh Thánh gọi Chúa Jesus. Thánh Gioan Tẩy Giả thấy Chúa đi tới thì nói: đây
+      là Chiên Thiên Chúa. Chiên là từ cũ để gọi con cừu."
+    nguon:
+      - wiki
+      - da-minh
+  - loai: du-kien
+    chu: Zurbarán vẽ đề tài này nhiều lần. Có bản ông thêm vòng hào quang và dòng chữ “như một con chiên”. Bản ở
+      Prado thì không có gì cả.
+    nguon:
+      - wiki
+      - wiki-es
+  - loai: du-kien
+    chu: Tranh từng thuộc về vua Tây Ban Nha Ferdinand VII. Người ta biết nhờ dấu sáp niêm phong còn ở mặt sau.
+      Bảo tàng Prado mua nó năm 1986.
+    nguon:
+      - wiki
+yNghia:
+  - loai: dien-giai
+    chu: Con vật hiền lành, chịu trói để làm vật hiến tế. Người theo đạo nhìn vào là nghĩ tới Chúa Jesus chịu
+      chết.
+    nguon:
+      - da-minh
+  - loai: dien-giai
+    chu: Các chuyên gia chưa đồng ý với nhau. Có người bảo đây chỉ là bài vẽ một con cừu thật. Người của bảo tàng
+      Prado thì cho rằng một người Tây Ban Nha thời ấy khó mà nhìn nó không nghĩ tới Chúa.
+    nguon:
+      - wiki-es
+kyThuatTrongTranh:
+  tenebrism: Nền đen đặc, một luồng sáng gắt rọi vào con cừu. Mọi thứ thừa bị bóng tối nuốt mất, nên bạn không
+    còn chỗ nào khác để nhìn.
+kyThuatGanDung:
+  - chiaroscuro
+  - men-son-dau
+  - khoang-trong
+cauHoiNhanh:
+  hoi: Với người theo đạo, con cừu bị trói nhắc tới ai?
+  dung: Chúa Jesus
+  sai:
+    - Thánh Gioan Tẩy Giả
+    - Vua Ferdinand VII
+    - Người chăn cừu trong Kinh Thánh
+  giaiThich: Kinh Thánh gọi Chúa Jesus là Chiên Thiên Chúa, người chịu hiến tế.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Agnus Dei (Zurbarán)"
+    url: https://en.wikipedia.org/wiki/Agnus_Dei_(Zurbarán)
+  - id: wiki-es
+    ten: "Wikipedia tiếng Tây Ban Nha: Agnus Dei (Zurbarán)"
+    url: https://es.wikipedia.org/wiki/Agnus_Dei_(Zurbarán)
+  - id: da-minh
+    ten: "Dòng Đa Minh ở Scotland: Zurbarán’s Agnus Dei at the Prado"
+    url: https://scotland.op.org/zurbarans-agnus-dei-at-the-prado/

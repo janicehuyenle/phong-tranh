@@ -1,0 +1,20 @@
+ten: Dã thú
+thoiGian: Khoảng 1904–1910, Pháp
+nam:
+  tu: 1904
+  den: 1910
+giaiThich: "Tiếng Pháp gọi là “fauves”, nghĩa là thú hoang. Đó là lời chê của một nhà phê bình năm 1905. Nhóm
+  này, đứng đầu là Matisse và Derain, để màu được tự do: cây có thể đỏ, mặt người có thể xanh. Phong trào chỉ
+  kéo dài vài năm nhưng mở đường cho nghệ thuật hiện đại."
+dauHieu:
+  - Màu nguyên chất, rực, không giống màu thật
+  - Hình đơn giản, nhiều mảng phẳng, ít chiều sâu
+  - Nét cọ thô, có chỗ để hở nền vải
+  - "Cảnh thường vui và sáng: cửa sổ, bến cảng, vườn, người nhảy múa"
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Fauvism"
+    url: https://en.wikipedia.org/wiki/Fauvism
+  - id: matisse
+    ten: "Wikipedia: Henri Matisse"
+    url: https://en.wikipedia.org/wiki/Henri_Matisse

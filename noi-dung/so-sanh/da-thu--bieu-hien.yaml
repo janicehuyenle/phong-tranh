@@ -1,0 +1,30 @@
+haiBen:
+  - da-thu
+  - bieu-hien
+tranh:
+  - nguoi-dan-ba-doi-mu
+  - tieng-thet
+viSaoNham: Cả hai cùng nở rộ đầu thế kỷ 20, cùng dùng màu gắt không giống thật và nét cọ thô. Cả hai cũng học
+  nhiều từ Van Gogh.
+tieuChi:
+  - ten: Màu để làm gì
+    trai: Để tranh rực lên, màu đẹp vì chính nó
+    phai: Để lộ ra nỗi lo, nỗi sợ, cơn giận
+  - ten: Không khí
+    trai: Phần nhiều sáng sủa, dễ chịu
+    phai: Phần nhiều căng thẳng, bất an
+  - ten: Hình người
+    trai: Giản lược, tròn trịa, bình thản
+    phai: Méo mó, gầy guộc, có khi như mặt nạ
+  - ten: Ở đâu, khi nào
+    trai: Pháp, chỉ vài năm quanh 1905–1908
+    phai: Đức và Bắc Âu, kéo dài hơn nhiều
+meo: "Hỏi: màu này làm mình vui mắt hay làm mình bồn chồn? Vui mắt thì nghĩ tới Dã thú. Bồn chồn thì nghĩ tới
+  Biểu hiện. Mẹo này không đúng mọi lúc, vì hai phái rất gần nhau."
+nguon:
+  - id: fauvism
+    ten: "Wikipedia: Fauvism"
+    url: https://en.wikipedia.org/wiki/Fauvism
+  - id: bieu-hien
+    ten: "Wikipedia: Expressionism"
+    url: https://en.wikipedia.org/wiki/Expressionism

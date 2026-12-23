@@ -1,0 +1,19 @@
+ten: Raphael
+nam:
+  sinh: 1483
+  mat: 1520
+sinhTai: Urbino, Ý
+tieuSu:
+  - loai: du-kien
+    chu: Cha ông là họa sĩ ở triều đình Urbino, mất khi ông mới 11 tuổi. Năm 1508 ông tới Rome vẽ cho giáo hoàng,
+      và điều hành một xưởng vẽ rất đông người.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Ông thường được nhắc cùng Leonardo và Michelangelo như ba bậc thầy của Phục Hưng. Ông mất năm 37 tuổi.
+    nguon:
+      - wiki
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Raphael"
+    url: https://en.wikipedia.org/wiki/Raphael

@@ -1,0 +1,28 @@
+ten: Cửa sổ mở, Collioure
+tacGia: Henri Matisse
+nam: "1905"
+truongPhai: da-thu
+truongPhaiGanDung:
+  - hau-an-tuong
+  - an-tuong
+  - bieu-hien
+viSao:
+  - Tường bên xanh lục, bên hồng tím. Không căn phòng nào có màu như vậy.
+  - Biển hồng, thuyền cam và xanh, chỉ vài nét cọ là xong.
+  - Màu nguyên chất đặt cạnh nhau, để hở cả nền vải.
+luuY: Đề tài cửa sổ, thuyền và nước giống Ấn tượng. Nhưng ở đây màu không tả ánh sáng thật nữa. Bức này treo
+  cùng triển lãm năm 1905 với Người đàn bà đội mũ.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Matisse-Open-Window.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/5/59/Matisse-Open-Window.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Cửa sổ mở toang nhìn ra bến cảng. Cánh cửa hồng, tường xanh lục và tím hồng, dây leo quanh khung, mấy
+    chậu hoa đỏ trên bệ, thuyền buồm trên mặt nước hồng nhạt.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Open Window (Matisse)"
+    url: https://en.wikipedia.org/wiki/The_Open_Window_(Matisse)
+  - id: matisse
+    ten: "Wikipedia: Henri Matisse"
+    url: https://en.wikipedia.org/wiki/Henri_Matisse

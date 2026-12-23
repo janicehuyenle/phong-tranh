@@ -7,10 +7,10 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Đang ở đâu
 
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
-- Giai đoạn 5 (thêm nội dung) đã viết xong 7 đợt. Đợt 1–6 đã lên mạng.
+- Giai đoạn 5 (thêm nội dung) đã viết xong 8 đợt. Đợt 1–6 đã lên mạng.
 - Đợt 7: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
-- Đợt 8: chủ dự án đã duyệt danh sách ngày 23/12/2026, **chưa viết bài**.
-- App có 80 bài học, 122 tranh luyện mắt, 27 trường phái, 22 kỹ thuật và 26 cặp so sánh (tính cả đợt 7).
+- Đợt 8: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+- App có 90 bài học, 130 tranh luyện mắt, 28 trường phái, 22 kỹ thuật và 27 cặp so sánh (tính cả đợt 7 và 8).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -72,8 +72,8 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 ## Việc còn lại
 
 1. Chủ dự án thử Ghép đôi và Tìm trong tranh. Đồng ý thì đưa cả ba trò lên mạng. Trò còn lại đã đề xuất: Dòng thời gian.
-2. Chủ dự án thử đợt 7. Đồng ý thì đưa lên mạng cùng ba trò chơi.
-3. Viết đợt 8 theo danh sách đã duyệt (xem mục "Đợt 8" bên dưới).
+2. Chủ dự án thử đợt 7 và đợt 8. Đồng ý thì đưa lên mạng cùng ba trò chơi.
+3. Nếu muốn thêm nội dung: soạn danh sách đợt 9 để chủ dự án duyệt trước.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -98,59 +98,28 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 - Chim trên cành khô: 1024 × 3406 (luyện mắt)
 - Đàn lợn: 640 × 458 (luyện mắt)
 - Sáu quả hồng: 593 × 558 (luyện mắt)
+- Tháng Hai: 1141 × 1899 (bài học)
+- Alexander lặn xuống biển: 1262 × 1861 (luyện mắt)
 - Shah Jahan trên ngai Công: 745 × 953 (luyện mắt)
 - Người đẹp (Miindo): 820 × 1996 (luyện mắt)
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt.
 
-## Đợt 8: danh sách đã duyệt, chưa viết bài
+## Thay đổi so với danh sách đợt 8 đã duyệt
 
-Chủ dự án duyệt cả danh sách ngày 23/12/2026. Viết xong thì chuyển các bức này xuống bảng "Danh sách tranh đã duyệt". Đã xem ảnh và hỏi giấy phép từng file qua API của Commons.
+Không đổi bức nào. Những điều cần nhớ:
 
-### 10 bài học
+- Lộ trình xếp xen kẽ thời kỳ và vùng đất, nên thứ tự khác danh sách duyệt.
+- Thiên lý giang sơn: ảnh Commons 7496 × 1600, đã cắt khung 3000, 0, 7000, 1600 (trái, trên, phải, dưới, tính bằng điểm ảnh). Vị trí chi tiết tính theo ảnh đã cắt. `npm run anh` tải lại từ đầu thì phải cắt lại như vậy.
+- Trường phái mới Dã thú và cặp so sánh Dã thú – Biểu hiện. Không thêm kỹ thuật.
+- `truongPhaiGanDung` của tranh cũ: thêm Dã thú cho Đảo chơi, Ngựa xanh I, Potsdamer Platz, Quán cà phê đêm, Lâu đài Giáo hoàng ở Avignon, Thị kiến sau bài giảng.
+- Rousseau xếp vào Hậu Ấn tượng, trong bài nói rõ là họa sĩ "ngây thơ", tự học.
+- Napoléon: David làm năm bản, bài dùng bản đầu ở Malmaison. Tháng Hai: các nhà nghiên cứu chưa thống nhất ai vẽ, bài có nói. Căn phòng đỏ ghi "1908, sửa màu 1909". Alexander ghi "Mukunda (được cho là)" theo Met.
+- Không ghi kích thước: Thiên lý giang sơn (chỉ ghi cỡ cả cuộn ở phần chất liệu), Con quỷ ngồi, Ly rượu áp-xanh.
+- Tháng Hai có hai người vén áo sưởi lửa, lộ thân dưới, rất nhỏ. Điệu nhảy là tranh khỏa thân.
+- Dự phòng chưa dùng: Nữ công tước de Broglie (Ingres, [The Met](https://www.metmuseum.org/art/collection/search/459106), CC0); Senecio (Paul Klee, 1922, [Commons](https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_×_37.4_cm,_Kunstmuseum_Basel.jpg), Public domain).
 
-| # | Tranh | Tác giả | Năm (cần đọc nguồn lại) | Trường phái | Nguồn ảnh | Giấy phép |
-|---|---|---|---|---|---|---|
-| 1 | Người đàn bà đội mũ | Henri Matisse | 1905 | **Dã thú (mới)** | [Commons](https://commons.wikimedia.org/wiki/File:Matisse-Woman-with-a-Hat.jpg) | Public domain |
-| 2 | Napoléon vượt dãy Alps | Jacques-Louis David | 1801 (bản đầu, Malmaison) | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg) | Public domain |
-| 3 | Con quỷ ngồi | Mikhail Vrubel | 1890 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Vrubel_Demon.jpg) | Public domain |
-| 4 | Tháng Hai (sách kinh Très Riches Heures) | Anh em nhà Limbourg | khoảng 1412–1416 | Gothic | [Commons](https://commons.wikimedia.org/wiki/File:Les_Très_Riches_Heures_du_duc_de_Berry_février.jpg) | Public domain |
-| 5 | Ly rượu áp-xanh | Edgar Degas | 1875–1876 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_In_a_Café_-_Google_Art_Project_2.jpg) | Public domain |
-| 6 | Đức Mẹ Sistine | Raphael | khoảng 1512–1514 | Phục Hưng | [Commons](https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_%28Gemäldegalerie_Alter_Meister,_Dresden,_1513-14._Óleo_sobre_lienzo,_265_x_196_cm%29.jpg) | Public domain |
-| 7 | Chiên Thiên Chúa | Francisco de Zurbarán | khoảng 1635–1640 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbarán_006.jpg) | Public domain |
-| 8 | Sóng dữ | Ogata Kōrin | khoảng 1704–1709 | Rinpa | [Commons](https://commons.wikimedia.org/wiki/File:波濤図屏風-Rough_Waves_MET_DT1615.jpg) | CC0 |
-| 9 | Thiên lý giang sơn (một đoạn) | Vương Hy Mạnh (Wang Ximeng) | 1113 | Sơn thủy | [Commons](https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_%28Bridge%29.jpg) | Public domain |
-| 10 | Cô gái du mục ngủ | Henri Rousseau | 1897 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:La_Bohémienne_endormie.jpg) | Public domain |
-
-### 8 tranh luyện mắt
-
-| # | Tranh | Tác giả | Năm (cần đọc nguồn lại) | Trường phái | Nguồn ảnh | Giấy phép |
-|---|---|---|---|---|---|---|
-| 1 | Điệu nhảy | Henri Matisse | 1910 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg) | Public domain |
-| 2 | Cửa sổ mở, Collioure | Henri Matisse | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Matisse-Open-Window.jpg) | Public domain |
-| 3 | Núi ở Collioure | André Derain | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Montagnes_à_Collioure,_par_André_Derain.jpg) | Public domain |
-| 4 | Căn phòng đỏ | Henri Matisse | 1908 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_The_Dessert,_Harmony_in_Red_%28The_Red_Room%29_1908.jpg) | Public domain |
-| 5 | Dung Khê trai | Nghê Toản (Ni Zan) | 1372 | Sơn thủy | [Commons](https://commons.wikimedia.org/wiki/File:Ni_Zan._The_Rongxi_Studio.1372._74,7x35,3._National_Palace_Museum,_Taipei.jpg) | Public domain |
-| 6 | Đêm tuyết ở Kanbara | Utagawa Hiroshige | khoảng 1833–1834 | Ukiyo-e | [Commons](https://commons.wikimedia.org/wiki/File:Hiroshige16_kanbara.jpg) | Public domain |
-| 7 | Pallas Athena | Gustav Klimt | 1898 | Ly khai Vienna | [Commons](https://commons.wikimedia.org/wiki/File:Klimt_-_Pallas_Athene.jpeg) | Public domain |
-| 8 | Alexander lặn xuống biển | Xưởng vẽ của vua Akbar (tên họa sĩ cần đọc nguồn) | 1597–1598 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:%22Alexander_is_Lowered_into_the_Sea%22,_Folio_from_a_Khamsa_%28Quintet%29_of_Amir_Khusrau_Dihlavi_MET_DT4792.jpg) | CC0 |
-
-Dự phòng: Nữ công tước de Broglie (Ingres, 1851–1853, Tân cổ điển), [The Met](https://www.metmuseum.org/art/collection/search/459106), CC0. Senecio (Paul Klee, 1922), [Commons](https://commons.wikimedia.org/wiki/File:Paul_Klee,_1922,_Senecio,_oil_on_gauze,_40.3_×_37.4_cm,_Kunstmuseum_Basel.jpg), Public domain.
-
-### Việc phải làm kèm đợt 8
-
-- Trường phái mới **Dã thú** (Fauvism), kèm cặp so sánh với Biểu hiện. Xem lại `truongPhaiGanDung` của tranh Biểu hiện và Hậu Ấn tượng.
-- Không thêm kỹ thuật mới.
-- Rousseau tự học vẽ, thường được gọi là họa sĩ "ngây thơ" (Naïve). Xếp vào Hậu Ấn tượng thì phải nói rõ trong bài.
-
-### Ghi chú khi tra ảnh
-
-- Ảnh nhỏ: Tháng Hai 1141 × 1899, Alexander 1262 × 1861.
-- Thiên lý giang sơn: cả cuộn dài gần 12 mét. File đã chọn là một đoạn 7496 × 1600, vẫn rất dài, nên phải cắt lấy khoảng một nửa. Commons có ảnh cả cuộn nếu muốn chọn đoạn khác.
-- Napoléon: David làm năm bản. Chọn bản đầu ở Malmaison, áo choàng vàng.
-- Tháng Hai: hai người sưởi lửa trong nhà vén áo, lộ thân dưới, rất nhỏ. Điệu nhảy là tranh khỏa thân.
-- Matisse và Derain cùng mất năm 1954. Commons ghi các file này là Public domain.
-- Dung Khê trai và Đêm tuyết ở Kanbara không có bài Wikipedia tiếng Anh riêng (theo tên đã thử), cần tìm nguồn khác khi viết.
+Nguồn còn yếu: phần lớn dựa vào Wikipedia (Anh, Pháp, Nga, Tây Ban Nha, Trung). Trang của NGA, Orsay, MoMA, Prado, Chantilly, Malmaison, Hermitage, Art Institute of Chicago, Cố cung Bắc Kinh và Đài Bắc không đọc tự động được. Alexander có dùng blog Oak Lores. Sóng dữ và Alexander: đọc dữ liệu của Met qua API mở, còn link ghi trong bài là trang hiện vật của Met.
 
 ## Thay đổi so với danh sách đợt 7 đã duyệt
 
@@ -291,9 +260,9 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 202 bức: 183 ảnh Public domain, 19 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 220 bức: 199 ảnh Public domain, 21 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
-## Bài học (80 bức, xếp theo lộ trình)
+## Bài học (90 bức, xếp theo lộ trình)
 
 ### Bức mẫu, giai đoạn 1 (10 bức)
 
@@ -415,7 +384,22 @@ Tổng cộng 202 bức: 183 ảnh Public domain, 19 ảnh CC0. Giấy phép ghi
 | 9 | Bình văn<br>`binh-van` | Lê Văn Miến | khoảng 1898–1905 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Binh_van_%28Le_Huy_Mien%29.jpg) | Public domain |
 | 10 | Đảo người chết<br>`dao-nguoi-chet` | Arnold Böcklin | 1883 (bản thứ ba) | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_%28Alte_Nationalgalerie,_Berlin%29.jpg) | Public domain |
 
-## Tranh luyện mắt (122 bức)
+### Giai đoạn 5, đợt 8 (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Sóng dữ<br>`song-du` | Ogata Kōrin | khoảng 1704–1709 | Rinpa | [Commons](https://commons.wikimedia.org/wiki/File:%E6%B3%A2%E6%BF%A4%E5%9B%B3%E5%B1%8F%E9%A2%A8-Rough_Waves_MET_DT1615.jpg) | CC0 |
+| 2 | Người đàn bà đội mũ<br>`nguoi-dan-ba-doi-mu` | Henri Matisse | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Matisse-Woman-with-a-Hat.jpg) | Public domain |
+| 3 | Tháng Hai<br>`thang-hai` | Anh em nhà Limbourg | khoảng 1412–1416 | Gothic | [Commons](https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_f%C3%A9vrier.jpg) | Public domain |
+| 4 | Napoléon vượt dãy Alps<br>`napoleon-vuot-day-alps` | Jacques-Louis David | 1800–1801 (bản đầu) | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg) | Public domain |
+| 5 | Cô gái du mục ngủ<br>`co-gai-du-muc-ngu` | Henri Rousseau | 1897 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:La_Boh%C3%A9mienne_endormie.jpg) | Public domain |
+| 6 | Chiên Thiên Chúa<br>`chien-thien-chua` | Francisco de Zurbarán | khoảng 1635–1640 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:Francisco_de_Zurbar%C3%A1n_006.jpg) | Public domain |
+| 7 | Thiên lý giang sơn (một đoạn)<br>`thien-ly-giang-son` | Vương Hy Mạnh | 1113 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_%28Bridge%29.jpg) | Public domain |
+| 8 | Ly rượu áp-xanh<br>`ly-ruou-ap-xanh` | Edgar Degas | 1875–1876 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg) | Public domain |
+| 9 | Đức Mẹ Sistine<br>`duc-me-sistine` | Raphael | khoảng 1512–1514 | Phục Hưng Ý | [Commons](https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister,_Dresden,_1513-14._%C3%93leo_sobre_lienzo,_265_x_196_cm%29.jpg) | Public domain |
+| 10 | Con quỷ ngồi<br>`con-quy-ngoi` | Mikhail Vrubel | 1890 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Vrubel_Demon.jpg) | Public domain |
+
+## Tranh luyện mắt (130 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -580,3 +564,16 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 6 | Huệ Khả dâng cánh tay cho Đạt Ma<br>`hue-kha-dang-canh-tay` | Sesshū Tōyō | 1496 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:Bodhidharma.and.Huike-Sesshu.Toyo.jpg) | Public domain |
 | 7 | Cornelia, mẹ của anh em Gracchus<br>`cornelia-me-anh-em-gracchus` | Angelica Kauffmann | 1785 | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:Kauffmann_Cornelia_mater_Gracchorum.jpg) | Public domain |
 | 8 | Bài học đàn banjo<br>`bai-hoc-dan-banjo` | Henry Ossawa Tanner | 1893 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner,_The_Banjo_Lesson_%28darker%29.jpg) | Public domain |
+
+### Giai đoạn 5, đợt 8 (8 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Điệu nhảy<br>`dieu-nhay` | Henri Matisse | 1910 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_Dance_II_%28Hermitage_Museum%29.jpg) | Public domain |
+| 2 | Cửa sổ mở, Collioure<br>`cua-so-mo-collioure` | Henri Matisse | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Matisse-Open-Window.jpg) | Public domain |
+| 3 | Núi ở Collioure<br>`nui-o-collioure` | André Derain | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Montagnes_%C3%A0_Collioure,_par_Andr%C3%A9_Derain.jpg) | Public domain |
+| 4 | Căn phòng đỏ<br>`can-phong-do` | Henri Matisse | 1908, sửa màu 1909 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Henri_Matisse_-_The_Dessert,_Harmony_in_Red_%28The_Red_Room%29_1908.jpg) | Public domain |
+| 5 | Dung Khê trai<br>`dung-khe-trai` | Nghê Toản (Ni Zan) | 1372 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:Ni_Zan._The_Rongxi_Studio.1372._74,7x35,3._National_Palace_Museum,_Taipei.jpg) | Public domain |
+| 6 | Đêm tuyết ở Kanbara<br>`dem-tuyet-o-kanbara` | Utagawa Hiroshige | khoảng 1833–1834 | Ukiyo-e (phù thế hội) | [Commons](https://commons.wikimedia.org/wiki/File:Hiroshige16_kanbara.jpg) | Public domain |
+| 7 | Pallas Athena<br>`pallas-athena` | Gustav Klimt | 1898 | Ly khai Vienna | [Commons](https://commons.wikimedia.org/wiki/File:Klimt_-_Pallas_Athene.jpeg) | Public domain |
+| 8 | Alexander lặn xuống biển<br>`alexander-lan-xuong-bien` | Mukunda (được cho là) | 1597–1598 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:%22Alexander_is_Lowered_into_the_Sea%22,_Folio_from_a_Khamsa_%28Quintet%29_of_Amir_Khusrau_Dihlavi_MET_DT4792.jpg) | CC0 |

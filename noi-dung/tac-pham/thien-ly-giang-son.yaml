@@ -1,0 +1,112 @@
+ten: Thiên lý giang sơn (một đoạn)
+tenGoc: 千里江山圖
+ngonNguGoc: zh
+hoaSi: vuong-hy-manh
+nam:
+  hienThi: "1113"
+  tu: 1113
+  den: 1113
+chatLieu: Mực và màu khoáng trên lụa, tranh cuộn (cả cuộn 51,5 × 1191,5 cm)
+noiTrungBay: Bảo tàng Cố cung, Bắc Kinh, Trung Quốc
+truongPhai: son-thuy
+kyThuat:
+  - mau-nuoc-duc
+mauTuong: "#1f4a58"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Wang_Ximeng_-_A_Thousand_Li_of_River_%28Bridge%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/43/Wang_Ximeng_-_A_Thousand_Li_of_River_%28Bridge%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một đoạn tranh cuộn. Núi xanh lam và xanh lục nổi trên nền lụa ngả nâu, có thác nước, nhà cửa, cây cối.
+    Bên phải là mặt nước rộng, thuyền nhỏ và một cây cầu gỗ dài có mái ở giữa.
+cauMoDau: Người vẽ mới mười tám tuổi. Đây là bức duy nhất của cậu còn lại.
+quanSat:
+  - hoi: Nếu được bước vào tranh, bạn đi đường nào?
+    goiY: Bắt đầu từ cây cầu, rồi tìm lối tới các ngôi nhà.
+  - hoi: Chỗ nào xanh lam, chỗ nào xanh lục?
+    goiY: Nhìn đỉnh núi trước, rồi nhìn xuống sườn.
+chiTiet:
+  - id: ngon-nui-cao
+    ten: Ngọn núi cao nhất
+    x: 26
+    y: 34
+    phong: 4.5
+    loi: Đỉnh núi xanh lam, sườn ngả xanh lục rồi nâu. Màu xanh làm từ đá nghiền, nên chín trăm năm sau vẫn tươi.
+  - id: cay-cau
+    ten: Cây cầu dài
+    x: 79
+    y: 80
+    phong: 5.5
+    loi: Cầu gỗ dài, giữa cầu dựng một ngôi nhà có mái. Hãy phóng to để đếm cột cầu.
+  - id: thac-nuoc
+    ten: Thác nước giữa núi
+    x: 42
+    y: 66
+    phong: 7
+    loi: Thác đổ xuống giữa hai vách núi, bên trên có mấy nếp nhà.
+  - id: nha-ven-nuoc
+    ten: Nhà ven nước
+    x: 64
+    y: 78
+    phong: 7
+    loi: Nhà, sân, hàng cây sát bờ. Núi tuy lớn nhưng vẫn có chỗ cho người ở.
+cauChuyen:
+  - loai: du-kien
+    chu: Vương Hy Mạnh học ở trường vẽ của triều đình nhà Tống. Hoàng đế Tống Huy Tông thấy cậu có tài nên đích
+      thân dạy. Năm 1113, cậu vẽ xong cuộn tranh dài gần mười hai mét này.
+    nguon:
+      - wiki
+      - sothebys
+  - loai: du-kien
+    chu: Vài năm sau thì cậu mất, mới ngoài hai mươi tuổi. Không còn bức nào khác của cậu.
+    nguon:
+      - wiki
+      - sothebys
+  - loai: du-kien
+    chu: Gần như mọi điều ta biết về cậu đến từ lời đề của quan đại thần Thái Kinh ở cuối cuộn tranh. Có người ngờ
+      rằng mảnh lụa ấy được ghép vào sau.
+    nguon:
+      - wiki
+      - wiki-zh
+  - loai: du-kien
+    chu: Hình bạn đang xem chỉ là một đoạn ngắn. Cả cuộn chia thành sáu phần, ngăn nhau bằng những cây cầu và mặt
+      nước.
+    nguon:
+      - sothebys
+yNghia:
+  - loai: dien-giai
+    chu: Đây không hẳn là một nơi có thật. Nó giống một thế giới ghép lại từ trí nhớ, dù có người nhận ra vài cảnh
+      như thác ở núi Lư.
+    nguon:
+      - sothebys
+  - loai: dien-giai
+    chu: "Đất nước yên bình: núi non có trật tự, dân có nhà, thuyền đi lại thong thả. Có người đọc đó là lời khen
+      dành cho hoàng đế."
+    nguon:
+      - wiki
+      - sothebys
+kyThuatTrongTranh:
+  mau-nuoc-duc: Màu xay từ hai loại khoáng vật, azurite cho màu lam và malachite cho màu lục, rồi phủ dày lên
+    lụa. Lối vẽ núi này gọi là thanh lục, nghĩa là lam và lục.
+kyThuatGanDung:
+  - muc-mau-nhat
+  - khoang-trong
+  - phoi-canh-khong-khi
+cauHoiNhanh:
+  hoi: Ai đã đích thân dạy vẽ cho Vương Hy Mạnh?
+  dung: Hoàng đế Tống Huy Tông
+  sai:
+    - Quan đại thần Thái Kinh
+    - Họa sĩ Quách Hy
+    - Cha của cậu
+  giaiThich: Cậu học ở trường vẽ của triều đình và được vua để ý. Thái Kinh là người viết lời đề cuối tranh.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Wang Ximeng"
+    url: https://en.wikipedia.org/wiki/Wang_Ximeng
+  - id: sothebys
+    ten: "Sotheby’s: Zhang Daqian’s Reinvention of Wang Ximeng’s Singular Masterpiece"
+    url: https://www.sothebys.com/en/articles/zhang-daqians-reinvention-of-wang-ximengs-singular-masterpiece
+  - id: wiki-zh
+    ten: "Wikipedia tiếng Trung: 王希孟"
+    url: https://zh.wikipedia.org/wiki/王希孟

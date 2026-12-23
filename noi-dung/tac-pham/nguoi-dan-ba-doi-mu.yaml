@@ -1,0 +1,115 @@
+ten: Người đàn bà đội mũ
+tenGoc: Femme au chapeau
+ngonNguGoc: fr
+hoaSi: matisse
+nam:
+  hienThi: "1905"
+  tu: 1905
+  den: 1905
+kichThuoc:
+  cao: 80.8
+  rong: 59.7
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Nghệ thuật Hiện đại San Francisco (SFMOMA), Mỹ
+truongPhai: da-thu
+kyThuat:
+  - but-phap-tu-do
+mauTuong: "#1f4a47"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Matisse-Woman-with-a-Hat.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/fb/Matisse-Woman-with-a-Hat.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ ngồi nghiêng, quay mặt nhìn ta, đội chiếc mũ rất to đầy hoa lá. Mặt cô có vệt xanh lá, vàng,
+    hồng. Áo, găng, quạt và nền đều là những mảng màu rực, nét cọ thô.
+cauMoDau: Mặt vợ mình, ông quệt một vệt xanh lá từ trán xuống mũi.
+quanSat:
+  - hoi: Trên gương mặt cô có bao nhiêu màu?
+    goiY: Đi từ trán, xuống mũi, sang má, rồi tới cằm.
+  - hoi: Cô đang ngồi ở đâu?
+    goiY: Nhìn phía sau lưng cô xem có đồ vật nào không.
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt
+    x: 50
+    y: 46
+    phong: 3.4
+    loi: Trán xanh, sống mũi xanh, chóp mũi chấm vàng, môi đỏ cam. Không màu nào giống da thật, vậy mà vẫn ra một
+      người đang nhìn bạn.
+  - id: chiec-mu
+    ten: Chiếc mũ
+    x: 45
+    y: 20
+    phong: 1.8
+    loi: Mũ to gần gấp đôi khuôn mặt. Trên đó là hoa hay lông chim? Họa sĩ chỉ đặt những cục màu xoáy vào nhau.
+  - id: chiec-quat
+    ten: Chiếc quạt xòe
+    x: 43
+    y: 69
+    phong: 2.6
+    loi: Mảng trắng, hồng, tím này là cây quạt. Lại gần thì chỉ còn thấy vệt sơn.
+  - id: gang-tay
+    ten: Cánh tay đeo găng xanh
+    x: 56
+    y: 76
+    phong: 3.2
+    loi: Găng dài màu xanh lá, mấy chấm hồng trông như hoa thêu.
+cauChuyen:
+  - loai: du-kien
+    chu: "Người trong tranh là Amélie, vợ của Matisse. Có người hỏi hôm ấy cô mặc màu gì. Ông đáp: màu đen chứ còn
+      gì nữa. Không rõ ông nói thật hay đùa."
+    nguon:
+      - sfmoma
+      - wiki
+  - loai: du-kien
+    chu: Matisse vẽ bức này khá vội cho triển lãm mùa thu ở Paris năm 1905. Bạn bè và cả ông chủ tịch triển lãm
+      khuyên ông đừng treo, sợ ông bẽ mặt. Ông vẫn treo.
+    nguon:
+      - sfmoma
+  - loai: du-kien
+    chu: Người xem đổ tới đông nhất trước bức này, phần lớn là để chê. Trong phòng có một pho tượng kiểu Phục
+      Hưng. Nhà phê bình Louis Vauxcelles viết rằng đó là Donatello giữa bầy dã thú. Từ đó cả nhóm mang tên Dã
+      thú.
+    nguon:
+      - wiki
+      - fauvism
+  - loai: du-kien
+    chu: Hai anh em người Mỹ, Leo và Gertrude Stein, mua bức tranh với giá 500 franc. Matisse đang nản lòng, nhờ
+      vậy mà vững tin trở lại.
+    nguon:
+      - wiki
+yNghia:
+  - loai: dien-giai
+    chu: Kiểu ngồi, chiếc mũ, cây quạt đều là của một bức chân dung sang trọng. Matisse giữ cái khung quen ấy, rồi
+      thay hết màu bên trong.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Màu ở đây không tả da, tả vải. Matisse và bạn ông là Derain muốn coi màu như một thứ vật liệu, giống gỗ
+      hay đá.
+    nguon:
+      - wiki
+kyThuatTrongTranh:
+  but-phap-tu-do: Nét cọ to, nhanh, mỗi chỗ một kiểu. Nhiều người thời ấy tưởng tranh chưa vẽ xong.
+kyThuatGanDung:
+  - net-co-roi
+  - impasto
+  - cham-mau
+cauHoiNhanh:
+  hoi: Cái tên “Dã thú” từ đâu mà có?
+  dung: Từ lời của một nhà phê bình ở triển lãm năm 1905
+  sai:
+    - Matisse tự đặt cho nhóm mình
+    - Vì nhóm này chuyên vẽ thú rừng
+    - Từ tên quán cà phê nơi họ gặp nhau
+  giaiThich: Louis Vauxcelles ví pho tượng trong phòng như Donatello đứng giữa bầy dã thú. Tiếng Pháp là “fauves”.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Woman with a Hat"
+    url: https://en.wikipedia.org/wiki/Woman_with_a_Hat
+  - id: sfmoma
+    ten: "SFMOMA: Femme au chapeau (Woman with a Hat)"
+    url: https://www.sfmoma.org/artwork/91.161/
+  - id: fauvism
+    ten: "Wikipedia: Fauvism"
+    url: https://en.wikipedia.org/wiki/Fauvism

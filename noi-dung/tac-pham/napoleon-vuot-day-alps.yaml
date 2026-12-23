@@ -1,0 +1,110 @@
+ten: Napoléon vượt dãy Alps
+tenGoc: Bonaparte franchissant le Grand-Saint-Bernard
+ngonNguGoc: fr
+hoaSi: david
+nam:
+  hienThi: 1800–1801 (bản đầu)
+  tu: 1800
+  den: 1801
+kichThuoc:
+  cao: 260
+  rong: 221
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Lâu đài Malmaison, Pháp
+truongPhai: tan-co-dien
+kyThuat:
+  - men-son-dau
+mauTuong: "#4a3a22"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/fd/David_-_Napoleon_crossing_the_Alps_-_Malmaison2.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Napoléon mặc quân phục xanh, áo choàng vàng cam tung bay, cưỡi ngựa trắng đang dựng hai chân trước. Tay
+    phải ông chỉ lên cao. Phía sau là núi và những người lính nhỏ kéo pháo.
+cauMoDau: Hôm ấy trời đẹp, và ông cưỡi một con la.
+quanSat:
+  - hoi: Con ngựa đang hoảng. Còn người cưỡi thì sao?
+    goiY: So mắt ngựa với mắt người.
+  - hoi: Trên mặt đá có khắc chữ gì?
+    goiY: Nhìn góc dưới bên trái. Có hơn một cái tên.
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt Napoléon
+    x: 64
+    y: 20
+    phong: 4
+    loi: Bình thản, trẻ, nhìn thẳng vào bạn. Ông không chịu ngồi làm mẫu, nên David phải dựa vào một bức tượng bán
+      thân.
+  - id: ten-khac-da
+    ten: Tên khắc trên đá
+    x: 13
+    y: 93
+    phong: 3.2
+    loi: BONAPARTE khắc rõ nhất. Bên dưới, mờ hơn, là Hannibal và Charlemagne, hai người từng đưa quân qua dãy
+      Alps.
+  - id: linh-keo-phao
+    ten: Lính kéo pháo
+    x: 34
+    y: 75
+    phong: 3.6
+    loi: Cuộc hành quân thật nằm ở đây, bé xíu dưới bụng ngựa. Họ đang ì ạch đẩy pháo lên dốc.
+  - id: dau-ngua
+    ten: Đầu con ngựa
+    x: 42
+    y: 20
+    phong: 3.4
+    loi: Mắt trợn, miệng há, bờm tung. Ngựa càng dữ thì người cưỡi trông càng vững.
+cauChuyen:
+  - loai: du-kien
+    chu: Tháng 5 năm 1800, Napoléon đưa quân qua đèo Saint-Bernard để đánh quân Áo ở Ý. Trời hôm ấy đẹp. Ông ngồi
+      trên lưng một con la, có người dẫn đường.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: "Vua Tây Ban Nha đặt David vẽ bức này, làm quà cho tình bạn mới giữa hai nước. Napoléon dặn họa sĩ: vẽ ta
+      điềm tĩnh trên lưng một con ngựa hung hăng."
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Napoléon không chịu ngồi mẫu. David mượn bộ quân phục ông mặc ở trận Marengo, rồi bắt con trai mình ngồi
+      trên đầu thang để vẽ dáng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Napoléon thích quá, đặt thêm ba bản. David còn vẽ một bản giữ cho mình, thành năm bản. Bức bạn đang xem
+      là bản đầu, nhận ra nhờ áo choàng vàng cam.
+    nguon:
+      - wiki
+      - wiki-fr
+yNghia:
+  - loai: dien-giai
+    chu: Đây là tranh tuyên truyền. Nó không kể chuyện đã xảy ra mà vẽ hình ảnh Napoléon muốn người ta nhớ.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Đặt tên mình cạnh Hannibal và Charlemagne, ông tự xếp vào hàng những người chinh phục lớn.
+    nguon:
+      - wiki
+      - wiki-fr
+kyThuatTrongTranh:
+  men-son-dau: David phủ hai, ba lớp sơn mỏng trên nền trắng, lớp cuối thì vuốt cho nhẵn. Nhìn mông ngựa và áo
+    choàng, bạn gần như không thấy nét cọ.
+kyThuatGanDung:
+  - chiaroscuro
+  - phoi-canh-khong-khi
+cauHoiNhanh:
+  hoi: Ngoài đời, Napoléon qua đèo bằng gì?
+  dung: Cưỡi la, có người dẫn đường
+  sai:
+    - Cưỡi ngựa trắng, phi trước đoàn quân
+    - Ngồi xe trượt tuyết
+    - Ngồi kiệu do lính khiêng
+  giaiThich: Con ngựa dựng vó là do ông muốn được vẽ như vậy.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Napoleon Crossing the Alps"
+    url: https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps
+  - id: wiki-fr
+    ten: "Wikipedia tiếng Pháp: Bonaparte franchissant le Grand-Saint-Bernard"
+    url: https://fr.wikipedia.org/wiki/Bonaparte_franchissant_le_Grand-Saint-Bernard

@@ -1,0 +1,26 @@
+ten: Pallas Athena
+tacGia: Gustav Klimt
+nam: "1898"
+truongPhai: ly-khai
+truongPhaiGanDung:
+  - tuong-trung
+viSao:
+  - Vàng lấp lánh trên mũ và áo giáp.
+  - Vảy áo, đường xoắn thành hoa văn trang trí phẳng.
+  - Tên tranh và khung được thiết kế cùng bức tranh.
+luuY: Đề tài thần thoại làm nó dễ lẫn với Tượng trưng. Trên ngực nữ thần có đầu Medusa thè lưỡi. Có người cho
+  rằng Klimt đang trêu những người chê nhóm Ly khai.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Klimt_-_Pallas_Athene.jpeg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Klimt_-_Pallas_Athene.jpeg/3840px-Klimt_-_Pallas_Athene.jpeg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Nữ thần Athena nhìn thẳng, đội mũ trụ vàng, mặc áo giáp vảy vàng có mặt Medusa thè lưỡi, tay cầm giáo.
+    Bàn tay kia đỡ một hình phụ nữ khỏa thân nhỏ. Khung kim loại có chữ Pallas Athene.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Pallas Athena (Klimt)"
+    url: https://en.wikipedia.org/wiki/Pallas_Athena_(Klimt)
+  - id: klimt
+    ten: "Wikipedia: Gustav Klimt"
+    url: https://en.wikipedia.org/wiki/Gustav_Klimt

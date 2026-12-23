@@ -1,0 +1,117 @@
+ten: Đức Mẹ Sistine
+tenGoc: Madonna di San Sisto
+ngonNguGoc: it
+hoaSi: raphael
+nam:
+  hienThi: khoảng 1512–1514
+  tu: 1512
+  den: 1514
+kichThuoc:
+  cao: 265
+  rong: 196
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Gemäldegalerie Alte Meister, Dresden, Đức
+truongPhai: phuc-hung
+kyThuat:
+  - men-son-dau
+mauTuong: "#2c4630"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister,_Dresden,_1513-14._%C3%93leo_sobre_lienzo,_265_x_196_cm%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/7a/RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister%2C_Dresden%2C_1513-14._%C3%93leo_sobre_lienzo%2C_265_x_196_cm%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Rèm xanh mở ra. Đức Mẹ bế Chúa Hài Đồng đứng trên mây. Bên trái là một giáo hoàng già khoác áo vàng, bên
+    phải là một nữ thánh cúi nhìn xuống. Dưới cùng, hai thiên thần nhỏ chống cằm nhìn lên.
+cauMoDau: Hai cậu bé chống cằm ở mép tranh nổi tiếng hơn cả bức tranh.
+quanSat:
+  - hoi: Hai mẹ con đang vui hay đang lo?
+    goiY: Che phần dưới lại, chỉ nhìn bốn con mắt.
+  - hoi: Nền trời phía sau có thật là mây không?
+    goiY: Phóng to phần mờ mờ ngay dưới tấm rèm.
+chiTiet:
+  - id: hai-thien-than
+    ten: Hai thiên thần nhỏ
+    x: 50
+    y: 93
+    phong: 2.4
+    loi: Một cậu chống cằm, một cậu khoanh tay, trông như đang chán. Hai cậu đã lên tem, bưu thiếp, áo thun, cả
+      tất chân.
+  - id: guong-mat
+    ten: Đức Mẹ và Chúa Hài Đồng
+    x: 43
+    y: 17
+    phong: 3.4
+    loi: Hai gương mặt kề nhau, mắt mở to, nhìn thẳng. Không ai cười.
+  - id: mat-trong-may
+    ten: Những gương mặt trong mây
+    x: 9
+    y: 28
+    phong: 6.5
+    timDuoc: false
+    loi: "Nhìn kỹ đi: mây là hàng chục gương mặt thiên thần, mờ như hơi thở."
+  - id: thanh-sixtus
+    ten: Thánh Sixtus
+    x: 18
+    y: 42
+    phong: 3
+    loi: Vị giáo hoàng ngước nhìn Đức Mẹ, tay chỉ ra ngoài tranh, về phía người xem. Ông đang xin giúp cho chúng
+      ta.
+  - id: thanh-barbara
+    ten: Thánh Barbara
+    x: 80
+    y: 42
+    phong: 3.2
+    loi: Cô quay đi, mắt nhìn xuống, hướng về hai cậu bé và về phía mọi người ở dưới.
+cauChuyen:
+  - loai: du-kien
+    chu: Giáo hoàng Julius II đặt bức này năm 1512 cho nhà thờ thánh Sixtus ở Piacenza. Tiếng Ý gọi vị thánh ấy là
+      Sisto, nên tranh có tên Sistine. Nó không nằm trong nhà nguyện Sistine.
+    nguon:
+      - wiki
+  - loai: giai-thoai
+    chu: Năm 1754, tranh về Dresden. Người ta kể vua Augustus dời cả ngai vàng sang một bên để treo nó cho đẹp.
+    nguon:
+      - wiki
+  - loai: giai-thoai
+    chu: Về hai cậu bé, có chuyện kể rằng con của cô người mẫu hay vào xem Raphael vẽ, ông thấy dáng ngộ quá nên
+      vẽ luôn. Chuyện khác thì kể ông gặp hai đứa trẻ đứng nhìn tủ kính hàng bánh.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Trong Thế chiến thứ hai, tranh được giấu trong một đường hầm. Quân đội Liên Xô đem nó về Moskva. Mười năm
+      sau, năm 1955, họ quyết định trả lại.
+    nguon:
+      - wiki
+yNghia:
+  - loai: dien-giai
+    chu: Rèm mở như trên sân khấu. Trời bỗng hiện ra trước mắt, và Đức Mẹ như đang bước về phía bạn, đem con cho
+      mọi người thấy.
+    nguon:
+      - colourlex
+  - loai: dien-giai
+    chu: "Bố cục rất giản dị: một người ở giữa, hai người hai bên, một đường ngang dưới cùng. Chính sự cân đối ấy
+      làm tranh yên và trang trọng."
+    nguon:
+      - colourlex
+kyThuatTrongTranh:
+  men-son-dau: Da, vải và mây đều nhẵn, gần như không thấy nét cọ. Áo xanh của Đức Mẹ vẽ bằng ultramarine, màu
+    xanh quý nghiền từ đá.
+kyThuatGanDung:
+  - sfumato
+  - chiaroscuro
+  - tempera
+cauHoiNhanh:
+  hoi: Vì sao tranh có tên Sistine?
+  dung: Vì vẽ cho nhà thờ thánh Sixtus ở Piacenza
+  sai:
+    - Vì treo trong nhà nguyện Sistine
+    - Vì Sistine là tên người mẫu
+    - Vì tranh có sáu nhân vật
+  giaiThich: Sixtus, tiếng Ý là Sisto, chính là vị giáo hoàng áo vàng bên trái.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Sistine Madonna"
+    url: https://en.wikipedia.org/wiki/Sistine_Madonna
+  - id: colourlex
+    ten: "ColourLex: Raphael, The Sistine Madonna"
+    url: https://colourlex.com/project/raphael-sistine-madonna/

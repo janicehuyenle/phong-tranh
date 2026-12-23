@@ -1,0 +1,19 @@
+ten: Henri Matisse
+nam:
+  sinh: 1869
+  mat: 1954
+sinhTai: Le Cateau-Cambrésis, Pháp
+tieuSu:
+  - loai: du-kien
+    chu: Ông học luật và đi làm ở tòa án. Năm 1889, ông bị viêm ruột thừa, phải nằm dưỡng bệnh, mẹ đem cho hộp
+      màu. Ông gọi đó là tìm thấy thiên đường, và bỏ luật đi vẽ. Cha ông rất thất vọng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Về già ông yếu, không đứng vẽ được nữa, bèn cầm kéo cắt giấy màu làm tranh.
+    nguon:
+      - wiki
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Henri Matisse"
+    url: https://en.wikipedia.org/wiki/Henri_Matisse
