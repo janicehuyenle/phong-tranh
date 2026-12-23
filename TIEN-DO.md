@@ -51,8 +51,8 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 ### Trò Ghép đôi
 
 - Vào từ mục Trò chơi ở trang chính hoặc màn hình ôn xong (`#/ghep-doi`). Mã: `src/tro-choi/ghep-doi.ts`, `src/man-hinh/GhepDoi.tsx`.
-- Một ván 4 lượt, mỗi lượt nối 4 bức tranh với 4 thẻ chữ. Xen kẽ lượt câu chuyện (câu mở đầu của bài) và lượt tác giả.
-- Lượt tác giả chỉ dùng bức đã học và cần 4 họa sĩ khác nhau. Chưa đủ thì đổi thành lượt câu chuyện.
+- Một ván 4 lượt, mỗi lượt nối 4 bức tranh với 4 thẻ chữ. Thứ tự: câu chuyện (câu mở đầu của bài), tác giả, trường phái, câu chuyện.
+- Lượt tác giả và lượt trường phái chỉ dùng bức đã học, cần 4 họa sĩ hoặc 4 trường phái khác nhau. Chưa đủ thì đổi thành lượt câu chuyện.
 - Kết quả đếm số bức ghép đúng ngay lần đầu; cuối ván liệt kê các bức ghép nhầm để xem lại. Không lưu điểm, không ảnh hưởng lịch ôn.
 
 ### Trò Tìm trong tranh

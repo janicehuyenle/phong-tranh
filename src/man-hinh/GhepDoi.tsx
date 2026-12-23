@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router'
 import { useDuLieu } from '../luu-tru/db.ts'
-import { anh, hoaSi, srcSet, tacPham, tiLe } from '../noi-dung/index.ts'
+import { anh, hoaSi, srcSet, tacPham, tiLe, truongPhai } from '../noi-dung/index.ts'
 import * as kho from '../noi-dung/index.ts'
-import { chuThe, SO_CAP, SO_LUOT, taoVan, type Luot } from '../tro-choi/ghep-doi.ts'
+import { chuThe, SO_CAP, SO_LUOT, taoVan, type Kieu, type Luot } from '../tro-choi/ghep-doi.ts'
 import { O } from './PhuongAn.tsx'
 
 export function GhepDoi() {
@@ -23,7 +23,7 @@ function Van({ daHoc }: { daHoc: Set<string> }) {
     <div className="cot than don">
       <h1>Ghép đôi</h1>
       <p>Mỗi lượt có bốn bức tranh và bốn thẻ chữ. Chạm một bức, rồi chạm thẻ hợp với nó. Chạm thẻ trước cũng được.</p>
-      <p>Có lượt ghép tranh với câu chuyện, có lượt ghép tranh với tác giả. Ghép nhầm thì cứ thử lại.</p>
+      <p>Có lượt ghép tranh với câu chuyện, có lượt với tác giả, có lượt với trường phái. Ghép nhầm thì cứ thử lại.</p>
       <p className="mo-nhat">Một ván có {SO_LUOT} lượt, khoảng 3 phút. Trò này không tính vào lịch ôn.{van.some((l) => l.tranh.some((t) => !daHoc.has(t))) && ' Bạn mới học ít bức nên sẽ có cả tranh chưa học, cứ nhìn tranh và suy luận.'}</p>
       <button className="nut" onClick={() => { datBatDau(true); len() }}>Bắt đầu ghép</button>
     </div>
@@ -33,6 +33,11 @@ function Van({ daHoc }: { daHoc: Set<string> }) {
 }
 
 type Cot = 'tranh' | 'the'
+const LOI: Record<Kieu, { hoi: string; cot: string; lech: string }> = {
+  'cau-chuyen': { hoi: 'Câu nào nói về bức nào?', cot: 'Câu chuyện', lech: 'Câu này nói về bức khác.' },
+  'tac-gia': { hoi: 'Ai vẽ bức nào?', cot: 'Tác giả', lech: 'Bức này do người khác vẽ.' },
+  'truong-phai': { hoi: 'Trường phái nào?', cot: 'Trường phái', lech: 'Thử trường phái khác.' },
+}
 
 function MotLuot({ l, so, xong, tiep }: { l: Luot; so: number; xong: (sai: string[]) => void; tiep: () => void }) {
   const [chon, datChon] = useState<{ cot: Cot; id: string }>()
@@ -40,7 +45,7 @@ function MotLuot({ l, so, xong, tiep }: { l: Luot; so: number; xong: (sai: strin
   const [sai, datSai] = useState<string[]>([])
   const [tin, datTin] = useState('')
   const dau = useRef<HTMLHeadingElement>(null), kq = useRef<HTMLHeadingElement>(null)
-  const het = cap.length === SO_CAP, tacGia = l.kieu === 'tac-gia'
+  const het = cap.length === SO_CAP, loi = LOI[l.kieu]
   useEffect(() => { dau.current?.focus({ preventScroll: true }) }, [])
   useEffect(() => { if (het) { scrollTo(0, 0); kq.current?.focus({ preventScroll: true }) } }, [het])
 
@@ -58,7 +63,7 @@ function MotLuot({ l, so, xong, tiep }: { l: Luot; so: number; xong: (sai: strin
     // Tính nhầm cho bức tranh, dù người chơi chạm thẻ chữ trước.
     const tranh = cot === 'tranh' ? id : chon.id
     if (!sai.includes(tranh)) datSai([...sai, tranh])
-    datTin(tacGia ? 'Chưa khớp. Bức này do người khác vẽ.' : 'Chưa khớp. Câu này nói về bức khác.')
+    datTin(`Chưa khớp. ${loi.lech}`)
   }
   const nut = (cot: Cot, id: string) => {
     const so = cap.indexOf(id) + 1
@@ -79,7 +84,7 @@ function MotLuot({ l, so, xong, tiep }: { l: Luot; so: number; xong: (sai: strin
           const t = tacPham[id]
           return <li key={id}>
             <img src={anh(id, 480)} alt="" width="96" height="96" />
-            <div><b>{t.ten}</b><p className="mo-nhat">{hoaSi[t.hoaSi].ten}, {t.nam.hienThi}</p>{!tacGia && <p>{t.cauMoDau}</p>}{sai.includes(id) && <p className="nham">Bức này bạn ghép nhầm lúc đầu.</p>}</div>
+            <div><b>{t.ten}</b><p className="mo-nhat">{hoaSi[t.hoaSi].ten}, {t.nam.hienThi}</p>{l.kieu === 'cau-chuyen' && <p>{t.cauMoDau}</p>}{l.kieu === 'truong-phai' && <p>Trường phái: {truongPhai[t.truongPhai].ten}</p>}{sai.includes(id) && <p className="nham">Bức này bạn ghép nhầm lúc đầu.</p>}</div>
           </li>
         })}
       </ul>
@@ -90,11 +95,11 @@ function MotLuot({ l, so, xong, tiep }: { l: Luot; so: number; xong: (sai: strin
   return (
     <div className="cot than tham-tu">
       <p className="mo-nhat">Lượt {so} trên {SO_LUOT}</p>
-      <h1 ref={dau} tabIndex={-1}>{tacGia ? 'Ai vẽ bức nào?' : 'Câu nào nói về bức nào?'}</h1>
+      <h1 ref={dau} tabIndex={-1}>{loi.hoi}</h1>
       <p role="status" className="tin-ghep">{tin || (chon ? (chon.cot === 'tranh' ? 'Giờ chạm thẻ hợp với bức này.' : 'Giờ chạm bức hợp với thẻ này.') : 'Chạm một bức tranh hoặc một thẻ.')}</p>
       <div className="ban-ghep">
         <div className="bang-anh" role="group" aria-label="Tranh">{l.tranh.map((id) => nut('tranh', id))}</div>
-        <div role="group" aria-label={tacGia ? 'Tác giả' : 'Câu chuyện'}>{l.the.map((id) => nut('the', id))}</div>
+        <div role="group" aria-label={loi.cot}>{l.the.map((id) => nut('the', id))}</div>
       </div>
       {chon?.cot === 'tranh' && <img className="tranh-giai" src={anh(chon.id, 480)} srcSet={srcSet(chon.id)} sizes="(min-width: 760px) 600px, 100vw" alt="" style={{ '--r': tiLe[chon.id] } as React.CSSProperties} />}
     </div>
