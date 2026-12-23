@@ -1,0 +1,139 @@
+ten: Đảo người chết
+tenGoc: Die Toteninsel
+ngonNguGoc: de
+hoaSi: bocklin
+nam:
+  hienThi: 1883 (bản thứ ba)
+  tu: 1883
+  den: 1883
+kichThuoc:
+  cao: 80
+  rong: 150
+chatLieu: Sơn dầu trên gỗ
+noiTrungBay: Alte Nationalgalerie, Berlin
+
+truongPhai: tuong-trung
+
+kyThuat:
+  - chiaroscuro
+
+mauTuong: "#2b2d3a"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_%28Alte_Nationalgalerie,_Berlin%29.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_%28Alte_Nationalgalerie%2C_Berlin%29.jpg/3840px-Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_%28Alte_Nationalgalerie%2C_Berlin%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Hòn đảo nhỏ vách đá dựng đứng, giữa đảo là hàng cây bách đen cao vút. Trên mặt nước lặng, một chiếc thuyền
+    con đang vào bờ, chở một người trùm vải trắng đứng trước cỗ quan tài.
+
+cauMoDau: Một bức tranh lặng đến mức có tiếng gõ cửa là giật mình.
+
+quanSat:
+  - hoi: Bạn nghe thấy tiếng gì trong bức tranh này?
+    goiY: Nhìn mặt nước, rồi tìm xem có gì đang chuyển động.
+  - hoi: Thử nhìn sâu vào giữa đảo. Bạn thấy gì?
+    goiY: Mắt đi qua lối vào, rồi dừng ở đâu?
+
+chiTiet:
+  - id: con-thuyen
+    ten: Con thuyền
+    x: 37
+    y: 84
+    phong: 6
+    loi: Một người chèo, một người trùm vải trắng đứng im, trước mặt là cỗ quan tài phủ trắng. Chỗ sáng nhất tranh lại
+      nhỏ xíu.
+  - id: cay-bach
+    ten: Hàng cây bách
+    x: 50
+    y: 40
+    phong: 2.8
+    timDuoc: false
+    loi: Ở châu Âu, cây bách hay trồng trong nghĩa trang. Đám cây đen đặc, không cho bạn nhìn vào trong.
+  - id: cua-mo
+    ten: Những ô cửa trong đá
+    x: 28
+    y: 48
+    phong: 5
+    timDuoc: false
+    loi: Cửa đục thẳng vào vách núi, giống những phòng mộ.
+  - id: vach-phai
+    ten: Căn mộ bên phải
+    x: 70
+    y: 50
+    phong: 5
+    loi: Từ bản này trở đi, Böcklin ghi hai chữ đầu tên mình, A.B., lên một phòng mộ ở vách bên phải.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Năm 1880, bà Marie Berna, một góa phụ trẻ, ghé xưởng của Böcklin ở Florence. Bà xin một bức tranh "để mơ".
+      Theo ý bà, ông thêm cỗ quan tài và người áo trắng, để nhớ người chồng đã mất.
+    nguon:
+      - berlin
+      - wiki
+  - loai: du-kien
+    chu: Ông vẽ đề tài này năm lần. Bạn đang xem bản thứ ba, làm cho nhà buôn tranh Fritz Gurlitt. Chính Gurlitt đặt cái tên
+      Đảo người chết, và cho in ra bán.
+    nguon:
+      - berlin
+      - wiki
+  - loai: du-kien
+    chu: Tranh in bán chạy khắp nơi. Nhà văn Nabokov viết rằng nhà nào ở Berlin cũng treo một tờ. Freud để một bản trong
+      phòng làm việc. Bản gốc này từng thuộc về Hitler.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Xưởng của Böcklin ở gần một nghĩa trang tại Florence, nơi con gái nhỏ của ông yên nghỉ. Ông có mười bốn người con,
+      tám người mất trước cha.
+    nguon:
+      - wiki
+      - bocklin
+
+yNghia:
+  - loai: dien-giai
+    chu: Böcklin không giải thích. Ông chỉ nói đây là một bức tranh mơ, và nó phải lặng tới mức người ta giật mình khi có
+      tiếng gõ cửa.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Nhiều người nghĩ tới thần thoại Hy Lạp, trong đó Charon chèo thuyền đưa linh hồn sang cõi chết. Nhưng tranh không
+      nói rõ.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Đó là cách của phái Tượng trưng. Không kể một câu chuyện, mà gợi một tâm trạng. Bạn tự điền phần còn lại.
+    nguon:
+      - berlin
+      - tuong-trung
+
+kyThuatTrongTranh:
+  chiaroscuro: Vách đá hứng ánh sáng, giữa đảo thì đen đặc. Bóng trắng trên thuyền sáng lên đúng lúc sắp đi vào chỗ tối nhất.
+
+kyThuatGanDung:
+  - sfumato
+  - men-son-dau
+  - tenebrism
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Vì sao trong thuyền có quan tài và người áo trắng?
+  dung: Một góa phụ xin thêm vào để nhớ chồng
+  sai:
+    - Họa sĩ vẽ lại một đám tang có thật
+    - Đó là cảnh trong một vở kịch
+    - Hitler yêu cầu vẽ thêm
+  giaiThich: Bà Marie Berna muốn một bức tranh để mơ và để nhớ. Hitler mua bản này rất lâu sau khi họa sĩ mất.
+
+nguon:
+  - id: berlin
+    ten: "Bảo tàng Nhà nước Berlin: Die Toteninsel"
+    url: https://recherche.smb.museum/detail/967648
+  - id: wiki
+    ten: "Wikipedia: Isle of the Dead (painting)"
+    url: https://en.wikipedia.org/wiki/Isle_of_the_Dead_(painting)
+  - id: bocklin
+    ten: "Wikipedia: Arnold Böcklin"
+    url: https://en.wikipedia.org/wiki/Arnold_B%C3%B6cklin
+  - id: tuong-trung
+    ten: "Wikipedia: Symbolism (movement)"
+    url: https://en.wikipedia.org/wiki/Symbolism_(movement)

@@ -1,0 +1,17 @@
+ten: Chấm màu
+nghiaTen: Tiếng Pháp gọi là "pointillisme"
+giaiThich: Vẽ bằng những chấm nhỏ, mỗi chấm một màu, không trộn trước. Đứng xa, mắt bạn tự trộn chúng lại. Seurat và
+  Signac làm ra cách này vào khoảng năm 1886. Cái tên ban đầu là lời chế giễu của các nhà phê bình.
+
+dauHieu:
+  - Chấm đều và có trật tự, không phóng tay như nét cọ Ấn tượng
+  - Các màu đối nhau nằm sát nhau, như cam cạnh xanh lam
+  - Hình người đơn giản, viền gọn, hơi cứng
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Pointillism"
+    url: https://en.wikipedia.org/wiki/Pointillism
+  - id: seurat
+    ten: "Wikipedia: Georges Seurat"
+    url: https://en.wikipedia.org/wiki/Georges_Seurat

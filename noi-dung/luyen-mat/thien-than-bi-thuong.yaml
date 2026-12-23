@@ -1,0 +1,26 @@
+ten: "Thiên thần bị thương"
+tacGia: "Hugo Simberg"
+nam: "1903"
+truongPhai: tuong-trung
+truongPhaiGanDung: [hien-thuc]
+
+viSao:
+  - "Thiên thần có thật giữa một con đường bình thường, do hai cậu bé khiêng."
+  - "Không ai nói gì. Cậu bé đi sau nhìn thẳng vào bạn, như đang hỏi."
+  - "Họa sĩ không chịu giải thích, để người xem tự nghĩ."
+luuY: "Cảnh vẽ rất thật nên dễ nhầm với Hiện thực. Hãy nhìn đôi cánh. Năm 2006, bức này được bầu là tranh quốc gia của Phần Lan."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Wounded_Angel_-_Hugo_Simberg.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Wounded_Angel_-_Hugo_Simberg.jpg/3840px-The_Wounded_Angel_-_Hugo_Simberg.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Hai cậu bé áo sẫm khiêng cáng qua cánh đồng nâu ven hồ. Trên cáng, một thiên thần nhỏ áo trắng cúi đầu, mắt băng kín, cánh có vệt máu, tay cầm mấy bông hoa trắng."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Wounded Angel"
+    url: https://en.wikipedia.org/wiki/The_Wounded_Angel
+  - id: simberg
+    ten: "Wikipedia: Hugo Simberg"
+    url: https://en.wikipedia.org/wiki/Hugo_Simberg

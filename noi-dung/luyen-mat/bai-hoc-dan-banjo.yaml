@@ -1,0 +1,26 @@
+ten: "Bài học đàn banjo"
+tacGia: "Henry Ossawa Tanner"
+nam: "1893"
+truongPhai: hien-thuc
+truongPhaiGanDung: [an-tuong]
+
+viSao:
+  - "Hai người bình thường trong căn nhà nghèo, vẽ trang trọng."
+  - "Không tô đẹp, không chế giễu. Chỉ có sự chăm chú."
+  - "Màu nâu, xám của đời thường."
+luuY: "Ánh sáng và nét cọ hơi giống Ấn tượng, vì Tanner học ở Paris. Thời đó sân khấu Mỹ hay lấy người da đen chơi banjo ra làm trò cười. Tanner, một họa sĩ da đen, vẽ họ với lòng kính trọng."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner,_The_Banjo_Lesson_%28darker%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/8/80/Henry_Ossawa_Tanner%2C_The_Banjo_Lesson_%28darker%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Trong căn phòng đơn sơ, một ông cụ da đen ngồi ghế, ôm cậu bé đứng giữa hai đầu gối. Cậu bé tập gảy cây đàn banjo to gần bằng mình. Ánh sáng hắt từ hai phía."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Banjo Lesson"
+    url: https://en.wikipedia.org/wiki/The_Banjo_Lesson
+  - id: tanner
+    ten: "Wikipedia: Henry Ossawa Tanner"
+    url: https://en.wikipedia.org/wiki/Henry_Ossawa_Tanner

@@ -1,0 +1,35 @@
+haiBen:
+  - an-tuong
+  - tuong-trung
+tranh:
+  - an-tuong-mat-troi-moc
+  - dao-nguoi-chet
+viSaoNham: Hai phái cùng thời, cùng nảy nở ở Pháp, và đều hay có cảnh nước, sương, không khí mờ ảo. Nhưng một bên nhìn ra
+  ngoài, một bên nhìn vào trong.
+
+tieuChi:
+  - ten: Họa sĩ vẽ gì
+    trai: Điều đang thấy trước mắt
+    phai: Điều tưởng tượng, mơ thấy, sợ hãi
+  - ten: Đề tài
+    trai: Bến cảng, phố xá, vườn, người đi chơi
+    phai: Thần thoại, cái chết, sinh vật lạ
+  - ten: Thời gian
+    trai: Một khoảnh khắc, vài phút sau đã khác
+    phai: Như đứng yên mãi mãi
+  - ten: Nét cọ
+    trai: Ngắn, nhanh, lộ rõ
+    phai: "Tùy người: có khi mịn và kỹ, có khi mờ như phấn"
+
+meo: "Hỏi: tôi có thể ra bờ sông mà gặp cảnh này không? Nếu có, nghĩ tới Ấn tượng. Nếu chỉ gặp được trong mơ, nghĩ tới Tượng trưng."
+
+nguon:
+  - id: tuong-trung
+    ten: "Wikipedia: Symbolism (movement)"
+    url: https://en.wikipedia.org/wiki/Symbolism_(movement)
+  - id: berlin
+    ten: "Bảo tàng Nhà nước Berlin: Die Toteninsel"
+    url: https://recherche.smb.museum/detail/967648
+  - id: an-tuong
+    ten: "Wikipedia: Impressionism"
+    url: https://en.wikipedia.org/wiki/Impressionism

@@ -1,0 +1,133 @@
+ten: Rạp xiếc
+tenGoc: Le Cirque
+ngonNguGoc: fr
+hoaSi: seurat
+nam:
+  hienThi: 1890–1891, chưa xong
+  tu: 1890
+  den: 1891
+kichThuoc:
+  cao: 185
+  rong: 152
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Orsay, Paris
+
+truongPhai: hau-an-tuong
+
+kyThuat:
+  - cham-mau
+
+mauTuong: "#26305c"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg/3840px-Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Sân khấu xiếc màu vàng và cam. Một cô gái váy vàng đứng một chân trên lưng con ngựa trắng đang phi. Bên phải có
+    người nhào lộn và ông bầu cầm roi. Phía trước là chú hề tóc đỏ quay lưng lại. Khán giả ngồi thẳng đơ trên các hàng
+    ghế.
+
+cauMoDau: Cả bức tranh làm từ hàng nghìn chấm màu, và người vẽ không kịp chấm cho xong.
+
+quanSat:
+  - hoi: Người trên sân khấu và người trên ghế khác nhau thế nào?
+    goiY: Bên nào toàn đường cong, bên nào toàn đường thẳng?
+  - hoi: Trong tranh có mấy màu chính?
+    goiY: Thử nheo mắt lại rồi đếm.
+
+chiTiet:
+  - id: co-gai
+    ten: Cô gái trên lưng ngựa
+    x: 50
+    y: 34
+    phong: 2.6
+    loi: Cô đứng một chân, nhẹ như không. Tay, váy và tóc đều hất lên.
+  - id: chu-he
+    ten: Chú hề quay lưng
+    x: 48
+    y: 81
+    phong: 2.6
+    loi: Chú đứng sát bạn nhất. Tấm màn vàng trong tay chú như vừa kéo ra cho bạn xem.
+  - id: ngua-trang
+    ten: Con ngựa trắng
+    x: 22
+    y: 58
+    phong: 2.6
+    loi: Thân ngựa trắng, nhưng bóng đổ là những chấm xanh lam.
+  - id: khan-gia
+    ten: Khán giả đội mũ cao
+    x: 36
+    y: 37
+    phong: 7
+    timDuoc: false
+    loi: Phóng to thế này bạn sẽ thấy rõ chấm vàng, cam và xanh nằm cạnh nhau, không trộn.
+  - id: khung-xanh
+    ten: Viền xanh
+    x: 97
+    y: 60
+    phong: 6
+    timDuoc: false
+    loi: Seurat tự vẽ viền xanh đậm quanh tranh, cũng bằng chấm. Cạnh nó, màu vàng và cam càng rực.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là rạp Fernando ở Paris, gần xưởng vẽ của Seurat. Nhiều họa sĩ hay lui tới chỗ này, như Renoir, Degas và
+      Toulouse-Lautrec.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tháng 3 năm 1891, ông đem tranh đi triển lãm khi chưa xong. Ít ngày sau ông ốm và mất, mới 31 tuổi. Con trai nhỏ của
+      ông mất hai tuần sau đó.
+    nguon:
+      - wiki
+      - seurat
+  - loai: du-kien
+    chu: Nhìn bức tranh thật, có chỗ còn thấy nền trắng và lưới đường kẻ xanh ông dùng để dựng hình.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Mẹ ông treo tranh trong chính căn phòng ông mất. Về sau họa sĩ Paul Signac, bạn ông, mua lại.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Seurat tin rằng đường nét và màu có cảm xúc riêng, gần như một môn khoa học. Ông dựa vào những nghiên cứu thời đó về
+      đường nét và màu sắc để dựng bức này.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Khán giả ngồi theo thứ bậc, người ăn mặc sang ở hàng dưới, người nghèo ở tận trên cao. Cả xã hội Paris nằm gọn trên mấy
+      hàng ghế.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Người xem thời đó chê nhân vật cứng đờ như búp bê máy. Về sau, có người lại thấy ở đó dấu hiệu báo trước tranh Lập thể.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  cham-mau: Seurat không trộn vàng với xanh trên bảng màu. Ông đặt chấm vàng cạnh chấm xanh, để mắt bạn tự trộn khi lùi ra xa.
+    Phóng to rồi thu nhỏ vài lần, bạn sẽ thấy màu đổi.
+
+kyThuatGanDung:
+  - net-co-roi
+  - but-phap-tu-do
+
+cauHoiNhanh:
+  hoi: Vì sao bức tranh còn dở dang?
+  dung: Seurat mất khi mới 31 tuổi
+  sai:
+    - Ông chán đề tài rạp xiếc
+    - Rạp Fernando bị cháy
+    - Mẹ ông không cho vẽ tiếp
+  giaiThich: Ông vẫn đem tranh đi triển lãm khi chưa xong, rồi mất chỉ ít ngày sau.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Circus (Seurat)"
+    url: https://en.wikipedia.org/wiki/The_Circus_(Seurat)
+  - id: seurat
+    ten: "Wikipedia: Georges Seurat"
+    url: https://en.wikipedia.org/wiki/Georges_Seurat

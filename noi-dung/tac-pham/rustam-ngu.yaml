@@ -1,0 +1,124 @@
+ten: Rustam ngủ, ngựa Rakhsh đánh sư tử
+tenGoc: Sleeping Rustam
+ngonNguGoc: en
+hoaSi: sultan-muhammad
+nam:
+  hienThi: khoảng 1515–1522
+  tu: 1515
+  den: 1522
+chatLieu: Màu nước đục và vàng trên giấy
+noiTrungBay: Bảo tàng Anh, London
+
+truongPhai: tieu-hoa-ba-tu
+
+kyThuat:
+  - mau-nuoc-duc
+
+mauTuong: "#2b3a2a"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Sleeping_Rustam.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/d/d6/Sleeping_Rustam.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Khu rừng rậm rạp dưới trời vàng và mây xanh cuộn. Ở góc phải, một người đàn ông nằm ngủ trên tấm
+    thảm sọc đỏ. Phía dưới, con ngựa màu đỏ cam đang cắn gáy một con sư tử. Xen giữa tranh có các ô
+    chữ Ba Tư.
+
+cauMoDau: Người anh hùng ngủ say. Con ngựa phải tự lo lấy con sư tử.
+
+quanSat:
+  - hoi: Trong khu rừng này, ai thức, ai ngủ?
+    goiY: So góc trên bên phải với phía dưới.
+  - hoi: Cây và đá có đứng yên không?
+    goiY: Dõi theo những đường lượn của thân cây, mỏm đá và đám mây.
+
+chiTietTrangChinh: con-ran
+chiTiet:
+  - id: rakhsh
+    ten: Ngựa Rakhsh
+    x: 58
+    y: 67
+    phong: 2
+    loi: Sách tả lông ngựa như cánh hồng rắc trên nền nghệ tây. Họa sĩ chấm từng đốm nhỏ lên tấm lưng đỏ
+      cam.
+  - id: su-tu
+    ten: Con sư tử
+    x: 53
+    y: 71
+    phong: 5
+    loi: Rakhsh cắn vào gáy, hai chân trước ghì đầu sư tử. Sư tử cũng ngoạm lại một chân ngựa.
+  - id: rustam
+    ten: Rustam đang ngủ
+    x: 77
+    y: 41
+    phong: 3
+    loi: Mũ da báo, áo da thú, tay gối sau đầu. Nét mặt yên như không có chuyện gì.
+  - id: con-ran
+    ten: Con rắn trên cây
+    x: 15
+    y: 55
+    phong: 4
+    loi: Một con rắn trườn lên cây ở mép trái. Khu rừng còn đầy những thứ Rustam không hay biết.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Rustam (còn viết Rostam) là anh hùng lớn nhất trong Sách của các vua, bộ sử thi của Iran do nhà thơ
+      Ferdowsi viết. Vua của ông bị quỷ bắt, ông lên đường đi cứu và phải qua bảy thử thách. Đây là thử
+      thách đầu tiên.
+    nguon:
+      - bay-thu-thach
+  - loai: du-kien
+    chu: Ông nằm nghỉ giữa đám lau sậy. Sư tử tới, lao vào con ngựa. Rakhsh dùng răng và vó giết chết nó. Ồn
+      quá, Rustam mới tỉnh, thấy sư tử chết và ngựa bị thương, bèn chăm cho ngựa rồi đi tiếp.
+    nguon:
+      - bay-thu-thach
+  - loai: du-kien
+    chu: Chỉ mình Rakhsh chở nổi Rustam, vì ông quá khỏe và quá nặng với những con ngựa khác. Rakhsh cũng chỉ
+      nhận một mình ông làm chủ.
+    nguon:
+      - rakhsh
+  - loai: dien-giai
+    chu: Tranh này còn dở dang. Có lẽ nó được vẽ cho cuốn Sách của các vua của vua Tahmasp, rồi bị để riêng,
+      không đóng vào sách. Một lời giải thích là nhà vua không thích lối vẽ quá sôi động này.
+    nguon:
+      - tahmasp
+
+yNghia:
+  - loai: dien-giai
+    chu: Người ta nhớ Rakhsh vì lòng trung thành. Ở đây con ngựa mới là nhân vật chính, vừa to vừa rực, còn
+      chủ thì nằm gọn một góc.
+    nguon:
+      - rakhsh
+  - loai: dien-giai
+    chu: Đây là lối vẽ của Tabriz, thành phố ở tây bắc Iran, trước khi triều đình chuộng một lối êm và cân đối
+      hơn. Cây, đá, mây đều cuộn lên, như thể cả khu rừng cùng đánh nhau.
+    nguon:
+      - tahmasp
+
+kyThuatTrongTranh:
+  mau-nuoc-duc: Màu dày, kín, nên con ngựa đỏ cam bật hẳn lên nền lá sẫm. Phóng to, bạn sẽ thấy từng sợi lông
+    sư tử và từng chiếc lá.
+
+kyThuatGanDung:
+  - vang-la
+
+cauHoiNhanh:
+  hoi: Trong chuyện này, ai giết con sư tử?
+  dung: Con ngựa Rakhsh
+  sai:
+    - Rustam
+    - Con rắn trên cây
+    - Vua Tahmasp
+  giaiThich: Rustam chỉ tỉnh dậy khi mọi việc đã xong. Tahmasp là ông vua đặt làm cuốn sách, không có trong chuyện.
+
+nguon:
+  - id: bay-thu-thach
+    ten: "Wikipedia: Rostam's Seven Labours"
+    url: https://en.wikipedia.org/wiki/Rostam%27s_Seven_Labours
+  - id: rakhsh
+    ten: "Wikipedia: Rakhsh"
+    url: https://en.wikipedia.org/wiki/Rakhsh
+  - id: tahmasp
+    ten: "Wikipedia: Shahnameh of Shah Tahmasp"
+    url: https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp

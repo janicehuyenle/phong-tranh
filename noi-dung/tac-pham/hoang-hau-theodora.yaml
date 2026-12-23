@@ -1,0 +1,136 @@
+ten: Hoàng hậu Theodora
+tenGoc: Teodora e la sua corte
+ngonNguGoc: it
+hoaSi: nghe-nhan-ravenna
+nam:
+  hienThi: khoảng 547
+  tu: 547
+  den: 547
+chatLieu: Tranh khảm trên tường
+noiTrungBay: Vương cung thánh đường San Vitale, Ravenna, Ý
+
+truongPhai: byzantine
+
+kyThuat:
+  - kham
+
+mauTuong: "#3a2f22"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_006.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/e/e2/Meister_von_San_Vitale_in_Ravenna_006.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh khảm một đoàn người đứng thành hàng, nhìn thẳng. Ở giữa là hoàng hậu áo tím sẫm, đội
+    vương miện ngọc trai, sau đầu có vòng hào quang vàng, tay cầm chén vàng. Bên trái là hai người
+    đàn ông và một đài phun nước, bên phải là các bà trong triều mặc áo hoa văn sặc sỡ.
+
+cauMoDau: Con gái người nuôi gấu trở thành hoàng hậu, và có vòng hào quang như một vị thánh.
+
+quanSat:
+  - hoi: Làm sao bạn biết ngay ai là người quan trọng nhất?
+    goiY: Nhìn sau đầu, trên đầu, rồi nhìn màu áo.
+  - hoi: Mọi người đang nhìn đi đâu?
+    goiY: Thử tìm hai người đang nhìn nhau.
+
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt hoàng hậu
+    x: 44
+    y: 27
+    phong: 5
+    loi: Mắt to, nhìn thẳng. Vương miện nặng ngọc trai, thả từng chuỗi dài xuống ngực. Vòng vàng sau
+      đầu cho biết quyền lực của bà là do Chúa ban.
+  - id: chen-vang
+    ten: Chiếc chén vàng
+    x: 37
+    y: 38
+    phong: 6
+    loi: Chén đựng rượu cho thánh lễ. Hoàng hậu đang đem nó dâng cho nhà thờ.
+  - id: gau-ao
+    ten: Gấu áo choàng
+    x: 46
+    y: 71
+    phong: 5
+    loi: Ba người nhỏ xíu bằng vàng đi thành hàng, tay dâng đồ. Họ làm đúng việc hoàng hậu đang làm.
+  - id: dai-phun-nuoc
+    ten: Đài phun nước
+    x: 16.5
+    y: 46
+    phong: 5
+    loi: Nước cũng ghép từ những mẩu nhỏ, trắng và xanh. Lùi ra xa sẽ thấy nó chảy.
+  - id: tam-rem
+    ten: Bàn tay vén rèm
+    x: 14
+    y: 25
+    phong: 4.5
+    loi: Một người vén rèm, để lộ khung cửa tối. Đoàn người sắp đi vào.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Theo sử gia Procopius, cha bà là người nuôi gấu ở trường đua Constantinople. Lớn lên, bà làm diễn
+      viên, một nghề bị coi rẻ. Luật thời đó cấm người có địa vị cao cưới diễn viên. Phải có một luật
+      mới thì Justinian mới cưới được bà.
+    nguon:
+      - theodora
+  - loai: du-kien
+    chu: Justinian lên ngôi năm 527 và bà thành hoàng hậu. Ông gọi bà là người cùng bàn bạc việc nước.
+    nguon:
+      - theodora
+  - loai: giai-thoai
+    chu: Năm 532, dân nổi loạn đốt phá kinh thành. Vua định bỏ chạy. Procopius kể rằng Theodora đứng lên
+      nói bà thà chết khi còn mặc áo tím hoàng gia. Vua ở lại, và giữ được ngai. Nhiều nhà sử học cho
+      rằng bài nói đã được Procopius thêm thắt.
+    nguon:
+      - theodora
+  - loai: du-kien
+    chu: Bức khảm nằm trong một nhà thờ ở Ravenna, nước Ý. Đối diện bà, trên bức tường bên kia, là chồng
+      bà cùng đoàn tùy tùng. Cả hai chưa từng tới Ravenna.
+    nguon:
+      - san-vitale
+      - ravenna
+  - loai: du-kien
+    chu: Hơn một nghìn ba trăm năm sau, Gustav Klimt tới đây hai lần trong năm 1903 và mê những mảng vàng
+      này. Sau đó ông bước vào thời kỳ vàng của mình, có bức Nụ hôn.
+    nguon:
+      - ravenna
+
+yNghia:
+  - loai: dien-giai
+    chu: Vua và hoàng hậu có hào quang như thánh. Ý của bức khảm rất rõ, dù họ ở xa, họ vẫn cai trị nơi
+      này, và Chúa đứng về phía họ.
+    nguon:
+      - san-vitale
+  - loai: dien-giai
+    chu: Hai vợ chồng dâng bánh và rượu, hai thứ cốt lõi của thánh lễ. Nhờ tranh, họ như có mặt trong mọi
+      buổi lễ ở nhà thờ này.
+    nguon:
+      - ravenna
+
+kyThuatTrongTranh:
+  kham: Không có nét cọ nào. Gương mặt, ngọc trai, cả tấm rèm đều ghép từ những mẩu nhỏ nhiều màu. Phóng
+    to, bạn sẽ thấy mặt tranh lấm tấm như hạt.
+
+kyThuatGanDung:
+  - vang-la
+  - fresco
+
+cauHoiNhanh:
+  hoi: Trước khi làm hoàng hậu, Theodora làm nghề gì?
+  dung: Diễn viên
+  sai:
+    - Thợ khảm
+    - Nữ tu
+    - Người bán ngọc trai
+  giaiThich: Diễn viên thời đó bị coi rẻ tới mức phải có luật mới thì Justinian mới cưới được bà.
+
+nguon:
+  - id: san-vitale
+    ten: "Wikipedia: Basilica of San Vitale"
+    url: https://en.wikipedia.org/wiki/Basilica_of_San_Vitale
+  - id: ravenna
+    ten: "Ravenna Mosaici: Basilica of San Vitale"
+    url: https://www.ravennamosaici.it/en/basilica-of-san-vitale/
+  - id: theodora
+    ten: "Wikipedia: Theodora (wife of Justinian I)"
+    url: https://en.wikipedia.org/wiki/Theodora_(wife_of_Justinian_I)

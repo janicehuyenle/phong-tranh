@@ -1,0 +1,18 @@
+ten: Arnold Böcklin
+nam:
+  sinh: 1827
+  mat: 1901
+sinhTai: Basel, Thụy Sĩ
+
+tieuSu:
+  - loai: du-kien
+    chu: "Con một nhà buôn lụa. Ông sống nhiều năm ở Ý và mê thần thoại, biển, tàn tích cổ."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Lúc sống ông rất nổi tiếng, mất rồi thì bị chê là lỗi thời. Các họa sĩ như de Chirico và Dalí lại rất phục ông."
+    nguon: [wiki]
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Arnold Böcklin"
+    url: https://en.wikipedia.org/wiki/Arnold_B%C3%B6cklin

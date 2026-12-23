@@ -1,0 +1,123 @@
+ten: Inayat Khan hấp hối
+tenGoc: The Death of Inayat Khan
+ngonNguGoc: en
+hoaSi: balchand
+nam:
+  hienThi: "1618"
+  tu: 1618
+  den: 1618
+chatLieu: Màu nước đục và vàng trên giấy
+noiTrungBay: Thư viện Bodleian, Oxford, Anh
+
+truongPhai: mughal
+
+kyThuat:
+  - mau-nuoc-duc
+
+mauTuong: "#4a4348"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_%28Bod_MS._Ouseley_Add._171b_f._4r%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/a2/The_Death_of_Inayat_Khan_%28Bod_MS._Ouseley_Add._171b_f._4r%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người đàn ông gầy trơ xương ngồi tựa trên giường trắng, giữa những chiếc gối lớn. Áo ông mở, lộ rõ
+    từng chiếc xương sườn. Ông đội mũ xanh, nhìn thẳng ra trước, mắt trống rỗng.
+
+cauMoDau: Nhà vua nhìn người bề tôi sắp chết, rồi gọi họa sĩ tới.
+
+quanSat:
+  - hoi: Những chiếc gối làm bạn thấy người này thế nào?
+    goiY: So bề dày của gối với cánh tay ông.
+  - hoi: Ông đang nhìn gì?
+    goiY: Thử đoán, rồi xem ông có đang nhìn thật không.
+
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt
+    x: 37.5
+    y: 31
+    phong: 6
+    loi: Mắt trũng, má hóp. Ông vẫn cố giữ đầu thẳng, mắt nhìn về phía trước.
+  - id: xuong-suon
+    ten: Lồng ngực
+    x: 37.5
+    y: 44
+    phong: 5.5
+    loi: Đếm được từng chiếc xương sườn. Họa sĩ không né đi, cũng không làm quá lên.
+  - id: ban-tay
+    ten: Đôi bàn tay
+    x: 45
+    y: 52
+    phong: 6
+    loi: Hai bàn tay đặt hờ trên gối, ngón dài và khô. Không còn sức để nắm lấy thứ gì.
+  - id: nhung-chiec-lo
+    ten: Những chiếc lọ trên tường
+    x: 22
+    y: 9
+    phong: 6
+    timDuoc: false
+    loi: Hai hốc tường nhỏ bày lọ cổ dài. Căn phòng gần như trống, chỉ còn mấy vật im lặng này.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Inayat Khan là một trong những người hầu cận thân thiết của Jahangir, hoàng đế Mughal ở Ấn Độ. Ông
+      nghiện thuốc phiện và rượu, sức khỏe suy dần rồi đổ bệnh nặng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tháng 10 năm 1618, ông xin về nhà ở Agra. Vua muốn gặp ông trước khi đi, nên người ta khiêng ông tới
+      bằng kiệu. Vua sững sờ khi thấy ông gầy như vậy, và sai họa sĩ trong triều vẽ lại.
+    nguon:
+      - wiki
+      - oak
+  - loai: du-kien
+    chu: Vua khuyên ông cầu nguyện, tặng ông một nghìn rupee đi đường. Hôm sau ông mất. Vua tự tay ghi lại chuyện
+      này trong hồi ký.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Bức vẽ nháp vẫn còn, nay ở Bảo tàng Mỹ thuật Boston. Trên bức tranh màu có dòng chữ ghi đây là tác phẩm
+      của Balchand.
+    nguon:
+      - wiki
+
+yNghia:
+  - loai: dien-giai
+    chu: Kiệt sức tới đâu, ông vẫn ngồi thẳng và nhìn về phía trước, đúng phép của người đứng trước vua.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Tranh cung đình thường khoe chiến thắng và giàu sang. Bức này chỉ có một người yếu ớt và sự thật. Nhiều
+      người thấy ở đó vừa óc tò mò của nhà vua, vừa lòng thương của họa sĩ.
+    nguon:
+      - oak
+      - balchand
+
+kyThuatTrongTranh:
+  mau-nuoc-duc: Gối và quần là những mảng màu phẳng, kín. Còn da mặt, xương sườn, bàn tay thì vẽ bằng nét mảnh như
+    sợi tóc. Chỗ nào mong manh nhất lại được vẽ kỹ nhất.
+
+kyThuatGanDung:
+  - khoang-trong
+  - vang-la
+
+cauHoiNhanh:
+  hoi: Vì sao có bức tranh này?
+  dung: Vua sửng sốt trước vẻ gầy yếu của ông nên sai vẽ lại
+  sai:
+    - Gia đình ông đặt vẽ để thờ
+    - Thầy thuốc cần tranh để chữa bệnh
+    - Ông tự vẽ mình trước khi mất
+  giaiThich: Jahangir kể lại trong hồi ký. Ông vua này tò mò với mọi thứ, từ con vật lạ tới một con người đang lìa đời.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Death of Inayat Khan"
+    url: https://en.wikipedia.org/wiki/The_Death_of_Inayat_Khan
+  - id: balchand
+    ten: "Wikipedia: Balchand"
+    url: https://en.wikipedia.org/wiki/Balchand
+  - id: oak
+    ten: "Oak Lores: The Death of Inayat Khan"
+    url: https://oaklores.com/artwork/painting/the-death-of-inayat-khan-the-dying-inayat-khan/interpretation/2763

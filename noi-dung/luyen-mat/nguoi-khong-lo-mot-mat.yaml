@@ -1,0 +1,26 @@
+ten: "Người khổng lồ một mắt"
+tacGia: "Odilon Redon"
+nam: "khoảng 1898–1914"
+truongPhai: tuong-trung
+truongPhaiGanDung: [hau-an-tuong, bieu-hien]
+
+viSao:
+  - "Một con mắt khổng lồ nhô lên sau núi, chỉ có thể gặp trong mơ."
+  - "Thần thoại Hy Lạp, nhưng không kể rõ chuyện gì sắp xảy ra."
+  - "Màu tím, đỏ, xanh lấp lánh, không theo màu núi thật."
+luuY: "Polyphemus yêu nàng tiên Galatea. Anh ta trông rụt rè hơn là đáng sợ, chỉ dám nhìn trộm khi nàng ngủ. Năm vẽ chưa chắc, các nguồn ghi từ 1898 tới 1914."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops,_c._1914.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/b/be/Odilon_Redon_-_The_Cyclops%2C_c._1914.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Người khổng lồ có một con mắt to giữa mặt ló lên sau dãy núi. Bên dưới, một cô gái nhỏ khỏa thân nằm ngủ giữa sườn đồi đầy hoa."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Cyclops (Redon)"
+    url: https://en.wikipedia.org/wiki/The_Cyclops_(Redon)
+  - id: redon
+    ten: "Wikipedia: Odilon Redon"
+    url: https://en.wikipedia.org/wiki/Odilon_Redon

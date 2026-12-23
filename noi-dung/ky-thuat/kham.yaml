@@ -1,0 +1,17 @@
+ten: Khảm
+nghiaTen: Tiếng Anh gọi là "mosaic"
+giaiThich: Ghép hình từ những mẩu đá, thủy tinh hoặc gốm nhỏ, gắn lên lớp vữa. Mẩu vàng thường là thủy tinh có
+  dát vàng. Tranh khảm bền hơn tranh vẽ nhiều, nên có bức nghìn rưỡi năm vẫn còn rực.
+
+dauHieu:
+  - Nhìn gần thấy từng mẩu nhỏ xếp cạnh nhau
+  - Màu đổi từng nấc, không chuyển mịn như sơn
+  - Hay nằm trên tường, trần hoặc sàn
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Mosaic"
+    url: https://en.wikipedia.org/wiki/Mosaic
+  - id: san-vitale
+    ten: "Wikipedia: Basilica of San Vitale"
+    url: https://en.wikipedia.org/wiki/Basilica_of_San_Vitale

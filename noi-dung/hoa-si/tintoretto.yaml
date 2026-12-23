@@ -1,0 +1,18 @@
+ten: Tintoretto
+nam:
+  sinh: 1518
+  mat: 1594
+sinhTai: Venice, Ý
+
+tieuSu:
+  - loai: du-kien
+    chu: "Tên thật là Jacopo Robusti, con một người thợ nhuộm. Ông sống gần như cả đời ở Venice và nổi tiếng vì vẽ rất nhanh, nét rất bạo."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Ông từng ghi lên tường phòng mình câu này: nét vẽ của Michelangelo, màu của Titian. Con gái Marietta hồi nhỏ hay mặc đồ con trai theo cha đi làm, lớn lên cũng là họa sĩ có tiếng."
+    nguon: [wiki]
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Tintoretto"
+    url: https://en.wikipedia.org/wiki/Tintoretto

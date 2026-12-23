@@ -1,0 +1,25 @@
+ten: Tượng trưng
+thoiGian: Cuối thế kỷ 19 đến đầu thế kỷ 20, từ Pháp và Bỉ lan khắp châu Âu
+nam:
+  tu: 1864
+  den: 1914
+giaiThich: Bắt đầu từ thơ rồi lan sang tranh. Các họa sĩ này chán việc chép lại đời thường. Họ vẽ giấc mơ,
+  thần thoại, nỗi sợ, cái chết. Hình trong tranh không kể rõ một câu chuyện mà gợi ra một tâm trạng. Mỗi người
+  vẽ một kiểu, nên hãy nhìn đề tài trước, nét cọ sau.
+
+dauHieu:
+  - Cảnh như trong mơ, vừa thật vừa lạ
+  - Nhân vật thần thoại, thiên thần, sinh vật nửa người nửa thú
+  - Không khí lặng, bí ẩn, người trong tranh gần như đứng yên
+  - Xem xong vẫn còn câu hỏi, họa sĩ không giải thích
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Symbolism (movement)"
+    url: https://en.wikipedia.org/wiki/Symbolism_(movement)
+  - id: moreau
+    ten: "Wikipedia: Gustave Moreau"
+    url: https://en.wikipedia.org/wiki/Gustave_Moreau
+  - id: berlin
+    ten: "Bảo tàng Nhà nước Berlin: Die Toteninsel"
+    url: https://recherche.smb.museum/detail/967648

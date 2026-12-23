@@ -1,0 +1,19 @@
+ten: Nghệ nhân khảm ở Ravenna
+namChu: thế kỷ 6, không ghi tên
+voDanh: true
+
+tieuSu:
+  - loai: du-kien
+    chu: "Không ai ghi lại tên những người thợ đã ghép các bức khảm ở San Vitale. Người ta chỉ biết ông chủ ngân hàng Julius Argentarius bỏ tiền xây nhà thờ."
+    nguon: [san-vitale]
+  - loai: du-kien
+    chu: "Thế kỷ 6, Ravenna là thủ phủ của phần đất Ý thuộc Byzantine, và là trung tâm làm tranh khảm."
+    nguon: [kham]
+
+nguon:
+  - id: san-vitale
+    ten: "Wikipedia: Basilica of San Vitale"
+    url: https://en.wikipedia.org/wiki/Basilica_of_San_Vitale
+  - id: kham
+    ten: "Wikipedia: Mosaic"
+    url: https://en.wikipedia.org/wiki/Mosaic

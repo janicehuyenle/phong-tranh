@@ -1,0 +1,128 @@
+ten: Bắt cá trê bằng quả bầu
+tenGoc: 瓢鮎図
+ngonNguGoc: ja
+hoaSi: josetsu
+nam:
+  hienThi: khoảng 1415
+  tu: 1413
+  den: 1415
+chatLieu: Mực và màu nhạt trên giấy, tranh cuộn treo
+noiTrungBay: Chùa Taizō-in, Kyoto, Nhật Bản
+
+truongPhai: thuy-mac-nhat-ban
+
+kyThuat:
+  - thuy-mac
+  - khoang-trong
+
+mauTuong: "#4a443a"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Hy%C3%B4nen_zu_by_Josetsu.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/fb/Hy%C3%B4nen_zu_by_Josetsu.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh mực trên giấy ngả vàng. Một người đàn ông áo rách, chân trần, hai tay chìa quả bầu về phía
+    con cá trê đang bơi dưới suối. Bên trái có mấy cây trúc, phía xa là núi mờ trong sương.
+
+cauMoDau: Cầm một quả bầu trơn, làm sao bắt được con cá trê còn trơn hơn?
+
+quanSat:
+  - hoi: Người này cầm quả bầu có chắc không?
+    goiY: Nhìn kỹ các ngón tay.
+  - hoi: Bạn đếm được bao nhiêu thứ trơn, tròn hoặc uốn cong?
+    goiY: Cá, bầu, thân trúc, bờ suối...
+
+chiTiet:
+  - id: nguoi-bat-ca
+    ten: Người bắt cá
+    x: 47
+    y: 76
+    phong: 4.5
+    loi: Râu ria, áo rách, đứng cứng đờ. Giữa một cảnh toàn đường cong mềm, dáng gãy góc của ông trông
+      càng buồn cười.
+  - id: ca-tre
+    ten: Con cá trê
+    x: 57.5
+    y: 93
+    phong: 6
+    loi: Có râu, thân uốn hình chữ S. Nó thong thả bơi đi, không có vẻ gì lo lắng.
+  - id: qua-bau
+    ten: Quả bầu
+    x: 51
+    y: 76
+    phong: 8
+    loi: Quả bầu nằm hờ trên tay, như sắp tuột. Miệng bầu thì nhỏ hơn con cá nhiều.
+  - id: cay-truc
+    ten: Cây trúc
+    x: 11
+    y: 55
+    phong: 3
+    timDuoc: false
+    loi: Trung Quốc có câu "cá trê leo cây trúc", chỉ việc gần như không thể làm. Cây trúc ở đây có lẽ
+      nhắc tới câu đó.
+  - id: nui-xa
+    ten: Núi trong sương
+    x: 63
+    y: 36
+    phong: 3
+    loi: Vài vệt mực loãng đã thành núi. Chân núi tan vào sương.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Câu đố là của Ashikaga Yoshimochi, vị tướng quân đang cầm quyền ở Nhật. Ông sai Josetsu, một nhà
+      sư họa sĩ, vẽ nó ra.
+    nguon:
+      - kyoto
+      - wiki-ja
+  - loai: du-kien
+    chu: Rồi ông bảo các thiền sư giỏi nhất Kyoto trả lời. 31 vị làm 31 bài thơ, viết kín phần trên của
+      cuộn tranh. Ảnh trong app chỉ có phần hình ở dưới.
+    nguon:
+      - kyoto
+      - wiki
+  - loai: du-kien
+    chu: "Ban đầu đây là một tấm bình phong nhỏ đặt cạnh chỗ ngồi của tướng quân: một mặt là tranh, mặt kia
+      là thơ. Về sau người ta mới ghép lại thành tranh treo."
+    nguon:
+      - wiki-ja
+
+yNghia:
+  - loai: dien-giai
+    chu: Dĩ nhiên là không bắt được. Trong Thiền có những câu hỏi mà lý lẽ không giải nổi, gọi là công án.
+      Bức tranh giống một công án bằng hình, bắt bạn phải nghĩ theo lối khác.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Bảo tàng Kyoto thì nhắc rằng đừng nghiêm trang quá. Đây cũng là một trò đùa trí tuệ giữa tướng
+      quân và các nhà sư. Có lẽ ai cũng vừa làm thơ vừa nhịn cười.
+    nguon:
+      - kyoto
+
+kyThuatTrongTranh:
+  thuy-mac: Trúc vẽ bằng mực đậm, nét gọn. Núi chỉ là mực pha loãng. Cùng một thứ mực mà có gần, có xa.
+  khoang-trong: Người, cá và trúc dồn xuống phía dưới. Phần lớn mặt giấy để trống, thành nước, sương và trời.
+
+kyThuatGanDung:
+  - muc-mau-nhat
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Phần trên của cuộn tranh, không có trong ảnh này, chứa gì?
+  dung: 31 bài thơ trả lời câu đố
+  sai:
+    - Chân dung tướng quân Yoshimochi
+    - Bản đồ chùa Taizō-in
+    - Công thức nấu cá trê
+  giaiThich: Mỗi thiền sư viết một bài, bài sau nối ý bài trước. Hiếm có bức tranh nào mang nhiều thơ đến vậy.
+
+nguon:
+  - id: kyoto
+    ten: "Bảo tàng Quốc gia Kyoto: Catching a Catfish with a Gourd"
+    url: https://www.kyohaku.go.jp/eng/learn/home/dictio/kaiga/fushigi/
+  - id: wiki
+    ten: "Wikipedia: Catching a catfish with a gourd"
+    url: https://en.wikipedia.org/wiki/Catching_a_catfish_with_a_gourd
+  - id: wiki-ja
+    ten: "Wikipedia tiếng Nhật: 瓢鮎図"
+    url: https://ja.wikipedia.org/wiki/%E7%93%A2%E9%AE%8E%E5%9B%B3

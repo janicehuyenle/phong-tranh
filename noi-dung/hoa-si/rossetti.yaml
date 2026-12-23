@@ -1,0 +1,21 @@
+ten: Dante Gabriel Rossetti
+nam:
+  sinh: 1828
+  mat: 1882
+sinhTai: London, Anh
+
+tieuSu:
+  - loai: du-kien
+    chu: "Con một học giả người Ý sống lưu vong ở London. Ông vừa vẽ vừa làm thơ. Em gái ông là nhà thơ Christina Rossetti."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Ông là một trong những người lập ra nhóm Tiền Raphael năm 1848, cùng Millais và Hunt."
+    nguon: [nhom]
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Dante Gabriel Rossetti"
+    url: https://en.wikipedia.org/wiki/Dante_Gabriel_Rossetti
+  - id: nhom
+    ten: "Wikipedia: Pre-Raphaelite Brotherhood"
+    url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood

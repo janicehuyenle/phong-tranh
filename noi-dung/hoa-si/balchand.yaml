@@ -1,0 +1,15 @@
+ten: Balchand
+namChu: hoạt động khoảng 1595–1650
+
+tieuSu:
+  - loai: du-kien
+    chu: "Họa sĩ cung đình Mughal, người theo đạo Hindu. Anh em của ông, Payag, cũng là họa sĩ có tiếng."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Ông được nhớ tới vì vẽ người rất thật và đầy cảm thông."
+    nguon: [wiki]
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Balchand"
+    url: https://en.wikipedia.org/wiki/Balchand

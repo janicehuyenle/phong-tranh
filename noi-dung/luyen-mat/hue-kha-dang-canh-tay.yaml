@@ -1,0 +1,26 @@
+ten: "Huệ Khả dâng cánh tay cho Đạt Ma"
+tacGia: "Sesshū Tōyō"
+nam: "1496"
+truongPhai: thuy-mac-nhat-ban
+truongPhaiGanDung: [son-thuy]
+
+viSao:
+  - "Gần như chỉ có mực đen trên giấy."
+  - "Áo Đạt Ma chỉ vài nét to, nhạt. Vách đá thì gân guốc, nét gãy."
+  - "Chuyện về Thiền, vẽ căng mà kiệm lời."
+luuY: "Huệ Khả xin làm học trò, bị từ chối, nên tự chặt cánh tay trái để tỏ lòng quyết tâm. Đạt Ma ngồi quay mặt vào vách đá. Sesshū vẽ bức này năm 77 tuổi."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Bodhidharma.and.Huike-Sesshu.Toyo.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/40/Bodhidharma.and.Huike-Sesshu.Toyo.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Tranh mực. Một nhà sư râu rậm trùm áo trắng ngồi thiền trước vách hang đá. Ở góc dưới bên trái, một nhà sư khác cúi mình, tay nâng cánh tay đã đứt."
+
+nguon:
+  - id: kyoto
+    ten: "Bảo tàng Quốc gia Kyoto: Huike Offering His Arm to Bodhidharma"
+    url: https://www.kyohaku.go.jp/eng/collection/meihin/suibokuga/item06/
+  - id: wiki-ja
+    ten: "Wikipedia tiếng Nhật: 慧可断臂図"
+    url: https://ja.wikipedia.org/wiki/%E6%85%A7%E5%8F%AF%E6%96%AD%E8%87%82%E5%9B%B3

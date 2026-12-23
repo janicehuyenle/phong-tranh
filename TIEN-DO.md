@@ -7,9 +7,9 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Đang ở đâu
 
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
-- Giai đoạn 5 (thêm nội dung) đã viết xong 6 đợt. Cả 6 đợt đã lên mạng.
-- Đợt 7: chủ dự án đã duyệt danh sách ngày 23/12/2026, **chưa viết bài**.
-- App có 70 bài học, 114 tranh luyện mắt, 26 trường phái, 20 kỹ thuật và 25 cặp so sánh.
+- Giai đoạn 5 (thêm nội dung) đã viết xong 7 đợt. Đợt 1–6 đã lên mạng.
+- Đợt 7: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+- App có 80 bài học, 122 tranh luyện mắt, 27 trường phái, 22 kỹ thuật và 26 cặp so sánh (tính cả đợt 7).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -23,8 +23,8 @@ App: https://janicehuyenle.github.io/phong-tranh/
 
 - Bản vẽ 3 phương án: https://claude.ai/artifact/GB8UY6AEQuuUK1LAti83j5 (hai phương án không chọn: Tạp chí nghệ thuật, Bản khắc Đông Hồ).
 - Trang chính luôn nền tối, kể cả khi app ở chế độ sáng. Các trang khác giữ nguyên màu cũ.
-- Lưới 70 bức ở trang chính đã bỏ vì trùng với Khám phá. Thay bằng 70 ô cửa (học xong thì sáng) và 6 bức kế tiếp.
-- Ảnh trang chính được cắt quanh chi tiết đầu tiên của bài. Bức nào cắt xấu thì ghi `chiTietTrangChinh: <id chi tiết>` trong file nội dung (đang dùng cho Ba Ngôi, Tắm cho bé).
+- Lưới 70 bức ở trang chính đã bỏ vì trùng với Khám phá. Thay bằng các ô cửa, mỗi bài học một ô (học xong thì sáng) và 6 bức kế tiếp.
+- Ảnh trang chính được cắt quanh chi tiết đầu tiên của bài. Bức nào cắt xấu thì ghi `chiTietTrangChinh: <id chi tiết>` trong file nội dung (đang dùng cho Ba Ngôi, Tắm cho bé, Rustam ngủ).
 - Có một câu đố ngay trên trang chính (`src/man-hinh/CauDo.tsx`), ghép từ phương án Tạp chí nghệ thuật. Đây là thẻ ôn thật: trả lời xong được lưu và trừ vào số thẻ của ngày. Đúng thì tính là "Nhớ", sai thì ôn lại hôm sau. Muốn tự chọn mức nhớ thì vào trang Ôn tập.
 
 ### Các kiểu câu hỏi ôn tập
@@ -71,7 +71,8 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 ## Việc còn lại
 
 1. Chủ dự án thử Ghép đôi và Tìm trong tranh. Đồng ý thì đưa cả ba trò lên mạng. Trò còn lại đã đề xuất: Dòng thời gian.
-2. Viết đợt 7 theo danh sách đã duyệt (xem mục "Đợt 7" bên dưới).
+2. Chủ dự án thử đợt 7. Đồng ý thì đưa lên mạng cùng ba trò chơi.
+3. Nếu muốn thêm đợt 8: đề xuất danh sách mới để duyệt trước.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -87,9 +88,12 @@ Còn yếu: câu nhật ký năm 1900 (Tự họa với cành hoa trà) mới th
 
 ### Ảnh gốc nhỏ
 
-Các ảnh này rộng từ 1.100 điểm trở xuống nên phóng to sẽ mềm. Nếu tìm được ảnh tốt hơn, đúng giấy phép, thì thay và tăng số trong `KHO_ANH`.
+Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu tìm được ảnh tốt hơn, đúng giấy phép, thì thay và tăng số trong `KHO_ANH`.
 
 - Thầy đồ Cóc: 1024 × 639 (bài học)
+- Tháp đỏ: 1000 × 1256 (bài học)
+- Bình văn: 1212 × 818 (bài học, tranh sẫm và nứt)
+- Bữa tiệc ly của Tintoretto: 1337 × 850 (bài học)
 - Chim trên cành khô: 1024 × 3406 (luyện mắt)
 - Đàn lợn: 640 × 458 (luyện mắt)
 - Sáu quả hồng: 593 × 558 (luyện mắt)
@@ -98,55 +102,25 @@ Các ảnh này rộng từ 1.100 điểm trở xuống nên phóng to sẽ mề
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt.
 
-## Đợt 7: danh sách đã duyệt, chưa viết bài
+## Thay đổi so với danh sách đợt 7 đã duyệt
 
-Chủ dự án duyệt cả danh sách ngày 23/12/2026. Viết xong thì chuyển các bức này xuống bảng "Danh sách tranh đã duyệt".
+Không đổi bức nào. Chỉ sửa ảnh và năm theo nguồn đã đọc:
 
-### 10 bài học
+- Bữa tiệc ly (Tintoretto): dùng ảnh khác của cùng bức tranh (Web Gallery of Art, số 22649), vì ảnh cũ chụp từ sách, có vệt gáy sách ngay cạnh Chúa Jesus. Ảnh mới sạch hơn nhưng nhỏ hơn.
+- Người khổng lồ một mắt: ghi "khoảng 1898–1914" vì các nguồn ghi khác nhau.
+- Bình văn: ghi "khoảng 1898–1905" vì các nguồn ghi khác nhau.
+- Lộ trình xếp xen kẽ thời kỳ và vùng đất. Ba bài nói về cái chết (Inayat Khan, Beata Beatrix, Đảo người chết) nằm xa nhau.
+- Trường phái mới Tượng trưng, cặp so sánh Ấn tượng và Tượng trưng, kỹ thuật mới Khảm và Chấm màu.
+- `truongPhaiGanDung` của tranh cũ: thêm Tượng trưng cho Proserpine, Tiểu thư xứ Shalott, Bích họa Beethoven, Cơn ác mộng, Thị kiến sau bài giảng.
+- `kyThuatGanDung` của bài cũ: thêm Chấm màu cho Đêm đầy sao, Núi Sainte-Victoire, Ấn tượng mặt trời mọc, Tắm cho bé, Chân dung Pablo Picasso; thêm Khảm cho Nụ hôn, Judith I.
+- Mốc thời kỳ đầu tiên lùi từ năm 900 về 500.
+- Dự phòng Nữ công tước de Broglie (Ingres, [The Met](https://www.metmuseum.org/art/collection/search/459106), CC0) chưa dùng.
 
-| # | Tranh | Tác giả | Năm (cần đọc nguồn lại) | Trường phái | Nguồn ảnh | Giấy phép |
-|---|---|---|---|---|---|---|
-| 1 | Hoàng hậu Theodora | Không rõ tác giả | khoảng 547 | Byzantine | [Commons](https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_006.jpg) | Public domain |
-| 2 | Bắt cá trê bằng quả bầu | Josetsu | khoảng 1415 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:Hyônen_zu_by_Josetsu.jpg) | Public domain |
-| 3 | Rustam ngủ, ngựa Rakhsh đánh sư tử | Sultan Muhammad (được cho là) | khoảng 1515–1522 | Tiểu họa Ba Tư | [Commons](https://commons.wikimedia.org/wiki/File:Sleeping_Rustam.jpg) | Public domain |
-| 4 | Bữa tiệc ly (Tintoretto) | Tintoretto | 1592–1594 | Kiểu cách | [Commons](https://commons.wikimedia.org/wiki/File:Tintoretto,_Jacopo_-_Ultima_cena_-_San_Giorgio_Maggiore.jpg) | Public domain |
-| 5 | Inayat Khan hấp hối | Balchand | 1618 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_%28Bod_MS._Ouseley_Add._171b_f._4r%29.jpg) | Public domain |
-| 6 | Beata Beatrix | Dante Gabriel Rossetti | khoảng 1864–1870 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Beata_Beatrix_-_Google_Art_Project.jpg) | Public domain |
-| 7 | Đảo người chết | Arnold Böcklin | 1883 (bản thứ ba, Berlin) | **Tượng trưng (mới)** | [Commons](https://commons.wikimedia.org/wiki/File:Arnold_Böcklin_-_Die_Toteninsel_III_%28Alte_Nationalgalerie,_Berlin%29.jpg) | Public domain |
-| 8 | Rạp xiếc | Georges Seurat | 1891 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg) | Public domain |
-| 9 | Bình văn | Lê Văn Miến (còn ghi Lê Huy Miến) | khoảng 1898–1905 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Binh_van_%28Le_Huy_Mien%29.jpg) | Public domain |
-| 10 | Champ de Mars: Tháp đỏ | Robert Delaunay | 1911, sửa đến 1923 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Delaunay_ChampDeMars.jpg) | Public domain |
+Không ghi kích thước vì chưa thấy ở nguồn đọc được: Theodora, Rustam, Inayat Khan, Beata Beatrix, Bình văn, Tháp đỏ. Bắt cá trê cũng không ghi, vì số đo tìm được tính cả phần thơ phía trên.
 
-### 8 tranh luyện mắt
+Nguồn còn yếu: phần lớn dựa vào Wikipedia. Trang của Bảo tàng Anh, MFA Boston, The Met, Orsay, Art Institute of Chicago, Kröller-Müller và VMFA không đọc tự động được. Balchand có dùng blog Oak Lores. Bài Bình văn trên báo Nhân Dân không lấy được phần chữ nên không ghi làm nguồn.
 
-| # | Tranh | Tác giả | Năm (cần đọc nguồn lại) | Trường phái | Nguồn ảnh | Giấy phép |
-|---|---|---|---|---|---|---|
-| 1 | Oedipus và Nhân sư | Gustave Moreau | 1864 | Tượng trưng | [The Met](https://www.metmuseum.org/art/collection/search/437153) | CC0 |
-| 2 | Người khổng lồ một mắt | Odilon Redon | khoảng 1914 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops,_c._1914.jpg) | Public domain |
-| 3 | Vuốt ve | Fernand Khnopff | 1896 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Fernand_Khnopff_-_Caresses_-_Google_Art_Project.jpg) | Public domain |
-| 4 | Thiên thần bị thương | Hugo Simberg | 1903 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:The_Wounded_Angel_-_Hugo_Simberg.jpg) | Public domain |
-| 5 | Lâu đài Giáo hoàng ở Avignon | Paul Signac | 1909 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Paul_Signac_Palais_des_Papes_Avignon.jpg) | Public domain |
-| 6 | Huệ Khả dâng cánh tay cho Đạt Ma | Sesshū Tōyō | 1496 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:Bodhidharma.and.Huike-Sesshu.Toyo.jpg) | Public domain |
-| 7 | Cornelia, mẹ của anh em Gracchus | Angelica Kauffmann | 1785 | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:Kauffmann_Cornelia_mater_Gracchorum.jpg) | Public domain |
-| 8 | Bài học đàn banjo | Henry Ossawa Tanner | 1893 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner,_The_Banjo_Lesson_%28darker%29.jpg) | Public domain |
-
-Dự phòng: Nữ công tước de Broglie (Ingres, 1851–1853, Tân cổ điển), [The Met](https://www.metmuseum.org/art/collection/search/459106), CC0.
-
-### Việc phải làm kèm đợt 7
-
-- Trường phái mới **Tượng trưng**, kèm cặp so sánh với Ấn tượng. Xem lại `truongPhaiGanDung` của tranh cũ.
-- Hai kỹ thuật mới: **khảm** (Theodora) và **chấm màu** (Rạp xiếc). Xem lại `kyThuatGanDung` của bài cũ.
-- `noi-dung/thoi-ky.yaml`: lùi mốc đầu từ năm 900 về 500 để có chỗ cho Theodora.
-- Bài 5, 6, 7 đều nói về cái chết: xếp xa nhau trong lộ trình.
-- Id của Bữa tiệc ly (Tintoretto) phải khác `bua-tiec-ly` của Leonardo; tên hiển thị cũng nên phân biệt.
-
-### Ghi chú khi tra ảnh và nguồn
-
-- Ảnh nhỏ: Bình văn 1212 × 818 (tranh sẫm, nứt), Tháp đỏ 1000 × 1256.
-- Theodora: phần lớn ảnh trên Commons là CC BY-SA, không dùng được. Ảnh đã chọn (2024 × 1494) là Public domain. `Meister_von_San_Vitale_in_Ravenna_009.jpg` chụp cận một bàn tay, hợp để minh họa kỹ thuật khảm.
-- Bình văn: báo Nhân Dân ghi 1898–1905, Tạp chí Giáo dục Nghệ thuật ghi 1898.
-- Nguồn mới tìm thấy qua tìm kiếm, **chưa mở ra đọc**: [Bình văn, Nhân Dân](https://nhandan.vn/noi-lo-tuoi-tho-son-dau-post544961.html), [Bình văn, Tạp chí Giáo dục Nghệ thuật](https://vjol.info.vn/tcgiaoducnghethuat/article/download/79924/68014), [Inayat Khan, MFA Boston](https://www.mfa.org/collections/object/dying-inayat-khan-148532), [Bắt cá trê, Bảo tàng Quốc gia Kyoto](https://www.kyohaku.go.jp/eng/learn/home/dictio/kaiga/fushigi/), [Rustam, Bảo tàng Anh](https://www.britishmuseum.org/collection/object/W_1948-1211-0-23).
-- Commons hay báo "search too busy" khi tìm kiếm: chờ rồi thử lại, kết quả trống không có nghĩa là thiếu ảnh. API của Art Institute of Chicago chặn đọc tự động.
+Ảnh Theodora trên Commons phần lớn là CC BY-SA, không dùng được; chỉ dùng bản Public domain đã chọn.
 
 ## Thay đổi so với danh sách đợt 6 đã duyệt
 
@@ -267,9 +241,9 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 184 bức: 166 ảnh Public domain, 18 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 202 bức: 183 ảnh Public domain, 19 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
-## Bài học (70 bức, xếp theo lộ trình)
+## Bài học (80 bức, xếp theo lộ trình)
 
 ### Bức mẫu, giai đoạn 1 (10 bức)
 
@@ -376,7 +350,22 @@ Tổng cộng 184 bức: 166 ảnh Public domain, 18 ảnh CC0. Giấy phép ghi
 | 9 | Bò vàng<br>`bo-vang` | Franz Marc | 1911 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Marc_die-gelbe-kuh.jpg) | Public domain |
 | 10 | Chúng ta từ đâu đến? Chúng ta là gì? Chúng ta đi về đâu?<br>`chung-ta-tu-dau-den` | Paul Gauguin | 1897–1898 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg) | Public domain |
 
-## Tranh luyện mắt (114 bức)
+### Giai đoạn 5, đợt 7 (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Hoàng hậu Theodora<br>`hoang-hau-theodora` | Nghệ nhân khảm ở Ravenna | khoảng 547 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Meister_von_San_Vitale_in_Ravenna_006.jpg) | Public domain |
+| 2 | Inayat Khan hấp hối<br>`inayat-khan-hap-hoi` | Balchand | 1618 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:The_Death_of_Inayat_Khan_%28Bod_MS._Ouseley_Add._171b_f._4r%29.jpg) | Public domain |
+| 3 | Rạp xiếc<br>`rap-xiec` | Georges Seurat | 1890–1891, chưa xong | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Georges_Seurat_-_The_Circus_-_Google_Art_Project.jpg) | Public domain |
+| 4 | Bắt cá trê bằng quả bầu<br>`bat-ca-tre-bang-qua-bau` | Josetsu | khoảng 1415 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:Hy%C3%B4nen_zu_by_Josetsu.jpg) | Public domain |
+| 5 | Beata Beatrix<br>`beata-beatrix` | Dante Gabriel Rossetti | khoảng 1864–1870 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Beata_Beatrix_-_Google_Art_Project.jpg) | Public domain |
+| 6 | Champ de Mars: Tháp đỏ<br>`thap-do` | Robert Delaunay | 1911, sửa lại trước 1923 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Delaunay_ChampDeMars.jpg) | Public domain |
+| 7 | Rustam ngủ, ngựa Rakhsh đánh sư tử<br>`rustam-ngu` | Sultan Muhammad (được cho là) | khoảng 1515–1522 | Tiểu họa Ba Tư | [Commons](https://commons.wikimedia.org/wiki/File:Sleeping_Rustam.jpg) | Public domain |
+| 8 | Bữa tiệc ly (Tintoretto)<br>`bua-tiec-ly-tintoretto` | Tintoretto | 1592–1594 | Kiểu cách (Mannerism) | [Commons](https://commons.wikimedia.org/wiki/File:Jacopo_Tintoretto_-_The_Last_Supper_-_WGA22649.jpg) | Public domain |
+| 9 | Bình văn<br>`binh-van` | Lê Văn Miến | khoảng 1898–1905 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Binh_van_%28Le_Huy_Mien%29.jpg) | Public domain |
+| 10 | Đảo người chết<br>`dao-nguoi-chet` | Arnold Böcklin | 1883 (bản thứ ba) | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_%28Alte_Nationalgalerie,_Berlin%29.jpg) | Public domain |
+
+## Tranh luyện mắt (122 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -528,3 +517,16 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 8 | Tranh khảm Deesis ở Hagia Sophia<br>`deesis-hagia-sophia` | Không rõ tác giả | khoảng 1261 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Deesis_mosaic_Hagia_Sophia.jpg) | Public domain |
 | 9 | Dòng hải lưu Gulf Stream<br>`dong-hai-luu-gulf-stream` | Winslow Homer | 1899, sửa thêm đến 1906 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:The_Gulf_Stream_MET_DP140858.jpg) | CC0 |
 | 10 | Samson và Delilah<br>`samson-va-delilah` | Peter Paul Rubens | khoảng 1609–1610 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:Samson_and_Delilah_by_Rubens.jpg) | Public domain |
+
+### Giai đoạn 5, đợt 7 (8 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Oedipus và Nhân sư<br>`oedipus-va-nhan-su` | Gustave Moreau | 1864 | Tượng trưng | [The Met](https://www.metmuseum.org/art/collection/search/437153) | CC0 |
+| 2 | Người khổng lồ một mắt<br>`nguoi-khong-lo-mot-mat` | Odilon Redon | khoảng 1898–1914 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_The_Cyclops,_c._1914.jpg) | Public domain |
+| 3 | Vuốt ve<br>`vuot-ve` | Fernand Khnopff | 1896 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Fernand_Khnopff_-_Caresses_-_Google_Art_Project.jpg) | Public domain |
+| 4 | Thiên thần bị thương<br>`thien-than-bi-thuong` | Hugo Simberg | 1903 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:The_Wounded_Angel_-_Hugo_Simberg.jpg) | Public domain |
+| 5 | Lâu đài Giáo hoàng ở Avignon<br>`lau-dai-giao-hoang-avignon` | Paul Signac | 1909 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Paul_Signac_Palais_des_Papes_Avignon.jpg) | Public domain |
+| 6 | Huệ Khả dâng cánh tay cho Đạt Ma<br>`hue-kha-dang-canh-tay` | Sesshū Tōyō | 1496 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:Bodhidharma.and.Huike-Sesshu.Toyo.jpg) | Public domain |
+| 7 | Cornelia, mẹ của anh em Gracchus<br>`cornelia-me-anh-em-gracchus` | Angelica Kauffmann | 1785 | Tân cổ điển | [Commons](https://commons.wikimedia.org/wiki/File:Kauffmann_Cornelia_mater_Gracchorum.jpg) | Public domain |
+| 8 | Bài học đàn banjo<br>`bai-hoc-dan-banjo` | Henry Ossawa Tanner | 1893 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Henry_Ossawa_Tanner,_The_Banjo_Lesson_%28darker%29.jpg) | Public domain |

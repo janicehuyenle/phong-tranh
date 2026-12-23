@@ -1,0 +1,26 @@
+ten: "Cornelia, mẹ của anh em Gracchus"
+tacGia: "Angelica Kauffmann"
+nam: "1785"
+truongPhai: tan-co-dien
+truongPhaiGanDung: [rococo]
+
+viSao:
+  - "Người La Mã xưa, áo dài, cột đá lớn."
+  - "Nhân vật đứng dàn hàng như trên sân khấu, cử chỉ rõ ràng."
+  - "Tranh dạy một bài học về đức tính."
+luuY: "Bà khách khoe nữ trang và hỏi Cornelia có gì. Cornelia chỉ vào các con mình, đó là châu báu của bà. Kauffmann là một trong hai phụ nữ có mặt trong nhóm lập ra Viện Hàn lâm Hoàng gia Anh."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Kauffmann_Cornelia_mater_Gracchorum.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/42/Kauffmann_Cornelia_mater_Gracchorum.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Giữa những cột đá, một phụ nữ áo trắng khăn vàng đưa tay chỉ về phía hai cậu bé. Bên phải, một bà áo đỏ ngồi, tay cầm chuỗi nữ trang, cạnh một bé gái."
+
+nguon:
+  - id: kauffman
+    ten: "Wikipedia: Angelica Kauffman"
+    url: https://en.wikipedia.org/wiki/Angelica_Kauffman
+  - id: cornelia
+    ten: "Wikipedia: Cornelia (mother of the Gracchi)"
+    url: https://en.wikipedia.org/wiki/Cornelia_(mother_of_the_Gracchi)

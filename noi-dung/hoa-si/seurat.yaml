@@ -1,0 +1,18 @@
+ten: Georges Seurat
+nam:
+  sinh: 1859
+  mat: 1891
+sinhTai: Paris, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: "Ông nghĩ ra cách vẽ bằng chấm màu nhỏ. Bức Chiều Chủ nhật trên đảo Grande Jatte mất hai năm và khoảng 60 bản phác."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Ông kín tiếng tới mức giấu mọi người chuyện mình có bạn gái và con trai. Ông mất năm 31 tuổi."
+    nguon: [wiki]
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Georges Seurat"
+    url: https://en.wikipedia.org/wiki/Georges_Seurat

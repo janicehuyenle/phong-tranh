@@ -1,0 +1,29 @@
+ten: "Vuốt ve"
+tacGia: "Fernand Khnopff"
+nam: "1896"
+truongPhai: tuong-trung
+truongPhaiGanDung: [tien-raphael, ly-khai]
+
+viSao:
+  - "Đầu người, mình báo đốm, áp má vào một chàng trai. Không ai giải thích vì sao."
+  - "Nét vẽ mịn, cảnh vật vắng và lặng."
+  - "Nền có cột xanh và những dòng chữ lạ, như một câu đố."
+luuY: "Khnopff vẽ theo ý riêng của mình chuyện Oedipus và Nhân sư, sau bức của Moreau hơn ba mươi năm. Ông thân với các họa sĩ Tiền Raphael và từng làm Klimt mê, nên dễ nhầm với cả hai phái."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Fernand_Khnopff_-_Caresses_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Fernand_Khnopff_-_Caresses_-_Google_Art_Project.jpg/3840px-Fernand_Khnopff_-_Caresses_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Tranh ngang rất dài. Bên trái, một chàng trai cởi trần cầm gậy đứng áp má với một sinh vật đầu phụ nữ, mình báo đốm nằm dài. Phía sau là đồng đất đỏ và hai cây cột xanh."
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Caress of the Sphinx"
+    url: https://en.wikipedia.org/wiki/Caress_of_the_Sphinx
+  - id: khnopff
+    ten: "Wikipedia: Fernand Khnopff"
+    url: https://en.wikipedia.org/wiki/Fernand_Khnopff
+  - id: eclectic
+    ten: "The Eclectic Light Company: In memoriam Fernand Khnopff"
+    url: https://eclecticlight.co/2021/11/16/in-memoriam-fernand-khnopff/

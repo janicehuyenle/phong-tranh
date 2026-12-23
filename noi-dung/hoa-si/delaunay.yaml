@@ -1,0 +1,18 @@
+ten: Robert Delaunay
+nam:
+  sinh: 1885
+  mat: 1941
+sinhTai: Paris, Pháp
+
+tieuSu:
+  - loai: du-kien
+    chu: "Thi trượt, ông nói với gia đình là muốn làm họa sĩ, và được cho đi học vẽ trang trí. Ban đầu ông vẽ bằng những ô màu lớn như gạch khảm."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Ông cưới họa sĩ Sonia Terk năm 1910. Với ông, màu sắc tự nó đã đủ sức nói, không cần đồ vật. Franz Marc và nhiều họa sĩ khác chịu ảnh hưởng của ông."
+    nguon: [wiki]
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Robert Delaunay"
+    url: https://en.wikipedia.org/wiki/Robert_Delaunay

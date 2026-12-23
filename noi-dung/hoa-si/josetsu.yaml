@@ -1,0 +1,18 @@
+ten: Josetsu
+namChu: hoạt động đầu thế kỷ 15
+
+tieuSu:
+  - loai: du-kien
+    chu: "Một nhà sư họa sĩ ở Kyoto, thuộc lớp người Nhật đầu tiên vẽ tranh mực theo lối Trung Quốc. Có nguồn ghi ông sinh ở Trung Quốc rồi sang Nhật."
+    nguon: [wiki, bat-ca]
+  - loai: du-kien
+    chu: "Có lẽ ông là thầy của Shūbun, một họa sĩ tranh mực nổi tiếng khác. Ngoài ra người ta biết rất ít về đời ông."
+    nguon: [wiki]
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Josetsu"
+    url: https://en.wikipedia.org/wiki/Josetsu
+  - id: bat-ca
+    ten: "Wikipedia: Catching a catfish with a gourd"
+    url: https://en.wikipedia.org/wiki/Catching_a_catfish_with_a_gourd

@@ -1,0 +1,26 @@
+ten: "Lâu đài Giáo hoàng ở Avignon"
+tacGia: "Paul Signac"
+nam: "1909"
+truongPhai: hau-an-tuong
+truongPhaiGanDung: [an-tuong, bieu-hien]
+
+viSao:
+  - "Cả tranh ghép từ những nét màu nhỏ, đều như gạch khảm."
+  - "Màu đặt cạnh nhau, không trộn, để mắt người xem tự trộn."
+  - "Trời hồng, xanh lá, tím, rực hơn đời thật."
+luuY: "Cũng có trời, có nước, có ánh chiều như tranh Ấn tượng. Khác ở chỗ nét cọ ở đây xếp có trật tự. Signac là bạn của Seurat và tiếp tục lối vẽ này sau khi Seurat mất."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Paul_Signac_Palais_des_Papes_Avignon.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Paul_Signac_Palais_des_Papes_Avignon.jpg/3840px-Paul_Signac_Palais_des_Papes_Avignon.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Tòa lâu đài nhiều tháp màu cam hồng bên sông, trời hồng, vàng và xanh. Mặt nước xanh lam lấp lánh. Tất cả vẽ bằng những nét màu nhỏ rời nhau."
+
+nguon:
+  - id: signac
+    ten: "Wikipedia: Paul Signac"
+    url: https://en.wikipedia.org/wiki/Paul_Signac
+  - id: cham-mau
+    ten: "Wikipedia: Pointillism"
+    url: https://en.wikipedia.org/wiki/Pointillism

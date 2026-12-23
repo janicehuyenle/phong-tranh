@@ -1,0 +1,139 @@
+ten: Beata Beatrix
+tenGoc: Beata Beatrix
+ngonNguGoc: la
+hoaSi: rossetti
+nam:
+  hienThi: khoảng 1864–1870
+  tu: 1864
+  den: 1870
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Tate Britain, London
+
+truongPhai: tien-raphael
+
+kyThuat:
+  - sfumato
+
+mauTuong: "#2c2a17"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Dante_Gabriel_Rossetti_-_Beata_Beatrix_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Dante_Gabriel_Rossetti_-_Beata_Beatrix_-_Google_Art_Project.jpg/3840px-Dante_Gabriel_Rossetti_-_Beata_Beatrix_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một phụ nữ tóc đỏ, áo xanh lá, ngửa mặt, nhắm mắt, hai tay mở trên lòng. Một con chim đỏ thả bông hoa
+    nhạt màu xuống tay cô. Phía sau mờ sương có hai bóng người và một chiếc đồng hồ mặt trời.
+
+cauMoDau: Người vợ đã mất. Ông vẽ cô trong vai một người yêu khác, cũng đã mất.
+
+quanSat:
+  - hoi: Cô đang ngủ, đang cầu nguyện hay đang rời đi?
+    goiY: Nhìn mắt, môi, rồi nhìn hai bàn tay.
+  - hoi: Ánh sáng tới từ đâu?
+    goiY: Xem viền tóc.
+
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt
+    x: 56
+    y: 21
+    phong: 3
+    loi: Mắt nhắm, môi hé, mặt chìm trong bóng. Chỉ viền tóc là rực lên, gần như vòng hào quang.
+  - id: chim-do
+    ten: Con chim đỏ
+    x: 76
+    y: 68
+    phong: 2.6
+    loi: Chim bồ câu, sứ giả của tình yêu, có vòng sáng mảnh trên đầu. Nó mang tới một bông anh túc trắng, loài hoa
+      của giấc ngủ và cái chết.
+  - id: dong-ho
+    ten: Đồng hồ mặt trời
+    x: 78
+    y: 43
+    phong: 3
+    loi: Bóng kim chỉ số chín. Trong sách của Dante, số chín gắn với Beatrice và giờ cô qua đời.
+  - id: than-tinh-yeu
+    ten: Bóng người áo đỏ
+    x: 11
+    y: 19
+    phong: 3
+    loi: Đây là Tình yêu trong hình người. Tay cầm một ngọn lửa nhỏ.
+  - id: dante
+    ten: Bóng người áo sẫm
+    x: 83
+    y: 20
+    phong: 3
+    loi: Nhà thơ Dante đứng ở phía đối diện, nhìn sang Tình yêu. Ông mờ như sắp tan.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Dante Alighieri là nhà thơ Ý sống hơn bảy trăm năm trước. Ông yêu Beatrice từ xa, và viết cả một cuốn sách
+      về cô, Cuộc đời mới. Beatrice mất khi còn rất trẻ.
+    nguon:
+      - dailyart
+      - wiki
+  - loai: du-kien
+    chu: Họa sĩ mang đúng tên nhà thơ ấy, Dante Gabriel Rossetti. Từ trẻ ông đã dịch Cuộc đời mới sang tiếng Anh.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Người mẫu là vợ ông, Elizabeth Siddal. Bạn đã gặp cô rồi, cô từng nằm trong bồn tắm cho Millais vẽ Ophelia.
+      Năm 1862 cô mất vì dùng quá liều laudanum, một thứ thuốc có thuốc phiện. Rossetti vẽ bức này sau khi cô mất,
+      dựa vào nhiều bản vẽ cũ.
+    nguon:
+      - wiki
+      - rossetti
+  - loai: du-kien
+    chu: Ông chôn theo vợ tập thơ chép tay của mình. Bảy năm sau, ông cho mở mộ lấy thơ về in.
+    nguon:
+      - rossetti
+
+yNghia:
+  - loai: dien-giai
+    chu: Rossetti viết rằng ông không vẽ cái chết. Ông vẽ một cơn xuất thần, lúc linh hồn bỗng được đưa sang nơi khác.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Hai chuyện tình chồng lên nhau, Dante với Beatrice và Rossetti với Elizabeth. Cây cầu mờ phía sau có thể là cầu ở
+      Florence của Dante, cũng có thể là cây cầu ở London gần nhà hai vợ chồng.
+    nguon:
+      - dailyart
+      - victorian
+  - loai: dien-giai
+    chu: Bông anh túc có lẽ nhắc tới laudanum, vì thuốc phiện làm từ cây anh túc.
+    nguon:
+      - wiki
+      - dailyart
+
+kyThuatTrongTranh:
+  sfumato: Đường viền mờ đi như nhìn qua khói. Tóc tan vào ánh sáng, hai bóng người phía sau gần như không có nét. Nhờ
+    vậy cả bức tranh giống một giấc mơ.
+
+kyThuatGanDung:
+  - chiaroscuro
+  - men-son-dau
+  - tenebrism
+  - phoi-canh-khong-khi
+
+cauHoiNhanh:
+  hoi: Beatrice trong tranh mang gương mặt của ai?
+  dung: Elizabeth Siddal, vợ họa sĩ
+  sai:
+    - Mẹ của Rossetti
+    - Beatrice thật, theo một bức chân dung cổ
+    - Một diễn viên ở London
+  giaiThich: Cũng chính Elizabeth Siddal làm mẫu cho Ophelia của Millais.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Beata Beatrix"
+    url: https://en.wikipedia.org/wiki/Beata_Beatrix
+  - id: victorian
+    ten: "The Victorian Web: Beata Beatrix"
+    url: https://victorianweb.org/painting/dgr/paintings/edwards4.html
+  - id: dailyart
+    ten: "DailyArt Magazine: Symbolism in Beata Beatrix"
+    url: https://www.dailyartmagazine.com/symbolism-in-beata-beatrix/
+  - id: rossetti
+    ten: "Wikipedia: Dante Gabriel Rossetti"
+    url: https://en.wikipedia.org/wiki/Dante_Gabriel_Rossetti

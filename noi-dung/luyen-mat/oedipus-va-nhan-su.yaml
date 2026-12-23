@@ -1,0 +1,29 @@
+ten: "Oedipus và Nhân sư"
+tacGia: "Gustave Moreau"
+nam: "1864"
+truongPhai: tuong-trung
+truongPhaiGanDung: [lang-man, tan-co-dien, tien-raphael, phuc-hung]
+
+viSao:
+  - "Chuyện thần thoại, nhưng không có đánh nhau. Hai bên chỉ nhìn sâu vào mắt nhau."
+  - "Sinh vật nửa người nửa thú, vừa đẹp vừa đáng sợ."
+  - "Vẽ kỹ như tranh cổ, không khí lại như trong mơ."
+luuY: "Nhân sư đố ai qua đường, không đáp được thì chết. Hãy tìm bàn chân của những người đã thua, ở mép dưới tranh. Moreau học rất kỹ các họa sĩ Phục Hưng Ý, nên nét vẽ có vẻ cổ hơn tuổi thật."
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/437153
+  tai: https://images.metmuseum.org/CRDImages/ep/original/DP-14201-023.jpg
+  giayPhep: CC0
+  ghiCong: The Metropolitan Museum of Art
+  moTa: "Một chàng trai tóc dài chống giáo, đứng giữa vách đá tối. Con nhân sư có cánh, đầu phụ nữ, thân sư tử, bám trên ngực anh. Hai gương mặt sát nhau."
+
+nguon:
+  - id: met
+    ten: "The Met: Oedipus and the Sphinx"
+    url: https://www.metmuseum.org/art/collection/search/437153
+  - id: wiki
+    ten: "Wikipedia: Oedipus and the Sphinx"
+    url: https://en.wikipedia.org/wiki/Oedipus_and_the_Sphinx
+  - id: moreau
+    ten: "Wikipedia: Gustave Moreau"
+    url: https://en.wikipedia.org/wiki/Gustave_Moreau

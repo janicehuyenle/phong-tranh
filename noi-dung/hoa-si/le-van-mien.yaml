@@ -1,0 +1,21 @@
+ten: Lê Văn Miến
+nam:
+  sinh: 1874
+  mat: 1943
+sinhTai: Vinh, Nghệ An
+
+tieuSu:
+  - loai: du-kien
+    chu: "Họa sĩ và thầy giáo, có tài liệu ghi là Lê Huy Miến. Ông học vẽ ở Paris vào đầu thập niên 1890, rồi về nước dạy học gần như cả đời."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Hai anh em Nguyễn Tất Đạt và Nguyễn Tất Thành, tức Chủ tịch Hồ Chí Minh sau này, từng học với ông ở Vinh. Sau này ông đứng đầu trường Quốc Tử Giám ở Huế. Năm 1929 ông bị mù và về hưu."
+    nguon: [hue]
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia tiếng Việt: Lê Văn Miến"
+    url: https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_Mi%E1%BA%BFn
+  - id: hue
+    ten: "Thương hiệu và Công luận: Họa sĩ Lê Văn Miến từng có tác phẩm chân dung tự họa"
+    url: https://thuonghieucongluan.com.vn/hoa-si-le-van-mien-tung-co-tac-pham-chan-dung-tu-hoa-a214234.html

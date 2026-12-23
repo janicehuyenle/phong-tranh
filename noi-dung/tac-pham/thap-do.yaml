@@ -1,0 +1,122 @@
+ten: "Champ de Mars: Tháp đỏ"
+tenGoc: "Champs de Mars: La Tour rouge"
+ngonNguGoc: fr
+hoaSi: delaunay
+nam:
+  hienThi: 1911, sửa lại trước 1923
+  tu: 1911
+  den: 1923
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Art Institute of Chicago, Mỹ
+
+truongPhai: lap-the
+
+kyThuat:
+  - nhieu-goc-nhin
+
+mauTuong: "#5a2320"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Delaunay_ChampDeMars.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/3/3e/Delaunay_ChampDeMars.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tháp Eiffel màu đỏ vỡ thành nhiều mảng, vươn lên giữa trời trắng, vàng và xanh ngọc. Hai bên là những tòa nhà xám sẫm,
+    dưới chân tháp có một khu nhà trắng nhiều ô cửa.
+
+cauMoDau: Tháp Eiffel vỡ ra từng mảnh, mà trông lại càng cao.
+
+quanSat:
+  - hoi: Bạn đang đứng ở đâu để nhìn thấy tháp?
+    goiY: Nhìn hai dãy nhà tối ở hai bên. Chúng giống cái gì?
+  - hoi: Chỗ nào của tháp bị gãy hoặc lệch?
+    goiY: Dõi theo một chân tháp từ dưới lên.
+
+chiTiet:
+  - id: than-thap
+    ten: Thân tháp
+    x: 49
+    y: 30
+    phong: 3
+    loi: Có mảng nhìn từ dưới lên, có mảng nhìn ngang. Họa sĩ ghép tất cả vào một thân tháp.
+  - id: bau-troi
+    ten: Bầu trời
+    x: 70
+    y: 24
+    phong: 3
+    timDuoc: false
+    loi: Trời cũng vỡ thành mảng và những đốm tròn vàng. Không khí như rung lên quanh tháp.
+  - id: tang-duoi
+    ten: Tầng dưới của tháp
+    x: 38
+    y: 62
+    phong: 3
+    loi: Hàng vòm nhỏ và lưới sắt vẫn còn đây. Nhờ mấy chi tiết này bạn nhận ra tháp Eiffel ngay.
+  - id: nha-trang
+    ten: Khu nhà trắng
+    x: 75
+    y: 86
+    phong: 2.6
+    loi: Cả khu nhà bé xíu dưới chân tháp. Các ô cửa xiêu vẹo như cũng bị rung theo.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Lúc ấy tháp Eiffel là công trình cao nhất thế giới, biểu tượng của thời hiện đại. Từ năm 1909, Robert Delaunay vẽ đi vẽ lại
+      ngọn tháp này.
+    nguon:
+      - wiki
+      - delaunay
+  - loai: du-kien
+    chu: Khi ông trưng bức này năm 1912, có người chê là chưa xong. Ông sửa lại rất nhiều. So ảnh chụp cũ với bản ông trưng lần nữa năm
+      1923, người ta thấy cả bố cục cũng đổi.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Vợ ông, Sonia Delaunay, cũng là họa sĩ. Hai người cùng bạn bè mở ra một nhánh riêng của Lập thể, nhiều màu và gần trừu tượng hơn.
+      Nhà thơ Apollinaire đặt tên cho nó là Orphism.
+    nguon:
+      - delaunay
+      - loat-tranh
+
+yNghia:
+  - loai: dien-giai
+    chu: Ngọn tháp đỏ vọt lên giữa những khối nhà xám. Thành phố cũ đứng yên, thời mới thì rung chuyển và rực lên.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Hai dãy nhà tối làm thành cái khung, như thể bạn đứng trong cửa sổ hay ban công nhìn ra.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Picasso và Braque hay dùng màu nâu, xám và vẽ đồ vật nhỏ trên bàn. Delaunay đem lối vẽ ấy ra ngoài phố và trả lại màu cho nó.
+    nguon:
+      - loat-tranh
+
+kyThuatTrongTranh:
+  nhieu-goc-nhin: Tháp như được nhìn từ nhiều chỗ, nhiều lúc, rồi dán lại. Vì vậy các tầng không khớp nhau, và ngọn tháp như đang chuyển
+    động.
+
+kyThuatGanDung:
+  - hinh-hoc
+  - net-co-roi
+  - but-phap-tu-do
+
+cauHoiNhanh:
+  hoi: Vì sao tranh ghi năm 1911 mà còn sửa về sau?
+  dung: Vì bị chê là chưa xong, ông sửa lại nhiều
+  sai:
+    - Vì tháp Eiffel được sơn lại màu khác
+    - Vì tranh bị cháy trong chiến tranh
+    - Vì vợ ông vẽ tiếp sau khi ông mất
+  giaiThich: Tranh được trưng năm 1912, và lần nữa năm 1923 với bố cục đã khác. Ông mất năm 1941.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Champs de Mars: The Red Tower"
+    url: https://en.wikipedia.org/wiki/Champs_de_Mars:_The_Red_Tower
+  - id: delaunay
+    ten: "Wikipedia: Robert Delaunay"
+    url: https://en.wikipedia.org/wiki/Robert_Delaunay
+  - id: loat-tranh
+    ten: "Wikipedia: Eiffel Tower (Delaunay series)"
+    url: https://en.wikipedia.org/wiki/Eiffel_Tower_(Delaunay_series)

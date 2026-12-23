@@ -1,0 +1,124 @@
+ten: Bình văn
+tenGoc: Bình văn
+ngonNguGoc: vi
+hoaSi: le-van-mien
+nam:
+  hienThi: khoảng 1898–1905
+  tu: 1898
+  den: 1905
+chatLieu: Sơn dầu
+noiTrungBay: Bảo tàng Mỹ thuật Việt Nam, Hà Nội
+
+truongPhai: hien-thuc
+
+kyThuat:
+  - chiaroscuro
+
+mauTuong: "#3b2a22"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Binh_van_%28Le_Huy_Mien%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/6/6d/Binh_van_%28Le_Huy_Mien%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh sơn dầu màu nâu sẫm, mặt tranh đã nứt. Một ông cụ râu bạc mặc áo thâm đứng phía sau. Quanh chiếc bàn thấp
+    là một nhóm người búi tóc hoặc vấn khăn, cúi đọc sách và lắng nghe.
+
+cauMoDau: Một trong những bức sơn dầu sớm nhất do người Việt vẽ, và nó đang nứt dần.
+
+quanSat:
+  - hoi: Mọi người đang làm gì? Ai không cúi xuống?
+    goiY: Tìm hai gương mặt nhìn ra phía bạn.
+  - hoi: Tranh sáng nhất ở đâu?
+    goiY: Khăn vấn, trang sách, mặt bàn.
+
+chiTiet:
+  - id: thay
+    ten: Ông cụ đứng
+    x: 53
+    y: 16
+    phong: 4
+    loi: Râu bạc, áo thâm, tay giơ ngang ngực. Ông đứng cao hơn cả nhóm, nên mắt bạn tới ông trước tiên.
+  - id: nguoi-nhin-ra
+    ten: Người nhìn thẳng ra
+    x: 75
+    y: 42
+    phong: 6
+    loi: Ngồi khuất phía sau, chỉ mình người này nhìn thẳng vào bạn.
+  - id: quyen-sach
+    ten: Quyển sách
+    x: 30
+    y: 55
+    phong: 4
+    loi: Mấy cái đầu chụm lại quanh trang giấy. Giấy sáng, hắt lên mặt người đọc.
+  - id: khan-van
+    ten: Khăn vấn
+    x: 46
+    y: 48
+    phong: 4.5
+    timDuoc: false
+    loi: Từng nếp khăn có chỗ sáng, chỗ tối, nên trông tròn và thật. Đây là lối vẽ ông học ở Paris.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Lê Văn Miến sinh năm 1874 ở Vinh. Triều đình Huế cho ông sang Paris học từ năm 1889. Ở đó, ông được vào học tại xưởng
+      của Jean-Léon Gérôme, một họa sĩ Pháp rất nổi tiếng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Thầy và trường muốn cho ông dự một giải thưởng lớn, Giải La Mã. Ông không được thi vì không có quốc tịch Pháp.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Về nước, ông làm ở nhà in rồi đi dạy học. Sau này ông đứng đầu trường Quốc Tử Giám ở Huế, ngôi trường cao nhất của triều
+      đình.
+    nguon:
+      - wiki
+      - hue
+  - loai: du-kien
+    chu: Tranh của ông còn lại rất ít. Bức này đã hư hỏng nặng, và có người cho rằng ông chưa vẽ xong. Năm vẽ cũng chưa chắc,
+      có bài viết ghi 1898.
+    nguon:
+      - wiki
+      - tap-chi
+
+yNghia:
+  - loai: dien-giai
+    chu: Bình văn là đọc và bàn luận văn chương. Ông dùng sơn dầu, chất liệu của phương Tây, để vẽ một việc rất Việt Nam.
+    nguon:
+      - tap-chi
+  - loai: dien-giai
+    chu: Trường Mỹ thuật Đông Dương mở năm 1925. Bức này có trước đó khoảng hai mươi năm hoặc hơn. Vì vậy Lê Văn Miến thường được coi là
+      họa sĩ sơn dầu đầu tiên của nước ta.
+    nguon:
+      - tap-chi
+      - hue
+
+kyThuatTrongTranh:
+  chiaroscuro: Nền nâu tối, ánh sáng chỉ rơi lên mặt, khăn và giấy. Nhờ sáng tối mà người có khối, khác hẳn tranh khắc gỗ dân gian
+    vốn chỉ có nét và mảng màu phẳng.
+
+kyThuatGanDung:
+  - tenebrism
+  - sfumato
+  - men-son-dau
+
+cauHoiNhanh:
+  hoi: Lê Văn Miến học vẽ sơn dầu ở đâu?
+  dung: Paris
+  sai:
+    - Trường Mỹ thuật Đông Dương
+    - Bắc Kinh
+    - Làng Đông Hồ
+  giaiThich: Trường Mỹ thuật Đông Dương mãi tới 1925 mới mở. Ông đã học ở xưởng của Gérôme tại Paris từ thập niên 1890.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia tiếng Việt: Lê Văn Miến"
+    url: https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_Mi%E1%BA%BFn
+  - id: tap-chi
+    ten: "Tạp chí Giáo dục Nghệ thuật: Bản sắc Việt trong tranh sơn dầu của họa sĩ Việt Nam"
+    url: https://vjol.info.vn/tcgiaoducnghethuat/article/download/79924/68014
+  - id: hue
+    ten: "Thương hiệu và Công luận: Họa sĩ Lê Văn Miến từng có tác phẩm chân dung tự họa"
+    url: https://thuonghieucongluan.com.vn/hoa-si-le-van-mien-tung-co-tac-pham-chan-dung-tu-hoa-a214234.html

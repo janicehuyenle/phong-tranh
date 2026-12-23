@@ -1,0 +1,140 @@
+ten: Bữa tiệc ly (Tintoretto)
+tenGoc: Ultima Cena
+ngonNguGoc: it
+hoaSi: tintoretto
+nam:
+  hienThi: 1592–1594
+  tu: 1592
+  den: 1594
+kichThuoc:
+  cao: 365
+  rong: 568
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Vương cung thánh đường San Giorgio Maggiore, Venice, Ý
+
+truongPhai: kieu-cach
+
+kyThuat:
+  - chiaroscuro
+  - phoi-canh-tuyen-tinh
+
+mauTuong: "#2a2320"
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Jacopo_Tintoretto_-_The_Last_Supper_-_WGA22649.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/46/Jacopo_Tintoretto_-_The_Last_Supper_-_WGA22649.jpg
+  giayPhep: Public domain
+  ghiCong: Web Gallery of Art, qua Wikimedia Commons
+  moTa: Căn phòng tối, một bàn dài chạy chéo vào sâu bên trong. Chúa Jesus đứng giữa bàn, đầu tỏa sáng, đang
+    trao bánh. Bên phải là người hầu và thức ăn, trên trần là ngọn đèn cháy và những thiên thần mờ như
+    khói.
+
+cauMoDau: Cùng một bữa ăn Leonardo từng vẽ, nhưng lần này cái bàn lao chéo vào bóng tối.
+
+quanSat:
+  - hoi: Bạn mất bao lâu để tìm ra Chúa Jesus?
+    goiY: Đừng tìm người to nhất. Tìm chỗ sáng nhất.
+  - hoi: Trong phòng có mấy nguồn sáng?
+    goiY: Một ở trên trần, còn một thì không phải đèn.
+
+chiTiet:
+  - id: chua-jesus
+    ten: Chúa Jesus
+    x: 49
+    y: 36
+    phong: 4.5
+    loi: Ngài đứng dậy, cúi xuống trao bánh cho môn đệ. Ánh sáng phát ra từ chính đầu Ngài.
+  - id: ngon-den
+    ten: Ngọn đèn
+    x: 21.5
+    y: 17
+    phong: 4
+    loi: Lửa bùng hai bên, khói cuộn ra khắp trần. Nhìn vào khói một lúc, bạn sẽ thấy cánh và đầu người.
+  - id: thien-than
+    ten: Thiên thần bằng khói
+    x: 72
+    y: 18
+    phong: 3
+    timDuoc: false
+    loi: Họ chỉ là vài đường sáng mảnh trên nền tối. Không ai trong phòng ngẩng lên nhìn.
+  - id: nguoi-ngoi-le
+    ten: Người ngồi lẻ một phía
+    x: 65
+    y: 45
+    phong: 5
+    loi: Các môn đệ khác đều có vầng sáng quanh đầu. Riêng ông này ngồi lẻ ở phía bên này bàn, không có gì.
+      Bạn đoán là ai?
+  - id: con-meo
+    ten: Con mèo bên giỏ
+    x: 48
+    y: 85
+    phong: 5
+    loi: Nó rướn lên ngó vào giỏ đồ. Phép lạ đang diễn ra ngay phía sau, mà nó chỉ quan tâm chuyện ăn.
+
+cauChuyen:
+  - loai: du-kien
+    chu: Tintoretto vẽ Bữa tiệc ly nhiều lần trong đời. Những bức đầu ông đặt bàn nằm ngang như mọi người. Tới
+      bức này, vào những năm cuối đời, ông xoay cả căn phòng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tên thật của ông là Jacopo Robusti. Cha ông làm thợ nhuộm, nên người ta gọi ông là Tintoretto, "cậu bé
+      thợ nhuộm". Ông vẽ nhanh và hăng tới mức có thêm biệt danh "Người cuồng nhiệt".
+    nguon:
+      - tintoretto
+  - loai: du-kien
+    chu: Tranh rộng hơn năm mét rưỡi, treo cạnh bàn thờ một nhà thờ trên đảo ở Venice. Tường đối diện là cảnh
+      dân Israel nhận bánh từ trời giữa sa mạc. Con trai Domenico có phụ ông làm hai bức này. Tintoretto mất
+      tháng 5 năm 1594.
+    nguon:
+      - lich-su
+      - tintoretto
+
+yNghia:
+  - loai: dien-giai
+    chu: Leonardo chọn lúc Chúa báo có kẻ phản bội. Tintoretto chọn lúc Ngài trao bánh, tức là thánh lễ đầu
+      tiên. Người dự lễ ngẩng lên sẽ thấy chính việc vị linh mục đang làm trước mặt mình.
+    nguon:
+      - lich-su
+  - loai: dien-giai
+    chu: Căn phòng trông như quán ăn ở Venice, chính giữa là người hầu bưng đĩa. Điều thiêng liêng xảy ra ngay
+      giữa chuyện dọn bàn rửa bát.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Bố cục lệch, chiều sâu gắt là kiểu của phái Kiểu cách. Còn ánh sáng kịch tính và cảnh đời thường thì
+      đã báo trước Baroque.
+    nguon:
+      - wiki
+
+kyThuatTrongTranh:
+  chiaroscuro: Gần hết căn phòng chìm trong bóng tối. Ánh đèn và vầng sáng quanh Chúa nhặt ra từng gương mặt,
+    từng nếp khăn.
+  phoi-canh-tuyen-tinh: Mép bàn và gạch lát sàn cùng chạy chéo vào sâu. Ở bức của Leonardo, các đường dẫn thẳng
+    tới Chúa. Ở đây chúng kéo mắt bạn vượt qua Ngài.
+
+kyThuatGanDung:
+  - tenebrism
+  - men-son-dau
+  - but-phap-tu-do
+
+cauHoiNhanh:
+  hoi: Khác Leonardo, Tintoretto vẽ khoảnh khắc nào của bữa ăn?
+  dung: Chúa trao bánh cho môn đệ
+  sai:
+    - Chúa báo có người phản bội
+    - Mọi người ra về
+    - Chúa rửa chân cho môn đệ
+  giaiThich: Chúa đang đứng cúi xuống, tay đưa bánh. Đó là thánh lễ đầu tiên, hợp với một bức tranh treo cạnh bàn
+    thờ.
+
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Last Supper (Tintoretto)"
+    url: https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)
+  - id: lich-su
+    ten: "The History of Art: Tintoretto's Last Supper at San Giorgio Maggiore"
+    url: https://www.thehistoryofart.org/tintoretto/last-supper/
+  - id: tintoretto
+    ten: "Wikipedia: Tintoretto"
+    url: https://en.wikipedia.org/wiki/Tintoretto
