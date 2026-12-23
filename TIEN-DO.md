@@ -7,9 +7,9 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Đang ở đâu
 
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
-- Giai đoạn 5 (thêm nội dung) đã viết xong 8 đợt. Đợt 1–6 đã lên mạng.
-- Đợt 7: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
-- Đợt 8: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+- Giai đoạn 5 (thêm nội dung) đã viết xong 8 đợt, tất cả đã lên mạng.
+- Đợt 7: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
+- Đợt 8: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - App có 90 bài học, 130 tranh luyện mắt, 28 trường phái, 22 kỹ thuật và 27 cặp so sánh (tính cả đợt 7 và 8).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -17,9 +17,9 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 6 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Trang chính mới "Đêm ở bảo tàng": chủ dự án chọn ngày 23/12/2026 trong 3 phương án, đã làm xong và commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Ôn tập có thêm 4 kiểu câu hỏi (23/12/2026): đã đưa lên mạng cùng ngày, chủ dự án đã thử và muốn đa dạng hơn, có trò chơi.
-- Trò Thám tử tranh và trộn kiểu câu hỏi từ lần ôn đầu (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy khá ổn. **Chưa đưa lên mạng.**
-- Trò Ghép đôi và Tìm trong tranh (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
-- Khám phá làm lại giao diện (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+- Trò Thám tử tranh và trộn kiểu câu hỏi từ lần ôn đầu (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
+- Trò Ghép đôi và Tìm trong tranh (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
+- Khám phá làm lại giao diện (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 
 ### Khám phá "đi qua các phòng"
 
@@ -80,9 +80,8 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 
 ## Việc còn lại
 
-1. Chủ dự án thử Ghép đôi và Tìm trong tranh. Đồng ý thì đưa cả ba trò lên mạng. Trò còn lại đã đề xuất: Dòng thời gian.
-2. Chủ dự án thử giao diện Khám phá mới, đợt 7 và đợt 8. Đồng ý thì đưa lên mạng cùng ba trò chơi.
-3. Nếu muốn thêm nội dung: soạn danh sách đợt 9 để chủ dự án duyệt trước.
+1. Trò chơi còn lại đã đề xuất, chưa làm: Dòng thời gian.
+2. Nếu muốn thêm nội dung: soạn danh sách đợt 9 để chủ dự án duyệt trước.
 
 ### Trường phái còn ít tranh luyện mắt
 
