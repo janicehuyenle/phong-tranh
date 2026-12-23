@@ -68,11 +68,12 @@ export function HomNay() {
         )}
         <section aria-labelledby="tt">
           <h2 id="tt">Trò chơi</h2>
-          <p className="mo-nhat">Đọc manh mối, ghép đôi, hoặc tìm một chi tiết giấu trong tranh. Chơi bao nhiêu ván cũng được.</p>
+          <p className="mo-nhat">Đọc manh mối, ghép đôi, tìm một chi tiết giấu trong tranh, hoặc xếp tranh theo năm vẽ. Chơi bao nhiêu ván cũng được.</p>
           <div className="hang-nut">
             <Link className="nut vien-den" to="/tham-tu">Thám tử tranh</Link>
             <Link className="nut vien-den" to="/ghep-doi">Ghép đôi</Link>
             <Link className="nut vien-den" to="/tim-trong-tranh">Tìm trong tranh</Link>
+            <Link className="nut vien-den" to="/dong-thoi-gian">Dòng thời gian</Link>
           </div>
         </section>
         <section aria-labelledby="den">

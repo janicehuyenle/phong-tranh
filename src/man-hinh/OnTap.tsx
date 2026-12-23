@@ -48,6 +48,7 @@ function Xong({ d, vuaOn }: { d: TatCa; vuaOn: boolean }) {
         <Link className="nut" to="/tham-tu">Thám tử tranh</Link>
         <Link className="nut" to="/ghep-doi">Ghép đôi</Link>
         <Link className="nut" to="/tim-trong-tranh">Tìm trong tranh</Link>
+        <Link className="nut" to="/dong-thoi-gian">Dòng thời gian</Link>
       </div>
       <Link className="nut rong vien-den" to="/">Về Hôm nay</Link>
     </div>

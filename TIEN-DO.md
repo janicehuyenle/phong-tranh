@@ -20,6 +20,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Trò Thám tử tranh và trộn kiểu câu hỏi từ lần ôn đầu (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Trò Ghép đôi và Tìm trong tranh (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Khám phá làm lại giao diện (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
+- Trò Dòng thời gian (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
 
 ### Khám phá "đi qua các phòng"
 
@@ -74,13 +75,17 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 - Chi tiết có nhiều chỗ cũng đúng tên thì ghi `timDuoc: false` trong file nội dung. Bức còn dưới 2 chi tiết, hoặc tranh cuộn quá dài (rộng hơn 2,3 lần cao), không vào trò này.
 - Ưu tiên bức đã học. Không lưu điểm, không ảnh hưởng lịch ôn.
 
-### Trò chơi đã đề xuất, chưa làm
+### Trò Dòng thời gian
 
-Đều dùng nội dung sẵn có, chơi thêm ngoài giờ ôn và không ảnh hưởng lịch ôn: Dòng thời gian (xếp thứ tự năm).
+- Vào từ mục Trò chơi ở trang chính hoặc màn hình ôn xong (`#/dong-thoi-gian`). Mã: `src/tro-choi/dong-thoi-gian.ts`, `src/man-hinh/DongThoiGian.tsx`.
+- Một ván có 1 bức ghi sẵn năm và 7 bức phải đặt. Mỗi lần nhận một bức, chạm vào khe trước, giữa hoặc sau các bức đã xếp. Đặt sai thì app đưa bức về đúng chỗ, nói đã đặt sớm hay muộn hơn, kèm thời gian của trường phái.
+- Các bức trong một ván cách nhau ít nhất 15 năm, vì nhiều bức chỉ biết năm "khoảng".
+- Bức không rõ năm (3 tranh Đông Hồ) và bức có năm trong tên (Tự họa năm 1500, Ngày 3 tháng 5 năm 1808) không vào trò này. App tự loại, không phải ghi gì trong file nội dung.
+- Ưu tiên bức đã học. Không lưu điểm, không ảnh hưởng lịch ôn.
 
 ## Việc còn lại
 
-1. Trò chơi còn lại đã đề xuất, chưa làm: Dòng thời gian.
+1. Chủ dự án thử trò Dòng thời gian. Đồng ý thì đưa lên mạng.
 2. Nếu muốn thêm nội dung: soạn danh sách đợt 9 để chủ dự án duyệt trước.
 
 ### Trường phái còn ít tranh luyện mắt

@@ -14,6 +14,7 @@ import { createHashRouter, NavLink, Outlet, ScrollRestoration } from 'react-rout
 import { RouterProvider } from 'react-router/dom'
 import { Hinh } from './Hinh.tsx'
 import { TrangKyThuat, TrangSoSanh, TrangTruongPhai } from './man-hinh/ChuDe.tsx'
+import { DongThoiGian } from './man-hinh/DongThoiGian.tsx'
 import { GhepDoi } from './man-hinh/GhepDoi.tsx'
 import { HomNay } from './man-hinh/HomNay.tsx'
 import { CuaToi } from './man-hinh/CuaToi.tsx'
@@ -54,6 +55,7 @@ const router = createHashRouter([{
     { path: '/tham-tu', element: <ThamTu /> },
     { path: '/ghep-doi', element: <GhepDoi /> },
     { path: '/tim-trong-tranh', element: <TimTranh /> },
+    { path: '/dong-thoi-gian', element: <DongThoiGian /> },
     { path: '/cua-toi', element: <CuaToi /> },
     { path: '*', element: <KhongThay /> },
   ],
