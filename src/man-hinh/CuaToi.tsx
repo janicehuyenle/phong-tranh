@@ -3,12 +3,12 @@ import { Link } from 'react-router'
 import { docTatCa, thayTatCa, useDuLieu } from '../luu-tru/db.ts'
 import type { TatCa } from '../luu-tru/kieu.ts'
 import { docSaoLuu, taoSaoLuu } from '../luu-tru/sao-luu.ts'
-import { anh, hoaSi, loTrinh, luyenMat, tacPham, thoiKy, tiLe, truongPhai } from '../noi-dung/index.ts'
-import { minhHoa, thoiKyCua } from '../noi-dung/loc.ts'
+import { hoaSi, loTrinh, tacPham, tiLe } from '../noi-dung/index.ts'
 import { giuAnh, tinhTrang, type TinhTrang } from '../ngoai-tuyen/giu-anh.ts'
 import { BucTuong } from './BucTuong.tsx'
+import { BaNgonDen, ConMat, CuaThoiKy } from './DemBaoTang.tsx'
 import { useTen } from './Phu.tsx'
-import { Cat, diemChinh } from './Tranh.tsx'
+import { Cat } from './Tranh.tsx'
 
 const soBuc = (d: TatCa) => d.tienDo.filter((t) => t.xongLuc && tacPham[t.id]).length
 
@@ -29,7 +29,8 @@ export function CuaToi() {
       </div>
       <BucTuong d={d} />
       <div className="cot">
-        <ThoiDaQua d={d} />
+        <BaNgonDen d={d} />
+        <CuaThoiKy d={d} />
         <ConMat d={d} />
         <section aria-labelledby="yt">
           <h2 id="yt">Yêu thích</h2>
@@ -55,64 +56,6 @@ export function CuaToi() {
         </section>
       </div>
     </div>
-  )
-}
-
-/** Mỗi thời kỳ một dải, mỗi bài một vạch theo năm vẽ. Học xong thì vạch hiện ra bức tranh. */
-function ThoiDaQua({ d }: { d: TatCa }) {
-  const xong = new Set(d.tienDo.filter((t) => t.xongLuc).map((t) => t.id))
-  const nhom = [...thoiKy, { id: undefined, ten: 'Không rõ năm' }]
-    .map((k) => ({ ...k, ds: loTrinh.filter((i) => thoiKyCua(tacPham[i]) === k.id).sort((a, b) => (tacPham[a].nam.den ?? 0) - (tacPham[b].nam.den ?? 0)) }))
-    .filter((k) => k.ds.length)
-  return (
-    <section aria-labelledby="tk">
-      <h2 id="tk">Bạn đã đi qua những thời nào</h2>
-      <p className="mo-nhat">Mỗi bức học xong tô màu một vạch.</p>
-      <ul className="ds-ky">{nhom.map((k) => {
-        const trong = <>
-          <span className="dau-ky"><b>{k.ten}</b><span className="mo-nhat">{k.ds.filter((i) => xong.has(i)).length} trên {k.ds.length}</span></span>
-          <span className="dai-ky">{k.ds.map((i) => {
-            const { x, y } = diemChinh(i)
-            return <span key={i}>{xong.has(i) && <img src={anh(i, 480)} alt="" loading="lazy" style={{ objectPosition: `${x}% ${y}%` }} />}</span>
-          })}</span>
-        </>
-        return <li key={k.ten}>{k.id ? <Link to={`/kham-pha?thoi-ky=${k.id}`}>{trong}</Link> : trong}</li>
-      })}</ul>
-    </section>
-  )
-}
-
-interface Nhin { id: string; ten: string; tong: number; dung: number }
-const IT_NHAT = 2, HIEN = 3
-
-function ConMat({ d }: { d: TatCa }) {
-  const nhin: Nhin[] = Object.entries(truongPhai).map(([id, p]) => {
-    const l = d.lanOn.filter((x) => x.tranh && luyenMat[x.tranh]?.truongPhai === id)
-    return { id, ten: p.ten, tong: l.length, dung: l.filter((x) => x.dung && x.diem > 1).length }
-  }).filter((x) => x.tong)
-  const ti = (x: Nhin) => x.dung / x.tong
-  // Mới đoán một lần thì chưa nói được là quen hay nhầm.
-  const du = nhin.filter((x) => x.tong >= IT_NHAT)
-  const quen = du.filter((x) => ti(x) >= 0.75).sort((a, b) => ti(b) - ti(a) || b.tong - a.tong).slice(0, HIEN)
-  const nham = du.filter((x) => ti(x) < 0.5).sort((a, b) => ti(a) - ti(b) || b.tong - a.tong).slice(0, HIEN)
-  const hang = (ten: string, ds: Nhin[]) => ds.length > 0 && <>
-    <h3>{ten}</h3>
-    <ul className="ds-mat">{ds.map((x) => {
-      const m = minhHoa('truong-phai', x.id)
-      return <li key={x.id}><Link to={`/kham-pha/truong-phai/${x.id}`}>{m && <Cat {...m} khung={1} rong="64px" />}<span><b>{x.ten}</b><span className="mo-nhat">đoán đúng {x.dung} trên {x.tong} tranh lạ</span></span></Link></li>
-    })}</ul>
-  </>
-  return (
-    <section aria-labelledby="cm">
-      <h2 id="cm">Con mắt của bạn</h2>
-      <p className="mo-nhat">Bạn đã trả lời {d.lanOn.length} câu ôn tập. {quen.length || nham.length ? 'Đây là kết quả đoán trường phái qua tranh lạ.' : nhin.length ? 'Đoán thêm vài bức tranh lạ nữa, app sẽ cho biết trường phái nào bạn đã quen mắt.' : 'Khi ôn tập, app sẽ cho bạn đoán trường phái của tranh lạ. Kết quả hiện ở đây.'}</p>
-      {hang('Nhìn là nhận ra', quen)}
-      {hang('Còn hay nhầm', nham)}
-      {nhin.length > 0 && <details className="xem-them">
-        <summary>Xem cả {nhin.length} trường phái đã đoán</summary>
-        <ul className="bang">{nhin.map((x) => <li key={x.id}><span>{x.ten}</span><span>đúng {x.dung} trên {x.tong}</span></li>)}</ul>
-      </details>}
-    </section>
   )
 }
 

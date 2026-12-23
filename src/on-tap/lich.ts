@@ -51,7 +51,8 @@ export function chamThe(t: The, diem: Diem, luc: number): The {
   return { ...t, han: +c.due, fsrs: luu(c) }
 }
 
-const kha = (t: The, luc: number) => f.retrievability(doc(t), luc)
+/** Khả năng còn nhớ một thẻ, từ 0 đến 1. */
+export const doNho = (t: The, luc: number) => f.retrievability(doc(t), luc)
 
 // Khi mọi thứ ngang nhau, đoán tranh lạ được ưu tiên vì đó là mục tiêu chính.
 const UU_TIEN = ['truong-phai', 'chi-tiet', 'tac-gia', 'cau-chuyen', 'ky-thuat']
@@ -62,7 +63,7 @@ export function theHomNay(the: The[], lanOn: LanOn[], luc: number, conNoiDung: (
   const nay = lanOn.filter((l) => l.luc >= dau && l.luc < cuoi), daOn = nay.length
   let chuyen = nay.filter((l) => l.the.startsWith('cau-chuyen:')).length
   const xep = the.filter((t) => t.han < cuoi && conNoiDung(t))
-    .map((t) => ({ t, k: kha(t, luc) }))
+    .map((t) => ({ t, k: doNho(t, luc) }))
     .sort((a, b) => a.k - b.k || a.t.han - b.t.han || UU_TIEN.indexOf(a.t.loai) - UU_TIEN.indexOf(b.t.loai)).map((x) => x.t)
   // Thẻ câu chuyện mới vượt mức thì xuống cuối, chỉ lấy khi còn chỗ.
   const du = new Set(xep.filter((t) => t.loai === 'cau-chuyen' && !t.fsrs.reps && ++chuyen > CHUYEN_MOI))
