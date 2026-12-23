@@ -47,12 +47,14 @@ chiTiet:
     x: 45
     y: 13
     phong: 3
+    timDuoc: false
     loi: Với Marc, xanh lam là màu của tinh thần. Có người cho rằng dãy núi chính là ông.
   - id: dom-xanh
     ten: Đốm xanh trên mình bò
     x: 38
     y: 50
     phong: 4
+    timDuoc: false
     loi: Màu của núi nằm ngay trên thân bò, như hai màu đã hòa vào nhau.
   - id: bo-do
     ten: Mấy con bò đỏ

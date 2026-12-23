@@ -48,6 +48,7 @@ chiTiet:
     x: 47
     y: 72
     phong: 3.4
+    timDuoc: false
     loi: Vài vệt sẫm là thành người và thuyền. Lại thật gần, hình sẽ tan thành nét cọ.
   - id: chu-ky
     ten: Chữ ký

@@ -53,12 +53,14 @@ chiTiet:
     x: 48
     y: 12
     phong: 3
+    timDuoc: false
     loi: Đá tím, hồng, xanh cuộn lên như đang sống. Khung tranh không giữ nổi chúng.
   - id: dan-vat
     ten: Người và đàn vật
     x: 47
     y: 73
     phong: 3.5
+    timDuoc: false
     loi: Truyện cũng kể vua Hushang là người dạy dân nuôi thú. Dê, bò, hươu ở đây đều hiền và ở sát bên người.
   - id: khach
     ten: Vị khách áo lông

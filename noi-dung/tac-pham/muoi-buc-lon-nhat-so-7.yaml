@@ -45,18 +45,21 @@ chiTiet:
     x: 15
     y: 38
     phong: 2.8
+    timDuoc: false
     loi: Trông như dây đậu có lá và nụ. Nét vẽ cong một hơi dài, không ngập ngừng.
   - id: xoan-oc
     ten: Đường xoắn ốc
     x: 42
     y: 9
     phong: 4
+    timDuoc: false
     loi: Hình xoắn có ở khắp tranh bà. Nó gợi sự lớn lên và thay đổi.
   - id: chu-viet
     ten: Dòng chữ
     x: 53
     y: 94
     phong: 4
+    timDuoc: false
     loi: Chữ "vestalasket" viết liền, uốn như dây leo. Trong tranh bà, chữ cái cũng là hình vẽ.
 
 cauChuyen:

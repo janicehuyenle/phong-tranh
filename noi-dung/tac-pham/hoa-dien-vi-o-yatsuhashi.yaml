@@ -41,12 +41,14 @@ chiTiet:
     x: 38
     y: 24
     phong: 2.4
+    timDuoc: false
     loi: Yatsuhashi nghĩa là "tám nhịp cầu". Cầu cắt chéo tranh, dẫn mắt bạn đi từ tấm này sang tấm kia.
   - id: cum-hoa
     ten: Cụm hoa
     x: 41
     y: 46
     phong: 5.5
+    timDuoc: false
     loi: Hoa chỉ có vài sắc xanh, lá là những vệt thẳng. Không bóng đổ, gần như không tả khối.
   - id: chu-ky
     ten: Chữ ký và con dấu

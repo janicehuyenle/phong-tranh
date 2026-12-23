@@ -48,12 +48,14 @@ chiTiet:
     x: 34
     y: 36
     phong: 2.6
+    timDuoc: false
     loi: Những dải mây mỏng xếp lớp ở bên trái, giữ thăng bằng với khối núi nặng ở bên phải.
   - id: rung
     ten: Rừng dưới chân núi
     x: 40
     y: 76
     phong: 3.2
+    timDuoc: false
     loi: Hàng trăm chấm nhọn là ngọn cây. Càng lên cao cây càng thưa, rồi hết hẳn.
   - id: ten-tranh
     ten: Ô tên tranh

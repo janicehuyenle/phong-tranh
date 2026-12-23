@@ -52,6 +52,7 @@ chiTiet:
     x: 82
     y: 66
     phong: 2.8
+    timDuoc: false
     loi: Hàng người cúi rạp trên thuyền nhanh, loại thuyền chở cá tươi ra chợ.
 
 cauChuyen:

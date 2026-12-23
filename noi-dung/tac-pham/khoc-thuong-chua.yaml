@@ -53,12 +53,14 @@ chiTiet:
     x: 46
     y: 20
     phong: 2.8
+    timDuoc: false
     loi: 'Mỗi thiên thần đau một kiểu: người chắp tay, người ngửa mặt, người lao xuống. Cả trời cũng khóc.'
   - id: quay-lung
     ten: Người quay lưng
     x: 47
     y: 83
     phong: 2.6
+    timDuoc: false
     loi: Chỉ là một khối áo xanh lớn, không thấy mặt. Vậy mà nhờ khối này, bạn tin rằng có khoảng không
       thật phía sau.
   - id: cay-kho

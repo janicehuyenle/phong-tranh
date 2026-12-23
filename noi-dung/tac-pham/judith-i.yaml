@@ -62,6 +62,7 @@ chiTiet:
     x: 20
     y: 32
     phong: 2.8
+    timDuoc: false
     loi: Cây cối và núi non thành hoa văn phẳng, lấy ý từ những bức phù điêu cổ của người Assyria.
 
 cauChuyen:

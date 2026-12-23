@@ -53,6 +53,7 @@ chiTiet:
     x: 57
     y: 78
     phong: 3.2
+    timDuoc: false
     loi: Những ô cửa vàng bé xíu, tháp chuông nhọn nối đất với trời, giống như cây bách bên trái.
 
 cauChuyen:

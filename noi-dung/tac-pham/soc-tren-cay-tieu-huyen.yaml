@@ -53,6 +53,7 @@ chiTiet:
     x: 42
     y: 62
     phong: 4
+    timDuoc: false
     loi: Nó bám vào thân, ngoái nhìn. Tai có túm lông, đặc điểm của sóc đỏ châu Âu và Bắc Á. Loài này không có ở Ấn
       Độ.
   - id: bay-de

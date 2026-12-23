@@ -44,6 +44,7 @@ chiTiet:
     x: 41
     y: 74
     phong: 4.5
+    timDuoc: false
     loi: Đây là hoa anh túc, loài hoa chỉ giấc ngủ và cái chết. Shakespeare không nhắc tới nó. Millais
       tự thêm vào.
   - id: vay
@@ -64,6 +65,7 @@ chiTiet:
     x: 67
     y: 16
     phong: 3
+    timDuoc: false
     loi: Từng bông, từng lá đều vẽ theo cây thật ngoài bờ sông.
 
 cauChuyen:

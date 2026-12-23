@@ -42,6 +42,7 @@ chiTiet:
     x: 75
     y: 33
     phong: 3.2
+    timDuoc: false
     loi: Lụa bay theo tay, làm cả bức tranh như đang có gió.
   - id: mat-voi
     ten: Mặt voi
@@ -60,6 +61,7 @@ chiTiet:
     x: 27.5
     y: 66.5
     phong: 4
+    timDuoc: false
     loi: Một bông hoa tròn đỏ thẫm ngay trên đùi voi. Nghệ nhân không để mảng trống nào bị buồn.
 
 cauChuyen:

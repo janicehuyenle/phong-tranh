@@ -41,6 +41,7 @@ chiTiet:
     x: 54
     y: 24
     phong: 3
+    timDuoc: false
     loi: Một con dâng chim, một con xách cá. Hai chữ gần đó là "Tống lễ", tức biếu quà.
   - id: co-dau
     ten: Kiệu cô dâu

@@ -54,6 +54,7 @@ chiTiet:
     x: 6
     y: 49
     phong: 4.5
+    timDuoc: false
     loi: 'Bức tượng đặt ngón tay lên môi: "Suỵt!"'
   - id: nguoi-day
     ten: Người kéo dây

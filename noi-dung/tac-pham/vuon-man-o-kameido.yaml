@@ -43,18 +43,21 @@ chiTiet:
     x: 45
     y: 68
     phong: 1.8
+    timDuoc: false
     loi: Cành to và gần tới mức như dí vào mắt. Nhờ thế, khu vườn phía sau lùi ra thật xa.
   - id: nguoi-ngam-hoa
     ten: Người ngắm hoa
     x: 28
     y: 60.5
     phong: 5
+    timDuoc: false
     loi: Họ chỉ nhỏ bằng vài bông hoa. Khoảng cách được tạo ra bằng sự chênh lệch ấy.
   - id: hoa-man
     ten: Hoa mận
     x: 56
     y: 12
     phong: 5.5
+    timDuoc: false
     loi: "Vài nét là xong một bông: cánh trắng để nguyên màu giấy, nhụy vàng."
   - id: chu-ky
     ten: Tên họa sĩ

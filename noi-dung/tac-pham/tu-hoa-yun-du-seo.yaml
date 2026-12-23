@@ -47,12 +47,14 @@ chiTiet:
     x: 32
     y: 72
     phong: 3.2
+    timDuoc: false
     loi: Mỗi sợi là một nét bút cong, mảnh chưa tới nửa milimét.
   - id: toc-mai
     ten: Tóc mai
     x: 14
     y: 35
     phong: 4
+    timDuoc: false
     loi: Râu tóc hai bên xòe ra như tia sáng, đúng chỗ đáng lẽ có tai.
   - id: mu
     ten: Chiếc mũ

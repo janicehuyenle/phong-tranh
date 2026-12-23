@@ -47,12 +47,14 @@ chiTiet:
     x: 52
     y: 30
     phong: 1.8
+    timDuoc: false
     loi: Một cái xanh, một cái trắng, cùng nhọn lên. Chúng giữ cho cả bức khỏi rơi rụng.
   - id: ban-co
     ten: Ô bàn cờ
     x: 34
     y: 60
     phong: 3
+    timDuoc: false
     loi: Những ô đen trắng xen màu chạy chéo lên, như một nhịp trống nhanh.
   - id: nua-vong-tron
     ten: Bốn nửa vòng tròn

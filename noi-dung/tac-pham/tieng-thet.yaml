@@ -52,6 +52,7 @@ chiTiet:
     x: 42
     y: 17
     phong: 2.2
+    timDuoc: false
     loi: Những dải đỏ và cam uốn lượn. Dòng chữ bút chì nằm ở góc trên bên trái của tranh.
 
 cauChuyen:

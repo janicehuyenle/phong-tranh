@@ -60,6 +60,7 @@ chiTiet:
     x: 45.5
     y: 60
     phong: 6
+    timDuoc: false
     loi: Trên đó có ghi Polisy, ngôi làng nơi người đàn ông bên trái có lâu đài. Bức tranh này từng treo ở đó.
   - id: dao-gam
     ten: Bao dao găm

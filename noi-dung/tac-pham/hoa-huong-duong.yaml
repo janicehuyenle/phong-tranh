@@ -40,18 +40,21 @@ chiTiet:
     x: 58
     y: 11
     phong: 3
+    timDuoc: false
     loi: Cánh đã rụng, chỉ còn đầu hạt. Sơn chấm thành từng hạt nhỏ, nổi lên như sờ được.
   - id: nu-hoa
     ten: Nụ hoa
     x: 21.5
     y: 71
     phong: 3.8
+    timDuoc: false
     loi: Bông trẻ nhất, vẫn còn xanh, mà đầu đã trĩu xuống.
   - id: dang-no
     ten: Bông đang nở
     x: 57.5
     y: 35
     phong: 3.6
+    timDuoc: false
     loi: Mỗi cánh là một vệt cọ dài đi theo đúng chiều cánh hoa.
   - id: chu-ky
     ten: Chữ Vincent
@@ -64,6 +67,7 @@ chiTiet:
     x: 86
     y: 82
     phong: 4
+    timDuoc: false
     loi: Một nét xanh mảnh tách bàn khỏi tường. Nhờ nó, màu vàng càng rực.
 
 cauChuyen:

@@ -41,12 +41,14 @@ chiTiet:
     x: 38
     y: 75
     phong: 4.5
+    timDuoc: false
     loi: Bàn tay thô, sạm nắng, tìm từng bông nhỏ trên gốc rạ.
   - id: dong-lua
     ten: Những đống lúa
     x: 25
     y: 27
     phong: 2.8
+    timDuoc: false
     loi: Vụ mùa được to, nhưng không phải của họ.
   - id: nguoi-cuoi-ngua
     ten: Người cưỡi ngựa

@@ -42,18 +42,21 @@ chiTiet:
     x: 39
     y: 32
     phong: 3
+    timDuoc: false
     loi: Nét mực khô, nhanh và gắt. Đứng sát thì chỉ thấy những vệt quẹt.
   - id: cay-mo
     ten: Những cây trong sương
     x: 20
     y: 32
     phong: 3.2
+    timDuoc: false
     loi: Cũng là thông, nhưng mực loãng gần như nước. Chỉ khác độ đậm mà thành xa hẳn.
   - id: goc-cay
     ten: Gốc cây
     x: 37.5
     y: 82
     phong: 4
+    timDuoc: false
     loi: Rễ và gốc chỉ là vài nét. Mặt đất thì không có.
   - id: cay-nghieng
     ten: Cây thông nghiêng

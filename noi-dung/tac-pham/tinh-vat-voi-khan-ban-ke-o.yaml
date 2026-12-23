@@ -60,6 +60,7 @@ chiTiet:
     x: 33
     y: 50
     phong: 4
+    timDuoc: false
     loi: Miệng tròn nhìn từ trên xuống, còn phần thân bên dưới lại nhìn từ bên cạnh. Lùi ra xa, nó thành con mắt.
   - id: chai-bia
     ten: Chai bia

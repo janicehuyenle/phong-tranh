@@ -54,6 +54,7 @@ chiTiet:
     x: 22
     y: 58
     phong: 2.8
+    timDuoc: false
     loi: Sương che mất chân núi, nên ta không biết vực sâu bao nhiêu.
   - id: nui-xa
     ten: Khối đá ở xa

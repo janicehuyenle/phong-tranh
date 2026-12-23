@@ -48,18 +48,21 @@ chiTiet:
     x: 34
     y: 73
     phong: 4
+    timDuoc: false
     loi: Mỗi mái nhà chỉ là một hai nhát cọ cam. Nhà đã gần thành khối vuông.
   - id: bau-troi
     ten: Bầu trời
     x: 75
     y: 14
     phong: 2.6
+    timDuoc: false
     loi: Trời cũng xây bằng từng mảng như mặt đất, có cả mảng ngả xanh lá. Nhờ vậy trời và đất dính liền nhau.
   - id: dong-ruong
     ten: Đồng ruộng
     x: 60
     y: 52
     phong: 3
+    timDuoc: false
     loi: Không có đường viền nào. Các mảng vàng và xanh tựa vào nhau mà thành cánh đồng.
 
 cauChuyen:

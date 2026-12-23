@@ -41,24 +41,28 @@ chiTiet:
     x: 28.7
     y: 59.5
     phong: 7
+    timDuoc: false
     loi: Giữa hoa trắng, từ đó tỏa ra những vệt sáng như ngôi sao. Mép hoa tròn, gần như không có viền.
   - id: hoa-nghieng
     ten: Bông nhìn nghiêng
     x: 57.8
     y: 44
     phong: 6
+    timDuoc: false
     loi: Quay ngang ra thì thấy cả cái ống trắng dài. Bông thì ngửa, bông thì nghiêng, nên cả khóm như đang cựa mình.
   - id: tua-day
     ten: Tua dây leo
     x: 8
     y: 80
     phong: 4.5
+    timDuoc: false
     loi: Lá nhỏ dần, tua cuốn mảnh như sợi chỉ. Ngoài rìa thưa thớt để phần giữa càng rậm.
   - id: nu-hoa
     ten: Nụ hoa
     x: 61.8
     y: 44
     phong: 8
+    timDuoc: false
     loi: Nụ xoắn nhọn như đầu cây bút. Có lẽ sáng mai sẽ tới lượt nó.
   - id: chu-ky
     ten: Chữ ký

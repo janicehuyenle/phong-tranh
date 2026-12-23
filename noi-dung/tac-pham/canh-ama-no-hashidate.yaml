@@ -66,6 +66,7 @@ chiTiet:
     x: 16
     y: 80.5
     phong: 6
+    timDuoc: false
     loi: Một nét thân thuyền, một nét buồm. Chừng đó là đủ để mặt nước trống trở thành biển.
 
 cauChuyen:

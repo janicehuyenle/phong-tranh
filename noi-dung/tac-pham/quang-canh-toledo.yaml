@@ -40,6 +40,7 @@ chiTiet:
     x: 82
     y: 12
     phong: 2.4
+    timDuoc: false
     loi: Mây trắng xé toạc nền xanh đen. Trời chiếm gần nửa tranh và như đang chuyển động.
   - id: nha-tho
     ten: Tháp nhà thờ lớn

@@ -47,6 +47,7 @@ chiTiet:
     x: 24
     y: 87.5
     phong: 6
+    timDuoc: false
     loi: Mấy dáng người chỉ nhỏ như hạt gạo. Có họ, ta mới biết núi lớn tới đâu.
   - id: lau-gac
     ten: Lầu gác trong khe núi

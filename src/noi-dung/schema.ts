@@ -52,7 +52,12 @@ export const TacPham = z.strictObject({
   /** false nếu câu mở đầu cũng đúng với bức khác, để phần ôn không hỏi "Câu này nói về bức nào?". */
   hoiCauMoDau: z.boolean().default(true),
   quanSat: z.array(z.strictObject({ hoi: chu, goiY: chu })).min(1, 'cần 1–2 câu quan sát').max(2, 'cần 1–2 câu quan sát'),
-  chiTiet: z.array(z.strictObject({ id, ten: chu, x: phanTram, y: phanTram, phong: z.number().min(1.5).max(8), loi: chu })).min(2, 'cần ít nhất 2 chi tiết'),
+  chiTiet: z.array(z.strictObject({
+    id, ten: chu, x: phanTram, y: phanTram, phong: z.number().min(1.5).max(8),
+    /** false nếu trong tranh có nhiều chỗ cũng đúng với tên này, để trò Tìm trong tranh không hỏi. */
+    timDuoc: z.boolean().default(true),
+    loi: chu,
+  })).min(2, 'cần ít nhất 2 chi tiết'),
   /** Id của chi tiết dùng để cắt ảnh ở trang chính. Bỏ trống thì lấy chi tiết đầu tiên. */
   chiTietTrangChinh: id.optional(),
   cauChuyen: z.array(doan).min(1),

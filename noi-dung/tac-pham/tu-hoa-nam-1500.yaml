@@ -65,6 +65,7 @@ chiTiet:
     x: 20
     y: 50
     phong: 3.5
+    timDuoc: false
     loi: Mỗi lọn có đường sáng riêng, có sợi mảnh như thật.
 
 cauChuyen:

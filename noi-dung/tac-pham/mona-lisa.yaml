@@ -47,6 +47,7 @@ chiTiet:
     x: 14
     y: 38
     phong: 2.8
+    timDuoc: false
     loi: "Càng xa, cảnh càng nhạt và ngả xanh: đó là phối cảnh không khí. Đường chân trời hai bên cũng
       không bằng nhau."
   - id: doi-tay

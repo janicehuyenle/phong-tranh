@@ -48,6 +48,7 @@ chiTiet:
     x: 76
     y: 57
     phong: 4.5
+    timDuoc: false
     loi: Thư đề ngày 13 tháng 7 năm 1793 và tên Charlotte Corday, người đã giết ông. Nhưng câu chữ trong
       thư là do David tự nghĩ ra.
   - id: canh-tay
@@ -55,6 +56,7 @@ chiTiet:
     x: 46
     y: 91
     phong: 4.5
+    timDuoc: false
     loi: Tay vẫn cầm bút lông. Dáng tay này hay được so với tay Chúa trong tượng Pietà của Michelangelo.
   - id: thung-go
     ten: Thùng gỗ

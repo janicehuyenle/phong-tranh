@@ -66,6 +66,7 @@ chiTiet:
     x: 12
     y: 45
     phong: 5
+    timDuoc: false
     loi: Anh không dám nhìn. Anh sẽ là người kế tiếp.
 
 cauChuyen:

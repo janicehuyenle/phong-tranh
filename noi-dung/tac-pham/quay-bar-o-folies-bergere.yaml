@@ -61,6 +61,7 @@ chiTiet:
     x: 92
     y: 85
     phong: 5
+    timDuoc: false
     loi: Nhãn tam giác đỏ là bia Bass của Anh. Đồ trên quầy vẽ như một bức tĩnh vật.
   - id: chu-ky
     ten: Chữ ký trên nhãn chai

@@ -48,12 +48,14 @@ chiTiet:
     x: 38
     y: 65
     phong: 1.8
+    timDuoc: false
     loi: Thân mảnh, lá thưa. Chúng là thứ cao nhất ở bờ bên này và nối hai bờ với nhau.
   - id: nuoc
     ten: Mặt nước
     x: 72
     y: 64
     phong: 2.2
+    timDuoc: false
     loi: Không có nét sóng nào. Giấy để trắng mà mắt ta tự hiểu đó là hồ rộng.
   - id: chu-viet
     ten: Bài thơ và dòng đề

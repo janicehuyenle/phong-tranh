@@ -59,6 +59,7 @@ chiTiet:
     x: 91
     y: 24
     phong: 3
+    timDuoc: false
     loi: Vệt cọ xanh ngọc còn nguyên. Ánh sáng dường như tới từ phía sau lưng cô.
   - id: chu-ky
     ten: Ba chữ cái

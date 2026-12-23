@@ -23,6 +23,7 @@ import { BanMoi } from './ngoai-tuyen/BanMoi.tsx'
 import { giuAnh } from './ngoai-tuyen/giu-anh.ts'
 import { KhongThay } from './man-hinh/Phu.tsx'
 import { ThamTu } from './man-hinh/ThamTu.tsx'
+import { TimTranh } from './man-hinh/TimTranh.tsx'
 import { TrangTacPham } from './man-hinh/TacPham.tsx'
 
 const MUC = [['/', 'hom', 'Hôm nay'], ['/kham-pha', 'kham', 'Khám phá'], ['/on-tap', 'on', 'Ôn tập'], ['/cua-toi', 'toi', 'Của tôi']] as const
@@ -52,6 +53,7 @@ const router = createHashRouter([{
     { path: '/on-tap', element: <OnTap /> },
     { path: '/tham-tu', element: <ThamTu /> },
     { path: '/ghep-doi', element: <GhepDoi /> },
+    { path: '/tim-trong-tranh', element: <TimTranh /> },
     { path: '/cua-toi', element: <CuaToi /> },
     { path: '*', element: <KhongThay /> },
   ],
