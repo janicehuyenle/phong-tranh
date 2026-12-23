@@ -21,6 +21,15 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Trò Ghép đôi và Tìm trong tranh (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Khám phá làm lại giao diện (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Trò Dòng thời gian (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+- Trang Của tôi làm lại thành mảng tường (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+
+### Của tôi "mảng tường"
+
+- Bản vẽ: https://claude.ai/artifact/PBEVXJyA523yZmGQfBAu41. Bản đầu là hành lang nhìn sâu, tường đỏ; chủ dự án đổi thành một mảng tường lớn đen và vàng, kéo ngang, chạm một bức thì hiện nhãn.
+- Luôn nền tối. Các bức đã học treo theo ngày học, chân tường ghi tháng, cuối tường là bài kế tiếp. Mở một bài rồi quay lại vẫn đứng đúng chỗ cũ.
+- Mã: `src/man-hinh/BucTuong.tsx`, cách xếp tranh ở `xep-tuong.ts` (có test). Đơn vị là % chiều cao của tường nên tự co giãn theo màn hình. Chỉ dùng ảnh 480 nên mất mạng vẫn đủ tranh.
+- "Con mắt của bạn": trường phái đã đoán ít nhất 2 lần, đúng từ 75% là "Nhìn là nhận ra", dưới 50% là "Còn hay nhầm", mỗi nhóm tối đa 3. Bảng đầy đủ nằm trong mục mở ra.
+- Sao lưu, Khi mất mạng, Màu nền gập ở cuối trang. Không đổi cấu trúc dữ liệu học.
 
 ### Khám phá "đi qua các phòng"
 
@@ -85,7 +94,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 
 ## Việc còn lại
 
-1. Chủ dự án thử trò Dòng thời gian. Đồng ý thì đưa lên mạng.
+1. Chủ dự án thử trò Dòng thời gian và trang Của tôi mới. Đồng ý thì đưa lên mạng.
 2. Nếu muốn thêm nội dung: soạn danh sách đợt 9 để chủ dự án duyệt trước.
 
 ### Trường phái còn ít tranh luyện mắt

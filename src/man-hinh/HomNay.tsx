@@ -104,14 +104,3 @@ function AnhLon({ id }: { id: string }) {
   const { x, y } = chiTiet.find((c) => c.id === chiTietTrangChinh) ?? chiTiet[0], { viTri, phong } = khungCat(tiLe[id], x, y)
   return <img key={id} className="anh-lon" src={anh(id, 960)} srcSet={srcSet(id)} sizes={`${Math.round(phong * 100)}vw`} alt={tacPham[id].anh.moTa} style={{ objectPosition: viTri }} />
 }
-
-export const LuoiTranh = ({ ds }: { ds: string[] }) => (
-  <ul className="luoi">
-    {ds.map((i) => (
-      <li key={i}><Link to={`/tranh/${i}`}>
-        <img src={anh(i, 480)} alt="" loading="lazy" width="480" height="480" />
-        <b>{tacPham[i].ten}</b><span className="mo-nhat">{hoaSi[tacPham[i].hoaSi].ten}</span>
-      </Link></li>
-    ))}
-  </ul>
-)
