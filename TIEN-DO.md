@@ -14,7 +14,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 
 ## Việc còn lại
 
-1. Chưa có đợt nội dung mới nào được lên kế hoạch. Muốn thêm tranh thì soạn danh sách để chủ dự án duyệt trước.
+1. Viết đợt 5 theo danh sách ở mục "Đợt 5" bên dưới: 10 bài học, 8 tranh luyện mắt, 2 trường phái mới, 2 cặp so sánh.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -36,6 +36,48 @@ Các ảnh này rộng từ 1.100 điểm trở xuống nên phóng to sẽ mề
 - Sáu quả hồng: 593 × 558 (luyện mắt)
 - Shah Jahan trên ngai Công: 745 × 953 (luyện mắt)
 - Người đẹp (Miindo): 820 × 1996 (luyện mắt)
+
+## Đợt 5: đã duyệt ngày 23/12/2026, chưa viết
+
+Chủ dự án đã duyệt cả 10 bài học và 8 tranh luyện mắt. Năm lấy theo trang Commons; khi viết phải đối chiếu lại với ít nhất 2 nguồn.
+
+### Bài học (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Cỡ ảnh gốc | Giấy phép |
+|---|---|---|---|---|---|---|---|
+| 1 | Khóc thương Chúa | Giotto | khoảng 1304–1306 | Gothic (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Compianto_sul_Cristo_morto.jpg) | 10240 × 9632 | Public domain |
+| 2 | Truyền tin | Simone Martini, cùng Lippo Memmi | 1333 | Gothic (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Simone_Martini_%E2%80%94_Annunciation_with_St._Margaret_and_St._Ansanus.jpg) | 10416 × 9044 | CC0 |
+| 3 | Mộng du Đào Nguyên | An Gyeon | 1447 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Dream_Journey_to_the_Peach_Blossom_Land.jpg) | 1600 × 527 | Public domain |
+| 4 | Lư Sơn cao | Thẩm Chu | 1467 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:Lofty_Mt.Lu_by_Shen_Zhou.jpg) | 1799 × 3549 | Public domain |
+| 5 | Tự họa năm 1500 | Albrecht Dürer | 1500 | Phục Hưng Bắc Âu | [Commons](https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Alte_Pinakothek.jpg) | 2128 × 3000 | Public domain |
+| 6 | Đức Mẹ cổ dài | Parmigianino | 1534–1540 | Kiểu cách (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Parmigianino_-_Madonna_and_Child_with_Angels,_known_as_the_Madonna_with_the_Long_Neck.jpg) | 1490 × 2336 | Public domain |
+| 7 | Ván cờ | Sofonisba Anguissola | 1555 | Phục Hưng Ý | [Commons](https://commons.wikimedia.org/wiki/File:The_Chess_Game_%28Sofonisba_Anguissola%29_1555_%284096x3236px%29.jpg) | 4096 × 3236 | Public domain |
+| 8 | Quang cảnh Toledo | El Greco | khoảng 1596–1600 | Kiểu cách (mới) | [Commons](https://commons.wikimedia.org/wiki/File:View_of_Toledo_MET_DP349564.jpg) | 3539 × 4000 | CC0 |
+| 9 | Bà Triệu cưỡi voi | Nghệ nhân làng Đông Hồ | không rõ năm | Tranh dân gian Việt Nam | [Commons](https://commons.wikimedia.org/wiki/File:Ba_trieu_cuoi_voi.jpg) | 1920 × 2442 | Public domain |
+| 10 | Hoa hướng dương | Vincent van Gogh | 1888 (bản London, F454) | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg) | 3349 × 4226 | Public domain |
+
+### Tranh luyện mắt (8 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Cỡ ảnh gốc | Giấy phép |
+|---|---|---|---|---|---|---|---|
+| 1 | Đức Mẹ Santa Trinita | Cimabue | khoảng 1290–1300 | Gothic | [Commons](https://commons.wikimedia.org/wiki/File:Cimabue_-_Maest%C3%A0_di_Santa_Trinita_-_Google_Art_Project.jpg) | 2008 × 3596 | Public domain |
+| 2 | Đức Mẹ Rucellai | Duccio | 1285 | Gothic | [Commons](https://commons.wikimedia.org/wiki/File:Duccio_-_Rucellai_Madonna.jpg) | 3772 × 5385 | Public domain |
+| 3 | Tranh đôi Wilton | Không rõ tác giả | khoảng 1395–1399 | Gothic | [Commons](https://commons.wikimedia.org/wiki/File:Wilton_Diptych.jpg) | 13798 × 10707 | Public domain |
+| 4 | Ba vua thờ lạy | Gentile da Fabriano | 1423 | Gothic | [Commons](https://commons.wikimedia.org/wiki/File:Gentile_da_Fabriano_-_Adorazione_dei_Magi_-_Google_Art_ProjectFXD.jpg) | 3356 × 3669 | Public domain |
+| 5 | Hạ xác Chúa | Pontormo | 1525–1528 | Kiểu cách | [Commons](https://commons.wikimedia.org/wiki/File:Jacopo_Pontormo_-_Kreuzabnahme_Christi.jpg) | 3014 × 4834 | Public domain |
+| 6 | Eleonora xứ Toledo và con trai | Bronzino | 1544–1545 | Kiểu cách | [Commons](https://commons.wikimedia.org/wiki/File:Bronzino_-_Eleonora_di_Toledo_col_figlio_Giovanni_-_Google_Art_Project.jpg) | 2553 × 3098 | Public domain |
+| 7 | Vertumnus | Giuseppe Arcimboldo | 1591 | Kiểu cách | [Commons](https://commons.wikimedia.org/wiki/File:Giuseppe_Arcimboldo_-_Rudolf_II_of_Habsburg_as_Vertumnus_-_Google_Art_Project.jpg) | 3165 × 3897 | Public domain |
+| 8 | Đám tang Bá tước Orgaz | El Greco | 1586–1588 | Kiểu cách | [Commons](https://commons.wikimedia.org/wiki/File:El_entierro_del_se%C3%B1or_de_Orgaz_-_El_Greco.jpg) | 6817 × 9089 | Public domain |
+
+### Việc đi kèm
+
+- Hai trường phái mới: Gothic và Kiểu cách (Mannerism). Viết trang cho mỗi trường phái, xem lại `truongPhaiGanDung` của tranh cũ.
+- Hai cặp so sánh: Gothic với Phục Hưng Ý, Phục Hưng Ý với Kiểu cách.
+- Không cần kỹ thuật mới.
+- Đã có tranh luyện mắt tên Hạ xác Chúa (`ha-xac-chua`, Rogier van der Weyden): bức của Pontormo cần id khác và tên dễ phân biệt.
+- Mộng du Đào Nguyên: ảnh chỉ cao 527 điểm, tìm bản tốt hơn đúng giấy phép.
+- Bà Triệu cưỡi voi: ảnh chụp lại từ sách, hơi ngả màu.
+- Dự phòng, muốn đổi thì hỏi lại: Phú Sĩ đỏ (Hokusai, ảnh CC0 của The Met, 3865 × 2665); Ophelia (Millais, phải mở thêm trường phái Tiền Raphael).
 
 ## Thay đổi so với danh sách đợt 4 đã duyệt
 
