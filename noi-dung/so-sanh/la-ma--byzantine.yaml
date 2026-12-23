@@ -1,0 +1,32 @@
+haiBen:
+  - la-ma
+  - byzantine
+tranh:
+  - cau-be-eutyches
+  - hoang-hau-theodora
+viSaoNham: Byzantine là phần phía đông của La Mã, nên hai bên nối liền nhau. Những tranh thánh cổ nhất còn vẽ bằng sáp
+  màu nóng, mắt to nhìn thẳng, rất giống chân dung xác ướp.
+tieuChi:
+  - ten: Vẽ ai
+    trai: Người thường, thần thoại, nhà cửa, vườn tược
+    phai: Chúa, Đức Mẹ, các thánh, vua và hoàng hậu
+  - ten: Khuôn mặt
+    trai: Có sáng tối, có khối, mỗi người một vẻ
+    phai: Phẳng hơn, theo mẫu, trang nghiêm
+  - ten: Nền
+    trai: Màu trơn, hoặc phong cảnh và cột giả
+    phai: Hay là vàng, không có chiều sâu
+  - ten: Quanh đầu
+    trai: Thường không có gì
+    phai: Vòng hào quang
+meo: "Tìm vòng hào quang trước. Có thì nghĩ tới Byzantine. Không có, mà khuôn mặt như một người bạn từng gặp ngoài phố, thì nghĩ tới La Mã."
+nguon:
+  - id: roman
+    ten: "Wikipedia: Roman art"
+    url: https://en.wikipedia.org/wiki/Roman_art
+  - id: encaustic
+    ten: "Wikipedia: Encaustic painting"
+    url: https://en.wikipedia.org/wiki/Encaustic_painting
+  - id: byzantine
+    ten: "Wikipedia: Byzantine art"
+    url: https://en.wikipedia.org/wiki/Byzantine_art

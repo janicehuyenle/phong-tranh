@@ -30,7 +30,7 @@ Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong a
 - Thẻ chi tiết, tác giả, câu chuyện có hai cách hỏi, đổi theo số lần ôn (`src/on-tap/cau-hoi.ts`). Trò chơi nằm ở `src/tro-choi/`, không ghi vào lịch ôn. Câu mở đầu cũng đúng với bức khác thì ghi `hoiCauMoDau: false` trong file tác phẩm. Chi tiết mà trong tranh có nhiều chỗ cũng đúng tên (hoa, mây, đám đông) thì ghi `timDuoc: false`, để trò Tìm trong tranh không hỏi.
 - Tranh "luyện mắt" ở `noi-dung/luyen-mat/`: chỉ để đoán trường phái, không có bài học. `truongPhaiGanDung` và `kyThuatGanDung` là những đáp án cũng nghe có lý, app sẽ không đưa ra làm phương án sai.
 - So sánh hai trường phái: `noi-dung/so-sanh/<id>--<id>.yaml`. Mốc thời kỳ để lọc: `noi-dung/thoi-ky.yaml`, các mốc phải nối liền nhau. Trang trường phái và kỹ thuật tự gom tranh ví dụ.
-- Họa sĩ không rõ năm sinh–mất: dùng `namChu` thay `nam`. Tranh dân gian không rõ người vẽ: file họa sĩ có `voDanh: true`, app không hỏi tác giả. Tranh không rõ năm: `nam` chỉ có `hienThi`.
+- Họa sĩ không rõ năm sinh–mất: dùng `namChu` thay `nam`. Tranh dân gian không rõ người vẽ: file họa sĩ có `voDanh: true`, app không hỏi tác giả. Tranh không rõ năm: `nam` chỉ có `hienThi`. Năm trước Công nguyên ghi số âm.
 - Thêm trường phái mới: cần ít nhất 2 tranh luyện mắt, 1 cặp so sánh, và xem lại `truongPhaiGanDung` của tranh cũ. Thêm kỹ thuật mới: xem lại `kyThuatGanDung` của bài cũ.
 - Thời kỳ tính theo năm vẽ xong (`nam.den`).
 - Tranh luyện mắt chỉ hiện trong Khám phá sau khi người học đã gặp lúc ôn.

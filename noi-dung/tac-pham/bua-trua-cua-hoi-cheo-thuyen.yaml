@@ -1,0 +1,104 @@
+ten: Bữa trưa của hội chèo thuyền
+tenGoc: Le Déjeuner des canotiers
+ngonNguGoc: fr
+hoaSi: renoir
+nam:
+  hienThi: 1880–1881
+  tu: 1880
+  den: 1881
+kichThuoc:
+  cao: 130.2
+  rong: 175.6
+chatLieu: Sơn dầu trên vải
+noiTrungBay: The Phillips Collection, Washington, Mỹ
+truongPhai: an-tuong
+kyThuat:
+  - but-phap-tu-do
+mauTuong: "#1f3b5c"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/8/8d/Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: The Phillips Collection, qua Wikimedia Commons
+  moTa: Một nhóm bạn quanh bàn ăn trên ban công ven sông, dưới mái bạt sọc đỏ. Trên bàn có chai rượu, ly, nho. Bên trái một cô đội mũ hoa đang nựng chó nhỏ. Hai người đàn ông mặc áo ba lỗ trắng, đội mũ rơm.
+cauMoDau: Hầu hết người trong tranh là bạn của họa sĩ, và một người sau này thành vợ ông.
+quanSat:
+  - hoi: Ai đang nhìn ai? Có ai không nói chuyện với ai không?
+    goiY: Chọn một người rồi đi theo ánh mắt của họ.
+  - hoi: Ánh sáng vào từ đâu?
+    goiY: Nhìn khăn bàn và hai chiếc áo trắng.
+chiTiet:
+  - id: co-gai-va-cho
+    ten: Cô gái và chú chó
+    x: 22
+    y: 57
+    phong: 2.6
+    loi: Đây là Aline Charigot, làm nghề may. Cô chu môi nựng chó. Chín năm sau, năm 1890, Renoir cưới cô.
+  - id: co-uong-nuoc
+    ten: Cô gái nâng ly
+    x: 63
+    y: 33
+    phong: 4.5
+    loi: Diễn viên Ellen Andrée. Cả bàn đang chuyện trò, riêng cô uống và nhìn thẳng ra phía ta.
+  - id: chai-va-ly
+    ten: Chai, ly và nho
+    x: 49
+    y: 67
+    phong: 3
+    loi: Lại gần chỉ thấy vệt trắng, vệt xanh. Lùi ra, thủy tinh trong veo và bắt nắng.
+  - id: chang-doi-mu-rom
+    ten: Chàng ngồi ngược ghế
+    x: 83
+    y: 53
+    phong: 2.6
+    loi: Đây là Gustave Caillebotte, bạn thân, cũng là họa sĩ và mê chèo thuyền. Ông vẽ bức Phố Paris, ngày mưa.
+cauChuyen:
+  - loai: du-kien
+    chu: Chỗ này có thật, là quán Fournaise bên sông Seine, ở Chatou. Con trai chủ quán, lo việc cho thuê thuyền, đứng tựa lan can bên trái. Con gái chủ quán chống cằm ở phía sau.
+    nguon:
+      - wiki
+      - phillips
+  - loai: du-kien
+    chu: Chỗ của Aline ban đầu dành cho một cô khác. Renoir bực mình với cô ấy nên vẽ Aline thay vào.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Tranh bày ở triển lãm Ấn tượng năm 1882, ba nhà phê bình khen là đẹp nhất phòng. Một người khác thì viết rằng giá Renoir biết vẽ thì tranh đã rất xinh.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Nhà sưu tập Duncan Phillips đuổi theo bức này suốt mười năm. Năm 1923 ông mua được với giá 125.000 đô la. Ông tin rằng chỉ riêng nó cũng đủ kéo người ta tới bảo tàng của mình.
+    nguon:
+      - wiki
+      - phillips
+yNghia:
+  - loai: dien-giai
+    chu: "Trong một bàn ăn có đủ kiểu người: cô thợ may, diễn viên, nhà báo, nhà thơ, một ông mũ cao làm ngân hàng. Một buổi trưa ven sông xóa bớt khoảng cách giữa họ."
+    nguon:
+      - phillips
+  - loai: dien-giai
+    chu: Lan can chia tranh làm hai. Một bên chật kín người, bên kia gần như trống. Nhờ khoảng trống ấy ta thở được, và nhìn ra sông.
+    nguon:
+      - wiki
+kyThuatTrongTranh:
+  but-phap-tu-do: Nét cọ mềm, chảy, viền nhòe vào nhau. Hãy so khuôn mặt vuốt khá kỹ với bụi cây phía sau chỉ là những vệt xanh.
+kyThuatGanDung:
+  - net-co-roi
+  - impasto
+  - chiaroscuro
+  - cham-mau
+cauHoiNhanh:
+  hoi: Cô gái nựng chó bên trái là ai?
+  dung: Aline Charigot, sau này là vợ Renoir
+  sai:
+    - Con gái chủ quán
+    - Em gái của Renoir
+    - Một nữ diễn viên nổi tiếng
+  giaiThich: Aline làm nghề may. Hai người cưới nhau năm 1890.
+nguon:
+  - id: phillips
+    ten: "The Phillips Collection: Luncheon of the Boating Party"
+    url: https://www.phillipscollection.org/collection/luncheon-boating-party
+  - id: wiki
+    ten: "Wikipedia: Luncheon of the Boating Party"
+    url: https://en.wikipedia.org/wiki/Luncheon_of_the_Boating_Party

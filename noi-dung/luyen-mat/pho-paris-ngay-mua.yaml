@@ -1,0 +1,23 @@
+ten: "Phố Paris, ngày mưa"
+tacGia: "Gustave Caillebotte"
+nam: "1877"
+truongPhai: an-tuong
+truongPhaiGanDung: [hien-thuc]
+viSao:
+  - "Đời sống Paris đương thời, một lúc rất thường ngày."
+  - "Người bên phải bị mép tranh cắt đôi, như ảnh chụp vội."
+  - "Ánh sáng xám của trời mưa loang trên mặt đá ướt."
+luuY: "Tranh này dễ nhầm với Hiện thực, vì nét vẽ rõ và nhẵn, không có những vệt cọ rời. Nhưng Caillebotte bày tranh cùng nhóm Ấn tượng, và còn bỏ tiền giúp nhóm mở triển lãm."
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/1/17/Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Ngã tư lát đá ướt mưa giữa những dãy nhà cao. Bên phải, một đôi nam nữ ăn mặc sang đi chung ô về phía ta. Giữa tranh có cột đèn xanh lục, xa xa nhiều người che ô."
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Paris Street; Rainy Day"
+    url: https://en.wikipedia.org/wiki/Paris_Street;_Rainy_Day
+  - id: caillebotte
+    ten: "Wikipedia: Gustave Caillebotte"
+    url: https://en.wikipedia.org/wiki/Gustave_Caillebotte

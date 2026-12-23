@@ -1,0 +1,13 @@
+ten: Kitagawa Utamaro
+namChu: khoảng 1753–1806
+tieuSu:
+  - loai: du-kien
+    chu: Không ai biết chắc ông sinh ở đâu, cha mẹ là ai. Ông nổi tiếng khắp Nhật nhờ tranh người đẹp vẽ gần, và cũng vẽ côn trùng rất tinh.
+    nguon: [wiki]
+  - loai: du-kien
+    chu: Năm 1804, ông bị bắt vì làm tranh về một vị tướng cầm quyền thời trước, điều bị cấm. Ông bị xích tay năm mươi ngày, và hai năm sau thì mất.
+    nguon: [wiki]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Utamaro"
+    url: https://en.wikipedia.org/wiki/Utamaro

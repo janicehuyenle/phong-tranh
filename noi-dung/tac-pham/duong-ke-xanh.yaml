@@ -1,0 +1,92 @@
+ten: Đường kẻ xanh
+tenGoc: La Raie verte
+ngonNguGoc: fr
+hoaSi: matisse
+nam:
+  hienThi: "1905"
+  tu: 1905
+  den: 1905
+kichThuoc:
+  cao: 40.5
+  rong: 32.5
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Mỹ thuật Quốc gia Đan Mạch (SMK), Copenhagen
+truongPhai: da-thu
+kyThuat:
+  - but-phap-tu-do
+mauTuong: "#26402f"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Matisse_-_Green_Line.jpeg
+  tai: https://upload.wikimedia.org/wikipedia/commons/2/2d/Matisse_-_Green_Line.jpeg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Chân dung một phụ nữ tóc xanh đen búi cao, nhìn thẳng. Một vệt xanh lá chạy từ chân tóc xuống mũi, chia mặt thành nửa vàng và nửa hồng. Nền có ba mảng hồng tím, cam và xanh lục.
+cauMoDau: Ông không vẽ bóng tối trên mặt vợ. Ông kẻ một vệt xanh lá.
+quanSat:
+  - hoi: Nửa mặt nào ấm, nửa nào lạnh?
+    goiY: Lấy tay che từng bên của vệt xanh rồi so.
+  - hoi: Màu nền có liên quan gì tới màu trên mặt và áo không?
+    goiY: Tìm màu hồng, cam, xanh ở nền, rồi tìm lại chúng trên người cô.
+chiTiet:
+  - id: vet-xanh
+    ten: Vệt xanh giữa mặt
+    x: 46
+    y: 43
+    phong: 2.6
+    loi: Từ chân tóc xuống sống mũi. Nó đứng đúng chỗ sáng và tối gặp nhau, nên ta vẫn thấy mặt có khối.
+  - id: mai-toc
+    ten: Mái tóc
+    x: 45
+    y: 20
+    phong: 2.6
+    loi: Tóc đen mà lại có những mảng xanh lam. Sơn dày, thấy rõ từng nhát cọ.
+  - id: co-ao
+    ten: Cổ áo chấm
+    x: 58
+    y: 88
+    phong: 3
+    loi: Viền áo xanh nhạt với những chấm đậm đặt thật nhanh. Bên cạnh là cam và đỏ, hai màu đối chọi với xanh.
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là Amélie, vợ của Matisse. Cũng năm 1905, ông vẽ cô trong bức Người đàn bà đội mũ. Hai bức cách nhau chỉ vài tháng.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Mùa hè năm đó Matisse ở Collioure, một làng chài bên Địa Trung Hải, cùng bạn là André Derain. Hai người thử dùng màu thật rực, không cần giống ngoài đời.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Matisse nói rằng khi ông đặt màu xanh lá, đó không phải là cỏ, và màu xanh lam không phải là trời. Điều quan trọng là các màu hợp nhau hay chọi nhau.
+    nguon:
+      - wiki
+yNghia:
+  - loai: dien-giai
+    chu: Chân dung xưa nay hay có một bên sáng, một bên tối. Matisse giữ cách đó nhưng đổi thành màu. Bên sáng là hồng, bên kia là vàng, còn vệt xanh là ranh giới.
+    nguon:
+      - webmuseum
+      - wiki
+  - loai: dien-giai
+    chu: So với Người đàn bà đội mũ, bức này gọn và nghiêm hơn. Ít màu hơn, mảng lớn hơn. Khuôn mặt gần giống một chiếc mặt nạ, vừa gần vừa khó đoán.
+    nguon:
+      - wiki
+kyThuatTrongTranh:
+  but-phap-tu-do: Nhát cọ để nguyên, không vuốt. Trên trán và má bạn thấy được cả hướng tay ông đưa cọ.
+kyThuatGanDung:
+  - impasto
+  - net-co-roi
+  - hinh-hoc
+cauHoiNhanh:
+  hoi: Vệt xanh giữa mặt làm việc gì?
+  dung: Thay cho đường ranh giữa bên sáng và bên tối
+  sai:
+    - Tả một vết sẹo có thật
+    - Che chỗ tranh bị hỏng
+    - Tả lớp phấn trang điểm
+  giaiThich: Matisse dùng màu để tả sáng tối. Một bên mặt ngả hồng, một bên ngả vàng, vệt xanh nằm ở giữa.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Green Stripe"
+    url: https://en.wikipedia.org/wiki/The_Green_Stripe
+  - id: webmuseum
+    ten: "WebMuseum: Green Stripe (Madame Matisse)"
+    url: https://ftp.icm.edu.pl/wm/paint/auth/matisse/green-stripe

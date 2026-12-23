@@ -7,10 +7,11 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Đang ở đâu
 
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
-- Giai đoạn 5 (thêm nội dung) đã viết xong 8 đợt, tất cả đã lên mạng.
+- Giai đoạn 5 (thêm nội dung) đã viết xong 9 đợt. Đợt 1–8 đã lên mạng.
 - Đợt 7: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 8: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
-- App có 90 bài học, 130 tranh luyện mắt, 28 trường phái, 22 kỹ thuật và 27 cặp so sánh (tính cả đợt 7 và 8).
+- Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. CHƯA đưa lên mạng, chờ chủ dự án đồng ý.
+- App có 100 bài học, 139 tranh luyện mắt, 29 trường phái, 23 kỹ thuật và 28 cặp so sánh (tính cả đợt 9).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -101,7 +102,8 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 ## Việc còn lại
 
 1. Chủ dự án dùng thử bản trên mạng (trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
-2. Đợt 9: danh sách đã soạn (xem mục "Đợt 9" bên dưới), chờ chủ dự án duyệt rồi mới viết bài.
+2. Đợt 9: đã viết xong, chờ chủ dự án đồng ý rồi đưa lên mạng.
+3. Đợt 10: chưa soạn danh sách.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -109,7 +111,10 @@ Không còn trường phái nào có từ 2 bức trở xuống. Trường phái
 
 ### Đoạn còn gắn nhãn "cần kiểm tra"
 
-Còn 1 đoạn, ở Lư Sơn cao: quê tổ của thầy Trần Khoan ở vùng Lư Sơn. Mới thấy ở một blog (Oak Lores), trang Cố cung Đài Bắc không mở được.
+Còn 2 đoạn:
+
+- Ngũ hổ: hai con dưới đáng ra là đỏ và xanh, nhưng ở bản này con bên phải ngả nâu vàng. Chưa thấy nguồn nào giải thích.
+- Lư Sơn cao: quê tổ của thầy Trần Khoan ở vùng Lư Sơn. Mới thấy ở một blog (Oak Lores), trang Cố cung Đài Bắc không mở được.
 
 Đợt trước: ngày 23/12/2026 đã kiểm chứng cả 13 đoạn: sửa 5 đoạn, chỉnh nhẹ Judith I, thêm nguồn cho tất cả. Bản sửa đã đưa lên mạng cùng ngày.
 
@@ -131,60 +136,26 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 - Shah Jahan trên ngai Công: 745 × 953 (luyện mắt)
 - Người đẹp (Miindo): 820 × 1996 (luyện mắt)
 
-Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt.
+Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt. Phú Xuân sơn cư (3000 × 880, thấp) và Cầu thang vàng (quét từ sách in, phóng to thấy hạt mực) cũng vậy.
 
-## Đợt 9: danh sách đề xuất (CHỜ CHỦ DỰ ÁN DUYỆT)
+## Thay đổi so với danh sách đợt 9 đã duyệt
 
-Soạn ngày 23/12/2026. Chưa viết bài nào. Giấy phép đã tra trên Commons, và đã xem ảnh nhỏ của từng bức. Tên tiếng Việt, năm, tác giả và ý ở cột "Vì sao chọn" đều ghi tạm, phải đối chiếu nguồn khi viết bài.
+Không đổi bức nào. Những điều cần nhớ:
 
-Cách chọn: mở thêm một mảng chưa có là La Mã cổ đại; thêm bài cho những trường phái mới có 1–2 bài học (Dã thú, Ly khai, Tiền Raphael, Trừu tượng); thêm những tên quen mà app còn thiếu.
+- Lộ trình xếp xen kẽ thời kỳ và vùng đất, nên thứ tự khác danh sách duyệt.
+- Phú Xuân sơn cư: ảnh Commons 26134 × 900, đã cắt khung 11200, 0, 3000, 880 (trái, trên, rộng, cao, tính bằng điểm ảnh). Vị trí chi tiết tính theo ảnh đã cắt. `npm run anh` tải lại từ đầu thì phải cắt lại như vậy. Năm đổi từ 1348–1350 thành khoảng 1347–1350.
+- Trường phái mới La Mã cổ đại, kỹ thuật mới Sáp màu nóng, cặp so sánh La Mã – Byzantine.
+- `truongPhaiGanDung` của tranh cũ: thêm La Mã cho Deesis ở Hagia Sophia và Đức Mẹ Vladimir. Không bài cũ nào cần thêm Sáp màu nóng vào `kyThuatGanDung`.
+- Mốc "Trước năm 1400" nay bắt đầu từ năm -200. Năm trước Công nguyên ghi số âm.
+- Thánh Phêrô: file gốc lưu ngược đầu, nên `scripts/anh.ts` nay tự xoay ảnh theo hướng ghi trong file.
+- Trang Khắc gỗ màu và Tranh dân gian Việt Nam có thêm ý về Hàng Trống.
+- Cây xám xếp Trừu tượng dù gần Lập thể, trong bài có nói. Bốn cái cây xếp Ly khai Vienna dù nhiều người xếp Schiele vào Biểu hiện, trong bài cũng nói.
+- Bốn cái cây: năm 2020 có khuyến nghị trả cho gia đình chủ cũ, chưa tìm được tranh nay ở đâu. Người đàn bà choàng khăn xanh đã trả về Ai Cập năm 2022.
+- Không ghi kích thước: Ngũ hổ, Phú Xuân sơn cư, Cô gái thổi popen. Ngũ hổ không rõ năm.
+- Cầu thang vàng: kỹ thuật "Men sơn dầu" chọn theo mặt tranh nhẵn nhìn thấy, chưa có nguồn nói thẳng.
+- Dự phòng chưa dùng: Cơn giông (Giorgione, [Commons](https://commons.wikimedia.org/wiki/File:Giorgione_-_Das_Gewitter.jpg), Public domain, có người mẹ khỏa thân cho con bú); Chân dung mẹ họa sĩ (Whistler, [Commons](https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg), Public domain); Nữ công tước de Broglie và Senecio (xem đợt 8).
 
-### Đề xuất bài học đợt 9 (10 bức)
-
-| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép | Vì sao chọn |
-|---|---|---|---|---|---|---|---|
-| 1 | Chân dung cậu bé Eutyches | Không rõ tác giả, Ai Cập thời La Mã | khoảng 100–150 | La Mã cổ đại (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_the_Boy_Eutyches_-_Metmuseum_18.9.2.jpg) | Public domain | Gương mặt gần 1.900 năm tuổi, vẽ để gắn lên xác ướp. Mở đầu cho trường phái mới và kỹ thuật sáp màu nóng. |
-| 2 | Ngũ hổ | Nghệ nhân Hàng Trống | cần tra | Tranh dân gian Việt Nam | [Commons](https://commons.wikimedia.org/wiki/File:Five_tigers,_Hang_Trong_painting,_Hanoi,_paper,_view_1_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC05281.JPG) | Public domain | Bức Hàng Trống đầu tiên trong app, tới giờ mới có Đông Hồ. Năm con hổ năm màu, tranh thờ. |
-| 3 | Tranh Phú Xuân sơn cư (một đoạn) | Hoàng Công Vọng (Huang Gongwang) | 1348–1350 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E6%98%A5%E5%B1%B1%E5%B1%85%E5%9C%96%28%E7%84%A1%E7%94%A8%E5%B8%AB%E5%8D%B7%29.jpg) | Public domain | Cuộn tranh từng bị lửa làm đứt đôi năm 1650, nay hai phần nằm ở Hàng Châu và Đài Bắc. |
-| 4 | Con chim kim oanh | Carel Fabritius | 1654 | Hoàng kim Hà Lan (thời Baroque) | [Commons](https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg) | Public domain | Một con chim nhỏ bị xích, vẽ như thật để đánh lừa mắt. Fabritius mất đúng năm đó trong vụ nổ kho thuốc súng ở Delft. |
-| 5 | Cô gái thổi popen | Kitagawa Utamaro | khoảng 1792–1793 | Ukiyo-e | [Commons](https://commons.wikimedia.org/wiki/File:Poppen_o_fuku_musume_LCCN2008660685.jpg) | Public domain | Bài học ukiyo-e đầu tiên về chân dung người đẹp, ba bài trước là của Hokusai và Hiroshige. Popen là món đồ chơi thủy tinh thổi kêu. |
-| 6 | Bữa trưa của hội chèo thuyền | Pierre-Auguste Renoir | 1880–1881 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg) | Public domain | Renoir chưa có bài học nào. Tranh đông người, nhiều chi tiết để tìm. |
-| 7 | Cầu thang vàng | Edward Burne-Jones | 1876–1880 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:Sir_Edward_Burne-Jones_-_The_golden_stairs_-_1880.jpeg) | Public domain | Một bức tranh cố ý không kể chuyện gì. Bắc cầu từ Tiền Raphael sang Tượng trưng. |
-| 8 | Đường kẻ xanh | Henri Matisse | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Matisse_-_Green_Line.jpeg) | Public domain | Vẫn là vợ ông, người trong bức Người đàn bà đội mũ. Một vệt xanh lá chia đôi gương mặt thành hai nửa sáng tối. |
-| 9 | Cây xám | Piet Mondrian | 1911 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:Gray_Tree_1911.jpg) | Public domain | Thấy được lúc một cái cây đang tan dần thành đường nét. Giúp hiểu vì sao có tranh trừu tượng. |
-| 10 | Bốn cái cây | Egon Schiele | 1917 | Ly khai Vienna | [Commons](https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Vier_B%C3%A4ume_-_3917_-_%C3%96sterreichische_Galerie_Belvedere.jpg) | Public domain | Hai bài Ly khai trước đều của Klimt. Bốn cây lúc hoàng hôn, có một cây gần trụi lá. |
-
-### Đề xuất tranh luyện mắt đợt 9 (9 bức)
-
-La Mã cổ đại có ngay 4 bức. Năm trường phái đang có 4 bức được thêm mỗi nơi 1 bức.
-
-| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
-|---|---|---|---|---|---|---|
-| 1 | Người đàn bà với bút và bảng sáp (hay gọi là “Sappho”) | Không rõ tác giả, ở Pompeii | thế kỷ 1, cần tra | La Mã cổ đại (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Pompei_-_Sappho_-_MAN.jpg) | Public domain |
-| 2 | Flora | Không rõ tác giả, ở Stabiae | thế kỷ 1 | La Mã cổ đại (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Flora_MAN_Napoli_Inv8834.jpg) | Public domain |
-| 3 | Phòng ngủ ở biệt thự Boscoreale | Không rõ tác giả | khoảng 50–40 trước Công nguyên | La Mã cổ đại (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Cubiculum_%28bedroom%29_from_the_Villa_of_P._Fannius_Synistor_at_Boscoreale_MET_DP143704.jpg) | CC0 |
-| 4 | Người đàn bà choàng khăn xanh | Không rõ tác giả, Ai Cập thời La Mã | 54–68 | La Mã cổ đại (mới) | [Commons](https://commons.wikimedia.org/wiki/File:Panel_painting_of_a_woman_in_a_blue_mantle_MET_DP310140.jpg) | CC0 |
-| 5 | Thánh Phêrô ở Sinai | Không rõ tác giả | thế kỷ 6 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Saint_Peter-Sinai_%286th_Century%29.jpg) | Public domain |
-| 6 | Con thỏ rừng | Albrecht Dürer | 1502 | Phục Hưng Bắc Âu | [Commons](https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg) | Public domain |
-| 7 | Tự họa trong gương lồi | Parmigianino | khoảng 1523–1524 | Kiểu cách (Mannerism) | [Commons](https://commons.wikimedia.org/wiki/File:Francesco_Mazzola,_called_Parmigianino_-_Self-Portrait_in_a_Convex_Mirror_-_Google_Art_Project.jpg) | Public domain |
-| 8 | Con sóng thứ chín | Ivan Aivazovsky | 1850 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg) | Public domain |
-| 9 | Phố Paris, ngày mưa | Gustave Caillebotte | 1877 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg) | Public domain |
-
-### Dự phòng đợt 9
-
-- Cơn giông (Giorgione, khoảng 1506–1508, Phục Hưng Ý, [Commons](https://commons.wikimedia.org/wiki/File:Giorgione_-_Das_Gewitter.jpg), Public domain). Có người mẹ khỏa thân cho con bú.
-- Chân dung mẹ họa sĩ (Whistler, 1871, Hiện thực, [Commons](https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg), Public domain).
-- Còn từ đợt 8: Nữ công tước de Broglie (Ingres), Senecio (Paul Klee).
-
-### Khi làm đợt 9
-
-- Trường phái mới La Mã cổ đại: thêm cặp so sánh La Mã – Byzantine, và xem lại `truongPhaiGanDung` của tranh cũ, nhất là Byzantine.
-- Kỹ thuật mới Sáp màu nóng (encaustic): xem lại `kyThuatGanDung` của bài cũ.
-- Mốc thời kỳ đầu tiên trong `thoi-ky.yaml` phải lùi từ năm 500 về trước Công nguyên. Năm trước Công nguyên ghi số âm; thử lại bộ lọc và trò Dòng thời gian.
-- Phú Xuân: ảnh 26134 × 900 gồm cả phần chữ, phải cắt một đoạn. Đoạn có ngọn núi lớn ở khoảng 11200–14200 tính từ trái. Chỉ cao 900 điểm nên phóng to sẽ mềm.
-- Ngũ hổ: ảnh chụp tại Bảo tàng Mỹ thuật Việt Nam. Cần thêm hồ sơ nghệ nhân Hàng Trống, `voDanh: true`. Chưa rõ năm.
-- Eutyches: ảnh rộng 1736, đủ dùng. Cây xám xếp Trừu tượng thì `truongPhaiGanDung` nên có Lập thể.
-- Boscoreale là ảnh chụp cả căn phòng có tranh tường, không phải một bức riêng.
+Nguồn còn yếu: phần lớn dựa vào Wikipedia. Trang của Tate, Mauritshuis, Belvedere, SMK, Art Institute of Chicago, Honolulu, Thư viện Quốc hội Mỹ và Smarthistory không đọc tự động được. Eutyches và Boscoreale: đọc dữ liệu của Met qua API mở.
 
 ## Thay đổi so với danh sách đợt 8 đã duyệt
 
@@ -341,9 +312,9 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 220 bức: 199 ảnh Public domain, 21 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 239 bức: 216 ảnh Public domain, 23 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
-## Bài học (90 bức, xếp theo lộ trình)
+## Bài học (100 bức, xếp theo lộ trình)
 
 ### Bức mẫu, giai đoạn 1 (10 bức)
 
@@ -480,7 +451,22 @@ Tổng cộng 220 bức: 199 ảnh Public domain, 21 ảnh CC0. Giấy phép ghi
 | 9 | Đức Mẹ Sistine<br>`duc-me-sistine` | Raphael | khoảng 1512–1514 | Phục Hưng Ý | [Commons](https://commons.wikimedia.org/wiki/File:RAFAEL_-_Madonna_Sixtina_%28Gem%C3%A4ldegalerie_Alter_Meister,_Dresden,_1513-14._%C3%93leo_sobre_lienzo,_265_x_196_cm%29.jpg) | Public domain |
 | 10 | Con quỷ ngồi<br>`con-quy-ngoi` | Mikhail Vrubel | 1890 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Vrubel_Demon.jpg) | Public domain |
 
-## Tranh luyện mắt (130 bức)
+### Giai đoạn 5, đợt 9 (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Con chim kim oanh<br>`con-chim-kim-oanh` | Carel Fabritius | 1654 | Hoàng kim Hà Lan (thời Baroque) | [Commons](https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg) | Public domain |
+| 2 | Chân dung cậu bé Eutyches<br>`cau-be-eutyches` | Họa sĩ Ai Cập thời La Mã | khoảng 100–150 | La Mã cổ đại | [Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_the_Boy_Eutyches_-_Metmuseum_18.9.2.jpg) | Public domain |
+| 3 | Đường kẻ xanh<br>`duong-ke-xanh` | Henri Matisse | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Matisse_-_Green_Line.jpeg) | Public domain |
+| 4 | Ngũ hổ<br>`ngu-ho` | Nghệ nhân Hàng Trống | không rõ năm | Tranh dân gian Việt Nam | [Commons](https://commons.wikimedia.org/wiki/File:Five_tigers,_Hang_Trong_painting,_Hanoi,_paper,_view_1_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC05281.JPG) | Public domain |
+| 5 | Bữa trưa của hội chèo thuyền<br>`bua-trua-cua-hoi-cheo-thuyen` | Pierre-Auguste Renoir | 1880–1881 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg) | Public domain |
+| 6 | Phú Xuân sơn cư (một đoạn)<br>`phu-xuan-son-cu` | Hoàng Công Vọng (Huang Gongwang) | khoảng 1347–1350 | Sơn thủy Trung Quốc | [Commons](https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E6%98%A5%E5%B1%B1%E5%B1%85%E5%9C%96%28%E7%84%A1%E7%94%A8%E5%B8%AB%E5%8D%B7%29.jpg) | Public domain |
+| 7 | Cầu thang vàng<br>`cau-thang-vang` | Edward Burne-Jones | 1876–1880 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:Sir_Edward_Burne-Jones_-_The_golden_stairs_-_1880.jpeg) | Public domain |
+| 8 | Cô gái thổi popen<br>`co-gai-thoi-popen` | Kitagawa Utamaro | khoảng 1792–1793 | Ukiyo-e (phù thế hội) | [Commons](https://commons.wikimedia.org/wiki/File:Poppen_o_fuku_musume_LCCN2008660685.jpg) | Public domain |
+| 9 | Cây xám<br>`cay-xam` | Piet Mondrian | 1911 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:Gray_Tree_1911.jpg) | Public domain |
+| 10 | Bốn cái cây<br>`bon-cai-cay` | Egon Schiele | 1917 | Ly khai Vienna | [Commons](https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Vier_B%C3%A4ume_-_3917_-_%C3%96sterreichische_Galerie_Belvedere.jpg) | Public domain |
+
+## Tranh luyện mắt (139 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -658,3 +644,17 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 6 | Đêm tuyết ở Kanbara<br>`dem-tuyet-o-kanbara` | Utagawa Hiroshige | khoảng 1833–1834 | Ukiyo-e (phù thế hội) | [Commons](https://commons.wikimedia.org/wiki/File:Hiroshige16_kanbara.jpg) | Public domain |
 | 7 | Pallas Athena<br>`pallas-athena` | Gustav Klimt | 1898 | Ly khai Vienna | [Commons](https://commons.wikimedia.org/wiki/File:Klimt_-_Pallas_Athene.jpeg) | Public domain |
 | 8 | Alexander lặn xuống biển<br>`alexander-lan-xuong-bien` | Mukunda (được cho là) | 1597–1598 | Tiểu họa Mughal | [Commons](https://commons.wikimedia.org/wiki/File:%22Alexander_is_Lowered_into_the_Sea%22,_Folio_from_a_Khamsa_%28Quintet%29_of_Amir_Khusrau_Dihlavi_MET_DT4792.jpg) | CC0 |
+
+### Giai đoạn 5, đợt 9 (9 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Người đàn bà với bút và bảng sáp<br>`nguoi-dan-ba-voi-but-va-bang-sap` | Không rõ tác giả, ở Pompeii | khoảng 55–79 | La Mã cổ đại | [Commons](https://commons.wikimedia.org/wiki/File:Pompei_-_Sappho_-_MAN.jpg) | Public domain |
+| 2 | Flora<br>`flora-o-stabiae` | Không rõ tác giả, ở Stabiae | thế kỷ 1 | La Mã cổ đại | [Commons](https://commons.wikimedia.org/wiki/File:Flora_MAN_Napoli_Inv8834.jpg) | Public domain |
+| 3 | Phòng ngủ ở biệt thự Boscoreale<br>`phong-ngu-boscoreale` | Không rõ tác giả | khoảng 50–40 trước Công nguyên | La Mã cổ đại | [Commons](https://commons.wikimedia.org/wiki/File:Cubiculum_%28bedroom%29_from_the_Villa_of_P._Fannius_Synistor_at_Boscoreale_MET_DP143704.jpg) | CC0 |
+| 4 | Người đàn bà choàng khăn xanh<br>`nguoi-dan-ba-choang-khan-xanh` | Không rõ tác giả, Ai Cập thời La Mã | 54–68 | La Mã cổ đại | [Commons](https://commons.wikimedia.org/wiki/File:Panel_painting_of_a_woman_in_a_blue_mantle_MET_DP310140.jpg) | CC0 |
+| 5 | Thánh Phêrô ở Sinai<br>`thanh-phero-o-sinai` | Không rõ tác giả | thế kỷ 6 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Saint_Peter-Sinai_%286th_Century%29.jpg) | Public domain |
+| 6 | Con thỏ rừng<br>`con-tho-rung` | Albrecht Dürer | 1502 | Phục Hưng Bắc Âu | [Commons](https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg) | Public domain |
+| 7 | Tự họa trong gương lồi<br>`tu-hoa-trong-guong-loi` | Parmigianino | khoảng 1524 | Kiểu cách (Mannerism) | [Commons](https://commons.wikimedia.org/wiki/File:Francesco_Mazzola,_called_Parmigianino_-_Self-Portrait_in_a_Convex_Mirror_-_Google_Art_Project.jpg) | Public domain |
+| 8 | Con sóng thứ chín<br>`con-song-thu-chin` | Ivan Aivazovsky | 1850 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg) | Public domain |
+| 9 | Phố Paris, ngày mưa<br>`pho-paris-ngay-mua` | Gustave Caillebotte | 1877 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Gustave_Caillebotte_-_Paris_Street%3B_Rainy_Day_-_Google_Art_Project.jpg) | Public domain |

@@ -1,0 +1,19 @@
+ten: Carel Fabritius
+nam:
+  sinh: 1622
+  mat: 1654
+sinhTai: Middenbeemster, Hà Lan
+tieuSu:
+  - loai: du-kien
+    chu: Lúc đầu ông làm thợ mộc, rồi vào học ở xưởng của Rembrandt tại Amsterdam. Thầy hay đặt người sáng trên nền tối. Trò làm ngược lại, đặt hình sẫm trên nền sáng.
+    nguon: [wiki, kim-oanh]
+  - loai: du-kien
+    chu: Chỉ còn khoảng một tá tranh của ông. Vermeer, cũng sống ở Delft, từng có ba bức trong nhà.
+    nguon: [wiki, kim-oanh]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Carel Fabritius"
+    url: https://en.wikipedia.org/wiki/Carel_Fabritius
+  - id: kim-oanh
+    ten: "Wikipedia: The Goldfinch (painting)"
+    url: https://en.wikipedia.org/wiki/The_Goldfinch_(painting)

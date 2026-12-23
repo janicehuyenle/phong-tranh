@@ -1,0 +1,16 @@
+ten: Egon Schiele
+nam:
+  sinh: 1890
+  mat: 1918
+sinhTai: Tulln, Áo
+tieuSu:
+  - loai: du-kien
+    chu: Năm 1907 ông tìm gặp Klimt. Klimt quý tài cậu học trò, mua tranh, còn đổi tranh của mình lấy tranh của cậu.
+    nguon: [wiki]
+  - loai: du-kien
+    chu: Ông nổi tiếng với những dáng người gầy, vặn vẹo và nhiều bức tự họa. Ông mất vì cúm Tây Ban Nha khi mới 28 tuổi, ba ngày sau vợ.
+    nguon: [wiki]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Egon Schiele"
+    url: https://en.wikipedia.org/wiki/Egon_Schiele

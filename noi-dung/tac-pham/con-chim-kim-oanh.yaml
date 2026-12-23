@@ -1,0 +1,108 @@
+ten: Con chim kim oanh
+tenGoc: Het puttertje
+ngonNguGoc: nl
+hoaSi: fabritius
+nam:
+  hienThi: "1654"
+  tu: 1654
+  den: 1654
+kichThuoc:
+  cao: 33.5
+  rong: 22.8
+chatLieu: Sơn dầu trên gỗ
+noiTrungBay: Mauritshuis, Den Haag, Hà Lan
+truongPhai: ha-lan
+kyThuat:
+  - but-phap-tu-do
+mauTuong: "#33424f"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/5/5b/Carel_Fabritius_-_The_Goldfinch_-_605_-_Mauritshuis.jpg
+  giayPhep: Public domain
+  ghiCong: Mauritshuis, qua Wikimedia Commons
+  moTa: Một con chim nhỏ mặt đỏ, cánh có vệt vàng, đậu trên vòng gỗ gắn quanh hộp thức ăn màu xám xanh. Chân chim nối với một sợi xích mảnh. Phía sau là bức
+    tường trắng ngà có bóng đổ.
+cauMoDau: Bức tranh chỉ to hơn tờ giấy A4 một chút, và chỉ có một con chim.
+quanSat:
+  - hoi: Con chim có bay đi được không?
+    goiY: Lần theo sợi dây mảnh từ chân nó.
+  - hoi: Bạn đang đứng cao hơn hay thấp hơn con chim?
+    goiY: Nhìn hai vòng gỗ và cái hộp xem thấy mặt nào.
+chiTiet:
+  - id: dau-chim
+    ten: Đầu chim
+    x: 77
+    y: 27
+    phong: 4
+    loi: Lại gần thì mắt và mỏ chỉ là mấy vệt màu. Lùi ra, nó quay đầu nhìn bạn.
+  - id: vet-vang
+    ten: Vệt vàng trên cánh
+    x: 58
+    y: 39
+    phong: 4
+    loi: Sơn vàng đặt dày. Họa sĩ lấy cán cọ cạo một đường qua lớp sơn còn ướt, mẹo ông học từ thầy Rembrandt.
+  - id: soi-xich
+    ten: Sợi xích
+    x: 52
+    y: 77
+    phong: 3
+    loi: Mảnh tới mức dễ bỏ qua. Khác với con chim vẽ phóng tay, sợi xích được vẽ rất kỹ.
+  - id: chu-ky
+    ten: Chữ ký
+    x: 62
+    y: 96
+    phong: 2.6
+    loi: C. Fabritius, 1654. Ông mất đúng trong năm này.
+cauChuyen:
+  - loai: du-kien
+    chu: Thời đó người ta hay nuôi kim oanh và dạy nó làm trò. Chim thả một cái xô bé như cái đê khâu xuống bát nước rồi tự kéo lên uống. Tên tiếng Hà Lan
+      của nó, puttertje, nhắc tới trò kéo nước ấy.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Ngày 12 tháng 10 năm 1654, kho thuốc súng ở Delft phát nổ, phá một phần tư thành phố. Fabritius đang ngồi vẽ thì nhà sập. Ông mất ở tuổi 32,
+      nhiều tranh mất theo.
+    nguon:
+      - fabritius
+      - wiki
+  - loai: du-kien
+    chu: Khi sửa tranh năm 2003, người ta thấy mặt sơn có nhiều vết lõm nhỏ, có từ lúc sơn chưa khô hẳn. Có thể đó là dấu của vụ nổ.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Sau đó hơn hai trăm năm không ai biết bức tranh ở đâu. Năm 1859, một nhà phê bình người Pháp thấy nó ở Brussels.
+    nguon:
+      - wiki
+yNghia:
+  - loai: dien-giai
+    chu: Tranh vẽ để đánh lừa mắt, tiếng Pháp gọi là trompe-l'œil. Chim to như thật, bóng đổ lên tường như thật. Treo hơi cao, người đi ngang có thể tưởng có con
+      chim đậu đó.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Trong tranh đạo thời trước, kim oanh nhắc tới Chúa Jesus chịu nạn, vì mặt nó đỏ và nó hay ăn hạt cây gai. Fabritius có nghĩ tới điều đó không thì ta không
+      biết.
+    nguon:
+      - wiki
+kyThuatTrongTranh:
+  but-phap-tu-do: Con chim dựng bằng những nét cọ to, ít sửa. Nhìn gần cánh và ngực chỉ thấy vệt sơn, lùi lại mới thành lông.
+kyThuatGanDung:
+  - chiaroscuro
+  - impasto
+  - net-co-roi
+  - khoang-trong
+cauHoiNhanh:
+  hoi: Chuyện gì xảy ra với Fabritius trong năm ông vẽ bức này?
+  dung: Ông mất trong vụ nổ kho thuốc súng ở Delft
+  sai:
+    - Ông rời Hà Lan sang Ý
+    - Ông bắt đầu học với Rembrandt
+    - Ông được bầu làm thị trưởng
+  giaiThich: Vụ nổ ngày 12 tháng 10 năm 1654 phá sập xưởng vẽ. Ông mới 32 tuổi.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Goldfinch (painting)"
+    url: https://en.wikipedia.org/wiki/The_Goldfinch_(painting)
+  - id: fabritius
+    ten: "Wikipedia: Carel Fabritius"
+    url: https://en.wikipedia.org/wiki/Carel_Fabritius

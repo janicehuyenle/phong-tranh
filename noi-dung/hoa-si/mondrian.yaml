@@ -1,0 +1,19 @@
+ten: Piet Mondrian
+nam:
+  sinh: 1872
+  mat: 1944
+sinhTai: Amersfoort, Hà Lan
+tieuSu:
+  - loai: du-kien
+    chu: Ông bắt đầu bằng tranh phong cảnh Hà Lan. Về sau ông chỉ còn dùng đường ngang, đường dọc, ba màu đỏ, vàng, xanh lam cùng đen, trắng, xám.
+    nguon: [wiki, kunstmuseum]
+  - loai: du-kien
+    chu: Cuối đời ông sống ở New York và mê nhạc jazz. Ông dán những mẩu giấy màu lên tường xưởng vẽ rồi đổi chỗ mãi.
+    nguon: [wiki]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Piet Mondrian"
+    url: https://en.wikipedia.org/wiki/Piet_Mondrian
+  - id: kunstmuseum
+    ten: "Kunstmuseum Den Haag: The Grey Tree"
+    url: https://www.kunstmuseum.nl/en/collection/grey-tree

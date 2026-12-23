@@ -1,0 +1,23 @@
+ten: "Tự họa trong gương lồi"
+tacGia: "Parmigianino"
+nam: "khoảng 1524"
+truongPhai: kieu-cach
+truongPhaiGanDung: [phuc-hung]
+viSao:
+  - "Bàn tay to khác thường, choán hết phía trước."
+  - "Căn phòng cong lại, cố ý làm méo cho lạ mắt."
+  - "Da mịn, vẻ mặt điềm tĩnh và hơi xa cách."
+luuY: "Họa sĩ khoảng 21 tuổi, soi gương lồi rồi vẽ lên một tấm gỗ cũng làm cong như gương. Ông mang tranh tới Rome để khoe tài với giáo hoàng."
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Francesco_Mazzola,_called_Parmigianino_-_Self-Portrait_in_a_Convex_Mirror_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/f/f6/Francesco_Mazzola%2C_called_Parmigianino_-_Self-Portrait_in_a_Convex_Mirror_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Tranh tròn trong khung vàng. Một chàng trai tóc nâu mặc áo lông nhìn ra. Bàn tay phóng to nằm ngang phía trước, căn phòng sau lưng uốn cong."
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Self-Portrait in a Convex Mirror (Parmigianino)"
+    url: https://en.wikipedia.org/wiki/Self-Portrait_in_a_Convex_Mirror_(Parmigianino)
+  - id: parmigianino
+    ten: "Wikipedia: Parmigianino"
+    url: https://en.wikipedia.org/wiki/Parmigianino

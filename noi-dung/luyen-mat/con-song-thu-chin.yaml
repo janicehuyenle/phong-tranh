@@ -1,0 +1,23 @@
+ten: "Con sóng thứ chín"
+tacGia: "Ivan Aivazovsky"
+nam: "1850"
+truongPhai: lang-man
+truongPhaiGanDung: [an-tuong]
+viSao:
+  - "Con người bé tí trước biển cả."
+  - "Ánh mặt trời rực vàng xuyên qua mây và sóng."
+  - "Chuyện sống còn, đầy cảm xúc."
+luuY: "Người đi biển xưa tin rằng sóng lớn dần, và con thứ chín là dữ nhất. Mấy người đắm tàu bám vào mảnh cột buồm. Màu ấm cho ta hy vọng họ sẽ sống."
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/4a/Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Mặt trời vàng tỏa sau màn mây trên biển động. Một ngọn sóng xanh lục lớn dâng lên, gần đó mấy người bám vào mảnh cột buồm gãy."
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Ninth Wave"
+    url: https://en.wikipedia.org/wiki/The_Ninth_Wave
+  - id: wiki-ru
+    ten: "Wikipedia tiếng Nga: Девятый вал"
+    url: https://ru.wikipedia.org/wiki/Девятый_вал_(картина_Айвазовского)

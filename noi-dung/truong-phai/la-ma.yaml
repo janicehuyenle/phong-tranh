@@ -1,0 +1,23 @@
+ten: La Mã cổ đại
+thoiGian: Khoảng thế kỷ 2 trước Công nguyên đến thế kỷ 4, quanh Địa Trung Hải
+nam:
+  tu: -200
+  den: 330
+giaiThich: Người La Mã học nhiều từ người Hy Lạp, rồi vẽ khắp tường nhà mình. Tranh thời này mất gần hết. Phần còn lại
+  chủ yếu nhờ núi lửa Vesuvius chôn vùi Pompeii năm 79, và nhờ khí hậu khô ở Ai Cập.
+dauHieu:
+  - Mặt người có sáng tối, mắt to, như người thật đang nhìn mình
+  - Tranh tường với cột, cửa sổ, phong cảnh giả, làm căn phòng như rộng ra
+  - Mảng nền phẳng màu đỏ, xanh lục hoặc đen
+  - Không có vòng hào quang quanh đầu
+minhHoa: { tranh: cau-be-eutyches, chiTiet: doi-mat }
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Roman art"
+    url: https://en.wikipedia.org/wiki/Roman_art
+  - id: pompeii
+    ten: "Wikipedia: Pompeian Styles"
+    url: https://en.wikipedia.org/wiki/Pompeian_Styles
+  - id: fayum
+    ten: "Wikipedia: Fayum mummy portraits"
+    url: https://en.wikipedia.org/wiki/Fayum_mummy_portraits

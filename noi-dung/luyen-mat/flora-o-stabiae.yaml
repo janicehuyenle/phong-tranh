@@ -1,0 +1,23 @@
+ten: "Flora"
+tacGia: "Không rõ tác giả, ở Stabiae"
+nam: "thế kỷ 1"
+truongPhai: la-ma
+truongPhaiGanDung: []
+viSao:
+  - "Một dáng người trên nền xanh lục trơn, không có cảnh phía sau."
+  - "Tranh tường, có vết nứt dài và chỗ vữa bong."
+  - "Áo mỏng bay theo bước chân, vẽ bằng vài nét nhẹ."
+luuY: "Tranh nằm trong một phòng ngủ ở biệt thự Arianna, gần Pompeii. Người ta hay gọi cô là Flora, nữ thần hoa. Cũng có người cho là Proserpina."
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Flora_MAN_Napoli_Inv8834.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/a1/Flora_MAN_Napoli_Inv8834.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một phụ nữ nhìn từ phía sau, áo vàng và trắng bay nhẹ, chân trần. Tay trái ôm giỏ, tay phải ngắt một bông hoa trắng trên cành. Nền xanh lục."
+nguon:
+  - id: ancient-rome
+    ten: "Ancient Rome: Flora (Proserpine)"
+    url: https://ancientrome.ru/art/artworken/img.htm?id=2664
+  - id: theoi
+    ten: "Theoi: Chloris-Flora"
+    url: https://theoi.com/Gallery/F37.1.html

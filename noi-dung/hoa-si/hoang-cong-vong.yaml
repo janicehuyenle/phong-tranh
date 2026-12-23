@@ -1,0 +1,19 @@
+ten: Hoàng Công Vọng (Huang Gongwang)
+nam:
+  sinh: 1269
+  mat: 1354
+sinhTai: Thường Thục, Giang Tô, Trung Quốc
+tieuSu:
+  - loai: du-kien
+    chu: Ông lên mười thì nhà Tống mất, nhà Nguyên của người Mông Cổ lên thay. Đường làm quan hẹp lại. Ông làm chức nhỏ, vướng vào một vụ án rồi bỏ hết để theo Đạo giáo.
+    nguon: [wiki]
+  - loai: du-kien
+    chu: Khoảng năm mươi tuổi ông mới học vẽ nghiêm túc. Về sau ông được kể là người lớn tuổi nhất trong bốn bậc thầy của thời Nguyên.
+    nguon: [phu-xuan, wiki]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Huang Gongwang"
+    url: https://en.wikipedia.org/wiki/Huang_Gongwang
+  - id: phu-xuan
+    ten: "Wikipedia: Dwelling in the Fuchun Mountains"
+    url: https://en.wikipedia.org/wiki/Dwelling_in_the_Fuchun_Mountains

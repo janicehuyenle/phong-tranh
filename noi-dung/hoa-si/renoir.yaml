@@ -1,0 +1,16 @@
+ten: Pierre-Auguste Renoir
+nam:
+  sinh: 1841
+  mat: 1919
+sinhTai: Limoges, Pháp
+tieuSu:
+  - loai: du-kien
+    chu: Con một thợ may nghèo. Mười ba tuổi ông nghỉ học đi làm ở xưởng sứ, rảnh thì vào bảo tàng Louvre xem tranh.
+    nguon: [wiki]
+  - loai: giai-thoai
+    chu: Năm 1871, Paris đang loạn, có người thấy ông ngồi vẽ bên sông Seine thì tưởng là gián điệp và định ném xuống nước. Một người chỉ huy nhận ra ông là ân nhân cũ nên cứu.
+    nguon: [wiki]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Pierre-Auguste Renoir"
+    url: https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir

@@ -1,0 +1,103 @@
+ten: Cây xám
+tenGoc: De grijze boom
+ngonNguGoc: nl
+hoaSi: mondrian
+nam:
+  hienThi: "1911"
+  tu: 1911
+  den: 1911
+kichThuoc:
+  cao: 79.7
+  rong: 109.1
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Kunstmuseum Den Haag, Hà Lan
+truongPhai: truu-tuong
+kyThuat:
+  - net-co-roi
+mauTuong: "#28405a"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Gray_Tree_1911.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/b/b8/Gray_Tree_1911.jpg
+  giayPhep: Public domain
+  ghiCong: Kunstmuseum Den Haag, qua Wikimedia Commons
+  moTa: Một thân cây đen ngắn ở giữa, cành cong tỏa ra khắp tranh. Khoảng trống giữa các cành lấp bằng những vệt xám sáng. Cả tranh chỉ có xám, đen và trắng.
+cauMoDau: Bạn vẫn nhận ra một cái cây. Chỉ một chút nữa thôi là không còn.
+quanSat:
+  - hoi: Đâu là cành cây, đâu là khoảng trời giữa các cành?
+    goiY: Thử nhìn riêng những mảng xám sáng. Chúng có hình gì?
+  - hoi: Đứng ở mép tranh, bạn có còn biết đó là cây không?
+    goiY: Che phần thân ở giữa lại rồi nhìn hai bên.
+chiTiet:
+  - id: than-cay
+    ten: Thân cây
+    x: 54
+    y: 62
+    phong: 2.6
+    loi: Chỗ dễ nhận ra nhất. Từ đây các cành tỏa đi như vòng cung.
+  - id: canh-va-troi
+    ten: Cành cây và khoảng trời
+    x: 12
+    y: 67
+    phong: 3.4
+    timDuoc: false
+    loi: Trời không nằm sau cành nữa. Những vệt xám dày chen vào giữa, ngang hàng với cành cây.
+  - id: chu-ky
+    ten: Chữ ký
+    x: 14
+    y: 96
+    phong: 4
+    loi: Ông ký "Mondrian", bỏ bớt một chữ a trong họ gốc là Mondriaan. Cái tên mới đi cùng cuộc đời mới ở Paris.
+cauChuyen:
+  - loai: du-kien
+    chu: Năm 1911, Mondrian gần bốn mươi, đã là một họa sĩ phong cảnh có tiếng ở Hà Lan. Năm đó ông hủy hôn ước và chuẩn bị bỏ hết để sang Paris.
+    nguon:
+      - kunstmuseum
+  - loai: du-kien
+    chu: Mùa thu năm ấy, ở Amsterdam có triển lãm tranh của Picasso và Braque. Mondrian là một trong những người tổ chức. Tranh Lập thể tác động mạnh tới ông.
+    nguon:
+      - kunstmuseum
+      - mondrian
+  - loai: du-kien
+    chu: Trước đó vài năm, ông từng vẽ một cái cây với màu đỏ và xanh lam rực rỡ. Giờ cũng là cây, nhưng ông bỏ gần hết màu, chỉ giữ xám, đen, trắng.
+    nguon:
+      - cay
+      - kunstmuseum
+yNghia:
+  - loai: dien-giai
+    chu: Mondrian không vẽ một cái cây cụ thể. Ông tìm xem cái cây còn lại gì khi bỏ hết màu, lá, bóng. Còn lại là nhịp của những đường cong.
+    nguon:
+      - kunstmuseum
+      - cay
+  - loai: dien-giai
+    chu: Đây là một bậc thang. Về sau ông đi tiếp tới những ô vuông đỏ, vàng, xanh nổi tiếng, không còn cây nào nữa. Xếp nó vào Lập thể cũng có lý, vì nó đứng ngay ngưỡng cửa.
+    nguon:
+      - mondrian
+      - wiki
+kyThuatTrongTranh:
+  net-co-roi: Khoảng trời ghép từ những vệt cọ ngắn, đặt cạnh nhau và không vuốt mịn. Hướng vệt đổi theo từng ô giữa các cành.
+kyThuatGanDung:
+  - but-phap-tu-do
+  - impasto
+  - hinh-hoc
+  - nhieu-goc-nhin
+cauHoiNhanh:
+  hoi: Lúc vẽ bức này, Mondrian đang chịu ảnh hưởng mạnh của trường phái nào?
+  dung: Lập thể
+  sai:
+    - Lãng mạn
+    - Rococo
+    - Tiền Raphael
+  giaiThich: Ông vừa được xem tranh của Picasso và Braque, và sắp chuyển sang Paris.
+nguon:
+  - id: kunstmuseum
+    ten: "Kunstmuseum Den Haag: The Grey Tree"
+    url: https://www.kunstmuseum.nl/en/collection/grey-tree
+  - id: wiki
+    ten: "Wikipedia: Gray Tree"
+    url: https://en.wikipedia.org/wiki/Gray_Tree
+  - id: cay
+    ten: "piet-mondrian.org: The Gray Tree"
+    url: https://www.piet-mondrian.org/the-gray-tree.jsp
+  - id: mondrian
+    ten: "Wikipedia: Piet Mondrian"
+    url: https://en.wikipedia.org/wiki/Piet_Mondrian

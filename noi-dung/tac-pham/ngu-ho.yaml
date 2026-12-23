@@ -1,0 +1,114 @@
+ten: Ngũ hổ
+tenGoc: Ngũ hổ
+ngonNguGoc: vi
+hoaSi: nghe-nhan-hang-trong
+nam:
+  hienThi: không rõ năm
+chatLieu: In nét bằng ván gỗ, tô màu bằng bút lông trên giấy
+noiTrungBay: Bảo tàng Mỹ thuật Việt Nam, Hà Nội
+truongPhai: dan-gian-viet-nam
+kyThuat:
+  - khac-go-mau
+mauTuong: "#33402c"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Five_tigers,_Hang_Trong_painting,_Hanoi,_paper,_view_1_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi,_Vietnam_-_DSC05281.JPG
+  tai: https://upload.wikimedia.org/wikipedia/commons/e/e0/Five_tigers%2C_Hang_Trong_painting%2C_Hanoi%2C_paper%2C_view_1_-_Vietnam_National_Museum_of_Fine_Arts_-_Hanoi%2C_Vietnam_-_DSC05281.JPG
+  giayPhep: Public domain
+  ghiCong: Daderot, Wikimedia Commons
+  moTa: Năm con hổ trên nền xanh rêu. Hổ vàng to nhất ngồi giữa, nhìn thẳng. Hổ trắng và hổ đen cưỡi mây ở trên, hai con đỏ và nâu
+    vàng đứng trên đá ở dưới. Bên trái có năm thanh kiếm, bên phải có cờ nhiều màu.
+cauMoDau: Năm con hổ, năm màu, mỗi con canh một phương.
+quanSat:
+  - hoi: Con hổ nào quan trọng nhất? Vì sao bạn nghĩ vậy?
+    goiY: So kích thước, chỗ ngồi và hướng nhìn.
+  - hoi: Hai con ở trên khác hai con ở dưới thế nào?
+    goiY: Nhìn xem chân chúng đặt lên cái gì.
+chiTiet:
+  - id: ho-vang
+    ten: Hổ vàng ở giữa
+    x: 50
+    y: 43
+    phong: 3
+    loi: To nhất, ngồi chính giữa, nhìn thẳng vào ta. Người mua tranh sành thường ngắm đôi mắt trước, vì đó là chỗ khó vẽ nhất.
+  - id: ho-trang
+    ten: Hổ trắng trên mây
+    x: 32
+    y: 25
+    phong: 3
+    loi: Hổ trắng canh phương Tây, ứng với mùa thu. Từng sợi ria trắng mảnh được vẽ bằng bút.
+  - id: chom-sao
+    ten: Mặt trời và bảy ngôi sao
+    x: 50
+    y: 17
+    phong: 5
+    loi: Dưới mặt trời đỏ có bảy chấm vàng nối nhau. Đó là chòm Thất tinh, bảy ngôi sao giúp người xưa tìm hướng Bắc.
+  - id: nam-thanh-kiem
+    ten: Năm thanh kiếm
+    x: 22
+    y: 45
+    phong: 3
+    loi: Đếm chuôi kiếm đỏ, đủ năm thanh. Kiếm nói về uy lực.
+  - id: la-co
+    ten: Cờ năm màu
+    x: 77
+    y: 48
+    phong: 3
+    loi: Trắng, đen, vàng, xanh, đỏ. Năm màu cờ cũng là năm màu của năm con hổ.
+cauChuyen:
+  - loai: du-kien
+    chu: Tranh này thuộc dòng Hàng Trống, làm ở khu phố cổ Hà Nội. Đông Hồ là tranh của làng quê, còn Hàng Trống là tranh của người
+      thành thị.
+    nguon:
+      - wiki-vi
+      - wiki
+  - loai: du-kien
+    chu: Hàng Trống có hai loại, tranh Tết và tranh thờ. Ngũ hổ là tranh thờ, hay gặp ở đền phủ của đạo Mẫu.
+    nguon:
+      - wiki-vi
+  - loai: du-kien
+    chu: Cuối thế kỷ 19, gần Tết, tranh bày la liệt trên hè phố Hàng Trống, Hàng Nón. Sau này nghề tàn dần, có nhà đốt cả ván khắc. Các
+      nguồn chúng tôi đọc chỉ còn nhắc tới một nghệ nhân lâu năm là Lê Đình Nghiên.
+    nguon:
+      - vnbusiness
+      - wiki-vi
+yNghia:
+  - loai: dien-giai
+    chu: "Năm màu là năm hành, tức năm yếu tố mà người xưa tin là làm nên vạn vật. Hổ xanh là Mộc, phương Đông. Hổ đỏ là Hỏa, phương Nam.
+      Hổ trắng là Kim, phương Tây. Hổ đen là Thủy, phương Bắc. Hổ vàng là Thổ, ở trung tâm."
+    nguon:
+      - vnbusiness
+      - vna
+  - loai: dien-giai
+    chu: Hai con dưới đáng ra là đỏ và xanh. Ở bản này, con bên phải lại ngả nâu vàng. Chúng tôi chưa tìm được nguồn nào giải thích vì sao.
+    canKiemTra: true
+  - loai: dien-giai
+    chu: Dân gian gọi hổ là "ông Ba Mươi", vừa sợ vừa kính. Treo tranh năm ông hổ là mong được che chở khỏi điều dữ.
+    nguon:
+      - vna
+kyThuatTrongTranh:
+  khac-go-mau: Hàng Trống chỉ in ván nét đen. Màu thì tô tay, một nửa ngọn bút chấm màu, nửa kia chấm nước, nên màu chuyển đậm nhạt. Hãy tìm chỗ
+    chuyển màu ấy trên mình hổ đỏ.
+kyThuatGanDung:
+  - mau-nuoc-duc
+  - muc-mau-nhat
+cauHoiNhanh:
+  hoi: Vì sao có đúng năm con hổ, năm màu?
+  dung: Mỗi con ứng với một hành và một phương
+  sai:
+    - Đó là năm anh em trong truyện cổ
+    - Mỗi con là một vị vua
+    - Người thợ chỉ có năm màu mực
+  giaiThich: Kim, Mộc, Thủy, Hỏa, Thổ. Bốn con giữ bốn phương, hổ vàng giữ trung tâm.
+nguon:
+  - id: vnbusiness
+    ten: "VnBusiness: Tranh Ngũ hổ trong văn hóa ngày Tết"
+    url: https://vnbusiness.vn/tranh-ngu-ho-trong-van-hoa-ngay-tet.html
+  - id: vna
+    ten: "VietnamPlus: Ngu Ho painting, a message of brilliant colours"
+    url: https://en.vietnamplus.vn/ngu-ho-painting-a-message-of-brilliant-colours-post234317.vnp
+  - id: wiki-vi
+    ten: "Wikipedia tiếng Việt: Tranh Hàng Trống"
+    url: https://vi.wikipedia.org/wiki/Tranh_Hàng_Trống
+  - id: wiki
+    ten: "Wikipedia: Hàng Trống painting"
+    url: https://en.wikipedia.org/wiki/Hàng_Trống_painting

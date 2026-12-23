@@ -1,0 +1,100 @@
+ten: Cô gái thổi popen
+tenGoc: ポペンを吹く娘
+ngonNguGoc: ja
+hoaSi: utamaro
+nam:
+  hienThi: khoảng 1792–1793
+  tu: 1792
+  den: 1793
+chatLieu: Tranh khắc gỗ màu trên giấy, nền phủ bột mica
+noiTrungBay: Có nhiều bản in; bản trong ảnh ở Thư viện Quốc hội Mỹ, Washington
+truongPhai: ukiyo-e
+kyThuat:
+  - khac-go-mau
+mauTuong: "#3a322c"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Poppen_o_fuku_musume_LCCN2008660685.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/5/53/Poppen_o_fuku_musume_LCCN2008660685.jpg
+  giayPhep: Public domain
+  ghiCong: Library of Congress, qua Wikimedia Commons
+  moTa: Nửa người một cô gái Nhật, tóc búi cao cài trâm và nơ hồng, mặc kimono ca rô hồng trắng có hoa anh đào. Cô đưa một ống thủy tinh loe đầu lên môi. Nền xám bạc, góc phải có khung chữ.
+cauMoDau: Cô thổi nhẹ một cái, món đồ thủy tinh kêu "po-pen".
+quanSat:
+  - hoi: Cô gái đang nhìn đi đâu?
+    goiY: Mắt cô không nhìn món đồ chơi, cũng không nhìn bạn.
+  - hoi: Phía sau cô có gì?
+    goiY: Không có phòng, không có cảnh. Nhìn màu nền xem.
+chiTiet:
+  - id: popen
+    ten: Món đồ chơi popen
+    x: 36
+    y: 45
+    phong: 4
+    loi: Thủy tinh mỏng, đáy loe. Thổi vào rồi hút ra thì đáy phồng lên xẹp xuống, thành tiếng kêu.
+  - id: mai-toc
+    ten: Mái tóc
+    x: 50
+    y: 35
+    phong: 2.6
+    loi: Nhìn chân tóc ở trán và thái dương. Từng sợi được khắc riêng trên gỗ.
+  - id: ao-ca-ro
+    ten: Áo ca rô hoa anh đào
+    x: 67
+    y: 63
+    phong: 3
+    loi: Ô hồng xen ô trắng, rắc hoa anh đào. Áo tay dài kiểu này dành cho con gái chưa chồng.
+  - id: khung-chu
+    ten: Khung chữ
+    x: 88
+    y: 27
+    phong: 3
+    loi: Bên phải là tên bộ tranh. Bên trái là chữ ký của Utamaro, ông tự xưng là người xem tướng.
+cauChuyen:
+  - loai: du-kien
+    chu: Tranh thuộc một bộ xem tướng phụ nữ, mỗi tờ một kiểu người. Tên bộ hứa mười tờ, nhưng nay chỉ biết có tám. Tờ này lạ ở chỗ nó có mặt dưới cả hai tên khác nhau của bộ tranh.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Popen là món đồ chơi lạ từ nước ngoài, lúc ấy đang thịnh. Cô gái có lẽ là con một nhà buôn khá giả.
+    nguon:
+      - wiki
+      - waraku
+  - loai: du-kien
+    chu: Trước đó, tranh người đẹp thường vẽ cả người. Utamaro và chủ nhà in Tsutaya Jūzaburō kéo thật gần, chỉ còn đầu và vai. Kiểu này gọi là ōkubi-e, tranh đầu to.
+    nguon:
+      - wiki
+      - wiki-ja
+yNghia:
+  - loai: dien-giai
+    chu: Một nhà nghiên cứu Nhật nhận xét rằng Utamaro bắt đúng lúc cô sắp thành thiếu nữ, mà vẫn còn nét ngây thơ của trẻ con. Món đồ chơi giúp ta thấy điều đó.
+    nguon:
+      - wiki
+  - loai: dien-giai
+    chu: Tranh cũng là trang thời trang. Người xem ngắm kiểu tóc, vải áo, món đồ đang mốt, và hàng vải nhờ thế bán chạy hơn.
+    nguon:
+      - waraku
+kyThuatTrongTranh:
+  khac-go-mau: Mỗi màu một ván. Nền còn in thêm bột mica, một loại đá óng ánh, nên tờ tranh thật lấp lánh khi nghiêng. Trong ảnh, nền ngả xám bạc.
+kyThuatGanDung:
+  - khoang-trong
+cauHoiNhanh:
+  hoi: Popen là gì?
+  dung: Món đồ chơi thủy tinh, thổi thì kêu
+  sai:
+    - Một loại tẩu hút thuốc
+    - Cây sáo dùng trong lễ hội
+    - Lọ đựng nước hoa
+  giaiThich: Đáy thủy tinh mỏng phồng ra xẹp vào theo hơi thở, nghe như "po-pen".
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Fujin Sōgaku Jittai and Fujo Ninsō Juppin"
+    url: https://en.wikipedia.org/wiki/Fujin_Sōgaku_Jittai_and_Fujo_Ninsō_Juppin
+  - id: waraku
+    ten: "Waraku: Your Guide to Utamaro’s Young Woman Blowing a Poppin"
+    url: https://intojapanwaraku.com/art/1615/
+  - id: wiki-ja
+    ten: "Wikipedia tiếng Nhật: 婦人相学十躰・婦女人相十品"
+    url: https://ja.wikipedia.org/wiki/婦人相学十躰・婦女人相十品
+  - id: popen-ja
+    ten: "Wikipedia tiếng Nhật: ぽぴん"
+    url: https://ja.wikipedia.org/wiki/ぽぴん

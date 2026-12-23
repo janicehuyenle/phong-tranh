@@ -1,0 +1,16 @@
+ten: Sáp màu nóng
+nghiaTen: 'Tiếng Anh gọi là "encaustic", từ chữ Hy Lạp nghĩa là đốt vào'
+giaiThich: Trộn bột màu vào sáp ong nung chảy rồi vẽ lên gỗ khi còn nóng. Sáp nguội là cứng lại, nên phải vẽ nhanh,
+  hoặc dùng dụng cụ hơ nóng để sửa. Người Hy Lạp và La Mã cổ rất giỏi cách này.
+dauHieu:
+  - Màu đậm, dày, còn hằn vệt cọ
+  - Thường vẽ trên tấm gỗ nhỏ
+  - Hay gặp ở chân dung xác ướp Ai Cập và những tranh thánh cổ nhất
+minhHoa: { tranh: cau-be-eutyches, chiTiet: soc-tim }
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Encaustic painting"
+    url: https://en.wikipedia.org/wiki/Encaustic_painting
+  - id: fayum
+    ten: "Wikipedia: Fayum mummy portraits"
+    url: https://en.wikipedia.org/wiki/Fayum_mummy_portraits

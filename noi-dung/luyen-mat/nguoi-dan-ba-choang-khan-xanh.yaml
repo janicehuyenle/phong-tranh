@@ -1,0 +1,23 @@
+ten: "Người đàn bà choàng khăn xanh"
+tacGia: "Không rõ tác giả, Ai Cập thời La Mã"
+nam: "54–68"
+truongPhai: la-ma
+truongPhaiGanDung: []
+viSao:
+  - "Chân dung trên tấm gỗ mỏng, trên bo tròn: loại gắn lên xác ướp."
+  - "Khuôn mặt rất riêng, có sáng tối, mắt to nhìn thẳng."
+  - "Vệt cọ dày, thấy rõ từng nét vì vẽ bằng sáp màu nóng."
+luuY: "Màu xanh của khăn là \"xanh Ai Cập\". Họa sĩ còn trộn màu xanh này vào da và lòng trắng mắt. Tranh từng ở The Met, và được trả về Ai Cập năm 2022."
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Panel_painting_of_a_woman_in_a_blue_mantle_MET_DP310140.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/5/51/Panel_painting_of_a_woman_in_a_blue_mantle_MET_DP310140.jpg
+  giayPhep: CC0
+  ghiCong: The Metropolitan Museum of Art, qua Wikimedia Commons
+  moTa: "Một phụ nữ tóc đen uốn xoăn sát đầu, lọn dài thả hai bên cổ. Cô đeo hoa tai, dây chuyền vàng, mặc áo trắng, choàng khăn xanh."
+nguon:
+  - id: getty
+    ten: "Getty: Mummy Portraits of Roman Egypt 2, chương 12"
+    url: https://www.getty.edu/publications/mummy-portraits-2/12/
+  - id: fayum
+    ten: "Wikipedia: Fayum mummy portraits"
+    url: https://en.wikipedia.org/wiki/Fayum_mummy_portraits

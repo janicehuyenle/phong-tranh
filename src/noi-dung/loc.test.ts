@@ -8,10 +8,10 @@ describe('lọc tranh', () => {
     expect(locTranh({ 'truong-phai': 'phuc-hung' }).sort()).toEqual(['bua-tiec-ly', 'duc-me-sistine', 'mona-lisa', 'su-ra-doi-cua-than-ve-nu', 'su-tao-dung-adam', 'van-co'])
     expect(locTranh({ 'ky-thuat': 'chiaroscuro' }).sort()).toEqual(['binh-van', 'bua-tiec-ly-tintoretto', 'cai-chet-cua-marat', 'chan-dung-madeleine', 'dao-nguoi-chet', 'ngay-3-thang-5-nam-1808', 'nguoi-hau-rot-sua', 'thieu-nu-deo-hoa-tai-ngoc-trai', 'tu-hoa-voi-mu-rom', 'tuan-dem'])
     expect(locTranh({ 'hoa-si': 'monet' })).toEqual(['an-tuong-mat-troi-moc'])
-    expect(locTranh({ 'thoi-ky': 'dau-the-ky-20' })).toEqual(['nu-hon', 'composition-viii', 'nui-sainte-victoire', 'tinh-vat-voi-khan-ban-ke-o', 'muoi-buc-lon-nhat-so-7', 'judith-i', 'chan-dung-pablo-picasso', 'tu-hoa-voi-canh-hoa-tra', 'bo-vang', 'thap-do', 'binh-van', 'nguoi-dan-ba-doi-mu'])
+    expect(locTranh({ 'thoi-ky': 'dau-the-ky-20' })).toEqual(['nu-hon', 'composition-viii', 'nui-sainte-victoire', 'tinh-vat-voi-khan-ban-ke-o', 'muoi-buc-lon-nhat-so-7', 'judith-i', 'chan-dung-pablo-picasso', 'tu-hoa-voi-canh-hoa-tra', 'bo-vang', 'thap-do', 'binh-van', 'nguoi-dan-ba-doi-mu', 'duong-ke-xanh', 'cay-xam', 'bon-cai-cay'])
   })
   it('thời kỳ tính theo năm vẽ xong; tranh không rõ năm không vào mốc nào', () => {
-    expect(locTranh({ 'thoi-ky': 'truoc-1400' })).toEqual(['dau-xuan', 'dung-tat-trai', 'khoc-thuong-chua', 'truyen-tin', 'sac-thu-nui-thuoc-nui-hoa', 'hoang-hau-theodora', 'thien-ly-giang-son'])
+    expect(locTranh({ 'thoi-ky': 'truoc-1400' })).toEqual(['dau-xuan', 'dung-tat-trai', 'khoc-thuong-chua', 'truyen-tin', 'sac-thu-nui-thuoc-nui-hoa', 'hoang-hau-theodora', 'thien-ly-giang-son', 'cau-be-eutyches', 'phu-xuan-son-cu'])
     expect(locTranh({ 'thoi-ky': 'the-ky-17' })).toContain('thanh-matthew-duoc-goi')
     expect(thoiKy.some((k) => locTranh({ 'thoi-ky': k.id }).includes('dam-cuoi-chuot'))).toBe(false)
   })

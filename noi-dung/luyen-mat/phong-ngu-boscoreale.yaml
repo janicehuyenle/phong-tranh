@@ -1,0 +1,26 @@
+ten: "Phòng ngủ ở biệt thự Boscoreale"
+tacGia: "Không rõ tác giả"
+nam: "khoảng 50–40 trước Công nguyên"
+truongPhai: la-ma
+truongPhaiGanDung: []
+viSao:
+  - "Tranh phủ kín tường, vẽ thẳng lên vữa."
+  - "Cột, cửa và nhà cửa đều là vẽ, để căn phòng như mở ra ngoài."
+  - "Những mảng đỏ đậm, xanh và vàng."
+luuY: "Đây là ảnh chụp cả căn phòng, nay dựng lại ở bảo tàng The Met, New York. Biệt thự bị núi lửa Vesuvius chôn vùi năm 79. Trong các cảnh nhà cửa ấy không có một bóng người."
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Cubiculum_%28bedroom%29_from_the_Villa_of_P._Fannius_Synistor_at_Boscoreale_MET_DP143704.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/a/af/Cubiculum_%28bedroom%29_from_the_Villa_of_P._Fannius_Synistor_at_Boscoreale_MET_DP143704.jpg
+  giayPhep: CC0
+  ghiCong: The Metropolitan Museum of Art, qua Wikimedia Commons
+  moTa: "Căn phòng dài, trần cong, sàn trắng viền đen. Ba mặt tường vẽ cột đỏ, cửa lớn, nhà cửa và vườn đá. Tường cuối có một cửa sổ thật với song sắt."
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Villa Boscoreale"
+    url: https://en.wikipedia.org/wiki/Villa_Boscoreale
+  - id: pompeii
+    ten: "Wikipedia: Pompeian Styles"
+    url: https://en.wikipedia.org/wiki/Pompeian_Styles
+  - id: met
+    ten: "The Met: Cubiculum from the Villa of P. Fannius Synistor at Boscoreale"
+    url: https://www.metmuseum.org/art/collection/search/247017

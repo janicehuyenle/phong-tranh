@@ -1,0 +1,16 @@
+ten: Edward Burne-Jones
+nam:
+  sinh: 1833
+  mat: 1898
+sinhTai: Birmingham, Anh
+tieuSu:
+  - loai: du-kien
+    chu: Ông học thần học ở Oxford, định làm mục sư. Gặp Rossetti, ông và người bạn William Morris bỏ dở để theo nghệ thuật.
+    nguon: [wiki]
+  - loai: du-kien
+    chu: Ngoài tranh, ông còn vẽ mẫu gạch men, thảm và rất nhiều cửa kính màu. Nhiều nhà thờ ở Anh nay vẫn còn.
+    nguon: [wiki]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Edward Burne-Jones"
+    url: https://en.wikipedia.org/wiki/Edward_Burne-Jones

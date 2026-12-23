@@ -1,0 +1,109 @@
+ten: Chân dung cậu bé Eutyches
+tenGoc: Portrait of the Boy Eutyches
+ngonNguGoc: en
+hoaSi: hoa-si-ai-cap-la-ma
+nam:
+  hienThi: khoảng 100–150
+  tu: 100
+  den: 150
+kichThuoc:
+  cao: 38
+  rong: 19
+chatLieu: Sáp màu nóng trên gỗ
+noiTrungBay: The Met, New York, Mỹ
+truongPhai: la-ma
+kyThuat:
+  - sap-mau-nong
+mauTuong: "#3a3a24"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Portrait_of_the_Boy_Eutyches_-_Metmuseum_18.9.2.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/1/14/Portrait_of_the_Boy_Eutyches_-_Metmuseum_18.9.2.jpg
+  giayPhep: Public domain
+  ghiCong: The Metropolitan Museum of Art, qua Wikimedia Commons
+  moTa: Một cậu bé tóc đen ngắn, mắt to nâu sẫm, nhìn thẳng ra ngoài. Cậu mặc áo trắng có một sọc tím, trên
+    cổ áo có ba dòng chữ. Nền xám ô liu, mép trên và mép dưới lộ gỗ.
+cauMoDau: Cậu bé này đã nhìn ra thế giới gần một nghìn chín trăm năm.
+quanSat:
+  - hoi: Ánh sáng chiếu vào mặt cậu từ phía nào?
+    goiY: Tìm đốm sáng trong mắt, rồi xem bên má nào tối hơn.
+  - hoi: Ngoài khuôn mặt, tranh còn cho ta biết gì về cậu?
+    goiY: Nhìn chỗ cổ áo.
+chiTiet:
+  - id: doi-mat
+    ten: Đôi mắt
+    x: 57
+    y: 34
+    phong: 1.9
+    loi: Mắt to, mỗi bên một đốm sáng nhỏ. Chỉ một chấm màu nhạt mà ánh nhìn thành ướt và sống.
+  - id: dong-chu
+    ten: Dòng chữ trên cổ áo
+    x: 52
+    y: 68
+    phong: 1.8
+    loi: "Chữ Hy Lạp viết bằng màu tím sẫm. Nhờ nó ta biết tên cậu: Eutyches."
+  - id: soc-tim
+    ten: Sọc tím trên áo
+    x: 20
+    y: 77
+    phong: 2.6
+    loi: Quanh sọc tím là những vệt trắng, kem chồng lên nhau. Từng đường cọ còn hằn rõ.
+  - id: cai-mieng
+    ten: Cái miệng
+    x: 60
+    y: 46
+    phong: 3
+    loi: Môi khép, không cười cũng không buồn. Dưới môi có một vệt bóng, nhờ vậy cằm nổi lên thành khối.
+cauChuyen:
+  - loai: du-kien
+    chu: Đây là tranh dành cho người đã khuất. Tấm gỗ được đặt lên mặt xác ướp và giữ bằng những dải vải quấn, trông như một ô
+      cửa sổ để người chết nhìn ra.
+    nguon:
+      - wiki
+      - fayum
+  - loai: du-kien
+    chu: Dòng chữ ghi "Eutyches, người được giải phóng của Kasanios". Nghĩa là cậu từng là nô lệ rồi được trả tự do. Phần chữ
+      phía sau nhắc tới Herakleides và Evandros, nhưng các nhà nghiên cứu đọc mỗi người một khác.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Người ta biết khoảng 900 bức như thế này. Phần lớn đến từ vùng Fayum, nên hay được gọi chung là chân dung Fayum. Khí
+      hậu Ai Cập nóng và khô đã giữ màu gần như mới.
+    nguon:
+      - fayum
+yNghia:
+  - loai: dien-giai
+    chu: "Ba nền văn hóa gặp nhau trên một tấm gỗ: ướp xác là tục Ai Cập, vẽ mặt người có sáng tối là lối Hy Lạp, quần áo thì
+      theo La Mã."
+    nguon:
+      - wiki
+      - fayum
+  - loai: dien-giai
+    chu: Vì sao phải vẽ mặt cho người chết? Có người nối nó với thói quen của giới quý tộc La Mã, giữ mặt nạ sáp của tổ tiên trong
+      nhà để nhớ.
+    nguon:
+      - fayum
+kyThuatTrongTranh:
+  sap-mau-nong: Bột màu trộn trong sáp nóng chảy. Hãy nhìn chiếc áo trắng, các vệt màu dày, chồng lên nhau và giữ nguyên dấu cọ.
+kyThuatGanDung:
+  - tempera
+  - chiaroscuro
+  - but-phap-tu-do
+  - impasto
+cauHoiNhanh:
+  hoi: Bức chân dung này được làm để đặt ở đâu?
+  dung: Trên mặt xác ướp
+  sai:
+    - Trong phòng khách của gia đình
+    - Ở cổng một ngôi đền
+    - Trên tường trường học
+  giaiThich: Tấm gỗ nằm trên mặt xác ướp, giữ bằng các dải vải quấn quanh.
+nguon:
+  - id: met
+    ten: "The Met: Portrait of the Boy Eutyches"
+    url: https://www.metmuseum.org/art/collection/search/547951
+  - id: wiki
+    ten: "Wikipedia: Portrait of the Boy Eutyches"
+    url: https://en.wikipedia.org/wiki/Portrait_of_the_Boy_Eutyches
+  - id: fayum
+    ten: "Wikipedia: Fayum mummy portraits"
+    url: https://en.wikipedia.org/wiki/Fayum_mummy_portraits

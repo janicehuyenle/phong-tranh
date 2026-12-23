@@ -1,0 +1,23 @@
+ten: "Thánh Phêrô ở Sinai"
+tacGia: "Không rõ tác giả"
+nam: "thế kỷ 6"
+truongPhai: byzantine
+truongPhaiGanDung: [la-ma]
+viSao:
+  - "Vòng hào quang vàng lớn sau đầu."
+  - "Một vị thánh nhìn thẳng, tay cầm chìa khóa và gậy có hình thánh giá."
+  - "Phía trên có ba khuôn mặt nhỏ trong ba vòng tròn, Chúa ở giữa."
+luuY: "Mặt có sáng tối và vẽ bằng sáp màu nóng, y như chân dung xác ướp La Mã. Nhưng hào quang, chìa khóa và hình Chúa cho biết đây là tranh thánh. Tranh ở tu viện Thánh Catarina, trên bán đảo Sinai."
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Saint_Peter-Sinai_%286th_Century%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/2/27/Saint_Peter-Sinai_%286th_Century%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một ông già tóc râu bạc ngắn, áo choàng sáng màu, sau đầu là vòng hào quang vàng. Một tay cầm chùm chìa khóa, tay kia giữ cây gậy hình thánh giá. Phía trên có ba khuôn mặt trong vòng tròn."
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Saint Peter (Sinai)"
+    url: https://en.wikipedia.org/wiki/Saint_Peter_(Sinai)
+  - id: pantocrator
+    ten: "Wikipedia: Christ Pantocrator (Sinai)"
+    url: https://en.wikipedia.org/wiki/Christ_Pantocrator_(Sinai)

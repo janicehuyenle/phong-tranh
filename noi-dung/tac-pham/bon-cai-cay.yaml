@@ -1,0 +1,104 @@
+ten: Bốn cái cây
+tenGoc: Vier Bäume
+ngonNguGoc: de
+hoaSi: schiele
+nam:
+  hienThi: "1917"
+  tu: 1917
+  den: 1917
+kichThuoc:
+  cao: 110
+  rong: 140.5
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Từng ở Belvedere, Vienna, Áo; năm 2020 có khuyến nghị trả lại cho gia đình chủ cũ
+truongPhai: ly-khai
+kyThuat:
+  - but-phap-tu-do
+mauTuong: "#26352a"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Egon_Schiele_-_Vier_B%C3%A4ume_-_3917_-_%C3%96sterreichische_Galerie_Belvedere.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/e/eb/Egon_Schiele_-_Vier_B%C3%A4ume_-_3917_-_%C3%96sterreichische_Galerie_Belvedere.jpg
+  giayPhep: Public domain
+  ghiCong: Österreichische Galerie Belvedere, qua Wikimedia Commons
+  moTa: Bốn cây non lá đỏ nâu đứng thành hàng trên đồi, trước bầu trời hoàng hôn vằn ngang hồng và cam. Cây thứ hai từ trái gần trụi lá. Mặt trời đỏ nhỏ nằm thấp ở giữa, trên dãy núi xa.
+cauMoDau: Ba cây còn lá. Một cây gần trụi.
+quanSat:
+  - hoi: Bốn cây có đứng cách đều nhau không?
+    goiY: Nhìn khoảng trống ở giữa, chỗ mặt trời.
+  - hoi: Cái gì trong tranh nằm ngang, cái gì đứng thẳng?
+    goiY: So bầu trời với các thân cây.
+chiTiet:
+  - id: cay-trui-la
+    ten: Cây gần trụi lá
+    x: 39
+    y: 33
+    phong: 2.2
+    loi: Lá rụng gần hết nên thấy rõ từng cành gầy. Nét cành cong, gãy khúc, mảnh như tơ.
+  - id: mat-troi
+    ten: Mặt trời
+    x: 50
+    y: 55
+    phong: 5
+    loi: Nhỏ, đỏ, tròn như một đồng xu. Quanh nó là những dải mây hồng và trắng.
+  - id: nui-xa
+    ten: Dãy núi xa
+    x: 59
+    y: 63
+    phong: 4
+    loi: Núi có viền sẫm và một vệt xanh nhạt lạnh dưới chân. Trời ấm, đất lạnh.
+  - id: chu-ky
+    ten: Chữ ký trong khung
+    x: 90
+    y: 95
+    phong: 7
+    loi: Tên và năm xếp gọn trong một ô vuông, trông như con dấu.
+cauChuyen:
+  - loai: du-kien
+    chu: Năm 1917 đang có chiến tranh. Schiele được chuyển về một kho quân nhu ở Vienna, việc nhẹ, nên lại có thì giờ vẽ. Năm sau, cúm Tây Ban Nha cướp đi vợ ông đang mang thai, rồi ba ngày sau tới ông. Ông mới 28 tuổi.
+    nguon:
+      - schiele
+  - loai: du-kien
+    chu: Bức tranh từng treo trong phòng nghe nhạc của Josef Morgenstern, một người Do Thái sưu tập tranh ở Vienna. Khi Đức Quốc xã tới, vợ chồng ông phải bỏ trốn và gửi tranh cho một người bạn. Năm 1942, ông bị đưa tới Auschwitz và bị giết ở đó.
+    nguon:
+      - morgenstern
+  - loai: du-kien
+    chu: Năm 1943, bảo tàng nhà nước Áo mua bức tranh. Sau chiến tranh, bà Alice, vợ ông, viết rằng họ chưa bao giờ bán nó. Mãi tới năm 2020, hội đồng của Áo mới khuyến nghị trả tranh cho những người thừa kế.
+    nguon:
+      - restitution
+      - morgenstern
+yNghia:
+  - loai: dien-giai
+    chu: Một bài báo Áo gọi bức này là khúc ca buồn dâng cho thiên nhiên. Bốn cây dẻ mùa thu đứng gần như đối xứng, trước ráng chiều đỏ.
+    nguon:
+      - standard
+  - loai: dien-giai
+    chu: Schiele học nhiều từ Klimt, nên trời ở đây phẳng và vằn như hoa văn. Nhưng cành cây khẳng khiu thì rất Schiele. Bởi vậy nhiều người xếp ông vào Biểu hiện. Bức này nằm giữa hai bên.
+    nguon:
+      - schiele
+kyThuatTrongTranh:
+  but-phap-tu-do: Bầu trời quét bằng những nhát cọ khô, để lộ lớp màu bên dưới. Hãy phóng to dải mây quanh mặt trời.
+kyThuatGanDung:
+  - net-co-roi
+  - impasto
+  - phoi-canh-khong-khi
+cauHoiNhanh:
+  hoi: Vì sao năm 2020 có khuyến nghị đưa bức tranh ra khỏi bảo tàng?
+  dung: Để trả cho gia đình người chủ bị Đức Quốc xã giết
+  sai:
+    - Vì phát hiện đó là tranh chép
+    - Để bán lấy tiền sửa bảo tàng
+    - Vì tranh hỏng quá nặng
+  giaiThich: Chủ cũ là Josef Morgenstern, bị giết ở Auschwitz. Gia đình ông chưa bao giờ bán bức tranh.
+nguon:
+  - id: morgenstern
+    ten: "Wikipedia: Josef Morgenstern"
+    url: https://en.wikipedia.org/wiki/Josef_Morgenstern
+  - id: restitution
+    ten: "Jewish News from Austria: Art Restitution Advisory Council Recommends Restitution of Egon Schiele Painting"
+    url: https://archive.jewishnews.at/in-the-media/2020/3/9/art-restitution-advisory-council-recommends-restitution-of-egon-schiele-painting-at-the-belvedere
+  - id: standard
+    ten: "Der Standard: Belvedere, Egon-Schiele-Gemälde kurz vor Restitution"
+    url: https://www.derstandard.at/story/2000115293502/egon-schiele-vier-baeume-und-ein-restitutionsfall
+  - id: schiele
+    ten: "Wikipedia: Egon Schiele"
+    url: https://en.wikipedia.org/wiki/Egon_Schiele

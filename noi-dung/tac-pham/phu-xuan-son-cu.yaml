@@ -1,0 +1,114 @@
+ten: Phú Xuân sơn cư (một đoạn)
+tenGoc: 富春山居圖
+ngonNguGoc: zh
+hoaSi: hoang-cong-vong
+nam:
+  hienThi: khoảng 1347–1350
+  tu: 1347
+  den: 1350
+chatLieu: Mực trên giấy, tranh cuộn (phần ở Đài Bắc dài 636,9 cm, cao 33 cm)
+noiTrungBay: Bảo tàng Cố cung Quốc lập, Đài Bắc, Đài Loan
+truongPhai: son-thuy
+kyThuat:
+  - thuy-mac
+mauTuong: "#2b2d3a"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:%E5%AF%8C%E6%98%A5%E5%B1%B1%E5%B1%85%E5%9C%96%28%E7%84%A1%E7%94%A8%E5%B8%AB%E5%8D%B7%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/6/6d/%E5%AF%8C%E6%98%A5%E5%B1%B1%E5%B1%85%E5%9C%96%28%E7%84%A1%E7%94%A8%E5%B8%AB%E5%8D%B7%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một đoạn tranh cuộn vẽ mực. Bên trái là ngọn núi lớn, sườn đầy nét dài. Bên phải là bãi thấp có hàng cây chạy xa dần, mặt nước để
+    trống, hai chiếc thuyền nhỏ. Phía sau là dãy núi xám nhạt.
+cauMoDau: Người chủ yêu bức tranh tới mức muốn đốt nó để mang theo sang thế giới bên kia.
+quanSat:
+  - hoi: Đâu là nước, đâu là trời?
+    goiY: Cả hai đều là giấy để trống. Tìm chiếc thuyền trước.
+  - hoi: Mắt bạn đi chậm ở đâu, nhanh ở đâu?
+    goiY: So ngọn núi dày nét với hàng cây thưa dần bên phải.
+chiTiet:
+  - id: ngon-nui
+    ten: Ngọn núi lớn
+    x: 26
+    y: 38
+    phong: 1.5
+    loi: Sườn núi là những nét dài, khô, buông từ đỉnh xuống. Chấm mực đậm rải lên trên thành cây bụi.
+  - id: hai-chiec-thuyen
+    ten: Hai chiếc thuyền
+    x: 93
+    y: 88
+    phong: 4.5
+    loi: Chỉ vài nét mảnh là thành thuyền và người. Quanh đó không vẽ gì, vậy mà ta thấy cả một vùng nước.
+  - id: rung-cay
+    ten: Rừng cây trên bãi
+    x: 57
+    y: 62
+    phong: 3
+    timDuoc: false
+    loi: Những vệt mực ngang xếp lên nhau thành tán lá. Cây gần đậm, cây xa nhạt.
+  - id: nui-xa
+    ten: Núi xa
+    x: 44
+    y: 40
+    phong: 3
+    timDuoc: false
+    loi: Núi phía sau không có nét viền, chỉ là mảng mực loãng. Nhạt đi một chút là đã xa thêm mấy dặm.
+cauChuyen:
+  - loai: du-kien
+    chu: Hoàng Công Vọng bắt đầu vẽ cuộn này khi đã gần tám mươi. Ông mang nó theo bên mình, có hứng thì thêm vài nét, cứ thế mấy năm.
+      Ông tặng nó cho một đạo sĩ tên hiệu là Vô Dụng.
+    nguon:
+      - wiki-zh
+      - wiki
+  - loai: du-kien
+    chu: Ba trăm năm sau, tranh thuộc về Ngô Hồng Dụ. Năm 1650, sắp mất, ông sai đốt tranh để mang theo. Người cháu cứu ra khỏi lửa, nhưng tranh đã
+      đứt làm hai.
+    nguon:
+      - wiki
+      - wiki-zh
+  - loai: du-kien
+    chu: Phần đầu ngắn, chỉ hơn nửa mét, nay ở Hàng Châu. Phần sau dài hơn sáu mét, nay ở Đài Bắc, và bạn đang xem một đoạn của phần này. Năm
+      2011, hai phần được bày cạnh nhau, lần đầu sau hơn ba thế kỷ rưỡi.
+    nguon:
+      - wiki
+      - wiki-zh
+  - loai: du-kien
+    chu: Vua Càn Long từng có cả bức thật lẫn một bức chép, và ông chọn nhầm. Ông viết 55 lời bình lên bức chép. Nhờ vậy bức thật còn nguyên những
+      khoảng giấy trống.
+    nguon:
+      - wiki-zh
+yNghia:
+  - loai: dien-giai
+    chu: Hoàng Công Vọng từng làm quan nhỏ, vướng một vụ án và có lẽ đã ngồi tù. Sau đó ông theo Đạo giáo, về sống ở vùng núi này. Cuộn tranh giống
+      một lần đi dạo thong thả hơn là một phong cảnh hoành tráng.
+    nguon:
+      - hoang
+      - wiki
+  - loai: dien-giai
+    chu: Đây là lối tranh của văn nhân. Người ta vẽ cho mình và cho bạn, không vẽ theo khuôn của triều đình. Nét bút quan trọng hơn việc vẽ cho giống.
+    nguon:
+      - hoang
+kyThuatTrongTranh:
+  thuy-mac: Chỉ có mực đen và nước. Nét gần như khô tả sườn núi, mực loãng tả núi xa. Hãy so hai chỗ ấy với nhau.
+kyThuatGanDung:
+  - khoang-trong
+  - phoi-canh-khong-khi
+  - muc-mau-nhat
+  - but-phap-tu-do
+cauHoiNhanh:
+  hoi: Vì sao bức tranh bị đứt làm hai?
+  dung: Người chủ cho đốt nó để mang theo khi chết
+  sai:
+    - Hai người con chia nhau gia tài
+    - Vua Càn Long cho cắt để dễ treo
+    - Tranh bị rách khi chở qua biển
+  giaiThich: Năm 1650, Ngô Hồng Dụ sai đốt tranh. Người cháu cứu được, nhưng tranh đã cháy đứt.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Dwelling in the Fuchun Mountains"
+    url: https://en.wikipedia.org/wiki/Dwelling_in_the_Fuchun_Mountains
+  - id: wiki-zh
+    ten: "Wikipedia tiếng Trung: 富春山居图"
+    url: https://zh.wikipedia.org/wiki/富春山居图
+  - id: hoang
+    ten: "Wikipedia: Huang Gongwang"
+    url: https://en.wikipedia.org/wiki/Huang_Gongwang

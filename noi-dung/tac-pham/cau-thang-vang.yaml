@@ -1,0 +1,103 @@
+ten: Cầu thang vàng
+tenGoc: The Golden Stairs
+ngonNguGoc: en
+hoaSi: burne-jones
+nam:
+  hienThi: 1876–1880
+  tu: 1876
+  den: 1880
+kichThuoc:
+  cao: 269.2
+  rong: 116.8
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Tate Britain, London, Anh
+truongPhai: tien-raphael
+kyThuat:
+  - men-son-dau
+mauTuong: "#26305c"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Sir_Edward_Burne-Jones_-_The_golden_stairs_-_1880.jpeg
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/74/Sir_Edward_Burne-Jones_-_The_golden_stairs_-_1880.jpeg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh đứng rất cao. Mười tám cô gái mặc áo dài trắng ngà, chân trần, nối nhau đi xuống một cầu thang cong màu vàng. Nhiều người cầm kèn, đàn, chũm chọe. Trên mái nhà có mấy con bồ câu.
+cauMoDau: Họ là ai, đi đâu, vì sao? Họa sĩ cố ý không trả lời.
+quanSat:
+  - hoi: Nếu bức tranh có âm thanh, bạn nghe thấy gì?
+    goiY: Đếm xem có bao nhiêu nhạc cụ, và có ai thật sự đang chơi không.
+  - hoi: Các cô gái giống nhau hay khác nhau?
+    goiY: So khuôn mặt, rồi so màu áo từ trên xuống dưới.
+chiTiet:
+  - id: co-cam-ken
+    ten: Cô gái cầm kèn
+    x: 48
+    y: 12
+    phong: 2.6
+    loi: Cây kèn dài cầm chúc xuống, không thổi. Đây là Margaret, con gái của họa sĩ.
+  - id: co-cam-dan
+    ten: Cô gái cầm đàn
+    x: 87
+    y: 52
+    phong: 2.2
+    loi: Cô này mang gương mặt của May Morris, con gái nhà thiết kế William Morris, bạn thân của ông.
+  - id: bo-cau
+    ten: Bồ câu trên mái
+    x: 52
+    y: 4
+    phong: 2.8
+    loi: Chỗ duy nhất thấy bầu trời. Mấy con chim đậu yên, như cũng đang nghe.
+  - id: bac-thang
+    ten: Mấy bậc thang lạ
+    x: 68
+    y: 53
+    phong: 3
+    loi: Thử tìm chỗ đặt chân ở đây. Có mấy bậc gần như dựng đứng, họa sĩ vẽ sai độ sâu.
+cauChuyen:
+  - loai: du-kien
+    chu: Năm 1871, Burne-Jones sang Ý, chép tranh tường của Piero della Francesca. Về nhà ông phác hàng loạt ý tưởng, trong đó có bức này. Bốn năm sau ông mới bắt tay vẽ.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Vẽ lai rai bốn năm, rồi cuối cùng phải chạy. Tháng 4 năm 1880, ông hoàn thành chỉ vài ngày trước khi triển lãm mở cửa.
+    nguon:
+      - wiki
+  - loai: du-kien
+    chu: Thân người thì vẽ theo người mẫu chuyên nghiệp. Còn khuôn mặt là của các cô gái quen biết, có con gái ông và con gái Thủ tướng Gladstone.
+    nguon:
+      - wiki
+yNghia:
+  - loai: dien-giai
+    chu: Phần lớn tranh Tiền Raphael kể một câu chuyện có sẵn trong sách. Bức này thì không. Nó chỉ gợi một tâm trạng, nên nhiều người coi nó đã bước sang Tượng trưng.
+    nguon:
+      - wiki
+      - vicweb
+  - loai: dien-giai
+    chu: Thời ấy có một ý rất được ưa, rằng mọi nghệ thuật đều muốn được như âm nhạc. Nhạc không cần kể chuyện mà vẫn làm ta xúc động. Bức tranh này cũng vậy.
+    nguon:
+      - vicweb
+  - loai: dien-giai
+    chu: Một nhà phê bình cùng thời viết rằng họ đi qua như những linh hồn trong một giấc mơ có phép.
+    nguon:
+      - wiki
+kyThuatTrongTranh:
+  men-son-dau: Mặt tranh nhẵn, gần như không thấy nét cọ. Màu cũng rất kiệm, chỉ đi từ trắng sang bạc và vàng.
+kyThuatGanDung:
+  - chiaroscuro
+  - phoi-canh-tuyen-tinh
+  - sfumato
+  - tempera
+cauHoiNhanh:
+  hoi: Bức tranh kể câu chuyện nào?
+  dung: Không câu chuyện nào, chỉ gợi một tâm trạng
+  sai:
+    - Đám cưới của một nàng công chúa
+    - Các nàng thơ xuống núi Olympus
+    - Một cảnh trong truyện vua Arthur
+  giaiThich: Khác nhiều tranh khác của ông, bức này không dựa vào sách nào.
+nguon:
+  - id: wiki
+    ten: "Wikipedia: The Golden Stairs"
+    url: https://en.wikipedia.org/wiki/The_Golden_Stairs
+  - id: vicweb
+    ten: "The Victorian Web: The Golden Stairs (dẫn lời Tate Britain)"
+    url: https://victorianweb.org/painting/bj/paintings/45.html

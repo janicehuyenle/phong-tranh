@@ -1,0 +1,17 @@
+ten: Nghệ nhân Hàng Trống
+namChu: nhiều thế hệ, không ghi tên
+voDanh: true
+tieuSu:
+  - loai: du-kien
+    chu: Họ làm việc quanh các phố Hàng Trống, Hàng Nón, Hàng Hòm, Hàng Quạt ở Hà Nội. Khu này chuyên đồ thờ, trống, quạt, lọng, cờ.
+    nguon: [wiki-vi]
+  - loai: du-kien
+    chu: Tranh chỉ in nét đen rồi tô tay, nên không tờ nào giống hẳn tờ nào. Có bức mất ba, bốn ngày mới xong.
+    nguon: [wiki-vi]
+nguon:
+  - id: wiki-vi
+    ten: "Wikipedia tiếng Việt: Tranh Hàng Trống"
+    url: https://vi.wikipedia.org/wiki/Tranh_Hàng_Trống
+  - id: wiki
+    ten: "Wikipedia: Hàng Trống painting"
+    url: https://en.wikipedia.org/wiki/Hàng_Trống_painting

@@ -26,7 +26,8 @@ for (const [id, t] of Object.entries(tp)) {
     ...(id in nd.luyenMat ? [] : [{ ten: 'lon', chatLuong: 72, co: { width: CANH_DAI, height: CANH_DAI, fit: 'inside' as const } }]),
   ]
   await Promise.all(cac.map(async ({ ten, chatLuong, co }) => {
-    const i = await sharp(goc).resize({ ...co, withoutEnlargement: true }).toColourspace('srgb').webp({ quality: chatLuong }).toFile(`${ra}/${ten}.webp`)
+    // rotate() trống: xoay ảnh theo hướng máy chụp ghi trong file, có ảnh lưu ngược đầu.
+    const i = await sharp(goc).rotate().resize({ ...co, withoutEnlargement: true }).toColourspace('srgb').webp({ quality: chatLuong }).toFile(`${ra}/${ten}.webp`)
     console.log(`${id} ${ten}: ${i.width}×${i.height}, ${Math.round(i.size / 1024)} KB`)
   }))
 }

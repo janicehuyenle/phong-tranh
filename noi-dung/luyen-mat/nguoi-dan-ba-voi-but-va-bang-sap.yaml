@@ -1,0 +1,23 @@
+ten: "Người đàn bà với bút và bảng sáp"
+tacGia: "Không rõ tác giả, ở Pompeii"
+nam: "khoảng 55–79"
+truongPhai: la-ma
+truongPhaiGanDung: []
+viSao:
+  - "Mặt có sáng tối, mắt to nhìn thẳng, như người thật."
+  - "Tranh vẽ trên tường, mặt vữa nứt và bong lấm tấm."
+  - "Lưới vàng trùm tóc, hoa tai vàng: mốt của người La Mã giàu."
+luuY: "Tranh hay được gọi là \"Sappho\", tên nữ thi sĩ Hy Lạp, nhưng không có bằng chứng nào. Cây bút và bảng sáp để cho biết cô là người có học. Tranh được tìm thấy năm 1760."
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Pompei_-_Sappho_-_MAN.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/6/65/Pompei_-_Sappho_-_MAN.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một phụ nữ trẻ tóc xoăn, đội lưới tóc vàng, đeo hoa tai vàng. Cô đưa đầu bút lên môi như đang nghĩ, tay kia cầm tập bảng gỗ."
+nguon:
+  - id: wiki
+    ten: "Wikipedia: \"Sappho\" fresco (Pompeii)"
+    url: https://en.wikipedia.org/wiki/%22Sappho%22_fresco_(Pompeii)
+  - id: ancient-rome
+    ten: "Ancient Rome: Woman with wax tablets and stylus"
+    url: https://ancientrome.ru/art/artworken/img.htm?id=8086

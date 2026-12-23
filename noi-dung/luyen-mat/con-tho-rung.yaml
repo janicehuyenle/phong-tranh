@@ -1,0 +1,23 @@
+ten: "Con thỏ rừng"
+tacGia: "Albrecht Dürer"
+nam: "1502"
+truongPhai: phuc-hung-bac-au
+truongPhaiGanDung: []
+viSao:
+  - "Vẽ từng sợi lông, từng cọng ria."
+  - "Con vật được quan sát như một nhà khoa học."
+  - "Có năm 1502 và chữ ký lồng chữ A và D."
+luuY: "Tranh vẽ bằng màu nước trên giấy. Nhìn kỹ con mắt sẽ thấy bóng một khung cửa sổ. Không ai biết chắc Dürer vẽ thỏ sống hay thỏ chết."
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Hare,_1502_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/44/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một con thỏ nâu ngồi thu mình trên nền giấy trống, hai tai dựng, bóng đổ bên phải. Phía dưới ghi 1502 và chữ ký AD."
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Young Hare"
+    url: https://en.wikipedia.org/wiki/Young_Hare
+  - id: durer
+    ten: "Wikipedia: Albrecht Dürer"
+    url: https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer
