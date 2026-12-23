@@ -23,7 +23,7 @@ function Van({ daHoc }: { daHoc: Set<string> }) {
       <h1>Dòng thời gian</h1>
       <p>Có sẵn một bức đã ghi năm. Mỗi lần bạn nhận thêm một bức, hãy đoán nó được vẽ trước hay sau, rồi chạm vào chỗ hợp trên hàng.</p>
       <p>Không cần nhớ đúng năm. Nhìn cách vẽ, quần áo, đồ vật và đoán trường phái là đủ.</p>
-      <p className="mo-nhat">Một ván đặt {SO_DAT} bức, khoảng 3 phút. Trò này không tính vào lịch ôn.{van.some((t) => !daHoc.has(t)) && ' Bạn mới học ít bức nên sẽ có cả tranh chưa học, cứ nhìn tranh và suy luận.'}</p>
+      <p className="mo-nhat">Một ván đặt {SO_DAT} bức, mỗi bức một thế kỷ, khoảng 2 phút. Trò này không tính vào lịch ôn.{van.some((t) => !daHoc.has(t)) && ' Bạn mới học ít bức nên sẽ có cả tranh chưa học, cứ nhìn tranh và suy luận.'}</p>
       <button className="nut" onClick={() => { datBatDau(true); len() }}>Bắt đầu xếp</button>
     </div>
   )

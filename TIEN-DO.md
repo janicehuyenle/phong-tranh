@@ -78,8 +78,8 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 ### Trò Dòng thời gian
 
 - Vào từ mục Trò chơi ở trang chính hoặc màn hình ôn xong (`#/dong-thoi-gian`). Mã: `src/tro-choi/dong-thoi-gian.ts`, `src/man-hinh/DongThoiGian.tsx`.
-- Một ván có 1 bức ghi sẵn năm và 7 bức phải đặt. Mỗi lần nhận một bức, chạm vào khe trước, giữa hoặc sau các bức đã xếp. Đặt sai thì app đưa bức về đúng chỗ, nói đã đặt sớm hay muộn hơn, kèm thời gian của trường phái.
-- Các bức trong một ván cách nhau ít nhất 15 năm, vì nhiều bức chỉ biết năm "khoảng".
+- Một ván có 1 bức ghi sẵn năm và 5 bức phải đặt (chủ dự án chọn, ban đầu là 7). Mỗi lần nhận một bức, chạm vào khe trước, giữa hoặc sau các bức đã xếp. Đặt sai thì app đưa bức về đúng chỗ, nói đã đặt sớm hay muộn hơn, kèm thời gian của trường phái.
+- Mỗi bức trong ván thuộc một thế kỷ khác nhau (chủ dự án chọn), tính theo năm vẽ xong. Hai bức vẫn phải cách nhau ít nhất 15 năm, để không gặp cặp sát mốc như 1599 và 1600.
 - Bức không rõ năm (3 tranh Đông Hồ) và bức có năm trong tên (Tự họa năm 1500, Ngày 3 tháng 5 năm 1808) không vào trò này. App tự loại, không phải ghi gì trong file nội dung.
 - Ưu tiên bức đã học. Không lưu điểm, không ảnh hưởng lịch ôn.
 
