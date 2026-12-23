@@ -54,12 +54,6 @@ main { padding-bottom: calc(var(--day-cao) + env(safe-area-inset-bottom)); min-h
 .tuong .cot { padding-block: 20px 26px; }
 .tuong .phu { font: 500 1.125rem/1.4 Alegreya, 'Hiragino Mincho ProN', serif; opacity: .9; margin-bottom: 6px; }
 
-.dau-hom { min-height: 60svh; padding-bottom: 32px; }
-.dau-hom .cot { padding-block: 26px 18px; }
-.moi-gio { display: grid; justify-items: center; gap: 2px; color: #fff; text-decoration: none; text-align: center; padding-inline: 20px; }
-.moi-gio img { width: min(100%, calc(46svh * var(--r)), 520px); aspect-ratio: var(--r); box-shadow: 0 0 0 4px #d9b36c, 0 10px 22px #0006; margin: 4px 0 18px; }
-.moi-gio b { font: 700 1.5rem/1.2 Alegreya, serif; }
-.moi-gio .nut { margin-top: 14px; min-width: 200px; }
 .luoi { list-style: none; padding: 0; margin-top: 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 24px 16px; }
 .luoi a { display: grid; gap: 2px; color: inherit; text-decoration: none; line-height: 1.3; }
 .luoi img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; margin-bottom: 6px; background: var(--mem); }
@@ -131,12 +125,29 @@ article > header.tuong { padding-top: 0; }
 textarea { scroll-margin-block: calc(84px + env(safe-area-inset-top)) 90px; width: 100%; min-height: 110px; padding: 12px 14px; border: 1.5px solid var(--ke); border-radius: 8px; background: var(--nen); color: var(--chu); font: inherit; resize: vertical; field-sizing: content; }
 textarea::placeholder { color: var(--nhat); opacity: 1; }
 
-/* Hôm nay */
-.dau-hom.gon { min-height: 0; padding-block: calc(20px + env(safe-area-inset-top)) 20px; }
-.dau-hom .cot > p { margin-top: 6px; }
-.tren-tuong { color: #fff; }
-.giua { display: flex; margin: 8px auto 0; }
-.nut.rong.sat { margin-top: 14px; }
+/* Hôm nay: phòng tranh ban đêm, luôn nền tối dù app đang ở chế độ sáng */
+.dem { --nen: #0b0908; --chu: #f6f0e6; --nhat: #cdbfa9; --ke: #43382b; --mem: #2a231c; --nhan: #f1cf8a; --tren-nhan: #1a1208; color-scheme: dark; background: var(--nen); color: var(--chu); min-height: 100dvh; padding: env(safe-area-inset-top) 0 24px; }
+body:has(.dem) { --day: #0b0908; background: #0b0908; }
+body:has(.dem) .duoi { border-top: 1px solid #43382b; }
+body:has(.dem) .duoi a { color: #cdbfa9; } body:has(.dem) .duoi a[aria-current] { color: #f1cf8a; box-shadow: none; }
+.anh-lon { width: 100%; height: clamp(220px, 41svh, 560px); object-fit: cover; background: var(--mem); }
+.dem header .cot { padding-top: 18px; } .dem header h1 { font-size: 2.25rem; line-height: 1.1; }
+.dem header .mo-nhat { margin-top: 4px; }
+.mo-loi { font: 500 1.25rem/1.35 Alegreya, serif; margin-top: 10px; text-wrap: pretty; }
+.dem .nut { border-radius: 28px; min-height: 54px; }
+.dem .hang-nut .nut { padding-inline: 16px; } .dem .hang-nut .vien-den { flex: 0 1 auto; }
+.dem .vien-den { background: none; color: var(--nhan); border: 1.5px solid var(--nhan); }
+.dem section { margin-top: 36px; } .dem section > h2 { margin-bottom: 4px; }
+.dem .nhin-lai { display: flex; align-items: center; gap: 14px; margin-top: 20px; padding-block: 16px; border-block: 1px solid var(--ke); }
+.nhin-lai img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; } .nhin-lai div { flex: 1; min-width: 0; }
+.nhin-lai h2 { font-size: 1.375rem; } .nhin-lai p { line-height: 1.3; } .dem .nhin-lai .nut { min-height: 48px; flex: none; padding-inline: 18px; }
+.o-cua { display: grid; grid-template-columns: repeat(14, 1fr); gap: 7px; margin-top: 18px; }
+.o-cua span { height: 28px; border-radius: 2px; background: var(--mem); }
+.o-cua .sang { background: var(--nhan); box-shadow: 0 0 10px #f1cf8a66; } .o-cua .nay { background: none; box-shadow: inset 0 0 0 2px var(--nhan); }
+.phong-ke { list-style: none; margin: 14px -20px 6px; padding: 4px 20px; display: flex; gap: 14px; overflow-x: auto; scrollbar-width: none; }
+.phong-ke::-webkit-scrollbar { display: none; }
+.phong-ke li { flex: none; width: 150px; } .phong-ke a { display: grid; gap: 2px; color: inherit; text-decoration: none; line-height: 1.25; }
+.phong-ke img { width: 150px; height: 190px; object-fit: cover; margin-bottom: 6px; background: var(--mem); } .phong-ke .mo-nhat { font-size: 1rem; }
 
 /* Ôn tập */
 .khung-hoi { padding-bottom: 14px; }

@@ -28,6 +28,7 @@ describe('bắt lỗi nội dung', () => {
     ['trường phái không tồn tại', (t) => { t.truongPhai = 'khong-co' }, /chưa có trường phái/],
     ['kỹ thuật không tồn tại', (t) => { t.kyThuat.push('khong-co') }, /chưa có kỹ thuật/],
     ['tọa độ ngoài tranh', (t) => { t.chiTiet[0].x = 140 }, /tọa độ phải từ 0 đến 100/],
+    ['chi tiết trang chính không có', (t) => { t.chiTietTrangChinh = 'khong-co' }, /chiTietTrangChinh/],
     ['đoạn không nguồn', (t) => { t.cauChuyen[0].nguon = [] }, /cần ghi nguồn/],
     ['dẫn nguồn không có', (t) => { t.cauChuyen[0].nguon = ['bia'] }, /dẫn nguồn "bia"/],
     ['gõ sai tên mục', (t) => { t.cauMoDauu = 'x' }, /mục lạ.*cauMoDauu/],

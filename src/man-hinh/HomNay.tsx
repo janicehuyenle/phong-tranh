@@ -5,64 +5,93 @@ import { anh, hoaSi, loTrinh, srcSet, tacPham, tiLe } from '../noi-dung/index.ts
 import * as kho from '../noi-dung/index.ts'
 import { conNoiDung } from '../on-tap/cau-hoi.ts'
 import { ngayHoc, theHomNay } from '../on-tap/lich.ts'
+import { khungCat } from './khung-cat.ts'
 
-const PHUT_MOT_BAI = 5, THE_MOT_PHUT = 3
+const PHUT_MOT_BAI = 5, THE_MOT_PHUT = 3, SO_KE = 6
 const phutOn = (n: number) => Math.max(1, Math.round(n / THE_MOT_PHUT))
 
 export function HomNay() {
   const [d] = useDuLieu()
   const [doi, datDoi] = useState(0)
   useEffect(() => { document.title = 'Phòng tranh' }, [])
-  if (!d) return <div className="tuong dau-hom" />
+  if (!d) return <div className="dem" />
 
   const td = theoId(d.tienDo), luc = Date.now()
   const chua = loTrinh.filter((i) => !td[i]?.xongLuc), xong = loTrinh.length - chua.length
   // Bài đang xem dở được đưa lên trước.
   const thu = chua.filter((i) => td[i]?.moLuc).sort((a, b) => td[b]!.moLuc! - td[a]!.moLuc!)
   const hang = [...thu, ...chua.filter((i) => !td[i]?.moLuc)]
-  const id = hang[doi % Math.max(1, hang.length)], t = id ? tacPham[id] : undefined
-  const xongBai = d.tienDo.some((x) => x.xongLuc && x.xongLuc >= ngayHoc(luc)) || !t
+  const id = hang[doi % Math.max(1, hang.length)] as string | undefined
+  const xongBai = d.tienDo.some((x) => x.xongLuc && x.xongLuc >= ngayHoc(luc)) || !id
   const n = theHomNay(d.the, d.lanOn, luc, (x) => conNoiDung(x, kho)).length
+  const vuaHoc = loTrinh.filter((i) => td[i]?.xongLuc).sort((a, b) => td[b]!.xongLuc! - td[a]!.xongLuc!)[0] as string | undefined
+  const ke = hang.filter((i) => xongBai || i !== id).slice(0, SO_KE)
+  const t = id ? tacPham[id] : undefined
 
   return (
-    <>
-      <header className={`tuong dau-hom ${xongBai ? 'gon' : ''}`} style={{ '--tuong': t && !xongBai ? t.mauTuong : '#5c1a2e' } as React.CSSProperties}>
-        {xongBai ? (
+    <div className="dem">
+      <header>
+        {xongBai ? <>
+          {vuaHoc && <AnhLon id={vuaHoc} />}
           <div className="cot">
             <h1>{n ? 'Còn phần ôn tập' : 'Xong rồi, hẹn mai'}</h1>
-            <p>{n ? `Có ${n} thẻ cần ôn, khoảng ${phutOn(n)} phút.` : t ? 'Bạn đã xem bức mới và không còn thẻ nào phải ôn hôm nay.' : 'Bạn đã học hết các bức đang có. Phần ôn tập vẫn tiếp tục mỗi ngày.'}</p>
+            <p className="mo-loi">{n ? `Có ${n} thẻ cần ôn, khoảng ${phutOn(n)} phút.` : t ? 'Bạn đã xem bức mới và không còn thẻ nào phải ôn hôm nay.' : 'Bạn đã học hết các bức đang có. Phần ôn tập vẫn tiếp tục mỗi ngày.'}</p>
             <div className="hang-nut">
-              {n > 0 && <Link className="nut sang" to="/on-tap">Ôn tập</Link>}
-              {t && <Link className={n ? 'nut-phu tren-tuong' : 'nut sang'} to={`/tranh/${id}`}>Học thêm một bức</Link>}
+              {n > 0 && <Link className="nut" to="/on-tap">Ôn tập</Link>}
+              {t && <Link className={n ? 'nut vien-den' : 'nut'} to={`/tranh/${id}`}>Học thêm một bức</Link>}
             </div>
           </div>
-        ) : t && <>
-          <div className="cot"><h1>Hôm nay xem gì?</h1><p>Một bức mới, khoảng {PHUT_MOT_BAI} phút</p></div>
-          <Link to={`/tranh/${id}`} className="moi-gio">
-            <img src={anh(id, 960)} srcSet={srcSet(id)} sizes="(min-width: 760px) 520px, 88vw" alt="" style={{ '--r': tiLe[id] } as React.CSSProperties} />
-            <b>{t.ten}</b><span>{hoaSi[t.hoaSi].ten}</span><span className="nut sang">{td[id]?.moLuc ? 'Xem tiếp' : 'Bắt đầu'}</span>
-          </Link>
-          {hang.length > 1 && <button className="nut-phu tren-tuong giua" onClick={() => datDoi(doi + 1)}>Đổi bức khác</button>}
+        </> : id && t && <>
+          <AnhLon id={id} />
+          <div className="cot">
+            <h1>{t.ten}</h1>
+            <p className="mo-nhat">{hoaSi[t.hoaSi].ten}, {t.nam.hienThi}</p>
+            <p className="mo-loi">{t.cauMoDau}</p>
+            <div className="hang-nut">
+              <Link className="nut" to={`/tranh/${id}`}>{td[id]?.moLuc ? 'Xem tiếp' : `Bước vào xem, ${PHUT_MOT_BAI} phút`}</Link>
+              {hang.length > 1 && <button className="nut vien-den" onClick={() => datDoi(doi + 1)}>Đổi bức</button>}
+            </div>
+          </div>
         </>}
       </header>
-      <div className="cot than">
+      <div className="cot">
         {!xongBai && (
-          <section aria-labelledby="on">
-            <h2 id="on">Ôn tập</h2>
-            {n > 0 ? <>
-              <p>Có {n} thẻ cần ôn, khoảng {phutOn(n)} phút.</p>
-              <Link className="nut rong sat" to="/on-tap">Ôn tập</Link>
-            </> : <p className="mo-nhat">{xong ? 'Hôm nay không còn thẻ nào phải ôn.' : 'Học xong bức đầu tiên, hôm sau sẽ có thẻ để ôn.'}</p>}
+          <section className="nhin-lai" aria-labelledby="on">
+            {n > 0 && vuaHoc && <img src={anh(vuaHoc, 480)} alt="" width="64" height="64" />}
+            <div>
+              <h2 id="on">Nhìn lại bức cũ</h2>
+              <p className="mo-nhat">{n > 0 ? `${n} thẻ, khoảng ${phutOn(n)} phút` : xong ? 'Hôm nay không còn thẻ nào phải ôn.' : 'Học xong bức đầu tiên, hôm sau sẽ có thẻ để ôn.'}</p>
+            </div>
+            {n > 0 && <Link className="nut vien-den" to="/on-tap">Ôn tập</Link>}
           </section>
         )}
-        <section aria-labelledby="tat-ca">
-          <h2 id="tat-ca">Lộ trình</h2>
-          <p className="mo-nhat">Đã học {xong} trên {loTrinh.length} bức</p>
-          <LuoiTranh ds={loTrinh} them={(i) => (td[i]?.xongLuc ? ' · đã học' : '')} />
+        <section aria-labelledby="den">
+          <h2 id="den">{!xong ? 'Chưa phòng nào sáng đèn' : chua.length ? `${xong} phòng đã sáng đèn` : `Cả ${xong} phòng đã sáng đèn`}</h2>
+          <p className="mo-nhat">Mỗi bức học xong thắp một ô cửa.{chua.length > 0 && ` Còn ${chua.length} ô nữa.`}</p>
+          <div className="o-cua" role="img" aria-label={`Đã học ${xong} trên ${loTrinh.length} bức`}>
+            {loTrinh.map((i) => <span key={i} className={td[i]?.xongLuc ? 'sang' : i === id && !xongBai ? 'nay' : undefined} />)}
+          </div>
+        </section>
+        <section aria-labelledby="ke">
+          <h2 id="ke">{ke.length ? 'Các phòng kế tiếp' : 'Xem lại các phòng'}</h2>
+          {ke.length > 0 && <ul className="phong-ke">
+            {ke.map((i) => <li key={i}><Link to={`/tranh/${i}`}>
+              <img src={anh(i, 480)} alt="" loading="lazy" width="150" height="190" />
+              <b>{tacPham[i].ten}</b><span className="mo-nhat">{hoaSi[tacPham[i].hoaSi].ten}</span>
+            </Link></li>)}
+          </ul>}
+          <Link className="link-dong" to="/kham-pha">Xem cả {loTrinh.length} bức</Link>
         </section>
       </div>
-    </>
+    </div>
   )
+}
+
+/** Tranh tràn hết bề ngang, cắt quanh một chi tiết của bài. Xem trọn bức ở trong bài học. */
+function AnhLon({ id }: { id: string }) {
+  const { chiTiet, chiTietTrangChinh } = tacPham[id]
+  const { x, y } = chiTiet.find((c) => c.id === chiTietTrangChinh) ?? chiTiet[0], { viTri, phong } = khungCat(tiLe[id], x, y)
+  return <img key={id} className="anh-lon" src={anh(id, 960)} srcSet={srcSet(id)} sizes={`${Math.round(phong * 100)}vw`} alt={tacPham[id].anh.moTa} style={{ objectPosition: viTri }} />
 }
 
 export const LuoiTranh = ({ ds, them }: { ds: string[]; them?: (id: string) => string }) => (

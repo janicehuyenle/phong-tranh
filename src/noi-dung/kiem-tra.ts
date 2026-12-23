@@ -32,6 +32,7 @@ export function kiemTra(tho: DuLieuTho, coAnh: (id: string) => boolean = () => t
     }
     for (const k of Object.keys(t.kyThuatTrongTranh)) if (!t.kyThuat.includes(k)) loi.push(`${file}: "${k}" có lời nhưng không nằm trong kyThuat`)
     for (const k of t.kyThuatGanDung) if (!(k in tho.kyThuat)) loi.push(`${file}: kyThuatGanDung có "${k}" chưa có trong ky-thuat/`)
+    if (t.chiTietTrangChinh && !t.chiTiet.some((c) => c.id === t.chiTietTrangChinh)) loi.push(`${file}: chiTietTrangChinh có "${t.chiTietTrangChinh}" không nằm trong chiTiet`)
     trung(t.chiTiet.map((c) => c.id)).forEach((c) => loi.push(`${file}: hai chi tiết trùng id "${c}"`))
     const pa = [t.cauHoiNhanh.dung, ...t.cauHoiNhanh.sai]
     if (new Set(pa).size < pa.length) loi.push(`${file}: cauHoiNhanh có phương án trùng nhau`)

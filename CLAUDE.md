@@ -37,6 +37,7 @@ Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong a
 - Offline (`src/sw.ts`, `src/ngoai-tuyen/`): khung app và ảnh 480 luôn tải sẵn; ảnh 960 và 1800 chỉ giữ cho bài đã học, đang mở dở và 3 bài kế tiếp. Thay ảnh của một bức đã phát hành thì tăng số trong `KHO_ANH`.
 - Bản mới chỉ thay khi người học bấm nút cập nhật hoặc tắt hẳn app; không tự tải lại trang giữa chừng.
 - Trình duyệt trong app Claude không chạy được service worker: thử offline bằng bản dựng (`npm run build`) trên Chrome thật, hồ sơ tạm.
+- Trang chính (`src/man-hinh/HomNay.tsx`, lớp `.dem`) luôn nền tối. Ảnh lớn cắt quanh chi tiết đầu tiên; muốn chọn chi tiết khác thì ghi `chiTietTrangChinh` trong file tác phẩm.
 - Trong trang, một ngón luôn cuộn trang. Phóng và kéo chỉ có trong trình xem phủ kín màn hình.
 - Điện thoại 360–430 px trước; vùng chạm ≥ 44 px; có chế độ tối; dùng được với trình đọc màn hình; tôn trọng giảm chuyển động.
 - Commit dùng email ẩn danh của GitHub.

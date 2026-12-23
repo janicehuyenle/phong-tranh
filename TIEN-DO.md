@@ -13,10 +13,19 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 6 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
+- Trang chính mới "Đêm ở bảo tàng": chủ dự án chọn ngày 23/12/2026 trong 3 phương án, đã làm xong và commit trên máy, **chưa đưa lên mạng**.
+
+### Trang chính "Đêm ở bảo tàng"
+
+- Bản vẽ 3 phương án: https://claude.ai/artifact/GB8UY6AEQuuUK1LAti83j5 (hai phương án không chọn: Tạp chí nghệ thuật, Bản khắc Đông Hồ).
+- Trang chính luôn nền tối, kể cả khi app ở chế độ sáng. Các trang khác giữ nguyên màu cũ.
+- Lưới 70 bức ở trang chính đã bỏ vì trùng với Khám phá. Thay bằng 70 ô cửa (học xong thì sáng) và 6 bức kế tiếp.
+- Ảnh trang chính được cắt quanh chi tiết đầu tiên của bài. Bức nào cắt xấu thì ghi `chiTietTrangChinh: <id chi tiết>` trong file nội dung (đang dùng cho Ba Ngôi, Tắm cho bé).
 
 ## Việc còn lại
 
-1. Nếu muốn thêm nội dung: soạn danh sách đợt 7 cho chủ dự án duyệt.
+1. Chủ dự án thử trang chính mới trên điện thoại. Thấy ổn và đồng ý thì mới đưa lên mạng.
+2. Nếu muốn thêm nội dung: soạn danh sách đợt 7 cho chủ dự án duyệt.
 
 ### Trường phái còn ít tranh luyện mắt
 

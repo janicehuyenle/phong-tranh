@@ -51,6 +51,8 @@ export const TacPham = z.strictObject({
   cauMoDau: chu,
   quanSat: z.array(z.strictObject({ hoi: chu, goiY: chu })).min(1, 'cần 1–2 câu quan sát').max(2, 'cần 1–2 câu quan sát'),
   chiTiet: z.array(z.strictObject({ id, ten: chu, x: phanTram, y: phanTram, phong: z.number().min(1.5).max(8), loi: chu })).min(2, 'cần ít nhất 2 chi tiết'),
+  /** Id của chi tiết dùng để cắt ảnh ở trang chính. Bỏ trống thì lấy chi tiết đầu tiên. */
+  chiTietTrangChinh: id.optional(),
   cauChuyen: z.array(doan).min(1),
   yNghia: z.array(doan).min(1),
   kyThuatTrongTranh: z.record(id, chu),
