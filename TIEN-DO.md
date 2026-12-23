@@ -23,7 +23,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Trò Dòng thời gian (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026.
 - Trang Của tôi làm lại thành mảng tường (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026.
 - Phần số liệu trong Của tôi làm lại theo "Đêm trong bảo tàng" (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026.
-- Danh sách trò chơi theo "Đêm trong bảo tàng" (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**. Mã: `src/man-hinh/PhongTro.tsx`, dùng chung cho màn hình ôn xong (xếp dọc) và mục Trò chơi ở Hôm nay (vuốt ngang). Bên trong bốn trò và các câu ôn cũng đã đổi sang nền đen vàng theo ý chủ dự án; manh mối và thẻ chữ là giấy như nhãn tranh. Mục Màu nền chỉ còn áp dụng cho trang bài học.
+- Danh sách trò chơi theo "Đêm trong bảo tàng" (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026. Mã: `src/man-hinh/PhongTro.tsx`, dùng chung cho màn hình ôn xong (xếp dọc) và mục Trò chơi ở Hôm nay (vuốt ngang). Bên trong bốn trò và các câu ôn cũng đã đổi sang nền đen vàng theo ý chủ dự án; manh mối và thẻ chữ là giấy như nhãn tranh. Mục Màu nền chỉ còn áp dụng cho trang bài học.
 
 ### Của tôi "mảng tường"
 
