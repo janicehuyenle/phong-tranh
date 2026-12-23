@@ -67,9 +67,12 @@ export function HomNay() {
           </section>
         )}
         <section aria-labelledby="tt">
-          <h2 id="tt">Thám tử tranh</h2>
-          <p className="mo-nhat">Đọc manh mối, tìm đúng bức tranh. Chơi bao nhiêu ván cũng được.</p>
-          <Link className="nut vien-den" to="/tham-tu">Chơi một ván</Link>
+          <h2 id="tt">Trò chơi</h2>
+          <p className="mo-nhat">Đọc manh mối để tìm tranh, hoặc ghép tranh với câu chuyện và tác giả. Chơi bao nhiêu ván cũng được.</p>
+          <div className="hang-nut">
+            <Link className="nut vien-den" to="/tham-tu">Thám tử tranh</Link>
+            <Link className="nut vien-den" to="/ghep-doi">Ghép đôi</Link>
+          </div>
         </section>
         <section aria-labelledby="den">
           <h2 id="den">{!xong ? 'Chưa phòng nào sáng đèn' : chua.length ? `${xong} phòng đã sáng đèn` : `Cả ${xong} phòng đã sáng đèn`}</h2>

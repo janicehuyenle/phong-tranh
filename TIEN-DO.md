@@ -15,7 +15,8 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 6 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Trang chính mới "Đêm ở bảo tàng": chủ dự án chọn ngày 23/12/2026 trong 3 phương án, đã làm xong và commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Ôn tập có thêm 4 kiểu câu hỏi (23/12/2026): đã đưa lên mạng cùng ngày, chủ dự án đã thử và muốn đa dạng hơn, có trò chơi.
-- Trò Thám tử tranh và trộn kiểu câu hỏi từ lần ôn đầu (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
+- Trò Thám tử tranh và trộn kiểu câu hỏi từ lần ôn đầu (23/12/2026): đã commit trên máy. Chủ dự án đã thử, thấy khá ổn. **Chưa đưa lên mạng.**
+- Trò Ghép đôi (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
 
 ### Trang chính "Đêm ở bảo tàng"
 
@@ -47,13 +48,20 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 - Manh mối lấy thẳng từ bài học, app tự bôi đen tên tranh và tên họa sĩ. Thêm bức mới không phải viết gì thêm.
 - Ưu tiên bức đã học; học chưa đủ 5 bức thì thêm bức sắp học. Không lưu điểm, không ảnh hưởng lịch ôn.
 
+### Trò Ghép đôi
+
+- Vào từ mục Trò chơi ở trang chính hoặc màn hình ôn xong (`#/ghep-doi`). Mã: `src/tro-choi/ghep-doi.ts`, `src/man-hinh/GhepDoi.tsx`.
+- Một ván 4 lượt, mỗi lượt nối 4 bức tranh với 4 thẻ chữ. Xen kẽ lượt câu chuyện (câu mở đầu của bài) và lượt tác giả.
+- Lượt tác giả chỉ dùng bức đã học và cần 4 họa sĩ khác nhau. Chưa đủ thì đổi thành lượt câu chuyện.
+- Kết quả đếm số bức ghép đúng ngay lần đầu; cuối ván liệt kê các bức ghép nhầm để xem lại. Không lưu điểm, không ảnh hưởng lịch ôn.
+
 ### Trò chơi đã đề xuất, chưa làm
 
-Đều dùng nội dung sẵn có, chơi thêm ngoài giờ ôn và không ảnh hưởng lịch ôn: Tìm trong tranh (chạm đúng chỗ), Dòng thời gian (xếp thứ tự năm), Ghép đôi (tranh với tác giả hoặc câu chuyện).
+Đều dùng nội dung sẵn có, chơi thêm ngoài giờ ôn và không ảnh hưởng lịch ôn: Tìm trong tranh (chạm đúng chỗ), Dòng thời gian (xếp thứ tự năm).
 
 ## Việc còn lại
 
-1. Chủ dự án thử Thám tử tranh. Đồng ý thì đưa lên mạng, rồi chọn trò tiếp theo (gợi ý: Ghép đôi tranh với câu chuyện).
+1. Đưa Thám tử tranh và Ghép đôi lên mạng khi chủ dự án đồng ý. Chủ dự án thử Ghép đôi, rồi chọn trò tiếp theo.
 2. Nếu muốn thêm nội dung: soạn danh sách đợt 7 cho chủ dự án duyệt.
 
 ### Trường phái còn ít tranh luyện mắt

@@ -45,9 +45,10 @@ function Xong({ d, vuaOn }: { d: TatCa; vuaOn: boolean }) {
         ? conLai ? 'Các thẻ còn lại sẽ dời sang ngày mai.' : 'Mỗi thẻ sẽ trở lại vào lúc bạn sắp quên.'
         : 'Học xong một bức, hôm sau bạn sẽ gặp lại nó ở đây: nhận ra tranh từ một chi tiết, nhớ tác giả, nhớ câu chuyện, nhận kỹ thuật, rồi đoán trường phái của một bức hoàn toàn lạ.'}</p>
       <div className="hang-nut">
-        <Link className="nut" to="/tham-tu">Chơi Thám tử tranh</Link>
-        <Link className="nut vien-den" to="/">Về Hôm nay</Link>
+        <Link className="nut" to="/tham-tu">Thám tử tranh</Link>
+        <Link className="nut" to="/ghep-doi">Ghép đôi</Link>
       </div>
+      <Link className="nut rong vien-den" to="/">Về Hôm nay</Link>
     </div>
   )
 }

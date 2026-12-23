@@ -229,3 +229,17 @@ select { width: 100%; min-height: 48px; padding: 6px 10px; border: 1.5px solid v
 .ket-an img { width: 64px; height: 64px; object-fit: cover; border-radius: 4px; } .ket-an span > * { display: block; }
 .tham-tu .vien-den, .don .vien-den { background: none; color: var(--nhan); border: 1.5px solid var(--nhan); }
 .dem section > .mo-nhat + .vien-den { margin-top: 14px; }
+
+/* Ghép đôi */
+.tin-ghep { font-weight: 700; min-height: 1.5em; }
+.ban-ghep { display: grid; grid-template-columns: 2fr 3fr; gap: 10px; }
+.ban-ghep > div { display: grid; grid-template-columns: 1fr; grid-auto-rows: minmax(clamp(92px, 13.5svh, 150px), 1fr); gap: 8px; }
+.ban-ghep button { position: relative; border: 2px solid var(--ke); border-radius: 8px; padding: 4px; min-width: 0; }
+.ban-ghep .bang-anh .o-anh { position: absolute; inset: 4px; width: calc(100% - 8px); height: calc(100% - 8px); aspect-ratio: auto; }
+.ban-ghep div + div button { padding: 8px 12px; text-align: left; line-height: 1.3; }
+.ban-ghep [aria-pressed='true'] { border-color: var(--nhan); background: var(--mem); box-shadow: 0 0 0 1px var(--nhan); }
+.ban-ghep .dung { cursor: default; border-color: var(--dung); background: var(--dung-nen); color: var(--dung); } .ban-ghep .dung .o-anh { opacity: .45; }
+.ban-ghep div + div .dung { padding-right: 38px; }
+.so-cap { position: absolute; top: 6px; right: 6px; min-width: 26px; height: 26px; display: grid; place-items: center; border-radius: 13px; background: var(--dung); color: var(--dung-nen); line-height: 1; }
+.cap-xong { list-style: none; padding: 0; display: grid; gap: 16px; } .cap-xong li { display: flex; gap: 14px; }
+.cap-xong img { width: 96px; height: 96px; flex: none; object-fit: cover; border-radius: 4px; } .cap-xong .nham { color: var(--sai); }
