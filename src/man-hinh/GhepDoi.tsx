@@ -4,6 +4,7 @@ import { useDuLieu } from '../luu-tru/db.ts'
 import { anh, hoaSi, srcSet, tacPham, tiLe, truongPhai } from '../noi-dung/index.ts'
 import * as kho from '../noi-dung/index.ts'
 import { chuThe, SO_CAP, SO_LUOT, taoVan, type Kieu, type Luot } from '../tro-choi/ghep-doi.ts'
+import { CanhTro } from './PhongTro.tsx'
 import { O } from './PhuongAn.tsx'
 
 export function GhepDoi() {
@@ -21,6 +22,7 @@ function Van({ daHoc }: { daHoc: Set<string> }) {
 
   if (!batDau) return (
     <div className="cot than don">
+      <CanhTro den="/ghep-doi" />
       <h1>Ghép đôi</h1>
       <p>Mỗi lượt có bốn bức tranh và bốn thẻ chữ. Chạm một bức, rồi chạm thẻ hợp với nó. Chạm thẻ trước cũng được.</p>
       <p>Có lượt ghép tranh với câu chuyện, có lượt với tác giả, có lượt với trường phái. Ghép nhầm thì cứ thử lại.</p>

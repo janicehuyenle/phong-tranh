@@ -4,6 +4,7 @@ import { useDuLieu } from '../luu-tru/db.ts'
 import { anh, hoaSi, srcSet, tacPham, truongPhai } from '../noi-dung/index.ts'
 import * as kho from '../noi-dung/index.ts'
 import { chen, choDung, SO_DAT, taoVan } from '../tro-choi/dong-thoi-gian.ts'
+import { CanhTro } from './PhongTro.tsx'
 
 export function DongThoiGian() {
   const [d] = useDuLieu()
@@ -20,6 +21,7 @@ function Van({ daHoc }: { daHoc: Set<string> }) {
 
   if (!batDau) return (
     <div className="cot than don">
+      <CanhTro den="/dong-thoi-gian" />
       <h1>Dòng thời gian</h1>
       <p>Có sẵn một bức đã ghi năm. Mỗi lần bạn nhận thêm một bức, hãy đoán nó được vẽ trước hay sau, rồi chạm vào chỗ hợp trên hàng.</p>
       <p>Không cần nhớ đúng năm. Nhìn cách vẽ, quần áo, đồ vật và đoán trường phái là đủ.</p>

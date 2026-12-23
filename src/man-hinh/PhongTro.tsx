@@ -34,6 +34,9 @@ const TRO: { den: string; ten: string; loi: string; phut: number; canh: ReactNod
   },
 ]
 
+/** Cảnh của một trò, đặt ở đầu màn hình bắt đầu. */
+export const CanhTro = ({ den }: { den: string }) => <div className="canh-dau" aria-hidden="true">{TRO.find((t) => t.den === den)!.canh}</div>
+
 /** Bốn trò chơi, mỗi trò một cảnh trong bảo tàng ban đêm. `ngang` xếp thành một hàng vuốt ngang. */
 export const PhongTro = ({ ngang }: { ngang?: boolean }) => (
   <ul className={ngang ? 'ds-tro hang-treo' : 'ds-tro'}>

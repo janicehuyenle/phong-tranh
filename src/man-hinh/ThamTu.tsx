@@ -5,6 +5,7 @@ import { anh, hoaSi, srcSet, tacPham, tiLe } from '../noi-dung/index.ts'
 import * as kho from '../noi-dung/index.ts'
 import { catO } from '../trinh-xem/phep-tinh.ts'
 import { CHE, SO_VU, taoVan, tinhDiem, type ManhMoi, type VuAn } from '../tro-choi/tham-tu.ts'
+import { CanhTro } from './PhongTro.tsx'
 import { O } from './PhuongAn.tsx'
 import { CacDoan, NHAN } from './TacPham.tsx'
 
@@ -23,6 +24,7 @@ function Van({ daHoc }: { daHoc: Set<string> }) {
 
   if (!batDau) return (
     <div className="cot than don">
+      <CanhTro den="/tham-tu" />
       <h1>Thám tử tranh</h1>
       <p>Mỗi vụ án có sáu bức tranh bị tình nghi. Đọc manh mối và tìm đúng bức được nhắc tới. Tên tranh và tên họa sĩ đã bị bôi đen.</p>
       <p>Có năm manh mối, mở dần từng cái. Phá án càng sớm càng nhiều điểm, cao nhất là 5. Đoán sai thì mất một điểm.</p>

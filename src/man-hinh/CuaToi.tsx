@@ -162,7 +162,7 @@ function ChonNen() {
   }
   return (
     <Muc ten="Màu nền" tom={NEN.find(([v]) => v === nen)?.[1].toLowerCase() ?? ''}>
-      <p>Áp dụng cho bài học, ôn tập và trò chơi. Hôm nay, Khám phá và Của tôi luôn nền tối.</p>
+      <p>Áp dụng cho trang bài học. Các trang khác luôn nền tối, như bảo tàng về đêm.</p>
       <div className="chon-nen" role="radiogroup" aria-label="Màu nền">
         {NEN.map(([v, t]) => <label key={v}><input type="radio" name="nen" checked={nen === v} onChange={() => doi(v)} /><span>{t}</span></label>)}
       </div>

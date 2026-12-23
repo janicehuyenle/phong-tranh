@@ -39,7 +39,7 @@ function Xong({ d, vuaOn }: { d: TatCa; vuaOn: boolean }) {
   const h1 = useRef<HTMLHeadingElement>(null)
   useEffect(() => { if (vuaOn) h1.current?.focus() }, [])
   return (
-    <div className="dem on-xong">
+    <div className="on-xong">
       <div className="cot">
         <h1 ref={h1} tabIndex={-1}>{nay.length ? 'Ôn xong rồi' : d.the.length ? 'Hôm nay không có thẻ' : 'Chưa có gì để ôn'}</h1>
         {nay.length > 0 && <>
@@ -99,7 +99,7 @@ function Cau({ the, so, tong, tao, ghi, tiep }: PropsCau) {
 
   return (
     <div className="on-tap">
-      <div className="tuong khung-hoi" style={{ '--tuong': t && chon ? t.mauTuong : '#2f2a2b' } as React.CSSProperties}>
+      <div className="tuong khung-hoi">
         <div className="tien-trinh" role="progressbar" aria-label="Tiến trình ôn" aria-valuemin={0} aria-valuemax={tong} aria-valuenow={so - 1}>
           <span style={{ width: `${((so - 1 + (chon ? 1 : 0)) / tong) * 100}%` }} />
         </div>

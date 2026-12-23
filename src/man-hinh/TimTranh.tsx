@@ -5,6 +5,7 @@ import { anh, hoaSi, srcSet, tacPham, tiLe } from '../noi-dung/index.ts'
 import * as kho from '../noi-dung/index.ts'
 import { catO } from '../trinh-xem/phep-tinh.ts'
 import { chiHuong, taoVan, trung, type Cau, type Diem } from '../tro-choi/tim-tranh.ts'
+import { CanhTro } from './PhongTro.tsx'
 
 export function TimTranh() {
   const [d] = useDuLieu()
@@ -21,6 +22,7 @@ function Van({ daHoc }: { daHoc: Set<string> }) {
 
   if (!batDau) return (
     <div className="cot than don">
+      <CanhTro den="/tim-trong-tranh" />
       <h1>Tìm trong tranh</h1>
       <p>App nói tên một chi tiết, bạn tìm xem nó nằm ở đâu trong tranh. Chạm vào chỗ đó, nhìn ô phóng to cho chắc, rồi bấm chốt.</p>
       <p>Chốt sai lần đầu, app chỉ hướng để tìm tiếp. Sai lần nữa thì app khoanh chỗ đúng.</p>

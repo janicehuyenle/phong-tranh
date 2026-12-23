@@ -23,7 +23,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Trò Dòng thời gian (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026.
 - Trang Của tôi làm lại thành mảng tường (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026.
 - Phần số liệu trong Của tôi làm lại theo "Đêm trong bảo tàng" (23/12/2026): chủ dự án đồng ý, đã đưa lên mạng ngày 23/12/2026.
-- Danh sách trò chơi theo "Đêm trong bảo tàng" (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**. Mã: `src/man-hinh/PhongTro.tsx`, dùng chung cho màn hình ôn xong (xếp dọc) và mục Trò chơi ở Hôm nay (vuốt ngang). Màn hình ôn xong nay luôn nền tối. Bên trong từng trò và các câu ôn vẫn theo màu nền cũ.
+- Danh sách trò chơi theo "Đêm trong bảo tàng" (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**. Mã: `src/man-hinh/PhongTro.tsx`, dùng chung cho màn hình ôn xong (xếp dọc) và mục Trò chơi ở Hôm nay (vuốt ngang). Bên trong bốn trò và các câu ôn cũng đã đổi sang nền đen vàng theo ý chủ dự án; manh mối và thẻ chữ là giấy như nhãn tranh. Mục Màu nền chỉ còn áp dụng cho trang bài học.
 
 ### Của tôi "mảng tường"
 
@@ -48,7 +48,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ### Trang chính "Đêm ở bảo tàng"
 
 - Bản vẽ 3 phương án: https://claude.ai/artifact/GB8UY6AEQuuUK1LAti83j5 (hai phương án không chọn: Tạp chí nghệ thuật, Bản khắc Đông Hồ).
-- Trang chính luôn nền tối, kể cả khi app ở chế độ sáng. Các trang khác giữ nguyên màu cũ.
+- Trang chính luôn nền tối, kể cả khi app ở chế độ sáng. Nay chỉ còn trang bài học theo Màu nền sáng/tối.
 - Lưới 70 bức ở trang chính đã bỏ vì trùng với Khám phá. Thay bằng các ô cửa, mỗi bài học một ô (học xong thì sáng) và 6 bức kế tiếp.
 - Ảnh trang chính được cắt quanh chi tiết đầu tiên của bài. Bức nào cắt xấu thì ghi `chiTietTrangChinh: <id chi tiết>` trong file nội dung (đang dùng cho Ba Ngôi, Tắm cho bé, Rustam ngủ).
 - Có một câu đố ngay trên trang chính (`src/man-hinh/CauDo.tsx`), ghép từ phương án Tạp chí nghệ thuật. Đây là thẻ ôn thật: trả lời xong được lưu và trừ vào số thẻ của ngày. Đúng thì tính là "Nhớ", sai thì ôn lại hôm sau. Muốn tự chọn mức nhớ thì vào trang Ôn tập.
