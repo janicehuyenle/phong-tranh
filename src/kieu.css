@@ -126,7 +126,7 @@ textarea { scroll-margin-block: calc(84px + env(safe-area-inset-top)) 90px; widt
 textarea::placeholder { color: var(--nhat); opacity: 1; }
 
 /* Hôm nay: phòng tranh ban đêm, luôn nền tối dù app đang ở chế độ sáng */
-.dem { --nen: #0b0908; --chu: #f6f0e6; --nhat: #cdbfa9; --ke: #43382b; --mem: #2a231c; --nhan: #f1cf8a; --tren-nhan: #1a1208; color-scheme: dark; background: var(--nen); color: var(--chu); min-height: 100dvh; padding: env(safe-area-inset-top) 0 24px; }
+.dem { --nen: #0b0908; --chu: #f6f0e6; --nhat: #cdbfa9; --ke: #43382b; --mem: #2a231c; --nhan: #f1cf8a; --tren-nhan: #1a1208; --dung-nen: #1f4029; --dung: #9adcae; --sai-nen: #542029; --sai: #ffb0ba; color-scheme: dark; background: var(--nen); color: var(--chu); min-height: 100dvh; padding: env(safe-area-inset-top) 0 24px; }
 body:has(.dem) { --day: #0b0908; background: #0b0908; }
 body:has(.dem) .duoi { border-top: 1px solid #43382b; }
 body:has(.dem) .duoi a { color: #cdbfa9; } body:has(.dem) .duoi a[aria-current] { color: #f1cf8a; box-shadow: none; }
@@ -138,9 +138,12 @@ body:has(.dem) .duoi a { color: #cdbfa9; } body:has(.dem) .duoi a[aria-current] 
 .dem .hang-nut .nut { padding-inline: 16px; } .dem .hang-nut .vien-den { flex: 0 1 auto; }
 .dem .vien-den { background: none; color: var(--nhan); border: 1.5px solid var(--nhan); }
 .dem section { margin-top: 36px; } .dem section > h2 { margin-bottom: 4px; }
-.dem .nhin-lai { display: flex; align-items: center; gap: 14px; margin-top: 20px; padding-block: 16px; border-block: 1px solid var(--ke); }
-.nhin-lai img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; flex: none; } .nhin-lai div { flex: 1; min-width: 0; }
-.nhin-lai h2 { font-size: 1.375rem; } .nhin-lai p { line-height: 1.3; } .dem .nhin-lai .nut { min-height: 48px; flex: none; padding-inline: 18px; }
+.dem .nhin-lai { margin-top: 20px; padding-block: 16px; border-block: 1px solid var(--ke); }
+.nhin-lai h2 { font-size: 1.375rem; }
+.dem .cau-do { margin-top: 24px; padding-block: 22px 28px; border-block: 1px solid var(--ke); }
+.cau-do > .nut { display: flex; }
+.o-do { width: 100%; max-width: 420px; aspect-ratio: 1; margin: 14px auto 0; background-repeat: no-repeat; background-color: var(--mem); }
+.tranh-do { width: min(100%, calc(46svh * var(--r))); aspect-ratio: var(--r); margin: 14px auto 0; background: var(--mem); }
 .o-cua { display: grid; grid-template-columns: repeat(14, 1fr); gap: 7px; margin-top: 18px; }
 .o-cua span { height: 28px; border-radius: 2px; background: var(--mem); }
 .o-cua .sang { background: var(--nhan); box-shadow: 0 0 10px #f1cf8a66; } .o-cua .nay { background: none; box-shadow: inset 0 0 0 2px var(--nhan); }

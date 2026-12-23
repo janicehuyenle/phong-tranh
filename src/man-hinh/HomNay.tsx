@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router'
 import { theoId, useDuLieu } from '../luu-tru/db.ts'
 import { anh, hoaSi, loTrinh, srcSet, tacPham, tiLe } from '../noi-dung/index.ts'
 import * as kho from '../noi-dung/index.ts'
 import { conNoiDung } from '../on-tap/cau-hoi.ts'
 import { ngayHoc, theHomNay } from '../on-tap/lich.ts'
+import { CauDo } from './CauDo.tsx'
 import { khungCat } from './khung-cat.ts'
 
 const PHUT_MOT_BAI = 5, THE_MOT_PHUT = 3, SO_KE = 6
@@ -14,6 +15,9 @@ export function HomNay() {
   const [d] = useDuLieu()
   const [doi, datDoi] = useState(0)
   useEffect(() => { document.title = 'Phòng tranh' }, [])
+  const [daDo, datDaDo] = useState(false)
+  // Chốt danh sách thẻ lúc mở trang, để câu đố không tự đổi khi trang vẽ lại.
+  const theOn = useMemo(() => (d ? theHomNay(d.the, d.lanOn, Date.now(), (x) => conNoiDung(x, kho)) : []), [d])
   if (!d) return <div className="dem" />
 
   const td = theoId(d.tienDo), luc = Date.now()
@@ -23,8 +27,9 @@ export function HomNay() {
   const hang = [...thu, ...chua.filter((i) => !td[i]?.moLuc)]
   const id = hang[doi % Math.max(1, hang.length)] as string | undefined
   const xongBai = d.tienDo.some((x) => x.xongLuc && x.xongLuc >= ngayHoc(luc)) || !id
-  const n = theHomNay(d.the, d.lanOn, luc, (x) => conNoiDung(x, kho)).length
-  const vuaHoc = loTrinh.filter((i) => td[i]?.xongLuc).sort((a, b) => td[b]!.xongLuc! - td[a]!.xongLuc!)[0] as string | undefined
+  const n = theOn.length - +daDo, theDo = theOn.find((x) => x.loai === 'chi-tiet') ?? theOn[0]
+  // Ảnh đầu trang không được là bức đang đố.
+  const vuaHoc = loTrinh.filter((i) => td[i]?.xongLuc && i !== theDo?.muc).sort((a, b) => td[b]!.xongLuc! - td[a]!.xongLuc!)[0] as string | undefined
   const ke = hang.filter((i) => xongBai || i !== id).slice(0, SO_KE)
   const t = id ? tacPham[id] : undefined
 
@@ -55,14 +60,10 @@ export function HomNay() {
         </>}
       </header>
       <div className="cot">
-        {!xongBai && (
+        {theDo ? <CauDo key={theDo.id} the={theDo} d={d} con={n} phut={phutOn(n)} xong={() => datDaDo(true)} /> : !xongBai && (
           <section className="nhin-lai" aria-labelledby="on">
-            {n > 0 && vuaHoc && <img src={anh(vuaHoc, 480)} alt="" width="64" height="64" />}
-            <div>
-              <h2 id="on">Nhìn lại bức cũ</h2>
-              <p className="mo-nhat">{n > 0 ? `${n} thẻ, khoảng ${phutOn(n)} phút` : xong ? 'Hôm nay không còn thẻ nào phải ôn.' : 'Học xong bức đầu tiên, hôm sau sẽ có thẻ để ôn.'}</p>
-            </div>
-            {n > 0 && <Link className="nut vien-den" to="/on-tap">Ôn tập</Link>}
+            <h2 id="on">Nhìn lại bức cũ</h2>
+            <p className="mo-nhat">{xong ? 'Hôm nay không còn thẻ nào phải ôn.' : 'Học xong bức đầu tiên, hôm sau sẽ có thẻ để ôn.'}</p>
           </section>
         )}
         <section aria-labelledby="den">

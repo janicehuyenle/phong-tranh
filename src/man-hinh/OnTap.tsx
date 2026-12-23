@@ -131,7 +131,7 @@ function Cau({ the, so, tong, tao, ghi, tiep }: PropsCau) {
   )
 }
 
-function LoiGiai({ the, c, chon }: { the: The; c: CauHoi; chon: string }) {
+export function LoiGiai({ the, c, chon }: { the: The; c: CauHoi; chon: string }) {
   if (the.loai === 'truong-phai') {
     const cap = chon !== c.dung && timSoSanh(chon, c.dung)
     const l = luyenMat[c.tranh], p = truongPhai[c.dung], nham = chon !== c.dung && truongPhai[chon]

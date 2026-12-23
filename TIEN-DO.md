@@ -21,6 +21,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Trang chính luôn nền tối, kể cả khi app ở chế độ sáng. Các trang khác giữ nguyên màu cũ.
 - Lưới 70 bức ở trang chính đã bỏ vì trùng với Khám phá. Thay bằng 70 ô cửa (học xong thì sáng) và 6 bức kế tiếp.
 - Ảnh trang chính được cắt quanh chi tiết đầu tiên của bài. Bức nào cắt xấu thì ghi `chiTietTrangChinh: <id chi tiết>` trong file nội dung (đang dùng cho Ba Ngôi, Tắm cho bé).
+- Có một câu đố ngay trên trang chính (`src/man-hinh/CauDo.tsx`), ghép từ phương án Tạp chí nghệ thuật. Đây là thẻ ôn thật: trả lời xong được lưu và trừ vào số thẻ của ngày. Đúng thì tính là "Nhớ", sai thì ôn lại hôm sau. Muốn tự chọn mức nhớ thì vào trang Ôn tập.
 
 ## Việc còn lại
 
