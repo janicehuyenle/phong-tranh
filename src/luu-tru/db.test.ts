@@ -22,7 +22,7 @@ describe('kho dữ liệu', () => {
     const d = await docTatCa()
     expect(d.tienDo).toHaveLength(2)
     expect(d.tienDo.find((t) => t.id === 'mona-lisa')).toEqual({ id: 'mona-lisa', moLuc: T - 1000, xongLuc: T, dungLanDau: true })
-    expect(d.the.map((t) => t.id).sort()).toEqual(['chi-tiet:mona-lisa', 'ky-thuat:mona-lisa', 'tac-gia:mona-lisa', 'truong-phai:phuc-hung'])
+    expect(d.the.map((t) => t.id).sort()).toEqual(['cau-chuyen:mona-lisa', 'chi-tiet:mona-lisa', 'ky-thuat:mona-lisa', 'tac-gia:mona-lisa', 'truong-phai:phuc-hung'])
   })
   it('học lại bức cũ không đè mốc cũ, không đặt lại thẻ', async () => {
     const t = (await docTatCa()).the[0], sau = chamThe(t, 3, T + 864e5)
@@ -62,6 +62,12 @@ describe('sao lưu', () => {
     const truoc = await docTatCa()
     await expect(thayTatCa({ ...truoc, tienDo: [], ghiChu: [{ chu: 'thiếu id' } as never] })).rejects.toThrow()
     expect(await docTatCa()).toEqual(truoc)
+  })
+  it('file bản 1, từ trước khi có thẻ câu chuyện, vẫn nhập được', async () => {
+    const d = await docTatCa(), cu = { ...d, the: d.the.filter((t) => t.loai !== 'cau-chuyen') }
+    expect(docSaoLuu(JSON.stringify({ app: 'phong-tranh', phienBan: 1, xuatLuc: 'x', duLieu: cu })).duLieu).toEqual(cu)
+    await thayTatCa(cu); await taoTheConThieu()
+    expect((await docTatCa()).the.map((t) => t.id)).toContain('cau-chuyen:mona-lisa')
   })
   it.each([
     ['không phải JSON', 'abc', /không đọc được/],

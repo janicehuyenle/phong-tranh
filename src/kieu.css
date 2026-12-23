@@ -85,6 +85,11 @@ summary::-webkit-details-marker { display: none; }
 .phuong-an .dung { background: var(--dung-nen); border-color: var(--dung); } .phuong-an .dung b { color: var(--dung); }
 .phuong-an .sai { background: var(--sai-nen); border-color: var(--sai); } .phuong-an .sai b { color: var(--sai); }
 .phuong-an [aria-disabled='true'] { cursor: default; }
+.bang-anh { grid-template-columns: 1fr 1fr; } .bang-anh button { padding: 6px; }
+.bang-anh .o-anh { display: block; width: 100%; height: auto; aspect-ratio: 1; background-color: var(--mem); background-repeat: no-repeat; border-radius: 4px; }
+.bang-anh .o-anh ~ * { padding-inline: 6px; } .bang-anh .o-anh + span { display: block; margin-top: 8px; }
+.trich { margin: 14px 0; padding-left: 14px; border-left: 3px solid var(--nhan); font-size: 1.25rem; line-height: 1.4; }
+.tranh-giai { width: min(100%, calc(46svh * var(--r))); aspect-ratio: var(--r); margin-inline: auto; background: var(--mem); }
 .so-sanh { margin-bottom: 18px; } .so-sanh svg { display: block; width: 100%; max-height: 260px; color: var(--nhat); }
 .so-sanh figcaption { text-align: center; margin-top: 8px; }
 dt { color: var(--nhat); font-size: 1.0625rem; margin-top: 12px; }

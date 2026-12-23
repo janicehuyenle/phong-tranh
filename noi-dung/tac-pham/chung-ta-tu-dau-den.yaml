@@ -29,6 +29,7 @@ anh:
     trắng. Hai góc trên màu vàng."
 
 cauMoDau: "Bức tranh này đọc ngược: bắt đầu từ bên phải."
+hoiCauMoDau: false
 
 quanSat:
   - hoi: Tìm người trẻ nhất và người già nhất trong tranh.

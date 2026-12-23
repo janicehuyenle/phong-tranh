@@ -174,7 +174,7 @@ function GhiChu({ id, dau }: { id: string; dau: string }) {
 
 const so = (n: number) => String(n).replace('.', ',')
 
-const CacDoan = ({ ds }: { ds: Doan[] }) => ds.map((d) => {
+export const CacDoan = ({ ds }: { ds: Doan[] }) => ds.map((d) => {
   const nhan = [NHAN[d.loai], d.canKiemTra && 'Cần kiểm tra'].filter(Boolean).join(' · ')
   return <div className="doan" key={d.chu}>{nhan && <span className={`nhan ${d.canKiemTra ? 'can' : ''}`}>{nhan}</span>}<p>{d.chu}</p></div>
 })

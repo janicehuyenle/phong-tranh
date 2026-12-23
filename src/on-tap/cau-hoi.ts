@@ -3,6 +3,14 @@ import type { NoiDung } from '../noi-dung/schema.ts'
 
 type Kho = Pick<NoiDung, 'tacPham' | 'hoaSi' | 'truongPhai' | 'kyThuat' | 'luyenMat'>
 
+export interface PhuongAn {
+  id: string
+  ten: string
+  /** Phương án là ảnh: id tác phẩm, kèm số thứ tự chi tiết nếu chỉ hiện một ô cắt. */
+  tranh?: string
+  chiTiet?: number
+}
+
 export interface CauHoi {
   hoi: string
   /** Bức tranh hiện ra, nằm trong tacPham hoặc luyenMat. */
@@ -10,7 +18,13 @@ export interface CauHoi {
   /** Chỉ hiện ô cắt quanh chi tiết này. */
   chiTiet?: number
   dung: string
-  phuongAn: { id: string; ten: string }[]
+  phuongAn: PhuongAn[]
+  /** Phương án là ảnh, nên chỉ hiện bức tranh đáp án sau khi trả lời. */
+  chonAnh?: boolean
+  /** Câu trích để đoán tranh. */
+  trich?: string
+  /** Lời giải riêng của câu hỏi này. */
+  giaiThich?: string
   /** Đã hết tranh lạ nên dùng lại bức gặp lâu nhất. */
   gapLai?: boolean
 }
@@ -51,6 +65,26 @@ export function taoCauHoi(t: The, k: Kho, lanOn: LanOn[], daHoc: Set<string>, ng
     }
   }
   const p = k.tacPham[t.muc]
+  // Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn.
+  const doi = t.fsrs.reps % 2 === 1
+  const chonTranh = (bo: string[] = []) => pa(k.tacPham, t.muc, daHoc, bo).map((a) => ({ ...a, tranh: a.id }))
+
+  if (t.loai === 'cau-chuyen') {
+    if (doi && p.hoiCauMoDau) return { hoi: 'Câu này nói về bức nào?', trich: p.cauMoDau, tranh: t.muc, chonAnh: true, dung: t.muc, phuongAn: chonTranh() }
+    const { hoi, dung, sai, giaiThich } = p.cauHoiNhanh
+    return { hoi, giaiThich, tranh: t.muc, dung: 'dung', phuongAn: tron([{ id: 'dung', ten: dung }, ...sai.map((ten, i) => ({ id: `sai-${i}`, ten }))], ngau) }
+  }
+  // Ô cắt cần ảnh lớn, mà ảnh lớn chỉ chắc chắn có sẵn khi mất mạng ở những bức đã học.
+  if (t.loai === 'chi-tiet' && doi && [...daHoc].filter((i) => i !== t.muc && i in k.tacPham).length >= 3)
+    return {
+      hoi: `Chi tiết nào nằm trong bức “${p.ten}”?`, tranh: t.muc, chonAnh: true, dung: t.muc,
+      phuongAn: chonTranh().map((a) => ({ ...a, chiTiet: Math.floor(ngau() * k.tacPham[a.id].chiTiet.length) })),
+    }
+  if (t.loai === 'tac-gia' && doi)
+    return {
+      hoi: `Bức nào của ${k.hoaSi[p.hoaSi].ten}?`, tranh: t.muc, chonAnh: true, dung: t.muc,
+      phuongAn: chonTranh(Object.keys(k.tacPham).filter((i) => k.tacPham[i].hoaSi === p.hoaSi)),
+    }
   if (t.loai === 'chi-tiet')
     return { hoi: 'Chi tiết này nằm trong bức nào?', tranh: t.muc, chiTiet: Math.floor(ngau() * p.chiTiet.length), dung: t.muc, phuongAn: pa(k.tacPham, t.muc, daHoc) }
   if (t.loai === 'tac-gia')

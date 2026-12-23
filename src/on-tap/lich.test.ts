@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import type { LanOn, The } from '../luu-tru/kieu.ts'
 import * as kho from '../noi-dung/index.ts'
-import { chamThe, DIEM, ngayHoc, theConThieu, theHomNay, TOI_DA } from './lich.ts'
+import { chamThe, CHUYEN_MOI, DIEM, ngayHoc, theConThieu, theHomNay, TOI_DA } from './lich.ts'
 
 const luc = (s: string) => +new Date(s)
 const NGAY = 864e5
@@ -18,16 +18,16 @@ describe('ngày học bắt đầu lúc 4 giờ sáng', () => {
 })
 
 describe('tạo thẻ', () => {
-  it('học xong một bức: 3 thẻ của bức và 1 thẻ trường phái, đến hạn từ hôm sau', () => {
+  it('học xong một bức: 4 thẻ của bức và 1 thẻ trường phái, đến hạn từ hôm sau', () => {
     const t = moi()
-    expect(t.map((x) => x.id)).toEqual(['chi-tiet:mona-lisa', 'tac-gia:mona-lisa', 'ky-thuat:mona-lisa', 'truong-phai:phuc-hung'])
+    expect(t.map((x) => x.id)).toEqual(['chi-tiet:mona-lisa', 'tac-gia:mona-lisa', 'ky-thuat:mona-lisa', 'cau-chuyen:mona-lisa', 'truong-phai:phuc-hung'])
     expect(theHomNay(t, [], T0 + 3600e3)).toEqual([])
     expect(theHomNay(t, [], luc('2026-03-11T03:00'))).toEqual([])
-    expect(theHomNay(t, [], luc('2026-03-11T04:00'))).toHaveLength(4)
+    expect(theHomNay(t, [], luc('2026-03-11T04:00'))).toHaveLength(5)
   })
   it('bức thứ hai cùng trường phái không tạo lại thẻ trường phái', () => {
     const hai = theConThieu([{ id: 'mona-lisa', xongLuc: T0 }, { id: 'su-tao-dung-adam', xongLuc: T0 }], moi(), kho.tacPham, kho.hoaSi)
-    expect(hai.map((x) => x.id)).toEqual(['chi-tiet:su-tao-dung-adam', 'tac-gia:su-tao-dung-adam', 'ky-thuat:su-tao-dung-adam'])
+    expect(hai.map((x) => x.id)).toEqual(['chi-tiet:su-tao-dung-adam', 'tac-gia:su-tao-dung-adam', 'ky-thuat:su-tao-dung-adam', 'cau-chuyen:su-tao-dung-adam'])
   })
   it('bức chưa học xong hoặc không còn trong app thì bỏ qua', () =>
     expect(theConThieu([{ id: 'mona-lisa', moLuc: T0 }, { id: 'da-xoa', xongLuc: T0 }], [], kho.tacPham, kho.hoaSi)).toEqual([]))
@@ -93,11 +93,19 @@ describe('thẻ hôm nay', () => {
   })
   it('xen kẽ: không quá hai câu cùng dạng và không có cùng một bức liền nhau', () => {
     const ba = theHomNay(['mona-lisa', 'dem-day-sao', 'tuan-dem'].flatMap((id) => moi(id)), [], nay)
-    expect(ba).toHaveLength(12)
+    expect(ba).toHaveLength(15)
     ba.forEach((t, i) => {
       if (i > 0) expect(t.muc).not.toBe(ba[i - 1].muc)
       if (i > 1) expect(new Set([t.loai, ba[i - 1].loai, ba[i - 2].loai]).size).toBeGreaterThan(1)
     })
+  })
+  it('thẻ câu chuyện mới không chiếm hết phần ôn, trừ khi còn chỗ', () => {
+    // Người đã ôn lâu, vừa cập nhật app: thẻ cũ đến hạn, thẻ câu chuyện của mọi bức đều mới.
+    const cu = nhieu.map((t) => (t.loai === 'cau-chuyen' ? t : chamThe(t, 1, T0)))
+    const chuyen = (d: The[], l: LanOn[] = []) => theHomNay(d, l, nay).filter((t) => t.loai === 'cau-chuyen').length
+    expect(chuyen(cu)).toBe(CHUYEN_MOI)
+    expect(chuyen(cu, lan(2, nay - 3600e3).map((l) => ({ ...l, the: 'cau-chuyen:x' })))).toBe(CHUYEN_MOI - 2)
+    expect(chuyen(cu.filter((t) => t.loai === 'cau-chuyen'))).toBe(TOI_DA)
   })
   it('bỏ qua thẻ mà nội dung không còn', () => expect(theHomNay(moi(), [], nay, () => false)).toEqual([]))
 })

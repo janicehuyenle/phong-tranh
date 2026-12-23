@@ -7,10 +7,32 @@ import { theConThieu } from './lich.ts'
 const the = theConThieu(Object.keys(kho.tacPham).map((id) => ({ id, xongLuc: 1e12 })), [], kho.tacPham, kho.hoaSi)
 const gap = (tranh: string, luc: number): LanOn => ({ id: tranh, the: 'x', luc, diem: 3, dung: true, tranh })
 
+const lanThu = (t: The, reps: number): The => ({ ...t, fsrs: { ...t.fsrs, reps } })
+
+describe('đổi cách hỏi theo số lần ôn', () => {
+  const tatCa = new Set(Object.keys(kho.tacPham))
+  const hoi = (id: string, reps: number, hoc = tatCa) => taoCauHoi(lanThu(the.find((t) => t.id === id)!, reps), kho, [], hoc)
+  it('chi tiết, tác giả, câu chuyện đều có hai cách hỏi', () => {
+    for (const id of ['chi-tiet:mona-lisa', 'tac-gia:mona-lisa', 'cau-chuyen:mona-lisa']) {
+      expect(hoi(id, 0).chonAnh, id).toBeFalsy()
+      expect(hoi(id, 1).chonAnh, id).toBe(true)
+    }
+  })
+  it('chọn tranh của một họa sĩ: không có hai bức cùng đúng', () => {
+    for (let i = 0; i < 200; i++) expect(hoi('tac-gia:dem-day-sao', 1).phuongAn.filter((p) => kho.tacPham[p.id].hoaSi === 'van-gogh')).toHaveLength(1)
+  })
+  it('chọn chi tiết chỉ dùng tranh đã học; chưa đủ thì hỏi kiểu cũ', () => {
+    const hoc = new Set(['mona-lisa', 'dem-day-sao', 'tuan-dem', 'nu-hon'])
+    expect(hoi('chi-tiet:mona-lisa', 1, hoc).phuongAn.map((p) => p.id).sort()).toEqual([...hoc].sort())
+    expect(hoi('chi-tiet:mona-lisa', 1, new Set(['mona-lisa', 'nu-hon'])).chonAnh).toBeFalsy()
+  })
+  it('câu mở đầu đúng với nhiều bức thì không đem ra hỏi', () => expect(hoi('cau-chuyen:tu-hoa-nam-1500', 1).trich).toBeUndefined())
+})
+
 describe('câu hỏi', () => {
   it('mọi thẻ: 4 phương án khác nhau, có đáp án đúng', () => {
     for (const t of the) for (let i = 0; i < 30; i++) {
-      const c = taoCauHoi(t, kho, [], new Set())
+      const c = taoCauHoi(lanThu(t, i), kho, [], i % 3 ? new Set(Object.keys(kho.tacPham)) : new Set())
       expect(new Set(c.phuongAn.map((p) => p.ten)).size, t.id).toBe(4)
       expect(c.phuongAn.map((p) => p.id), t.id).toContain(c.dung)
     }

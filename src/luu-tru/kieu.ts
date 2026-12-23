@@ -11,7 +11,7 @@ export const TienDo = z.object({
 })
 export const The = z.object({
   id: z.string(), // "<loai>:<muc>"
-  loai: z.enum(['chi-tiet', 'tac-gia', 'ky-thuat', 'truong-phai']),
+  loai: z.enum(['chi-tiet', 'tac-gia', 'ky-thuat', 'cau-chuyen', 'truong-phai']),
   muc: z.string(), // id tác phẩm, hoặc id trường phái
   taoLuc: luc,
   han: luc,

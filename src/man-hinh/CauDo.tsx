@@ -8,6 +8,7 @@ import { taoCauHoi } from '../on-tap/cau-hoi.ts'
 import { chamThe, DIEM } from '../on-tap/lich.ts'
 import { catO } from '../trinh-xem/phep-tinh.ts'
 import { LoiGiai } from './OnTap.tsx'
+import { PhuongAn } from './PhuongAn.tsx'
 
 /** Một thẻ ôn thật đặt ở trang chính. Trả lời xong là tính vào số thẻ của hôm nay. */
 export function CauDo({ the, d, con, phut, xong }: { the: The; d: TatCa; con: number; phut: number; xong: () => void }) {
@@ -30,17 +31,11 @@ export function CauDo({ the, d, con, phut, xong }: { the: The; d: TatCa; con: nu
     <section className="cau-do" aria-labelledby="do">
       <h2 id="do">{c.hoi}</h2>
       <p className="mo-nhat">{chon ? 'Ôn tập hôm nay' : `Ôn tập hôm nay: ${con} thẻ, khoảng ${phut} phút`}</p>
-      {t && c.chiTiet !== undefined
+      {!c.chonAnh && (t && c.chiTiet !== undefined
         ? <div className="o-do" role="img" aria-label="Một chi tiết được phóng to từ bức tranh cần đoán" style={{ backgroundImage: `url(${anh(c.tranh, 1800)})`, ...catO(t.chiTiet[c.chiTiet], tiLe[c.tranh], 1) }} />
-        : <img className="tranh-do" src={anh(c.tranh, 960)} srcSet={srcSet(c.tranh)} sizes="(min-width: 760px) 640px, 100vw" alt={(t ?? luyenMat[c.tranh]).anh.moTa} style={{ '--r': tiLe[c.tranh] } as React.CSSProperties} />}
-      <div className="phuong-an" role="group" aria-labelledby="do">
-        {c.phuongAn.filter((p) => !chon || p.id === c.dung || p.id === chon).map((p) => {
-          const m = chon && (p.id === c.dung ? 'dung' : 'sai')
-          return <button key={p.id} className={m || ''} aria-disabled={!!chon} onClick={() => traLoi(p.id)}>
-            <span>{p.ten}</span>{m && <b>{m === 'dung' ? 'Đáp án đúng' : 'Bạn chọn'}</b>}
-          </button>
-        })}
-      </div>
+        : <img className="tranh-do" src={anh(c.tranh, 960)} srcSet={srcSet(c.tranh)} sizes="(min-width: 760px) 640px, 100vw" alt={(t ?? luyenMat[c.tranh]).anh.moTa} style={{ '--r': tiLe[c.tranh] } as React.CSSProperties} />)}
+      {c.trich && <blockquote className="trich">{c.trich}</blockquote>}
+      <PhuongAn c={c} chon={chon} traLoi={traLoi} nhan="do" />
       {chon && <>
         <p ref={ketQua} tabIndex={-1} className="ket-qua"><b>{chon === c.dung ? 'Đúng rồi.' : 'Chưa đúng, không sao.'}</b></p>
         <LoiGiai the={the} c={c} chon={chon} />

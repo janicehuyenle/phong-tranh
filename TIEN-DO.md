@@ -13,7 +13,8 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 6 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
-- Trang chính mới "Đêm ở bảo tàng": chủ dự án chọn ngày 23/12/2026 trong 3 phương án, đã làm xong và commit trên máy, **chưa đưa lên mạng**.
+- Trang chính mới "Đêm ở bảo tàng": chủ dự án chọn ngày 23/12/2026 trong 3 phương án, đã làm xong và commit trên máy. Chủ dự án đã thử, thấy ổn (23/12/2026). **Chưa đưa lên mạng**.
+- Ôn tập có thêm 4 kiểu câu hỏi (23/12/2026): đã commit trên máy, **chờ chủ dự án thử, chưa đưa lên mạng**.
 
 ### Trang chính "Đêm ở bảo tàng"
 
@@ -23,9 +24,28 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Ảnh trang chính được cắt quanh chi tiết đầu tiên của bài. Bức nào cắt xấu thì ghi `chiTietTrangChinh: <id chi tiết>` trong file nội dung (đang dùng cho Ba Ngôi, Tắm cho bé).
 - Có một câu đố ngay trên trang chính (`src/man-hinh/CauDo.tsx`), ghép từ phương án Tạp chí nghệ thuật. Đây là thẻ ôn thật: trả lời xong được lưu và trừ vào số thẻ của ngày. Đúng thì tính là "Nhớ", sai thì ôn lại hôm sau. Muốn tự chọn mức nhớ thì vào trang Ôn tập.
 
+### Các kiểu câu hỏi ôn tập
+
+Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src/on-tap/cau-hoi.ts`):
+
+| Thẻ | Lần 1, 3, 5... | Lần 2, 4, 6... |
+|---|---|---|
+| Chi tiết | Chi tiết này nằm trong bức nào? | Chi tiết nào nằm trong bức X? (4 ô ảnh, cần học ít nhất 4 bức) |
+| Tác giả | Ai là tác giả bức này? | Bức nào của X? (4 tranh) |
+| Câu chuyện (mới) | Câu hỏi nhanh cuối bài | Câu mở đầu này nói về bức nào? (4 tranh) |
+| Kỹ thuật, Trường phái | như cũ | như cũ |
+
+- Bức đã học từ trước cũng tự có thẻ câu chuyện. Thẻ câu chuyện mới tối đa 3 thẻ mỗi ngày, trừ khi còn chỗ.
+- 5 bức có câu mở đầu quá chung nên không đem ra đố (`hoiCauMoDau: false`): Ấn tượng mặt trời mọc, Đức Mẹ cổ dài, Tự họa năm 1500, Vườn lạc thú trần tục, Chúng ta từ đâu đến.
+- Dữ liệu học lên bản 3, file sao lưu lên bản 2. File sao lưu cũ vẫn nhập được.
+
+### Trò chơi đã đề xuất, chưa chọn
+
+Đều dùng nội dung sẵn có, chơi thêm ngoài giờ ôn và không ảnh hưởng lịch ôn: Thám tử tranh (gợi ý mở dần), Tìm trong tranh (chạm đúng chỗ), Dòng thời gian (xếp thứ tự năm), Ghép đôi (tranh với tác giả hoặc câu chuyện).
+
 ## Việc còn lại
 
-1. Chủ dự án thử trang chính mới trên điện thoại. Thấy ổn và đồng ý thì mới đưa lên mạng.
+1. Chủ dự án thử các kiểu câu hỏi mới, chọn trò chơi muốn làm. Đồng ý thì mới đưa lên mạng (cùng với trang chính mới).
 2. Nếu muốn thêm nội dung: soạn danh sách đợt 7 cho chủ dự án duyệt.
 
 ### Trường phái còn ít tranh luyện mắt

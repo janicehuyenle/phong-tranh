@@ -27,6 +27,7 @@ Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong a
 - Ảnh gốc ở `anh-goc/` (không vào git). `npm run anh` tải về và tạo WebP trong `public/anh/`.
 - Dữ liệu học lưu trong IndexedDB, có số phiên bản. Không bao giờ đổi cấu trúc mà thiếu bước chuyển dữ liệu cũ. Không đổi id nội dung đã phát hành.
 - Lịch ôn dùng `ts-fsrs`, không tự viết thuật toán. Ngày học bắt đầu lúc 4 giờ sáng, tối đa 15 thẻ mỗi ngày (`src/on-tap/lich.ts`).
+- Thẻ chi tiết, tác giả, câu chuyện có hai cách hỏi, đổi theo số lần ôn (`src/on-tap/cau-hoi.ts`). Câu mở đầu cũng đúng với bức khác thì ghi `hoiCauMoDau: false` trong file tác phẩm.
 - Tranh "luyện mắt" ở `noi-dung/luyen-mat/`: chỉ để đoán trường phái, không có bài học. `truongPhaiGanDung` và `kyThuatGanDung` là những đáp án cũng nghe có lý, app sẽ không đưa ra làm phương án sai.
 - So sánh hai trường phái: `noi-dung/so-sanh/<id>--<id>.yaml`. Mốc thời kỳ để lọc: `noi-dung/thoi-ky.yaml`, các mốc phải nối liền nhau. Trang trường phái và kỹ thuật tự gom tranh ví dụ.
 - Họa sĩ không rõ năm sinh–mất: dùng `namChu` thay `nam`. Tranh dân gian không rõ người vẽ: file họa sĩ có `voDanh: true`, app không hỏi tác giả. Tranh không rõ năm: `nam` chỉ có `hienThi`.

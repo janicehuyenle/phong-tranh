@@ -5,7 +5,8 @@ import { theConThieu } from '../on-tap/lich.ts'
 import { KHO, RONG, type GhiChu, type LanOn, type TatCa, type The, type TienDo, type YeuThich } from './kieu.ts'
 
 // Dữ liệu học, chỉ nằm trên máy này. Đổi cấu trúc: tăng PHIEN_BAN và thêm một bước trong upgrade, không sửa bước cũ.
-const PHIEN_BAN = 2
+// Bản 3 thêm loại thẻ 'cau-chuyen': không đổi kho nào, thẻ mới do taoTheConThieu tự thêm.
+const PHIEN_BAN = 3
 
 interface Kho extends DBSchema {
   tienDo: { key: string; value: TienDo }

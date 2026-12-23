@@ -1,8 +1,9 @@
 import { z } from 'zod'
 import { GhiChu, KHO, LanOn, The, TienDo, YeuThich, type TatCa } from './kieu.ts'
 
-/** Phiên bản của file sao lưu. Khi đổi cấu trúc: tăng số này và chuyển file cũ sang dạng mới trong docSaoLuu. */
-export const PHIEN_BAN_FILE = 1
+/** Bản 2 thêm loại thẻ 'cau-chuyen'; file bản 1 đọc thẳng được, không phải chuyển.
+ * Phiên bản của file sao lưu. Khi đổi cấu trúc: tăng số này và chuyển file cũ sang dạng mới trong docSaoLuu. */
+export const PHIEN_BAN_FILE = 2
 
 const khongTrung = <T extends { id: string }>(a: T[]) => new Set(a.map((x) => x.id)).size === a.length
 const ds = <T extends z.ZodType<{ id: string }>>(s: T) => z.array(s).refine(khongTrung, 'có mục bị lặp')
