@@ -83,10 +83,12 @@ yNghia:
     nguon:
       - hoang
       - wiki
+      - washington
+      - ngv
   - loai: dien-giai
-    chu: Đây là lối tranh của văn nhân. Người ta vẽ cho mình và cho bạn, không vẽ theo khuôn của triều đình. Nét bút quan trọng hơn việc vẽ cho giống.
+    chu: "Đây là lối tranh của văn nhân. Họ không sống nhờ người đặt tranh, nên vẽ để tu dưỡng và để nói lòng mình. Hơn ba trăm năm sau, họa sĩ Vương Nguyên Kỳ thời Thanh khuyên: muốn học bức này thì học cái thần, đừng chép cái vỏ."
     nguon:
-      - hoang
+      - ngv
 kyThuatTrongTranh:
   thuy-mac: Chỉ có mực đen và nước. Nét gần như khô tả sườn núi, mực loãng tả núi xa. Hãy so hai chỗ ấy với nhau.
 kyThuatGanDung:
@@ -112,3 +114,9 @@ nguon:
   - id: hoang
     ten: "Wikipedia: Huang Gongwang"
     url: https://en.wikipedia.org/wiki/Huang_Gongwang
+  - id: ngv
+    ten: "National Gallery of Victoria, Art Journal 41: Mae Anna Pang về cuộn Phú Xuân của Vương Nguyên Kỳ"
+    url: https://www.ngv.vic.gov.au/essay/transmission-and-transformation-the-art-of-imitation-in-wang-yuanqis-fuchun-mountains-scroll-2/
+  - id: washington
+    ten: "Đại học Washington, A Visual Sourcebook of Chinese Civilization: Huang Gongwang"
+    url: https://depts.washington.edu/chinaciv/painting/4yuanlmo2.htm

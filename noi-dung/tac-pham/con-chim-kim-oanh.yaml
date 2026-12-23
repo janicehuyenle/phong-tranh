@@ -75,15 +75,14 @@ cauChuyen:
       - wiki
 yNghia:
   - loai: dien-giai
-    chu: Tranh vẽ để đánh lừa mắt, tiếng Pháp gọi là trompe-l'œil. Chim to như thật, bóng đổ lên tường như thật. Treo hơi cao, người đi ngang có thể tưởng có con
-      chim đậu đó.
+    chu: "Tranh vẽ để đánh lừa mắt, tiếng Pháp gọi là trompe-l'œil. Chim to như thật, bóng đổ lên tường như thật. Nhà nghiên cứu Linda Stone-Ferrier đoán bức tranh từng gắn ở mé trong một khung cửa sổ nhìn ra phố, để người đi ngang giật mình."
     nguon:
+      - jhna
       - wiki
   - loai: dien-giai
-    chu: Trong tranh đạo thời trước, kim oanh nhắc tới Chúa Jesus chịu nạn, vì mặt nó đỏ và nó hay ăn hạt cây gai. Fabritius có nghĩ tới điều đó không thì ta không
-      biết.
+    chu: "Trong tranh đạo thời trước, kim oanh nhắc tới Chúa Jesus chịu nạn. Truyền thuyết kể nó rút một cái gai trên đầu Chúa nên bị máu bắn đỏ mặt. Fabritius có nghĩ tới điều đó không thì ta không biết."
     nguon:
-      - wiki
+      - national-gallery
 kyThuatTrongTranh:
   but-phap-tu-do: Con chim dựng bằng những nét cọ to, ít sửa. Nhìn gần cánh và ngực chỉ thấy vệt sơn, lùi lại mới thành lông.
 kyThuatGanDung:
@@ -106,3 +105,9 @@ nguon:
   - id: fabritius
     ten: "Wikipedia: Carel Fabritius"
     url: https://en.wikipedia.org/wiki/Carel_Fabritius
+  - id: jhna
+    ten: "Journal of Historians of Netherlandish Art 8:1 (2016), Linda Stone-Ferrier về The Goldfinch"
+    url: https://jhna.org/wp-content/uploads/2018/12/JHNA_8.1_StoneFerrier_MP12pn.pdf
+  - id: national-gallery
+    ten: "National Gallery, London: Goldfinches (từ điển thuật ngữ)"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/goldfinches

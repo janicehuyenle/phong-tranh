@@ -66,9 +66,13 @@ yNghia:
       - webmuseum
       - wiki
   - loai: dien-giai
-    chu: So với Người đàn bà đội mũ, bức này gọn và nghiêm hơn. Ít màu hơn, mảng lớn hơn. Khuôn mặt gần giống một chiếc mặt nạ, vừa gần vừa khó đoán.
+    chu: "John Elderfield, người viết sách về Matisse cho bảo tàng MoMA, để ý rằng người mẫu của Matisse hay như đang ở đâu đâu. Ở bức này, bà nhìn về phía ta mà dường như không thấy ta. Vì thế khuôn mặt vừa gần vừa khó đoán."
     nguon:
-      - wiki
+      - moma
+  - loai: dien-giai
+    chu: "Cũng theo cuốn sách ấy, Dã thú là dựng hình bằng màu. Màu không còn để tả bóng tối, bóng sáng, mà để nói cảm giác của họa sĩ."
+    nguon:
+      - moma
 kyThuatTrongTranh:
   but-phap-tu-do: Nhát cọ để nguyên, không vuốt. Trên trán và má bạn thấy được cả hướng tay ông đưa cọ.
 kyThuatGanDung:
@@ -90,3 +94,6 @@ nguon:
   - id: webmuseum
     ten: "WebMuseum: Green Stripe (Madame Matisse)"
     url: https://ftp.icm.edu.pl/wm/paint/auth/matisse/green-stripe
+  - id: moma
+    ten: "MoMA: Henri Matisse, A Retrospective (John Elderfield, 1992)"
+    url: https://www.moma.org/documents/moma_catalogue_375_300063064.pdf

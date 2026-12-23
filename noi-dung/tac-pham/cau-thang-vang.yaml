@@ -76,9 +76,9 @@ yNghia:
     nguon:
       - vicweb
   - loai: dien-giai
-    chu: Một nhà phê bình cùng thời viết rằng họ đi qua như những linh hồn trong một giấc mơ có phép.
+    chu: "Năm 1880, nhà phê bình F. G. Stephens viết rằng họ đi qua như những linh hồn trong một giấc mơ có phép. Nhà nghiên cứu Phyllis Weliver thì đọc thêm một lớp nữa: nhiều người cùng bước, cùng chơi nhạc, là giấc mơ về một xã hội hòa hợp, hợp với lý tưởng tự do mà Burne-Jones tin."
     nguon:
-      - wiki
+      - weliver
 kyThuatTrongTranh:
   men-son-dau: Mặt tranh nhẵn, gần như không thấy nét cọ. Màu cũng rất kiệm, chỉ đi từ trắng sang bạc và vàng.
 kyThuatGanDung:
@@ -101,3 +101,6 @@ nguon:
   - id: vicweb
     ten: "The Victorian Web: The Golden Stairs (dẫn lời Tate Britain)"
     url: https://victorianweb.org/painting/bj/paintings/45.html
+  - id: weliver
+    ten: "The British Art Journal 17:3 (2017), Phyllis Weliver: Liberal dreaminess and The Golden Stairs"
+    url: https://eb-j.org/pdfViewer/articles/MjIxMQ==

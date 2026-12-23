@@ -103,7 +103,8 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 
 1. Chủ dự án dùng thử bản trên mạng (trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Đợt 9: đã viết xong, chờ chủ dự án đồng ý rồi đưa lên mạng.
-3. Đợt 10: chưa soạn danh sách.
+3. Tìm nguồn uy tín hơn Wikipedia cho các đoạn diễn giải của bài cũ (xem mục bên dưới), mỗi lượt khoảng 10 bài.
+4. Đợt 10: chưa soạn danh sách.
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -119,6 +120,18 @@ Còn 2 đoạn:
 Đợt trước: ngày 23/12/2026 đã kiểm chứng cả 13 đoạn: sửa 5 đoạn, chỉnh nhẹ Judith I, thêm nguồn cho tất cả. Bản sửa đã đưa lên mạng cùng ngày.
 
 Còn yếu: câu nhật ký năm 1900 (Tự họa với cành hoa trà) mới thấy ở Obelisk; đường đàn là sừng (Tĩnh vật với khăn bàn kẻ ô) và lời bình ở Ngày Đoan Ngọ mới có blog. Trang bài viết của Met và trang Mauritshuis không đọc tự động được.
+
+### Đoạn diễn giải chỉ dựa vào Wikipedia
+
+Ngày 23/12/2026 chủ dự án muốn các đoạn "cách diễn giải" có nguồn uy tín hơn Wikipedia, làm chậm cũng được. Đã làm xong 10 bài đợt 9, theo bảo tàng, tạp chí nghiên cứu và sách. Trong đợt 9 còn một đoạn chỉ có Wikipedia: lan can chia đôi bức Bữa trưa của hội chèo thuyền.
+
+Còn 118 đoạn ở 67 bài cũ. Số ghi sau tên là số đoạn cần thêm nguồn trên tổng số đoạn diễn giải:
+
+`mona-lisa` 2/2, `dem-day-sao` 2/3, `song-lung-ngoai-khoi-kanagawa` 2/2, `su-ra-doi-cua-than-ve-nu` 1/5, `nu-hon` 1/1, `su-tao-dung-adam` 1/3, `thanh-matthew-duoc-goi` 2/2, `dau-xuan` 1/1, `lu-khach-tren-bien-suong` 2/2, `hoa-dien-vi-o-yatsuhashi` 2/2, `las-meninas` 2/2, `hoi-dong-chim` 1/1, `nhung-nguoi-mot-lua` 1/1, `tu-do-dan-dat-nhan-dan` 2/2, `vuon-lac-thu-tran-tuc` 2/2, `cai-chet-cua-marat` 2/2, `rung-thong` 2/2, `chiec-xich-du` 2/2, `vua-jahangir-va-vi-thanh-sufi` 2/2, `ngay-3-thang-5-nam-1808` 2/2, `vuon-man-o-kameido` 1/1, `quay-bar-o-folies-bergere` 2/3, `composition-viii` 2/2, `bua-tiec-ly` 1/2, `nguoi-hau-rot-sua` 1/2, `nui-sainte-victoire` 2/2, `dung-tat-trai` 1/2, `tam-cho-be` 2/2, `soc-tren-cay-tieu-huyen` 1/3, `muoi-buc-lon-nhat-so-7` 1/2, `judith-i` 2/3, `pierrot` 2/3, `nhung-nguoi-keo-thuyen-tren-song-volga` 3/3, `le-hoi-sada` 2/2, `hoa-bim-bim` 2/2, `chan-dung-madeleine` 1/2, `khoc-thuong-chua` 2/2, `tu-hoa-nam-1500` 1/3, `truyen-tin` 1/2, `duc-me-co-dai` 1/3, `lu-son-cao` 1/2, `quang-canh-toledo` 2/2, `phu-si-do` 2/2, `ba-ngoi` 3/3, `ophelia` 3/3, `madalena-sam-hoi` 2/2, `mua-hoi-nuoc-va-toc-do` 2/3, `sac-thu-nui-thuoc-nui-hoa` 2/2, `bo-vang` 1/2, `chung-ta-tu-dau-den` 3/3, `hoang-hau-theodora` 1/2, `inayat-khan-hap-hoi` 1/2, `rap-xiec` 3/3, `bat-ca-tre-bang-qua-bau` 1/2, `beata-beatrix` 1/3, `thap-do` 3/3, `rustam-ngu` 3/3, `bua-tiec-ly-tintoretto` 2/3, `dao-nguoi-chet` 2/3, `song-du` 2/2, `nguoi-dan-ba-doi-mu` 2/2, `thang-hai` 3/3, `napoleon-vuot-day-alps` 2/2, `co-gai-du-muc-ngu` 1/2, `chien-thien-chua` 1/2, `ly-ruou-ap-xanh` 1/3, `con-quy-ngoi` 3/3.
+
+Đọc tự động được: JHNA (mỹ thuật Hà Lan), sách PDF của MoMA và Getty, National Gallery London (từ điển thuật ngữ), Bảo tàng Leopold, NGV (Art Journal), Phillips Collection, SFMOMA, Artforum, Kunstsammlung NRW, eb-j.org (Burne-Jones), viewingjapaneseprints.net, Stanford, Đại học Washington, tạp chí khoa học Việt Nam trên vjol.info.vn.
+
+Không đọc được: Tate, SMK, Frick, Art UK, British Museum, MFA Boston, NGA, sách mạng của Viện Nghệ thuật Chicago, trang web của Met, ColBase và e-Museum (Nhật).
 
 ### Ảnh gốc nhỏ
 
@@ -155,7 +168,7 @@ Không đổi bức nào. Những điều cần nhớ:
 - Cầu thang vàng: kỹ thuật "Men sơn dầu" chọn theo mặt tranh nhẵn nhìn thấy, chưa có nguồn nói thẳng.
 - Dự phòng chưa dùng: Cơn giông (Giorgione, [Commons](https://commons.wikimedia.org/wiki/File:Giorgione_-_Das_Gewitter.jpg), Public domain, có người mẹ khỏa thân cho con bú); Chân dung mẹ họa sĩ (Whistler, [Commons](https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg), Public domain); Nữ công tước de Broglie và Senecio (xem đợt 8).
 
-Nguồn còn yếu: phần lớn dựa vào Wikipedia. Trang của Tate, Mauritshuis, Belvedere, SMK, Art Institute of Chicago, Honolulu, Thư viện Quốc hội Mỹ và Smarthistory không đọc tự động được. Eutyches và Boscoreale: đọc dữ liệu của Met qua API mở.
+Nguồn: các đoạn diễn giải đã có nguồn bảo tàng, tạp chí hoặc sách; phần sự kiện vẫn phần lớn dựa vào Wikipedia. Trang của Tate, Mauritshuis, Belvedere, SMK, Art Institute of Chicago, Honolulu, Thư viện Quốc hội Mỹ và Smarthistory không đọc tự động được. Eutyches và Boscoreale: đọc dữ liệu của Met qua API mở.
 
 ## Thay đổi so với danh sách đợt 8 đã duyệt
 

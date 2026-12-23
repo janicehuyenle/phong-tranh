@@ -82,8 +82,9 @@ yNghia:
     chu: Hai con dưới đáng ra là đỏ và xanh. Ở bản này, con bên phải lại ngả nâu vàng. Chúng tôi chưa tìm được nguồn nào giải thích vì sao.
     canKiemTra: true
   - loai: dien-giai
-    chu: Dân gian gọi hổ là "ông Ba Mươi", vừa sợ vừa kính. Treo tranh năm ông hổ là mong được che chở khỏi điều dữ.
+    chu: "Dân gian gọi hổ là \"ông Ba Mươi\", vừa sợ vừa kính. Theo tạp chí Nghiên cứu Tôn giáo, năm ông hổ trấn giữ năm phương, xua tà khí cho đền, điện và nhà ở. Người ta còn cầu mưa thuận gió hòa, người yên vật thịnh."
     nguon:
+      - nghien-cuu-ton-giao
       - vna
 kyThuatTrongTranh:
   khac-go-mau: Hàng Trống chỉ in ván nét đen. Màu thì tô tay, một nửa ngọn bút chấm màu, nửa kia chấm nước, nên màu chuyển đậm nhạt. Hãy tìm chỗ
@@ -112,3 +113,6 @@ nguon:
   - id: wiki
     ten: "Wikipedia: Hàng Trống painting"
     url: https://en.wikipedia.org/wiki/Hàng_Trống_painting
+  - id: nghien-cuu-ton-giao
+    ten: "Tạp chí Nghiên cứu Tôn giáo, số 8 (2024): Tín ngưỡng thờ hổ của người Việt hiện nay"
+    url: https://vjol.info.vn/rsr/article/download/126423/103761

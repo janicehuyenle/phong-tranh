@@ -16,6 +16,7 @@ Chưa làm: đăng nhập, máy chủ, mạng xã hội, thanh toán, AI trong a
 - Ảnh: chỉ phạm vi công cộng hoặc CC0, từ Wikimedia Commons hoặc API mở của The Met, Art Institute of Chicago, Cleveland. Lưu link nguồn và giấy phép từng ảnh. Không lấy dữ liệu từ trang Google Arts & Culture.
 - Tự viết bằng tiếng Việt, không chép hay dịch nguyên văn. Mỗi bức ít nhất 2 nguồn, ưu tiên trang bảo tàng.
 - Không bịa. Mỗi đoạn có `loai`: `du-kien`, `dien-giai` hoặc `giai-thoai`. Chưa kiểm chứng được thì `canKiemTra: true`.
+- Đoạn `dien-giai` cần ít nhất một nguồn uy tín hơn Wikipedia: bảo tàng, tạp chí nghiên cứu, sách của nhà nghiên cứu. Tìm không ra thì ghi vào `TIEN-DO.md`.
 - Chỉ ghi nguồn đã thật sự mở ra đọc.
 - Giọng gần gũi, câu ngắn. Giải thích thuật ngữ ngay lần đầu xuất hiện.
 - `ban-mau/` là bản gốc, không sửa.

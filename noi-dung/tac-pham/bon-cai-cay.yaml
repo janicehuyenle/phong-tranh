@@ -72,8 +72,14 @@ yNghia:
     nguon:
       - standard
   - loai: dien-giai
-    chu: Schiele học nhiều từ Klimt, nên trời ở đây phẳng và vằn như hoa văn. Nhưng cành cây khẳng khiu thì rất Schiele. Bởi vậy nhiều người xếp ông vào Biểu hiện. Bức này nằm giữa hai bên.
+    chu: "Với Schiele, cây cũng có thân thể và tâm trạng. Năm 1913 ông viết cho một người sưu tập rằng nhìn núi, nước, cây, hoa, ông thấy những cử động và nỗi vui buồn như ở con người. Bảo tàng Leopold đọc những cây trụi lá của ông là sự cô đơn, và cả ý chí sống. Có thể nhìn cây thứ hai ở đây theo cách ấy."
     nguon:
+      - leopold
+      - leopold-2
+  - loai: dien-giai
+    chu: "Bầu trời xếp thành từng dải ngang, gần lối trang trí của Ly khai. Nhưng cảm xúc mạnh thì khiến Bảo tàng Leopold xếp tranh cây của ông vào Biểu hiện. Bức này nằm giữa hai bên."
+    nguon:
+      - leopold
       - schiele
 kyThuatTrongTranh:
   but-phap-tu-do: Bầu trời quét bằng những nhát cọ khô, để lộ lớp màu bên dưới. Hãy phóng to dải mây quanh mặt trời.
@@ -102,3 +108,9 @@ nguon:
   - id: schiele
     ten: "Wikipedia: Egon Schiele"
     url: https://en.wikipedia.org/wiki/Egon_Schiele
+  - id: leopold
+    ten: "Bảo tàng Leopold, Vienna: Egon Schiele, Small Tree in Late Autumn"
+    url: https://onlinecollection.leopoldmuseum.org/en/object/533-small-tree-in-late-autumn
+  - id: leopold-2
+    ten: "Bảo tàng Leopold, Vienna: Egon Schiele, Setting Sun"
+    url: https://leopoldmuseum.org/en/collection/highlights/135

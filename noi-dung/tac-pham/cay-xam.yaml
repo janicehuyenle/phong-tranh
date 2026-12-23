@@ -69,10 +69,10 @@ yNghia:
       - kunstmuseum
       - cay
   - loai: dien-giai
-    chu: Đây là một bậc thang. Về sau ông đi tiếp tới những ô vuông đỏ, vàng, xanh nổi tiếng, không còn cây nào nữa. Xếp nó vào Lập thể cũng có lý, vì nó đứng ngay ngưỡng cửa.
+    chu: "Đây là một bậc thang. Nhà phê bình David Sylvester viết rằng Mondrian bắt đầu từ đúng chỗ Picasso và Braque dừng lại. Năm sau, ở bức Cây táo nở hoa, phải nhìn kỹ mới còn thấy cây. Rồi cây mất hẳn."
     nguon:
-      - mondrian
-      - wiki
+      - artforum
+      - kunstsammlung
 kyThuatTrongTranh:
   net-co-roi: Khoảng trời ghép từ những vệt cọ ngắn, đặt cạnh nhau và không vuốt mịn. Hướng vệt đổi theo từng ô giữa các cành.
 kyThuatGanDung:
@@ -101,3 +101,9 @@ nguon:
   - id: mondrian
     ten: "Wikipedia: Piet Mondrian"
     url: https://en.wikipedia.org/wiki/Piet_Mondrian
+  - id: artforum
+    ten: "Artforum: Son of Cézanne (David Sylvester)"
+    url: https://www.artforum.com/features/son-of-cezanne-226414/
+  - id: kunstsammlung
+    ten: "Kunstsammlung Nordrhein-Westfalen: Mondrian. Evolution"
+    url: https://www.kunstsammlung.de/en/mondrian/chapter03

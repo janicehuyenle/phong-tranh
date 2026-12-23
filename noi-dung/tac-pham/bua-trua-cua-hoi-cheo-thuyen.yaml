@@ -80,6 +80,10 @@ yNghia:
     chu: Lan can chia tranh làm hai. Một bên chật kín người, bên kia gần như trống. Nhờ khoảng trống ấy ta thở được, và nhìn ra sông.
     nguon:
       - wiki
+  - loai: du-kien
+    chu: "Trông như một khoảnh khắc chụp vội, nhưng Renoir sửa đi sửa lại nhiều tháng. Khi soi tranh, bảo tàng thấy tấm bạt che nắng là thêm vào sau. Lúc đầu, chỗ ấy là trời, cây và cả cây cầu."
+    nguon:
+      - phillips-soi
 kyThuatTrongTranh:
   but-phap-tu-do: Nét cọ mềm, chảy, viền nhòe vào nhau. Hãy so khuôn mặt vuốt khá kỹ với bụi cây phía sau chỉ là những vệt xanh.
 kyThuatGanDung:
@@ -102,3 +106,6 @@ nguon:
   - id: wiki
     ten: "Wikipedia: Luncheon of the Boating Party"
     url: https://en.wikipedia.org/wiki/Luncheon_of_the_Boating_Party
+  - id: phillips-soi
+    ten: "The Phillips Collection: Beneath the Surface of Luncheon of the Boating Party (Part 2)"
+    url: https://www.phillipscollection.org/blog/2017-12-06-beneath-surface-luncheon-boating-party-part-2

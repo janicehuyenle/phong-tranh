@@ -66,9 +66,9 @@ cauChuyen:
       - wiki-ja
 yNghia:
   - loai: dien-giai
-    chu: Một nhà nghiên cứu Nhật nhận xét rằng Utamaro bắt đúng lúc cô sắp thành thiếu nữ, mà vẫn còn nét ngây thơ của trẻ con. Món đồ chơi giúp ta thấy điều đó.
+    chu: "Đồ thủy tinh thổi như popen có lẽ theo thuyền người Hoa hoặc người Hà Lan vào Nhật, qua cảng Nagasaki. Cầm nó trên tay, cô gái là người rất hợp thời. Người Nhật khi ấy gọi vẻ thanh lịch, sành điệu đó là fūryū."
     nguon:
-      - wiki
+      - fiorillo
   - loai: dien-giai
     chu: Tranh cũng là trang thời trang. Người xem ngắm kiểu tóc, vải áo, món đồ đang mốt, và hàng vải nhờ thế bán chạy hơn.
     nguon:
@@ -98,3 +98,6 @@ nguon:
   - id: popen-ja
     ten: "Wikipedia tiếng Nhật: ぽぴん"
     url: https://ja.wikipedia.org/wiki/ぽぴん
+  - id: fiorillo
+    ten: "Viewing Japanese Prints (John Fiorillo): Utamaro & Physiognomy"
+    url: https://www.viewingjapaneseprints.net/texts/topics_faq/utamaro_physiognomy.html
