@@ -7,6 +7,7 @@ import { conNoiDung } from '../on-tap/cau-hoi.ts'
 import { ngayHoc, theHomNay } from '../on-tap/lich.ts'
 import { CauDo } from './CauDo.tsx'
 import { khungCat } from './khung-cat.ts'
+import { PhongTro } from './PhongTro.tsx'
 
 const PHUT_MOT_BAI = 5, THE_MOT_PHUT = 3, SO_KE = 6
 const phutOn = (n: number) => Math.max(1, Math.round(n / THE_MOT_PHUT))
@@ -68,13 +69,8 @@ export function HomNay() {
         )}
         <section aria-labelledby="tt">
           <h2 id="tt">Trò chơi</h2>
-          <p className="mo-nhat">Đọc manh mối, ghép đôi, tìm một chi tiết giấu trong tranh, hoặc xếp tranh theo năm vẽ. Chơi bao nhiêu ván cũng được.</p>
-          <div className="hang-nut">
-            <Link className="nut vien-den" to="/tham-tu">Thám tử tranh</Link>
-            <Link className="nut vien-den" to="/ghep-doi">Ghép đôi</Link>
-            <Link className="nut vien-den" to="/tim-trong-tranh">Tìm trong tranh</Link>
-            <Link className="nut vien-den" to="/dong-thoi-gian">Dòng thời gian</Link>
-          </div>
+          <p className="mo-nhat">Bốn trò để chơi với tranh. Chơi bao nhiêu ván cũng được.</p>
+          <PhongTro ngang />
         </section>
         <section aria-labelledby="den">
           <h2 id="den">{!xong ? 'Chưa phòng nào sáng đèn' : chua.length ? `${xong} phòng đã sáng đèn` : `Cả ${xong} phòng đã sáng đèn`}</h2>

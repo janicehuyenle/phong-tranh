@@ -9,6 +9,7 @@ import { conNoiDung, taoCauHoi, type CauHoi } from '../on-tap/cau-hoi.ts'
 import { chamThe, DIEM, ngayHoc, theHomNay, type Diem } from '../on-tap/lich.ts'
 import { catO } from '../trinh-xem/phep-tinh.ts'
 import { TrinhXem } from '../trinh-xem/TrinhXem.tsx'
+import { PhongTro } from './PhongTro.tsx'
 import { PhuongAn } from './PhuongAn.tsx'
 import { CacDoan } from './TacPham.tsx'
 
@@ -38,19 +39,22 @@ function Xong({ d, vuaOn }: { d: TatCa; vuaOn: boolean }) {
   const h1 = useRef<HTMLHeadingElement>(null)
   useEffect(() => { if (vuaOn) h1.current?.focus() }, [])
   return (
-    <div className="cot than don">
-      <h1 ref={h1} tabIndex={-1}>{nay.length ? 'Ôn xong rồi' : d.the.length ? 'Hôm nay không có thẻ' : 'Chưa có gì để ôn'}</h1>
-      {nay.length > 0 && <p>Hôm nay bạn đã ôn {nay.length} thẻ, đúng {nay.filter((l) => l.dung).length}.</p>}
-      <p>{d.the.length
-        ? conLai ? 'Các thẻ còn lại sẽ dời sang ngày mai.' : 'Mỗi thẻ sẽ trở lại vào lúc bạn sắp quên.'
-        : 'Học xong một bức, hôm sau bạn sẽ gặp lại nó ở đây: nhận ra tranh từ một chi tiết, nhớ tác giả, nhớ câu chuyện, nhận kỹ thuật, rồi đoán trường phái của một bức hoàn toàn lạ.'}</p>
-      <div className="hang-nut">
-        <Link className="nut" to="/tham-tu">Thám tử tranh</Link>
-        <Link className="nut" to="/ghep-doi">Ghép đôi</Link>
-        <Link className="nut" to="/tim-trong-tranh">Tìm trong tranh</Link>
-        <Link className="nut" to="/dong-thoi-gian">Dòng thời gian</Link>
+    <div className="dem on-xong">
+      <div className="cot">
+        <h1 ref={h1} tabIndex={-1}>{nay.length ? 'Ôn xong rồi' : d.the.length ? 'Hôm nay không có thẻ' : 'Chưa có gì để ôn'}</h1>
+        {nay.length > 0 && <>
+          <p>Hôm nay bạn đã ôn {nay.length} thẻ, đúng {nay.filter((l) => l.dung).length}.</p>
+          <p className="bong-den" aria-hidden="true">{[...nay].sort((a, b) => a.luc - b.luc).map((l) => <i key={l.id} className={l.dung ? 'sang' : undefined} />)}</p>
+        </>}
+        <p className="mo-nhat">{d.the.length
+          ? conLai ? 'Các thẻ còn lại sẽ dời sang ngày mai.' : 'Mỗi thẻ sẽ trở lại vào lúc bạn sắp quên.'
+          : 'Học xong một bức, hôm sau bạn sẽ gặp lại nó ở đây: nhận ra tranh từ một chi tiết, nhớ tác giả, nhớ câu chuyện, nhận kỹ thuật, rồi đoán trường phái của một bức hoàn toàn lạ.'}</p>
+        <section aria-labelledby="tro">
+          <h2 id="tro">Bảo tàng còn mở cửa</h2>
+          <p className="mo-nhat">Bốn trò để chơi với tranh. Chơi bao nhiêu ván cũng được, không tính vào lịch ôn.</p>
+          <PhongTro />
+        </section>
       </div>
-      <Link className="nut rong vien-den" to="/">Về Hôm nay</Link>
     </div>
   )
 }
