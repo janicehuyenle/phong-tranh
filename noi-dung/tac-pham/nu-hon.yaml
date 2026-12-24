@@ -61,30 +61,27 @@ cauChuyen:
       như thật, còn mọi thứ khác phẳng lì như trang trí. Nhờ vậy, mắt ta tìm ngay tới những phần có
       da thịt.
     nguon:
-      - wiki
+      - klimt-db
+      - finestre
   - loai: du-kien
-    chu: Đây là đỉnh cao "Thời kỳ Vàng" của Klimt. Ông dùng vàng lá thật. Cha ông là thợ chạm vàng,
-      nhưng cú hích lớn là chuyến đi Ravenna năm 1903, khi ông được thấy những bức khảm Byzantine
-      lấp lánh.
+    chu: "Đây là đỉnh cao \"Thời kỳ Vàng\" của Klimt. Nền tranh phủ những lá đồng thau mỏng, rắc thêm vàng lá. Cha ông là thợ chạm vàng, nhưng cú hích lớn là chuyến đi Ravenna năm 1903, khi ông được thấy những bức khảm Byzantine lấp lánh."
     nguon:
-      - wiki
+      - finestre
+      - klimt-gia-dinh
   - loai: du-kien
-    chu: Tranh ra mắt năm 1908 tại một triển lãm ở Vienna. Dù chưa vẽ xong hẳn, Bộ Giáo dục Áo đã mua
-      ngay với giá 25.000 kronen, một số tiền rất lớn thời đó.
+    chu: "Tranh ra mắt năm 1908 tại một triển lãm ở Vienna, khi còn chưa vẽ xong. Bộ Văn hóa và Giáo dục Áo vẫn mua ngay. Năm 1909 Klimt hoàn thành, giao tranh và nhận 25.000 kronen, khoảng 155.700 euro ngày nay."
     nguon:
-      - wiki-de
-      - wiki
+      - klimt-db
 
 yNghia:
   - loai: dien-giai
     chu: "Áo chàng là hình chữ nhật, áo nàng là hình tròn và hoa. Eric Kandel, nhà khoa học thần kinh, đọc chúng như ký hiệu của nam và nữ, hòa vào nhau trong tấm áo vàng chung. Đây là cách hiểu phổ biến nhất."
     nguon:
       - finestre
-  - loai: giai-thoai
-    chu: Người ta hay kể đôi tình nhân là Klimt và bạn đời Emilie Flöge. Không có bằng chứng nào xác
-      nhận điều này.
+  - loai: dien-giai
+    chu: "Người phụ nữ là ai? Nhiều nhà nghiên cứu nghĩ tới Emilie Flöge, người bạn gắn bó với Klimt gần suốt đời. Nhưng điều này không chắc chắn."
     nguon:
-      - wiki
+      - finestre
   - loai: dien-giai
     chu: "Nhà nghiên cứu Sergey Kruglikov thấy cách hiểu ấy chưa đủ. Ông cho rằng tranh kể một chuyện cụ thể trong thần thoại Hy Lạp: thần rượu Dionysus gặp nàng Ariadne trên đảo Naxos. Đây là ý kiến riêng của ông."
     nguon:
@@ -105,15 +102,15 @@ cauHoiNhanh:
   giaiThich: Ông tới Ravenna năm 1903. Mộ Tutankhamun thì mãi tới 1922 mới được tìm thấy.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Kiss"
-    url: https://en.wikipedia.org/wiki/The_Kiss_(Klimt)
-  - id: wiki-de
-    ten: "Wikipedia (tiếng Đức): Der Kuss"
-    url: https://de.wikipedia.org/wiki/Der_Kuss_(Klimt)
   - id: finestre
     ten: "Tạp chí Finestre sull'Arte (tiếng Đức): Klimts Der Kuss, có dẫn Eric Kandel"
     url: https://www.finestresullarte.info/de/reisenotizbucher/2279v_klimts-der-kuss-die-idylle-der-sich-zwei-liebende-zartlich-hingeben.php
   - id: kruglikov
     ten: "Tạp chí Art & Culture Studies, số 4 (2022): Sergey Kruglikov về The Kiss (tiếng Nga)"
     url: https://artculturestudies.sias.ru/upload/iblock/081/hk_2022_4_140_kruglikov.pdf
+  - id: klimt-db
+    ten: "Klimt-Database (Quỹ Klimt, Vienna): Gustav Klimt at His Zenith, 1907–1909"
+    url: https://www.klimt-database.com/en/klimts-artworks/1907-1909/gustav-klimt-at-his-zenith/
+  - id: klimt-gia-dinh
+    ten: "Klimt-Database (Quỹ Klimt, Vienna): The Klimt Family"
+    url: https://www.klimt-database.com/en/network-vienna-1900/family-and-environment/the-klimt-family/

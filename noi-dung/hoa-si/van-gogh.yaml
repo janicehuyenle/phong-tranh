@@ -7,12 +7,15 @@ sinhTai: Zundert, Hà Lan
 
 tieuSu:
   - loai: du-kien
-    chu: Ông chỉ bắt đầu theo nghề vẽ năm 1880, và trong khoảng mười năm đã làm ra chừng 2.100 tác phẩm.
-      Lúc sinh thời ông không thành công. Thư gửi em trai Theo là chìa khóa để hiểu ông.
+    chu: "Ông làm qua nhiều nghề, tới năm 27 tuổi mới quyết định làm họa sĩ, và chỉ vẽ được khoảng mười năm. Lúc sinh thời ít người biết tới ông. Những lá thư gửi em trai Theo giúp ta hiểu cuộc đời và cách nghĩ của ông."
     nguon:
-      - wiki
+      - vgm
+      - ng
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Vincent van Gogh"
-    url: https://en.wikipedia.org/wiki/Vincent_van_Gogh
+  - id: vgm
+    ten: "Bảo tàng Van Gogh: Why Did Van Gogh Become an Artist?"
+    url: https://www.vangoghmuseum.nl/en/art-and-stories/vincent-van-gogh-faq/why-van-gogh-became-an-artist
+  - id: ng
+    ten: "National Gallery, London: Vincent van Gogh"
+    url: https://www.nationalgallery.org.uk/artists/vincent-van-gogh

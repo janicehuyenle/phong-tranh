@@ -32,8 +32,8 @@ cauMoDau: Nụ cười như biến mất mỗi khi bạn nhìn thẳng vào nó.
 quanSat:
   - hoi: Nhìn khóe miệng bà. Bạn có tìm được chỗ nụ cười bắt đầu và kết thúc không?
     goiY: Thử tìm một đường viền rõ ở môi.
-  - hoi: So phong cảnh bên trái và bên phải. Có gì lạ?
-    goiY: Để ý độ cao của đường chân trời hai bên.
+  - hoi: Phong cảnh phía sau bên trái và bên phải khác nhau thế nào?
+    goiY: Tìm một con đường uốn khúc và một cây cầu.
 
 chiTiet:
   - id: nu-cuoi
@@ -48,8 +48,8 @@ chiTiet:
     y: 38
     phong: 2.8
     timDuoc: false
-    loi: "Càng xa, cảnh càng nhạt và ngả xanh: đó là phối cảnh không khí. Đường chân trời hai bên cũng
-      không bằng nhau."
+    loi: "Càng xa, cảnh càng nhạt và ngả xanh: đó là phối cảnh không khí. Bên này có con
+      đường uốn khúc, bên kia có cây cầu."
   - id: doi-tay
     ten: Đôi tay
     x: 38
@@ -64,30 +64,28 @@ cauChuyen:
       nhiều năm và mang theo sang Pháp.
     nguon:
       - louvre
-      - wiki
   - loai: du-kien
     chu: Bí mật của nụ cười nằm ở kỹ thuật sfumato, nghĩa là "tan như khói". Leonardo phủ nhiều lớp màu
       rất mỏng để khóe miệng và đuôi mắt không có đường viền rõ.
     nguon:
       - ng-sfumato
-      - wiki
+      - louvre
   - loai: dien-giai
     chu: "Giáo sư Margaret Livingstone ở Harvard giải thích bằng cách mắt ta hoạt động. Khi nhìn vào mắt bà, ta chỉ thấy miệng bằng khóe mắt, chỗ không bắt được nét nhỏ. Ta thấy bóng ở gò má nhiều hơn, nên bà như cười tươi hơn. Nhìn thẳng vào miệng thì nụ cười nhạt đi."
     nguon:
       - harvard
       - zavagno
   - loai: du-kien
-    chu: Năm 1911, Vincenzo Peruggia, một người Ý từng làm việc ở Louvre, lấy trộm bức tranh vì cho rằng
-      nó thuộc về nước Ý. Hai năm sau tranh mới được tìm thấy. Báo chí khắp thế giới đưa tin, và một
-      kiệt tác vốn được giới nghệ thuật trọng vọng trở thành bức tranh nổi tiếng nhất hành tinh.
+    chu: "Năm 1911, Vincenzo Peruggia, thợ lắp kính từng làm việc ở Louvre, lấy trộm bức tranh. Hơn hai năm sau, ông tìm cách bán nó cho một nhà buôn tranh người Ý và bị báo cảnh sát. Giới nghệ thuật vốn đã quý bức này từ lâu, nhưng chính vụ trộm làm nó nổi tiếng khắp thế giới."
     nguon:
-      - wiki
+      - louvre
+      - louvre-phong
 
 yNghia:
-  - loai: du-kien
-    chu: "Leonardo đặt đường chân trời ngang tầm mắt người mẫu, nên người và phong cảnh như dính vào nhau."
+  - loai: dien-giai
+    chu: "Trong tiếng Ý, \"giocondo\" nghĩa là vui vẻ, hạnh phúc. Bảo tàng Louvre gợi ý rằng nụ cười có thể là một trò chơi chữ với họ của chồng bà: La Gioconda là người phụ nữ hạnh phúc."
     nguon:
-      - wiki
+      - louvre
   - loai: giai-thoai
     chu: Vasari, người viết tiểu sử họa sĩ ở thế kỷ 16, kể rằng Leonardo mời người đàn hát và pha trò để
       người mẫu luôn vui. Nhưng Vasari chưa từng nhìn thấy bức tranh.
@@ -120,9 +118,6 @@ nguon:
   - id: ng-sfumato
     ten: "National Gallery, London: Sfumato"
     url: https://www.nationalgallery.org.uk/paintings/glossary/sfumato
-  - id: wiki
-    ten: "Wikipedia: Mona Lisa"
-    url: https://en.wikipedia.org/wiki/Mona_Lisa
   - id: harvard
     ten: "Harvard Gazette: Ways of seeing (Margaret Livingstone, 2012)"
     url: https://news.harvard.edu/gazette/story/2012/11/ways-of-seeing
@@ -132,3 +127,6 @@ nguon:
   - id: pater
     ten: "Walter Pater: The Renaissance, chương về Leonardo (Victorian Web)"
     url: https://victorianweb.org/authors/pater/renaissance/6.html
+  - id: louvre-phong
+    ten: "Bảo tàng Louvre: phòng Salle des États"
+    url: https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana

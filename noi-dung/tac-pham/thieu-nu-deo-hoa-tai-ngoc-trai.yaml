@@ -60,8 +60,7 @@ cauChuyen:
       cứu một gương mặt, một kiểu trang phục, một biểu cảm. Khăn quấn đầu kiểu phương Đông là để tạo
       vẻ lạ.'
     nguon:
-      - wiki
-      - wiki-tronie
+      - essential
   - loai: dien-giai
     chu: Cô vừa ngoái lại, môi hé mở như sắp nói. Vermeer không vẽ đường sống mũi, chỉ để má và mũi hòa
       vào nhau trong ánh sáng.
@@ -80,15 +79,15 @@ cauChuyen:
     chu: Năm 1881, bức tranh được bán đấu giá với giá chỉ hơn hai gulden. Đợt nghiên cứu bắt đầu năm
       2018 phát hiện cô từng có lông mi, và nền đen vốn là màu xanh lục, có lẽ vẽ một tấm rèm.
     nguon:
-      - wiki
+      - essential
       - nen-tranh
+      - pbs
 
 yNghia:
-  - loai: du-kien
-    chu: Khi Vermeer mất, bản kê tài sản có ghi hai bức tronie "vẽ theo kiểu Thổ Nhĩ Kỳ". Có thể đây là
-      một trong hai bức ấy.
+  - loai: dien-giai
+    chu: "Khi Vermeer mất, bản kê tài sản có ghi hai bức tronie mặc đồ \"kiểu Thổ Nhĩ Kỳ\". Một số nhà nghiên cứu cho rằng chúng do chính ông vẽ. Có thể đây là một trong hai bức ấy, nhưng chưa ai chứng minh được."
     nguon:
-      - wiki
+      - essential
   - loai: dien-giai
     chu: Nền tối không chỉ là khoảng trống. Các nhà nghiên cứu cho rằng nó làm cô nổi lên và tiến gần về
       phía người xem.
@@ -117,12 +116,6 @@ nguon:
   - id: nen-tranh
     ten: "Heritage Science 2019: khoảng tối quanh cô gái"
     url: https://doi.org/10.1186/s40494-019-0311-9
-  - id: wiki
-    ten: "Wikipedia: Girl with a Pearl Earring"
-    url: https://en.wikipedia.org/wiki/Girl_with_a_Pearl_Earring
-  - id: wiki-tronie
-    ten: "Wikipedia: Tronie"
-    url: https://en.wikipedia.org/wiki/Tronie
   - id: essential
     ten: "Essential Vermeer: Girl with a Pearl Earring"
     url: https://www.essentialvermeer.com/catalogue/girl_with_a_pearl_earring.html

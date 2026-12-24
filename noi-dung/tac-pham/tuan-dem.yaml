@@ -48,23 +48,22 @@ chiTiet:
     x: 32
     y: 61
     phong: 3.4
-    loi: Linh vật của đại đội. Con gà treo ở thắt lưng gợi tới móng vuốt, biểu tượng của hội súng hỏa
+    loi: Linh vật của đại đội. Con gà treo ở thắt lưng, móng chĩa ra, là dấu hiệu của hội súng hỏa
       mai.
   - id: nguoi-danh-trong
     ten: Người đánh trống
     x: 93
     y: 72
     phong: 2.8
-    loi: Ông là người được thuê, nên không phải góp tiền để có mặt trong tranh.
+    loi: Ông đứng sát mép phải. Trước khi tranh bị cắt, người xem thấy ông rõ hơn.
 
 cauChuyen:
   - loai: du-kien
-    chu: 'Tên thật của tranh rất dài: đại đội dân quân Quận II dưới quyền đại úy Frans Banninck Cocq.
-      Lớp dầu bóng sẫm dần theo thời gian khiến người đời sau tưởng là cảnh đêm và đặt biệt danh
-      "Tuần đêm". Thật ra đây là ban ngày.'
+    chu: "Tên thật của tranh rất dài: đại đội dân quân Quận II dưới quyền đại úy Frans Banninck Cocq. Lớp dầu bóng và bụi bẩn làm tranh sẫm dần. Người đời sau tưởng là cảnh đêm, nên từ cuối thế kỷ 18 tranh mang biệt danh \"Tuần đêm\". Thật ra đây là ban ngày."
     nguon:
       - rijks
-      - wiki
+      - time
+      - dailyart
   - loai: du-kien
     chu: "Thời đó, tranh chân dung tập thể thường xếp mọi người thành hàng ngay ngắn, ai trả tiền thì
       được thấy rõ mặt. Rembrandt phá lệ: ông vẽ đúng lúc đại úy ra lệnh xuất phát, người nạp súng,
@@ -77,7 +76,7 @@ cauChuyen:
       nhân tạo.
     nguon:
       - rijks-2021
-      - wiki
+      - ng-lundens
 
 yNghia:
   - loai: du-kien
@@ -86,11 +85,10 @@ yNghia:
     nguon:
       - rijks
   - loai: dien-giai
-    chu: 'Cô bé là linh vật của đại đội. Con gà treo ở thắt lưng được hiểu là dấu hiệu của hội súng hỏa
-      mai (tiếng Hà Lan: kloveniers), vì tên hội nghe gần giống chữ "móng vuốt".'
+    chu: "Cô bé là linh vật của đại đội. Con gà với bộ móng chĩa ra, túi thuốc súng và khẩu súng cô mang theo được hiểu là những dấu hiệu của hội súng hỏa mai."
     nguon:
-      - wiki
       - rijks
+      - dailyart
 
 kyThuatTrongTranh:
   chiaroscuro: "Ánh sáng chỉ rơi vào vài chỗ: bàn tay đại úy, áo viên trung úy, cô bé. Phần còn lại
@@ -114,6 +112,12 @@ nguon:
   - id: rijks-2021
     ten: "Rijksmuseum: phục dựng phần bị cắt"
     url: https://www.rijksmuseum.nl/en/press/press-releases/for-the-first-time-in-300-years-the-night-watch-is-complete-again
-  - id: wiki
-    ten: "Wikipedia: The Night Watch"
-    url: https://en.wikipedia.org/wiki/The_Night_Watch
+  - id: ng-lundens
+    ten: "National Gallery, London: bản chép Tuần đêm của Gerrit Lundens"
+    url: https://www.nationalgallery.org.uk/paintings/gerrit-lundens-after-rembrandt-the-company-of-captain-banning-cocq-the-nightwatch
+  - id: time
+    ten: "Tạp chí Time: Night Watch (về lần làm sạch tranh thập niên 1940)"
+    url: https://time.com/archive/6606361/art-night-watch
+  - id: dailyart
+    ten: "DailyArt Magazine: 15 Facts About the Night Watch"
+    url: https://www.dailyartmagazine.com/15-things-you-may-not-know-about-the-night-watch-by-rembrandt/

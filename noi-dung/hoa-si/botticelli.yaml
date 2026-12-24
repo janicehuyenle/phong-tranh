@@ -7,12 +7,11 @@ sinhTai: Florence, Ý
 
 tieuSu:
   - loai: du-kien
-    chu: Họa sĩ được gia tộc Medici ưa chuộng. Sau khi mất, ông gần như bị lãng quên, mãi đến thế kỷ 19
-      mới được yêu thích trở lại. Một kiệt tác khác của ông là bức Mùa xuân (Primavera).
+    chu: "Gần như cả đời ông vẽ cho gia tộc Medici và bạn bè của họ. Sau khi mất, ông gần như bị lãng quên, mãi đến cuối thế kỷ 19 mới được yêu thích trở lại. Một kiệt tác khác của ông là bức Mùa xuân (Primavera)."
     nguon:
-      - wiki
+      - ng
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Sandro Botticelli"
-    url: https://en.wikipedia.org/wiki/Sandro_Botticelli
+  - id: ng
+    ten: "National Gallery, London: Sandro Botticelli"
+    url: https://www.nationalgallery.org.uk/artists/sandro-botticelli

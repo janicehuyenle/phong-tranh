@@ -63,12 +63,12 @@ cauChuyen:
       sao mai rất to.
     nguon:
       - thu-777
-      - wiki
+      - thomson
   - loai: du-kien
-    chu: Nhưng ông không chép lại cảnh thật. Ông vẽ vào ban ngày, trong xưởng, ghép điều đã thấy với
-      điều tưởng tượng.
+    chu: "Nhưng ông không chép lại cảnh thật. Ông vẽ trong xưởng ở nhà thương, ghép những điều đã quan sát với điều tưởng tượng."
     nguon:
-      - wiki
+      - thomson
+      - luminet
   - loai: dien-giai
     chu: "Ngôi làng là do ông sắp đặt lại. Nhiều người thấy tháp nhà thờ nhọn giống ở quê hương Hà Lan của ông. Richard Thomson, người viết sách về bức này cho bảo tàng MoMA, thì dè dặt hơn: nhà thờ ở Saint-Rémy cũng có tháp nhọn. Điều chắc chắn là ông đã đổi mái vòm thật thành mái dốc."
     nguon:
@@ -88,9 +88,10 @@ yNghia:
     nguon:
       - thomson
   - loai: du-kien
-    chu: Chính Van Gogh không hài lòng với bức này. Trong thư gửi Theo, ông coi nó là một thất bại.
+    chu: "Chính Van Gogh không hài lòng với bức này, và Theo cũng không mặn mà. Trong thư gửi bạn là họa sĩ Émile Bernard, ông kể mình lại vẽ những ngôi sao quá to, và coi đó là thêm một lần không thành."
     nguon:
-      - wiki
+      - thomson
+      - luminet
 
 kyThuatTrongTranh:
   impasto: "Phóng to vòng xoáy: từng vệt sơn nổi lên, thấy rõ hướng cọ đi."
@@ -99,12 +100,12 @@ kyThuatTrongTranh:
 kyThuatGanDung: [but-phap-tu-do, cham-mau]
 cauHoiNhanh:
   hoi: Van Gogh vẽ bức tranh này như thế nào?
-  dung: Vẽ ban ngày, kết hợp quan sát và tưởng tượng
+  dung: Vẽ trong xưởng, kết hợp quan sát và tưởng tượng
   sai:
     - Vẽ ngoài trời đêm, dưới ánh nến gắn trên mũ
     - Chép lại từ một bức ảnh do Theo gửi tới
     - Vẽ tại Paris sau khi rời miền nam nước Pháp
-  giaiThich: Ông thấy sao mai qua cửa sổ, rồi vẽ trong xưởng vào ban ngày.
+  giaiThich: Ông thấy sao mai qua cửa sổ, rồi vẽ lại trong xưởng, không chép cảnh thật.
 
 nguon:
   - id: thu-777
@@ -116,9 +117,6 @@ nguon:
   - id: ng-post-impressionism
     ten: "National Gallery, London: Post-Impressionism"
     url: https://www.nationalgallery.org.uk/paintings/glossary/post-impressionism
-  - id: wiki
-    ten: "Wikipedia: The Starry Night"
-    url: https://en.wikipedia.org/wiki/The_Starry_Night
   - id: thomson
     ten: "MoMA: Richard Thomson, Vincent van Gogh: The Starry Night"
     url: https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf

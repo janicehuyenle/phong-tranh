@@ -7,13 +7,11 @@ sinhTai: Vinci, Ý
 
 tieuSu:
   - loai: du-kien
-    chu: Họa sĩ, kỹ sư, nhà giải phẫu, nhà phát minh. Ông để lại hàng nghìn trang ghi chép nhưng chỉ
-      khoảng hai chục bức tranh, nhiều bức còn dang dở. Ông mất ở Pháp, dưới sự bảo trợ của vua
-      François I.
+    chu: "Họa sĩ, nhà điêu khắc, kỹ sư, nhà khoa học. Ông ghi chép suốt đời về giải phẫu, máy móc, nghệ thuật, viết ngược như chữ soi trong gương. Tranh ông để lại rất ít, nhiều bức còn dang dở. Năm 1517 ông sang Pháp làm việc cho nhà vua và mất ở đó."
     nguon:
-      - wiki
+      - ng
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Leonardo da Vinci"
-    url: https://en.wikipedia.org/wiki/Leonardo_da_Vinci
+  - id: ng
+    ten: "National Gallery, London: Leonardo da Vinci"
+    url: https://www.nationalgallery.org.uk/artists/leonardo-da-vinci

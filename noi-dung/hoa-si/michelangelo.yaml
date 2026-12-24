@@ -7,12 +7,19 @@ sinhTai: Caprese, Ý
 
 tieuSu:
   - loai: du-kien
-    chu: Nhà điêu khắc, họa sĩ, kiến trúc sư và nhà thơ. Ông tạc tượng Pietà khi mới ngoài 20 tuổi, sau
-      đó là tượng David. Về già, ông thiết kế mái vòm Vương cung thánh đường Thánh Phêrô.
+    chu: "Nhà điêu khắc, họa sĩ, kiến trúc sư và nhà thơ. Ông tạc tượng Pietà khi mới ngoài 20 tuổi, sau đó là tượng David (1501–1504). Năm 71 tuổi, ông còn nhận làm kiến trúc sư của Vương cung thánh đường Thánh Phêrô."
     nguon:
-      - wiki
+      - ng
+      - accademia
+      - washu
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Michelangelo"
-    url: https://en.wikipedia.org/wiki/Michelangelo
+  - id: ng
+    ten: "National Gallery, London: Michelangelo"
+    url: https://www.nationalgallery.org.uk/artists/michelangelo
+  - id: accademia
+    ten: "Galleria dell'Accademia, Florence: David"
+    url: https://www.galleriaaccademiafirenze.it/en/artworks/david-michelangelo/
+  - id: washu
+    ten: "Đại học Washington ở St. Louis: William Wallace về Michelangelo và nhà thờ Thánh Phêrô"
+    url: https://source.wustl.edu/?p=396605

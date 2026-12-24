@@ -7,13 +7,11 @@ sinhTai: Leiden, Hà Lan
 
 tieuSu:
   - loai: du-kien
-    chu: Bậc thầy ánh sáng và bóng tối. Ông tự họa khoảng 100 lần, trong đó hơn 40 bức là tranh sơn, từ
-      lúc trẻ tới lúc già. Từng giàu có, ông vỡ nợ năm 1656 nhưng vẫn vẽ những bức sâu lắng nhất vào
-      cuối đời.
+    chu: "Bậc thầy ánh sáng và bóng tối. Khoảng 80 bức tự họa của ông còn tới nay, nhiều hơn hẳn các họa sĩ cùng thời. Từng giàu có và nổi tiếng nhất Amsterdam, ông vỡ nợ năm 1656 nhưng vẫn vẽ tới cuối đời."
     nguon:
-      - wiki
+      - ng
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Rembrandt van Rijn"
-    url: https://en.wikipedia.org/wiki/Rembrandt
+  - id: ng
+    ten: "National Gallery, London: Rembrandt"
+    url: https://www.nationalgallery.org.uk/artists/rembrandt

@@ -57,19 +57,14 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Đây là một trong chín cảnh Sáng Thế Ký chạy dọc trần Nhà nguyện Sistine. Giáo hoàng Julius II
-      giao việc cho Michelangelo, dù ông luôn coi mình là nhà điêu khắc chứ không phải họa sĩ. Ông
-      nhận lời một cách miễn cưỡng rồi làm trong bốn năm, 1508–1512.
+    chu: "Đây là một trong chín cảnh Sáng Thế Ký chạy dọc trần Nhà nguyện Sistine. Giáo hoàng Julius II giao việc cho Michelangelo, dù ông nhiều lần nói mình không phải họa sĩ. Ông ký hợp đồng tháng 5/1508 và vẽ xong vào tháng 10/1512."
     nguon:
       - vatican-tran
-      - wiki-tran
+      - oxford
   - loai: du-kien
-    chu: Nhiều người tưởng ông nằm ngửa để vẽ. Nhưng Vasari và Condivi, hai người viết tiểu sử cùng
-      thời, kể rằng ông đứng trên giàn giáo, ngửa cổ và vươn tay lên trần. Ông còn viết một bài thơ
-      than thở về cái lưng và cái cổ của mình.
+    chu: "Nhiều người tưởng ông nằm ngửa để vẽ. Nhưng chính ông để lại một hình vẽ nhỏ, cạnh bài thơ than thở về nỗi khổ của công việc này: ông đứng, vươn tay vẽ lên phía trên đầu."
     nguon:
-      - wiki-tran
-      - pmc
+      - oxford
   - loai: du-kien
     chu: Vẽ fresco là vẽ lên vữa còn ướt, khô là khó sửa. Vậy mà cơ thể Adam vẫn có khối như tượng đá.
     nguon:
@@ -117,18 +112,12 @@ nguon:
   - id: ng-fresco
     ten: "National Gallery, London: Fresco"
     url: https://www.nationalgallery.org.uk/paintings/glossary/fresco
-  - id: pmc
-    ten: Bài nghiên cứu về bài thơ và hình vẽ của Michelangelo (PMC)
-    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4737516/
-  - id: wiki-tran
-    ten: "Wikipedia: Sistine Chapel ceiling"
-    url: https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling
-  - id: wiki-adam
-    ten: "Wikipedia: The Creation of Adam"
-    url: https://en.wikipedia.org/wiki/The_Creation_of_Adam
   - id: sciam
     ten: "Scientific American: Michelangelo's Secret Message in the Sistine Chapel"
     url: https://www.scientificamerican.com/blog/guest-blog/michelangelos-secret-message-in-the-sistine-chapel-a-juxtaposition-of-god-and-the-human-brain/
   - id: johns-hopkins
     ten: "Đại học Johns Hopkins (EurekAlert): hình giải phẫu trên trần Sistine"
     url: https://www.eurekalert.org/news-releases/692501
+  - id: oxford
+    ten: "Đại học Oxford: David Ekserdjian, bài giảng Slade 2018 về trần Sistine (bản ghi lời)"
+    url: https://media.podcasts.ox.ac.uk/arthist/slade/2018-05-09_hoa_ekserdjian_2.srt

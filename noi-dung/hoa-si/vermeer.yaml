@@ -7,12 +7,15 @@ sinhTai: Delft, Hà Lan
 
 tieuSu:
   - loai: du-kien
-    chu: Gần như cả đời sống ở Delft, vẽ rất chậm và chỉ để lại chừng 35 bức. Ông mất trong cảnh nợ nần
-      và chìm vào quên lãng khoảng hai thế kỷ trước khi được phát hiện lại.
+    chu: "Ông sinh ở Delft, có lẽ vẽ rất chậm: nay chỉ biết khoảng 35 bức. Ông mất trong cảnh nợ nần, rồi ít ai còn nhớ tên. Tới thế kỷ 19, nhà phê bình Pháp Thoré-Bürger đi tìm tranh của ông và giúp ông nổi tiếng trở lại."
     nguon:
-      - wiki
+      - ng
+      - delft
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Johannes Vermeer"
-    url: https://en.wikipedia.org/wiki/Johannes_Vermeer
+  - id: ng
+    ten: "National Gallery, London: Johannes Vermeer"
+    url: https://www.nationalgallery.org.uk/artists/johannes-vermeer
+  - id: delft
+    ten: "Vermeer Centrum Delft: Théophile Thoré-Bürger, the rediscoverer of Vermeer"
+    url: https://www.vermeerdelft.nl/en/blogs/theophile-thore-buerger-the-rediscoverer-of-vermeer

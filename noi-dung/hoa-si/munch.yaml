@@ -7,12 +7,15 @@ sinhTai: Ådalsbruk, Na Uy
 
 tieuSu:
   - loai: du-kien
-    chu: "Tuổi thơ ông nhiều mất mát: mẹ và chị gái đều qua đời vì lao phổi. Nỗi sợ, tình yêu và cái
-      chết trở thành đề tài suốt đời. Ông để lại toàn bộ tác phẩm của mình cho thành phố Oslo."
+    chu: "Tuổi thơ ông nhiều mất mát: mẹ mất khi ông năm tuổi, rồi tới chị gái, đều vì bệnh lao. Những ký ức ấy trở lại trong nhiều bức tranh của ông. Ông để lại gần như toàn bộ tác phẩm cho thành phố Oslo."
     nguon:
-      - wiki
+      - munch
+      - munch-tuoi-tho
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Edvard Munch"
-    url: https://en.wikipedia.org/wiki/Edvard_Munch
+  - id: munch
+    ten: "Bảo tàng Munch, Oslo: Edvard Munch timeline"
+    url: https://www.munchmuseet.no/en/edvard-munch/edvard-munch-timeline/
+  - id: munch-tuoi-tho
+    ten: "Bảo tàng Munch, Oslo: See how Edvard Munch portrayed his own childhood"
+    url: https://www.munchmuseet.no/en/edvard-munch/see-how-edvard-munch-portrayed-his-own-childhood/

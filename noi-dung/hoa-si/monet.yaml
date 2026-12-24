@@ -7,13 +7,15 @@ sinhTai: Paris, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: "Lớn lên ở Le Havre. Ông vẽ đi vẽ lại một cảnh vào nhiều giờ khác nhau: đống rơm, nhà thờ
-      Rouen, hoa súng. Cuối đời bị đục thủy tinh thể, ông vẫn vẽ loạt Hoa súng khổng lồ trong khu
-      vườn ở Giverny."
+    chu: "Lớn lên ở Le Havre. Ông vẽ đi vẽ lại một cảnh dưới nhiều ánh sáng khác nhau: đống rơm, nhà thờ Rouen, hoa súng. Cuối đời bị đục thủy tinh thể, ông vẫn vẽ loạt Hoa súng khổng lồ trong khu vườn ở Giverny."
     nguon:
-      - wiki
+      - ng
+      - pmc
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Claude Monet"
-    url: https://en.wikipedia.org/wiki/Claude_Monet
+  - id: ng
+    ten: "National Gallery, London: Claude Monet"
+    url: https://www.nationalgallery.org.uk/artists/claude-monet
+  - id: pmc
+    ten: "The effect of cataracts and cataract surgery on Claude Monet (British Journal of General Practice, PMC)"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4408507/

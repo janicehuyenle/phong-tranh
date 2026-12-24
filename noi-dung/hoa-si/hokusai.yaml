@@ -7,12 +7,19 @@ sinhTai: Edo (Tokyo), Nhật Bản
 
 tieuSu:
   - loai: du-kien
-    chu: Ông làm nghề suốt khoảng 70 năm, đổi nghệ danh hơn 30 lần và có lúc tự gọi mình là "ông già mê
-      vẽ". Ông từng viết rằng những gì mình vẽ trước tuổi 70 chẳng có gì đáng kể.
+    chu: "Ông làm nghề suốt hơn 70 năm, dùng hơn 30 nghệ danh và tự gọi mình là \"ông già mê vẽ\". Ông từng viết rằng những gì mình vẽ trước tuổi 70 chẳng có gì đáng kể."
     nguon:
-      - wiki
+      - ngv
+      - ngv-capp
+      - risd
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Katsushika Hokusai"
-    url: https://en.wikipedia.org/wiki/Hokusai
+  - id: ngv
+    ten: "National Gallery of Victoria: The old man, Mount Fuji and the sea"
+    url: https://www.ngv.vic.gov.au/essay/the-old-man-mount-fuji-and-the-sea/
+  - id: ngv-capp
+    ten: "National Gallery of Victoria: Mem Capp, Hokusai and The great wave"
+    url: https://www.ngv.vic.gov.au/essay/hokusai-and-the-great-wave/
+  - id: risd
+    ten: "Bảo tàng RISD: Hokusai's Mount Fuji"
+    url: https://risdmuseum.org/node/1621261

@@ -62,20 +62,20 @@ cauChuyen:
       70 tuổi.'
     nguon:
       - met
-      - wiki
+      - ngv-capp
   - loai: du-kien
     chu: Ba chiếc thuyền chở cá đang bị nhồi giữa biển động, người chèo rạp mình bám chặt. Ngọn sóng xòe
       thành những móng vuốt, sắp đổ xuống. Khoảnh khắc ấy đứng yên mãi, cạnh ngọn núi không hề lay
       chuyển.
     nguon:
-      - wiki
+      - guth
+      - ngv-phu-si
   - loai: du-kien
-    chu: Đây là tranh in từ ván gỗ khắc, nên có nhiều bản, giá bình dân và ai cũng mua được. Màu xanh
-      đậm là xanh Phổ, sắc tố mới nhập từ châu Âu, in chồng với màu chàm truyền thống. Khi tranh
-      Nhật sang tới Paris, đến lượt Monet và Van Gogh say mê chúng.
+    chu: "Đây là tranh in từ ván gỗ khắc, nên có nhiều bản. Lúc mới in, giá một tờ chỉ cỡ một tô mì lớn. Màu xanh đậm là xanh Phổ, sắc tố nhập từ nước ngoài, bền màu hơn các màu xanh cũ. Cuối thế kỷ 19, khi tranh Nhật sang tới Pháp, Monet và Van Gogh đều chịu ảnh hưởng."
     nguon:
-      - wiki
-      - wiki-ukiyo-e
+      - clark
+      - ngv-phu-si
+      - guth
 
 yNghia:
   - loai: dien-giai
@@ -110,12 +110,6 @@ nguon:
   - id: met
     ten: The Metropolitan Museum of Art
     url: https://www.metmuseum.org/art/collection/search/45434
-  - id: wiki
-    ten: "Wikipedia: The Great Wave off Kanagawa"
-    url: https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa
-  - id: wiki-ukiyo-e
-    ten: "Wikipedia: Ukiyo-e"
-    url: https://en.wikipedia.org/wiki/Ukiyo-e
   - id: ngv-capp
     ten: "National Gallery of Victoria: Mem Capp, Hokusai and The great wave"
     url: https://www.ngv.vic.gov.au/essay/hokusai-and-the-great-wave/
@@ -125,3 +119,6 @@ nguon:
   - id: guth
     ten: "Getty: Christine Guth, Why the Iconic Great Wave Swept the World"
     url: https://www.getty.edu/news/why-the-iconic-great-wave-swept-the-world/
+  - id: clark
+    ten: "Art History News: Timothy Clark (Bảo tàng Anh) nói về Sóng lừng"
+    url: https://www.arthistorynews.com/articles/4676_On_Hokusais_Great_Wave

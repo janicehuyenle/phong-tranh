@@ -7,13 +7,15 @@ sinhTai: Baumgarten, gần Vienna, Áo
 
 tieuSu:
   - loai: du-kien
-    chu: Đồng sáng lập và chủ tịch đầu tiên của nhóm Ly khai Vienna (1897), những người muốn tách khỏi
-      lối vẽ hàn lâm. Tranh của ông từng bị chê là khiêu dâm. Ông mất năm 55 tuổi, để lại nhiều bức
-      chưa hoàn thành.
+    chu: "Đồng sáng lập và chủ tịch đầu tiên của nhóm Ly khai Vienna (1897), những người muốn tách khỏi một hội họa sĩ mà họ thấy quá bảo thủ. Bức Triết học ông vẽ cho trường đại học từng gây bê bối lớn. Ông mất năm 55 tuổi, để lại vài bức chưa hoàn thành."
     nguon:
-      - wiki
+      - klimt-db
+      - klimt-cuoi-doi
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Gustav Klimt"
-    url: https://en.wikipedia.org/wiki/Gustav_Klimt
+  - id: klimt-db
+    ten: "Klimt-Database (Quỹ Klimt, Vienna): The Biography"
+    url: https://www.klimt-database.com/en/the-biography/
+  - id: klimt-cuoi-doi
+    ten: "Klimt-Database (Quỹ Klimt, Vienna): The Final Years"
+    url: https://www.klimt-database.com/en/klimts-artworks/1914-1918/the-final-years/

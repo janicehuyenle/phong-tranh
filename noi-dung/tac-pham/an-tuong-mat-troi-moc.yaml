@@ -70,14 +70,14 @@ cauChuyen:
       Các họa sĩ sau đó dùng luôn cái tên ấy.
     nguon:
       - marmottan
-      - wiki
   - loai: du-kien
-    chu: 'Mặt trời trông rực rỡ, nhưng thật ra độ sáng của nó gần bằng nền trời xung quanh. Bấm "Xem đen
-      trắng" để thấy nó gần như tan biến. Năm 2014, nhà thiên văn Donald Olson dựa vào vị trí mặt
-      trời, thủy triều và thời tiết để đoán thời điểm trong tranh: khoảng 7 giờ 35 sáng ngày
-      13/11/1872.'
+    chu: "Mặt trời trông rực rỡ, nhưng theo Margaret Livingstone, nhà khoa học thần kinh ở Harvard, độ sáng của nó ngang với nền trời. Bấm \"Xem đen trắng\" để thấy nó gần như tan biến."
     nguon:
-      - wiki
+      - harvard-mag
+  - loai: du-kien
+    chu: "Năm 2014, nhà thiên văn Donald Olson dựa vào vị trí mặt trời, thủy triều và thời tiết để đoán thời điểm trong tranh: khoảng 7 giờ 35 sáng ngày 13/11/1872."
+    nguon:
+      - sciam
 
 yNghia:
   - loai: du-kien
@@ -110,6 +110,9 @@ nguon:
   - id: marmottan
     ten: Bảo tàng Marmottan Monet
     url: https://www.marmottan.fr/en/notice/4014/
-  - id: wiki
-    ten: "Wikipedia: Impression, Sunrise"
-    url: https://en.wikipedia.org/wiki/Impression,_Sunrise
+  - id: harvard-mag
+    ten: "Harvard Magazine: The Neurobiology of Art (Margaret Livingstone, 2003)"
+    url: https://www.harvardmagazine.com/2003/07/the-neurobiology-of-art-html
+  - id: sciam
+    ten: "Scientific American: Forensic Astronomer Dates Monet Vision"
+    url: https://www.scientificamerican.com/podcast/episode/forensic-astronomer-dates-monet-vision/

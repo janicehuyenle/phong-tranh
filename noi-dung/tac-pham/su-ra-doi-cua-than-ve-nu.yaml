@@ -67,18 +67,12 @@ cauChuyen:
     chu: Bức tranh rất có thể do một người trong gia tộc Medici đặt vẽ.
     nguon:
       - uffizi
-  - loai: dien-giai
-    chu: "Từ sau thời cổ đại, hội họa phương Tây gần như chưa có bức nào lấy một phụ nữ khỏa thân đứng, lớn như vậy, làm trung tâm. Dáng đứng của thần lấy ý từ tượng cổ. Đó cũng là tinh thần Phục Hưng: quay về với Hy Lạp, La Mã."
+  - loai: du-kien
+    chu: "Dáng đứng e lệ của nữ thần lấy ý từ tượng cổ. Hai vị thần gió ôm nhau cũng dựa theo một viên ngọc chạm thời Hy Lạp hóa, vốn thuộc về Lorenzo de' Medici. Đó là tinh thần Phục Hưng: quay về với Hy Lạp, La Mã."
     nguon:
       - uffizi
-      - wiki
-  - loai: du-kien
-    chu: "Hãy nhìn kỹ dáng đứng: cổ quá dài, vai trái xuôi hẳn xuống, trọng tâm lệch khỏi chân trụ.
-      Ngoài đời không ai đứng được như vậy."
-    nguon:
-      - wiki
   - loai: dien-giai
-    chu: "Botticelli chọn đường nét uyển chuyển thay vì sự chính xác. Nhà sử học nghệ thuật Bernard Berenson ví những đường tóc bay, áo bay, sóng gợn ở đây như nhạc: chúng làm ta thấy chuyển động, dù không cần giống thật."
+    chu: "Hãy nhìn kỹ dáng đứng: cổ rất dài, vai trái xuôi hẳn xuống, khó ai đứng vững như vậy. Nhà sử học nghệ thuật Bernard Berenson cho rằng Botticelli không mấy bận tâm tới việc tả giống thật. Ông ví những đường tóc bay, áo bay, sóng gợn ở đây như nhạc: chúng làm ta thấy chuyển động."
     nguon:
       - berenson
 
@@ -119,9 +113,6 @@ nguon:
   - id: uffizi
     ten: Phòng tranh Uffizi
     url: https://www.uffizi.it/en/artworks/birth-of-venus
-  - id: wiki
-    ten: "Wikipedia: The Birth of Venus"
-    url: https://en.wikipedia.org/wiki/The_Birth_of_Venus
   - id: berenson
     ten: "Bernard Berenson: The Florentine Painters of the Renaissance (Internet Archive)"
     url: https://archive.org/stream/florentinepainte00bereuoft/florentinepainte00bereuoft_djvu.txt
