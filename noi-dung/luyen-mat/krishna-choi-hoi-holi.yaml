@@ -1,0 +1,26 @@
+ten: "Krishna chơi hội Holi"
+tacGia: "Không rõ tác giả, vùng Pahari"
+nam: "khoảng 1770"
+truongPhai: rajput
+truongPhaiGanDung: [mughal]
+
+viSao:
+  - "Có Krishna da xanh. Thần Krishna là đề tài lớn nhất của tranh Rajput."
+  - "Nền là một mảng vàng cam phẳng, không có chiều sâu."
+  - "Mặt ai cũng nhìn nghiêng, theo cùng một kiểu, không phải chân dung từng người."
+luuY: "Holi là hội đón mùa xuân, mọi người té nước màu vào nhau. Họa sĩ cũng rắc màu lấm tấm lên nền tranh cho giống màu đang bay."
+
+anh:
+  nguon: https://clevelandart.org/art/2018.104
+  tai: https://openaccess-cdn.clevelandart.org/2018.104/2018.104_print.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Nghệ thuật Cleveland
+  moTa: "Nền vàng cam rực, viền đỏ. Bên trái, Krishna da xanh cùng đám con trai bắn nước màu. Bên phải, các cô gái áo váy sặc sỡ bắn trả. Ở giữa là hai bồn nước màu."
+
+nguon:
+  - id: cleveland
+    ten: "Bảo tàng Nghệ thuật Cleveland: Krishna celebrates Holi"
+    url: https://clevelandart.org/art/2018.104
+  - id: coomaraswamy
+    ten: "Ananda Coomaraswamy: Rajput Painting (1916)"
+    url: https://archive.org/details/rajputpaintingbe01coom

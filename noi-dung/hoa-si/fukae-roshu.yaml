@@ -1,0 +1,15 @@
+ten: Fukae Roshū
+nam:
+  sinh: 1699
+  mat: 1757
+tieuSu:
+  - loai: du-kien
+    chu: Ông theo lối vẽ của Ogata Kōrin, thuộc phái Rinpa. Tranh của ông còn lại rất ít. Cảnh lối núi phủ dây thường xuân là đề tài ông vẽ đi vẽ lại.
+    nguon: [nezu, burke]
+nguon:
+  - id: nezu
+    ten: "Bảo tàng Nezu, Tokyo: triển lãm The Kōrin School"
+    url: https://www.nezu-muse.or.jp/en/exhibitions/view-118.html
+  - id: burke
+    ten: "Burke Collection: Utsu no yama, Fukae Roshū"
+    url: https://burkecollection.org/catalogue/185-utsu-no-yama-from-episode-of-ise-monogatari

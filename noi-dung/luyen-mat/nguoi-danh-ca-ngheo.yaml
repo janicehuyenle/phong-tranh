@@ -1,0 +1,26 @@
+ten: "Người đánh cá nghèo"
+tacGia: "Pierre Puvis de Chavannes"
+nam: "1881"
+truongPhai: tuong-trung
+truongPhaiGanDung: [hien-thuc]
+
+viSao:
+  - "Màu xám nhạt, gần như không có nắng."
+  - "Người đứng yên, cúi đầu như cầu nguyện."
+  - "Mảng màu phẳng, cảnh vắng như trong mơ."
+luuY: "Dễ nhầm với Hiện thực vì vẽ người nghèo. Nhưng tranh không tả một ngày lao động. Nó gợi cái nghèo và sự chờ đợi, có chút gì giống tranh thờ."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Pierre_Puvis_de_Chavannes_-_The_Poor_Fisherman_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Pierre_Puvis_de_Chavannes_-_The_Poor_Fisherman_-_Google_Art_Project.jpg/1920px-Pierre_Puvis_de_Chavannes_-_The_Poor_Fisherman_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Người đàn ông gầy đứng cúi đầu trong chiếc thuyền gỗ, hai tay đan trước ngực. Trên bờ có một cô gái hái hoa và một em bé nằm ngủ. Nước và trời đều xám nhạt."
+
+nguon:
+  - id: nmwa
+    ten: "Bảo tàng Quốc gia Nghệ thuật phương Tây, Tokyo: Poor Fisherman (một bản khác cùng họa sĩ)"
+    url: https://collection.nmwa.go.jp/en/P.1959-0175.html
+  - id: wiki
+    ten: "Wikipedia: The Poor Fisherman"
+    url: https://en.wikipedia.org/wiki/The_Poor_Fisherman

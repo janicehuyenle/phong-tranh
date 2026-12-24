@@ -1,0 +1,26 @@
+ten: "Hoàng tử Amar Singh cưỡi voi"
+tacGia: "Bậc thầy chấm điểm xứ Mewar (Mewar Stipple Master)"
+nam: "khoảng 1695"
+truongPhai: rajput
+truongPhaiGanDung: [mughal]
+
+viSao:
+  - "Con voi là một mảng đen lớn, gọn, nổi trên nền xanh trống trơn."
+  - "Không có cảnh vật, không có chân trời."
+  - "Màu ít mà mạnh: đen, vàng, đỏ, xanh."
+luuY: "Bức này khó. Vẽ người có thật cưỡi voi là đề tài Mughal cũng hay làm. Mewar là một vương quốc Rajput, và họa sĩ ở đây có học theo Mughal. Hãy để ý mảng màu phẳng và nền trống."
+
+anh:
+  nguon: https://clevelandart.org/art/2018.140
+  tai: https://openaccess-cdn.clevelandart.org/2018.140/2018.140_print.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Nghệ thuật Cleveland
+  moTa: "Con voi đen chạy sang trái trên nền xanh lục loang lổ. Hoàng tử áo vàng ngồi trên cổ voi, tay cầm gậy điều khiển. Người hầu phía sau phất cây phất trần trắng."
+
+nguon:
+  - id: cleveland
+    ten: "Bảo tàng Nghệ thuật Cleveland: Prince Amar Singh Drives His Own Elephant"
+    url: https://clevelandart.org/art/2018.140
+  - id: coomaraswamy
+    ten: "Ananda Coomaraswamy: Rajput Painting (1916)"
+    url: https://archive.org/details/rajputpaintingbe01coom

@@ -1,0 +1,98 @@
+ten: Khu vườn của Thần Chết
+tenGoc: Kuoleman puutarha
+ngonNguGoc: fi
+hoaSi: simberg
+nam:
+  hienThi: "1896"
+  tu: 1896
+  den: 1896
+kichThuoc:
+  cao: 15.8
+  rong: 17.5
+chatLieu: Màu nước và màu bột trên giấy
+noiTrungBay: Bảo tàng Ateneum, Helsinki, Phần Lan
+truongPhai: tuong-trung
+kyThuat:
+  - mau-nuoc-duc
+mauTuong: "#3a2812"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Hugo_Simberg_-_The_Garden_of_Death_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Hugo_Simberg_-_The_Garden_of_Death_-_Google_Art_Project.jpg/3840px-Hugo_Simberg_-_The_Garden_of_Death_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Khu vườn màu vàng nâu đầy chậu cây. Ba bộ xương khoác áo choàng đen đang chăm hoa. Một bộ xương cúi bên bình tưới, một
+    bộ xương ôm cành hoa xanh vào ngực, một bộ xương quay lưng ở xa.
+cauMoDau: Thần Chết ở đây không cầm lưỡi hái. Nhìn xem họ đang cầm gì.
+quanSat:
+  - hoi: Ba bộ xương đang làm gì?
+    goiY: Nhìn tay của từng người.
+  - hoi: Cây trong vườn có giống cây thật không?
+    goiY: Tìm chậu có thân xoắn như lò xo và những ngôi sao xanh.
+chiTiet:
+  - id: om-canh-hoa
+    ten: Người ôm cành hoa
+    x: 64
+    y: 24
+    phong: 4.5
+    loi: Bộ xương áp cành hoa xanh vào ngực, đầu hơi nghiêng. Cử chỉ nâng niu như giữ một thứ rất quý.
+  - id: nguoi-tuoi-cay
+    ten: Người tưới cây
+    x: 23
+    y: 20
+    phong: 4
+    loi: Đầu cúi xuống, chăm chú vào mấy chậu cây. Áo choàng đen trông như áo thầy tu.
+  - id: binh-tuoi
+    ten: Bình tưới
+    x: 21
+    y: 44
+    phong: 5
+    loi: Một chiếc bình tưới xanh bình thường. Nó biến Thần Chết thành người làm vườn.
+  - id: chau-cay-la
+    ten: Chậu cây lạ
+    x: 77
+    y: 64
+    phong: 5.5
+    loi: Hai thùy trắng lốm đốm đỏ, viền xanh, như một trái tim. Đây không phải loài cây nào ngoài đời.
+  - id: chiec-khan
+    ten: Chiếc khăn
+    x: 5.5
+    y: 35
+    phong: 5
+    loi: Khăn sọc đỏ treo sẵn để lau tay. Chi tiết nhỏ này làm khu vườn giống một chỗ làm việc hằng ngày.
+cauChuyen:
+  - loai: du-kien
+    chu: Simberg vẽ bức này ở Paris năm 1896, khi mới 23 tuổi. Tranh rất nhỏ, chỉ cỡ bàn tay.
+    nguon: [commons]
+  - loai: du-kien
+    chu: Ông không thích giải thích tranh mình. Nhưng với bức này ông có ghi lại, đại ý đây là nơi người chết đến trước khi lên Thiên đàng.
+    nguon: [grigorash]
+  - loai: du-kien
+    chu: Khoảng mười năm sau, ông vẽ lại khu vườn này lên tường nhà thờ ở Tampere, Phần Lan. Có người trong giáo hội khó chịu vì cảnh bộ xương làm vườn.
+    nguon: [grigorash]
+yNghia:
+  - loai: dien-giai
+    chu: Trong tranh châu Âu, bộ xương thường để dọa người. Ở đây chúng hiền lành và chăm chỉ. Theo nhà nghiên cứu Grigorash, tranh làm người ta thấy yên lòng hơn là sợ.
+    nguon: [grigorash]
+  - loai: dien-giai
+    chu: Một cách hiểu là những cái cây khẳng khiu tượng trưng cho linh hồn, mong manh và cần được chăm sóc. Nhưng Simberg không giải thích, nên không ai dám nói chắc.
+    nguon: [grigorash]
+kyThuatTrongTranh:
+  mau-nuoc-duc: Nhìn áo choàng đen và nền đất. Màu lì, che kín giấy, không trong như màu nước thường. Hoa lá được chấm thêm lên trên.
+kyThuatGanDung:
+  - muc-mau-nhat
+  - tempera
+cauHoiNhanh:
+  hoi: Theo lời ghi của Simberg, khu vườn này là nơi nào?
+  dung: Nơi người chết đến trước khi lên Thiên đàng
+  sai:
+    - Vườn thuốc của một tu viện
+    - Nghĩa trang ở quê ông
+    - Nơi trừng phạt kẻ xấu
+  giaiThich: Vì vậy khu vườn yên tĩnh chứ không đáng sợ. Những bộ xương ở đó để chăm sóc.
+nguon:
+  - id: grigorash
+    ten: "Grigorash: The Garden of Death by Hugo Simberg (Atlantis Press)"
+    url: https://www.atlantis-press.com/article/125923465.pdf
+  - id: commons
+    ten: "Wikimedia Commons: The Garden of Death (số liệu từ bảo tàng Ateneum)"
+    url: https://commons.wikimedia.org/wiki/File:Hugo_Simberg_-_The_Garden_of_Death_-_Google_Art_Project.jpg

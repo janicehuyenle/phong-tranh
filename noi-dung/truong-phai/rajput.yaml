@@ -1,0 +1,24 @@
+ten: Tranh Rajput
+thoiGian: Thế kỷ 16–19, miền bắc Ấn Độ
+nam:
+  tu: 1550
+  den: 1850
+giaiThich: Tranh nhỏ trên giấy của các triều đình Hindu ở Ấn Độ, gồm vùng Rajasthan và các vương quốc dưới chân
+  Himalaya (gọi là tranh Pahari). Cùng thời với tranh Mughal nhưng tính khác hẳn. Rajput mê thần linh, thơ và
+  tình yêu hơn là chân dung và chuyện thời sự.
+
+dauHieu:
+  - Có thần Krishna da xanh hoặc tím, hoặc chuyện thần thoại Hindu
+  - Mảng màu phẳng, tươi và mạnh, thường có viền đỏ hoặc hồng
+  - Mặt nhìn nghiêng, mắt to, ai cũng hao hao nhau
+  - Nước, mây, cây cỏ dễ biến thành hoa văn
+
+minhHoa: { tranh: krishna-nang-nui, chiTiet: krishna-va-radha }
+
+nguon:
+  - id: coomaraswamy
+    ten: "Ananda Coomaraswamy: Rajput Painting (1916)"
+    url: https://archive.org/details/rajputpaintingbe01coom
+  - id: met
+    ten: "Enfilade, đăng thông cáo của bảo tàng Met: Divine Pleasures, Painting from India's Rajput Courts"
+    url: https://enfilade18thc.com/2016/06/24/exhibition-divine-pleasures-painting-from-indias-rajput-courts/

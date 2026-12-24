@@ -1,0 +1,17 @@
+ten: Duccio di Buoninsegna
+namChu: khoảng 1255 – khoảng 1319
+sinhTai: Siena, Ý
+tieuSu:
+  - loai: du-kien
+    chu: Họa sĩ lớn đầu tiên của thành Siena. Tác phẩm lớn nhất của ông là bàn thờ Maestà. Năm 1311, người ta rước nó từ xưởng vẽ tới nhà thờ lớn.
+    nguon: [wga, national-gallery]
+  - loai: du-kien
+    chu: Giấy tờ thời ấy ghi ông bị phạt tiền nhiều lần, có lần vì không chịu đi lính.
+    nguon: [wga]
+nguon:
+  - id: wga
+    ten: "Web Gallery of Art: tiểu sử Duccio di Buoninsegna"
+    url: https://www.wga.hu/bio_m/d/duccio/biograph.html
+  - id: national-gallery
+    ten: "National Gallery, London: Duccio"
+    url: https://www.nationalgallery.org.uk/artists/duccio

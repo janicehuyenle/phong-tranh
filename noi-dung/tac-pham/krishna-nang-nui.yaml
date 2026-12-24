@@ -1,0 +1,101 @@
+ten: Krishna nâng núi Govardhan
+tenGoc: Krishna Lifting Mount Govardhan
+ngonNguGoc: en
+hoaSi: hoa-si-kangra
+nam:
+  hienThi: khoảng 1780–1790
+  tu: 1780
+  den: 1790
+kichThuoc:
+  cao: 20.6
+  rong: 14
+chatLieu: Màu keo và vàng trên giấy
+noiTrungBay: Bảo tàng Nghệ thuật Cleveland, Mỹ
+truongPhai: rajput
+kyThuat:
+  - mau-nuoc-duc
+mauTuong: "#2c3a3a"
+anh:
+  nguon: https://clevelandart.org/art/2001.45
+  tai: https://openaccess-cdn.clevelandart.org/2001.45/2001.45_print.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Nghệ thuật Cleveland
+  moTa: Trời đen có chớp vàng. Krishna da tím nhạt, váy vàng, nâng cả ngọn núi hồng bằng một ngón tay. Dân làng và đàn bò
+    đứng nép quanh. Góc trên phải, một vị thần cưỡi voi trắng.
+cauMoDau: Cả một ngọn núi nằm trên đầu một ngón tay. Hãy tìm ngón tay đó.
+quanSat:
+  - hoi: Krishna đang nâng núi, nhưng mắt chàng nhìn ai?
+    goiY: Nhìn cô gái đứng đối diện, bên trái chàng.
+  - hoi: Ai là người gây ra cơn bão?
+    goiY: Tìm trong đám mây ở góc trên.
+chiTiet:
+  - id: ngon-tay
+    ten: Một ngón tay
+    x: 55
+    y: 33
+    phong: 5
+    loi: Krishna đỡ cả ngọn núi chỉ bằng ngón út. Cổ tay vẫn thong thả, như không hề nặng.
+  - id: krishna-va-radha
+    ten: Krishna và Radha
+    x: 40
+    y: 43
+    phong: 3
+    loi: Giữa cơn bão, chàng nhìn vào mắt Radha, cô gái chăn bò chàng yêu nhất.
+  - id: than-indra
+    ten: Thần Indra
+    x: 81
+    y: 13
+    phong: 4
+    loi: Vua các vị thần cưỡi voi trắng làm ra cơn bão. Người ông đầy những con mắt nhỏ, vì ông được gọi là "vị thần nghìn mắt".
+  - id: balarama
+    ten: Balarama
+    x: 70
+    y: 45
+    phong: 4
+    loi: Anh trai của Krishna, da trắng, khăn xanh. Anh chống thêm một cây gậy để giúp em.
+  - id: cau-be
+    ten: Cậu bé được xoa đầu
+    x: 32
+    y: 62
+    phong: 4
+    loi: Tay kia của Krishna đặt lên đầu một đứa trẻ. Một tay giữ núi, một tay dỗ dành.
+cauChuyen:
+  - loai: giai-thoai
+    chu: Krishna khuyên dân làng thôi thờ thần mưa Indra, hãy quý đàn bò và ngọn núi nuôi sống mình. Indra nổi giận, trút mưa đá và sấm sét xuống.
+    nguon: [coomaraswamy]
+  - loai: giai-thoai
+    chu: Krishna bèn nhấc ngọn núi lên làm ô. Cả làng cùng đàn bò trú bên dưới cho tới khi an toàn.
+    nguon: [coomaraswamy, philadelphia]
+  - loai: du-kien
+    chu: Tranh vẽ ở Kangra, một vương quốc nhỏ dưới chân dãy Himalaya. Họa sĩ vùng này rất hay vẽ tích nâng núi. Tranh chỉ cao khoảng 21 cm, để cầm trên tay mà xem.
+    nguon: [cleveland, coomaraswamy]
+yNghia:
+  - loai: dien-giai
+    chu: Đây là lúc dân làng hiểu ra cậu trai chăn bò quen thuộc chính là thần. Bảo tàng Philadelphia nói vậy về một bức khác vẽ cùng tích này.
+    nguon: [philadelphia]
+  - loai: dien-giai
+    chu: Nhà nghiên cứu Coomaraswamy cho rằng tranh Rajput tìm điều thiêng liêng trong chuyện rất đời thường. Ở đây có thần linh, mà cũng có bò, có trẻ con, có người đang yêu.
+    nguon: [coomaraswamy]
+kyThuatTrongTranh:
+  mau-nuoc-duc: Nhìn chiếc váy vàng của Krishna. Màu phủ kín, phẳng và tươi. Nét viền, nếp vải và nữ trang được vẽ thêm lên trên bằng cọ rất nhỏ.
+kyThuatGanDung:
+  - vang-la
+  - tempera
+cauHoiNhanh:
+  hoi: Vì sao Krishna phải nâng ngọn núi lên?
+  dung: Để che mưa bão cho dân làng và đàn bò
+  sai:
+    - Để khoe sức với Radha
+    - Để ném vào kẻ thù
+    - Để tìm kho báu bên dưới
+  giaiThich: Thần Indra nổi giận nên trút bão xuống làng. Krishna dùng ngọn núi làm chiếc ô khổng lồ.
+nguon:
+  - id: cleveland
+    ten: "Bảo tàng Nghệ thuật Cleveland: Krishna Lifting Mount Govardhan"
+    url: https://clevelandart.org/art/2001.45
+  - id: philadelphia
+    ten: "Bảo tàng Nghệ thuật Philadelphia: Krishna Holds Aloft Mount Govardhana (một bức khác cùng tích)"
+    url: https://www.philamuseum.org/objects/96052
+  - id: coomaraswamy
+    ten: "Ananda Coomaraswamy: Rajput Painting (1916)"
+    url: https://archive.org/details/rajputpaintingbe01coom

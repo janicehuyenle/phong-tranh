@@ -1,0 +1,100 @@
+ten: Lối đi dây thường xuân
+tenGoc: Ivy Lane
+ngonNguGoc: en
+hoaSi: fukae-roshu
+nam:
+  hienThi: thế kỷ 18
+  tu: 1700
+  den: 1757
+kichThuoc:
+  cao: 133.1
+  rong: 267.6
+chatLieu: Mực và màu trên giấy dát vàng, bình phong sáu tấm
+noiTrungBay: Bảo tàng Nghệ thuật Cleveland, Mỹ
+truongPhai: rinpa
+kyThuat:
+  - vang-la
+mauTuong: "#4a2c16"
+anh:
+  nguon: https://clevelandart.org/art/1954.127
+  tai: https://openaccess-cdn.clevelandart.org/1954.127/1954.127_print.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Nghệ thuật Cleveland
+  moTa: Bình phong sáu tấm nền vàng. Núi là những mảng tròn màu nâu và đỏ gạch. Dây thường xuân lá đỏ bò quanh thông. Một ông
+    quan áo xanh đứng trông theo vị sư đeo gùi đang khuất dần. Bên trái là người hầu giữ ngựa, bên phải là dòng suối.
+cauMoDau: Một cuộc gặp tình cờ trên núi vừa kết thúc. Tìm xem ai đang đi và ai ở lại.
+quanSat:
+  - hoi: Ông quan áo xanh đang nhìn về đâu?
+    goiY: Đi theo hướng mặt ông lên phía trên, bên trái.
+  - hoi: Núi trong tranh có vách đá, có bóng không, hay chỉ là mảng màu?
+    goiY: So núi với dòng suối đầy nét cong.
+chiTiet:
+  - id: ong-quan
+    ten: Ông quan áo xanh
+    x: 62
+    y: 61
+    phong: 4.5
+    loi: Ông đang trên đường rời kinh đô. Mặt ông ngước lên, trông theo người vừa nhận thư của mình.
+  - id: nha-su
+    ten: Vị sư đi khuất
+    x: 42.5
+    y: 18
+    phong: 4.5
+    loi: Ta chỉ thấy chiếc gùi, vạt áo và cái nón. Lá thư của ông quan đi theo người này về kinh đô.
+  - id: ngua-va-nguoi-hau
+    ten: Ngựa và người hầu
+    x: 25
+    y: 68
+    phong: 3.5
+    loi: Ngựa đen dừng lại chờ chủ. Yên cương là chỗ có nhiều màu nhất trong tranh.
+  - id: dong-suoi
+    ten: Dòng suối
+    x: 86
+    y: 68
+    phong: 3
+    loi: Nước là những đường cong chạy song song, như hoa văn trên vải. Đây là kiểu vẽ nước quen thuộc của phái Rinpa.
+  - id: day-thuong-xuan
+    ten: Dây thường xuân đỏ
+    x: 39
+    y: 24
+    phong: 4
+    loi: Lá đỏ cho biết đang là mùa thu. Người Nhật nhìn dây thường xuân trên lối núi là nhớ ngay câu chuyện này.
+    timDuoc: false
+cauChuyen:
+  - loai: du-kien
+    chu: Cảnh này lấy từ "Truyện Ise", tập truyện và thơ Nhật thế kỷ 10. Một ông quan rời kinh đô đi xa, qua lối núi Utsu phủ dây thường xuân thì gặp một vị sư quen.
+    nguon: [cleveland, nezu]
+  - loai: du-kien
+    chu: Ông nhờ sư đem thư về cho người yêu cũ. Trong thư ông than rằng giờ đến trong mơ cũng không gặp được nàng.
+    nguon: [cleveland]
+  - loai: du-kien
+    chu: Roshū theo lối của Kōrin. Tranh của ông còn lại rất ít. Cảnh này ông vẽ ít nhất ba lần, và bức ở Cleveland có lẽ là bức sớm nhất.
+    nguon: [nezu]
+yNghia:
+  - loai: dien-giai
+    chu: Tên núi Utsu nghe giống chữ "buồn" trong tiếng Nhật, nên thành "ngọn núi u sầu". Chỉ cần cái tên, người xem đã hiểu tâm trạng của ông quan.
+    nguon: [cleveland]
+  - loai: dien-giai
+    chu: Núi được rút gọn thành những mảng màu lớn trên nền vàng. Bảo tàng Nezu coi đây là dấu hiệu Roshū hiểu rất sâu lối vẽ của Sōtatsu, người mở đầu phái này một thế kỷ trước.
+    nguon: [nezu]
+kyThuatTrongTranh:
+  vang-la: Vàng lá không chỉ làm nền. Nó vừa là con đường, vừa là khoảng trời, vừa là sương. Người xem tự hiểu chỗ nào là gì.
+kyThuatGanDung:
+  - khoang-trong
+  - mau-nuoc-duc
+  - muc-mau-nhat
+cauHoiNhanh:
+  hoi: Ông quan nhờ vị sư điều gì?
+  dung: Đem thư về cho người yêu cũ
+  sai:
+    - Chỉ đường qua núi
+    - Trông giúp con ngựa
+    - Cầu cho trời tạnh mưa
+  giaiThich: Ông đang đi xa kinh đô, còn vị sư thì đi về phía đó. Lá thư là sợi dây cuối cùng nối ông với người cũ.
+nguon:
+  - id: cleveland
+    ten: "Bảo tàng Nghệ thuật Cleveland: Ivy Lane"
+    url: https://www.clevelandart.org/art/1954.127
+  - id: nezu
+    ten: "Bảo tàng Nezu, Tokyo: triển lãm The Kōrin School"
+    url: https://www.nezu-muse.or.jp/en/exhibitions/view-118.html

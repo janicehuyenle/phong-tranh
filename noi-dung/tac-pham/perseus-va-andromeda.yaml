@@ -1,0 +1,103 @@
+ten: Perseus và Andromeda
+tenGoc: Perseus and Andromeda in landscape
+ngonNguGoc: en
+hoaSi: hoa-si-boscotrecase
+nam:
+  hienThi: cuối thế kỷ 1 trước Công nguyên
+  tu: -10
+  den: -1
+kichThuoc:
+  cao: 159.4
+  rong: 118.8
+chatLieu: Bích họa (vẽ trên vữa tường)
+noiTrungBay: Bảo tàng Metropolitan, New York, Mỹ
+truongPhai: la-ma
+kyThuat:
+  - fresco
+mauTuong: "#22302c"
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/250945
+  tai: https://images.metmuseum.org/CRDImages/gr/original/DP138761.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Mảng tường màu xanh lục pha lam. Giữa biển có một mỏm đá cao, một cô gái áo vàng tím dang tay bị xích vào đá. Bên
+    trái, một chàng trai khoác áo choàng bay tới. Bên phải, chính chàng trai ấy bắt tay một ông vua trước cung điện. Góc dưới
+    trái là quái vật biển há miệng.
+cauMoDau: Trong tranh có một người xuất hiện hai lần. Thử tìm xem là ai.
+quanSat:
+  - hoi: Tìm chàng trai khoác áo choàng. Bạn thấy mấy lần?
+    goiY: Một lần bên trái, đang bay. Một lần bên phải, chân chạm đất.
+  - hoi: Biển hết ở đâu và trời bắt đầu ở đâu?
+    goiY: Thử tìm đường chân trời.
+chiTiet:
+  - id: andromeda
+    ten: Andromeda bị xích
+    x: 51.5
+    y: 56
+    phong: 3.5
+    loi: Nàng công chúa đứng rất bình thản, như biết trước mình sẽ được cứu. Hai bên chân có vương miện và hộp nữ trang vàng.
+  - id: quai-vat
+    ten: Quái vật biển
+    x: 26
+    y: 81
+    phong: 3
+    loi: Người Hy Lạp gọi nó là "ketos". Miệng há to, răng nhọn, mình cuộn vòng trong nước. Đây là chỗ được vẽ hay nhất tranh.
+  - id: perseus-bay
+    ten: Perseus bay tới
+    x: 20.5
+    y: 53.5
+    phong: 4.5
+    loi: Chàng đi giày có cánh. Một tay cầm thanh gươm cong, tay kia cầm đầu nữ quỷ Medusa, thứ khiến ai nhìn vào cũng hóa đá.
+  - id: gap-vua
+    ten: Cuộc gặp nhà vua
+    x: 80
+    y: 51
+    phong: 4
+    loi: Vẫn là Perseus, nhưng ở đoạn sau của câu chuyện. Vua Cepheus, cha của Andromeda, bước ra khỏi cung điện đón chàng.
+  - id: nguoi-ngoi-buon
+    ten: Người đàn bà ngồi buồn
+    x: 78.5
+    y: 77.5
+    phong: 4.5
+    loi: Có thể là hoàng hậu Cassiopeia, mẹ của Andromeda. Cũng có thể chỉ là nữ thần của vùng này. Không ai chắc.
+chiTietTrangChinh: andromeda
+cauChuyen:
+  - loai: giai-thoai
+    chu: Thần thoại kể rằng Andromeda bị xích ngoài biển cho quái vật. Perseus bay ngang, giết quái vật và cứu nàng. Sau đó hai người cưới nhau.
+    nguon: [blanckenhagen]
+  - loai: du-kien
+    chu: Tranh nằm trên tường một căn phòng trong biệt thự ở Boscotrecase, gần Pompeii. Người ta đào thấy biệt thự này trong những năm 1903–1905.
+    nguon: [pompeii]
+  - loai: du-kien
+    chu: Bức tường đối diện vẽ người khổng lồ một mắt Polyphemus si tình nàng Galatea. Hai bức quay mặt vào nhau, và giờ cùng ở bảo tàng Met.
+    nguon: [blanckenhagen, pompeii]
+yNghia:
+  - loai: dien-giai
+    chu: Hai bức tường được ghép đôi có chủ ý. Một bên là người khổng lồ nhìn cô gái dưới biển, chuyện tình kết thúc buồn. Bên này là cô gái nhìn quái vật dưới biển, chuyện tình kết thúc vui.
+    nguon: [blanckenhagen]
+  - loai: dien-giai
+    chu: Biển và trời tan vào một màu xanh, cung điện như lơ lửng. Nhà nghiên cứu von Blanckenhagen gọi đây là một thế giới trong mơ. Ông cũng đoán rằng người thầy chỉ tự tay vẽ con quái vật, phần còn lại để học trò làm.
+    nguon: [blanckenhagen]
+kyThuatTrongTranh:
+  fresco: Màu nằm luôn trong lớp vữa tường, nên bề mặt lì, không bóng như sơn dầu. Nhìn kỹ sẽ thấy vết nứt của tường chạy ngang phía trên.
+kyThuatGanDung:
+  - tempera
+  - phoi-canh-khong-khi
+cauHoiNhanh:
+  hoi: Vì sao Perseus có mặt hai lần trong tranh?
+  dung: Tranh kể hai đoạn của cùng một câu chuyện
+  sai:
+    - Đó là hai anh em sinh đôi
+    - Người đời sau vẽ thêm vào
+    - Một người là bóng dưới nước
+  giaiThich: Bên trái là lúc chàng bay tới cứu Andromeda. Bên phải là lúc sau, khi vua cha đón chàng. Vẽ nhiều đoạn chuyện vào một cảnh là cách kể hay gặp thời xưa.
+nguon:
+  - id: blanckenhagen
+    ten: "P. H. von Blanckenhagen và C. Alexander: The Paintings from Boscotrecase (1962), chương III"
+    url: https://www.noteaccess.com/Texts/Boscotrecase/3.htm
+  - id: pompeii
+    ten: "Pompeii in Pictures: Boscotrecase, Villa of Agrippa Postumus"
+    url: https://pompeiiinpictures.com/pompeiiinpictures/VF/Villa_031%20Boscotrecase%20Villa%20of%20Agrippa%20Postumus,%20Contrada%20Rota,%20Fondo%20Santini.htm
+  - id: met
+    ten: "Dữ liệu mở của bảo tàng Met: Perseus and Andromeda in landscape"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/250945

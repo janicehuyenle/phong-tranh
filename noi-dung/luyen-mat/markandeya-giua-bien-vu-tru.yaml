@@ -1,0 +1,26 @@
+ten: "Markandeya thấy Krishna giữa biển vũ trụ"
+tacGia: "Không rõ tác giả, xứ Basohli"
+nam: "khoảng 1680"
+truongPhai: rajput
+truongPhaiGanDung: [mughal]
+
+viSao:
+  - "Biển được vẽ thành hoa văn vòng xoáy, không giống nước thật."
+  - "Viền đỏ phẳng, không có hoa lá cầu kỳ như viền tranh Mughal."
+  - "Kể chuyện thần thoại Hindu bằng rất ít hình."
+luuY: "Thế giới đã tan rã, chỉ còn nhà hiền triết Markandeya trôi giữa biển. Ông gặp em bé Krishna nằm mút ngón chân trên một chiếc lá đa. Nhìn vào miệng em, ông thấy cả vũ trụ."
+
+anh:
+  nguon: https://clevelandart.org/art/1967.241
+  tai: https://openaccess-cdn.clevelandart.org/1967.241/1967.241_print.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Nghệ thuật Cleveland
+  moTa: "Nền xám đen đầy vòng sóng mảnh, viền đỏ. Ở giữa là một cành cây ba lá. Một em bé nằm trên chiếc lá cao nhất, một ông già bé xíu ngồi trên chiếc lá bên trái."
+
+nguon:
+  - id: cleveland
+    ten: "Bảo tàng Nghệ thuật Cleveland: Markandeya Viewing Krishna in the Cosmic Ocean"
+    url: https://clevelandart.org/art/1967.241
+  - id: coomaraswamy
+    ten: "Ananda Coomaraswamy: Rajput Painting (1916)"
+    url: https://archive.org/details/rajputpaintingbe01coom

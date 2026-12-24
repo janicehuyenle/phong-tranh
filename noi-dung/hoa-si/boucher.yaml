@@ -1,0 +1,19 @@
+ten: François Boucher
+nam:
+  sinh: 1703
+  mat: 1770
+sinhTai: Paris, Pháp
+tieuSu:
+  - loai: du-kien
+    chu: Họa sĩ được bà de Pompadour yêu thích nhất. Ông vẽ tranh, thiết kế thảm, sân khấu, cả quạt và giày. Năm 1765 ông thành họa sĩ số một của nhà vua.
+    nguon: [wga, national-gallery]
+  - loai: du-kien
+    chu: Học trò nổi tiếng nhất của ông là Fragonard, người vẽ Chiếc xích đu.
+    nguon: [wga]
+nguon:
+  - id: wga
+    ten: "Web Gallery of Art: tiểu sử François Boucher"
+    url: https://www.wga.hu/bio_m/b/boucher/biograph.html
+  - id: national-gallery
+    ten: "National Gallery, London: François Boucher"
+    url: https://www.nationalgallery.org.uk/artists/francois-boucher

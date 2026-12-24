@@ -1,0 +1,29 @@
+ten: "Ba vua thờ lạy (Giotto)"
+tacGia: "Giotto"
+nam: "có thể khoảng 1320"
+truongPhai: gothic
+truongPhaiGanDung: [phuc-hung, byzantine]
+
+viSao:
+  - "Nền dát vàng phẳng thay cho bầu trời."
+  - "Vòng hào quang vàng quanh đầu."
+  - "Đá và mái lều nhỏ hơn thật, như phông sân khấu."
+luuY: "Giotto là người mở đường cho Phục Hưng: người của ông to, chắc, có sức nặng. Nhưng nền vàng cho biết ta vẫn đang ở thời Gothic. Đây là một trong bảy tấm kể đời Chúa Jesus, giờ nằm rải ở nhiều nước."
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/436504
+  tai: https://images.metmuseum.org/CRDImages/ep/original/DP-31416-001.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: "Trên nền vàng, Đức Mẹ nằm dưới một mái lều gỗ. Phía trước, một ông vua già áo đỏ quỳ gối bế Chúa Hài Đồng lên. Hai vua kia đứng bên phải. Các thiên thần bay phía trên."
+
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: Giotto và xưởng, Pentecost (một tấm khác cùng bộ)"
+    url: https://www.nationalgallery.org.uk/paintings/giotto-and-workshop-pentecost
+  - id: wiki
+    ten: "Wikipedia: Life of Christ (Giotto)"
+    url: https://en.wikipedia.org/wiki/Life_of_Christ_(Giotto)
+  - id: met
+    ten: "Dữ liệu mở của bảo tàng Met: The Adoration of the Magi"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/436504

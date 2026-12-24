@@ -1,0 +1,104 @@
+ten: Chân dung một chàng trai trẻ
+tenGoc: Portrait of a Young Man
+ngonNguGoc: en
+hoaSi: bronzino
+nam:
+  hienThi: thập niên 1530
+  tu: 1530
+  den: 1539
+kichThuoc:
+  cao: 95.6
+  rong: 74.9
+chatLieu: Sơn dầu trên gỗ
+noiTrungBay: Bảo tàng Metropolitan, New York, Mỹ
+truongPhai: kieu-cach
+kyThuat:
+  - men-son-dau
+mauTuong: "#2f3230"
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/435802
+  tai: https://images.metmuseum.org/CRDImages/ep/original/DP-14286-011.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Chàng trai trẻ áo xanh đen, mũ đen đính que vàng, đứng chống tay lên hông. Tay kia giữ một cuốn sách trên bàn màu tím
+    đỏ. Chân bàn chạm mặt người méo mó, tay ghế bên phải có đầu quái nhỏ.
+cauMoDau: Chàng trai này giữ nét mặt rất nghiêm. Nhưng quanh chàng có những gương mặt khác đang nhăn nhó.
+quanSat:
+  - hoi: Tìm hai gương mặt kỳ quái được chạm trên đồ gỗ.
+    goiY: Một ở chân bàn bên trái, một ở tay ghế bên phải.
+  - hoi: Hai mắt chàng trai có nhìn cùng một hướng không?
+    goiY: Che từng bên mắt rồi so sánh.
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt
+    x: 49
+    y: 18
+    phong: 3
+    loi: Da nhẵn như sứ, gần như không thấy nét cọ. Một mắt nhìn bạn, mắt kia hơi lệch ra ngoài. Vẻ mặt lịch sự mà xa cách.
+  - id: cuon-sach
+    ten: Cuốn sách
+    x: 10
+    y: 60
+    phong: 3.5
+    loi: Một ngón tay kẹp giữa trang, như thể bạn vừa làm chàng ngừng đọc. Có lẽ chàng là người mê văn chương, giống Bronzino.
+  - id: mat-na-ban
+    ten: Mặt người ở chân bàn
+    x: 6
+    y: 83.5
+    phong: 4
+    loi: Một gương mặt nhăn nhó dưới lớp khăn. Nó đối nghịch với vẻ bình thản của chủ nhân.
+  - id: dau-quai-ghe
+    ten: Đầu quái ở tay ghế
+    x: 77
+    y: 79
+    phong: 4
+    loi: Lại một gương mặt nữa, nhỏ và tối nên dễ bỏ sót. Đây là trò đùa dành cho người chịu nhìn kỹ.
+  - id: ban-tay-chong-hong
+    ten: Bàn tay chống hông
+    x: 52
+    y: 75
+    phong: 3
+    loi: Những ngón tay dài, xòe ra rất điệu. Dáng này học từ thầy của ông là Pontormo.
+cauChuyen:
+  - loai: du-kien
+    chu: Không ai biết chàng trai là ai. Bản khắc năm 1812 còn ghi nhầm cả hai tên, bảo đây là Công tước Urbino do Sebastiano del Piombo vẽ.
+    nguon: [zeri]
+  - loai: du-kien
+    chu: Tranh vẽ ở Florence, sau khi nền cộng hòa sụp đổ và nhà Medici trở lại cầm quyền. Về sau Bronzino thành họa sĩ cung đình của họ.
+    nguon: [zeri, wga-tieu-su]
+  - loai: du-kien
+    chu: Bronzino còn làm thơ. Nhiều chân dung có hồn nhất của ông vẽ những người viết văn, làm thơ.
+    nguon: [wga-tieu-su]
+yNghia:
+  - loai: dien-giai
+    chu: Vẻ lạnh lùng ở đây là cố ý. Theo hai nhà nghiên cứu Zeri và Gardner, tranh phản ánh lúc tầng lớp quý tộc giành lại vị trí ở Florence. Họ muốn trông sang trọng và khó gần.
+    nguon: [zeri]
+  - loai: dien-giai
+    chu: Mấy gương mặt quái dị giống trò chơi chữ trong thơ thời ấy, dành cho người tinh ý. Có người còn hiểu chúng là mặt nạ, và gương mặt điềm tĩnh kia cũng là một chiếc mặt nạ.
+    nguon: [wga, thatmuse]
+kyThuatTrongTranh:
+  men-son-dau: Nhìn má và trán. Các lớp sơn mỏng chồng lên nhau, chuyển sáng tối êm tới mức da trông như sứ.
+kyThuatGanDung:
+  - chiaroscuro
+  - sfumato
+cauHoiNhanh:
+  hoi: Điều gì khiến bức chân dung này đậm chất Kiểu cách?
+  dung: Vẻ điệu đà, xa cách và những chi tiết kỳ quái
+  sai:
+    - Nét cọ mạnh, lộ rõ
+    - Nền dát vàng
+    - Nhân vật cười tươi, tự nhiên
+  giaiThich: Kiểu cách thích sự khéo léo và hơi lạ. Ngón tay dài, dáng đứng điệu, gương mặt quái trên đồ gỗ đều là cố ý.
+nguon:
+  - id: zeri
+    ten: "F. Zeri và E. E. Gardner: Italian Paintings, Florentine School (sách của bảo tàng Met, 1971)"
+    url: https://archive.org/details/ItalianPaintingsACatalogueoftheCollectionofTheMetropolitanMuseumofArtVol1Florentin
+  - id: wga
+    ten: "Web Gallery of Art: Bronzino, Portrait of a Young Man"
+    url: https://www.wga.hu/html_m/b/bronzino/2/young_ma.html
+  - id: wga-tieu-su
+    ten: "Web Gallery of Art: tiểu sử Bronzino"
+    url: https://www.wga.hu/bio_m/b/bronzino/biograph.html
+  - id: thatmuse
+    ten: "THATMuse: Mannerism and Masks, Bronzino's Portrait of a Young Man"
+    url: https://thatmuse.com/2022/01/07/mannerism-and-masks-bronzinos-portrait-of-a-young-man/

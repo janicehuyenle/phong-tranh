@@ -1,0 +1,104 @@
+ten: Đức Mẹ và Chúa Hài Đồng (Duccio)
+tenGoc: Madonna and Child
+ngonNguGoc: en
+hoaSi: duccio
+nam:
+  hienThi: khoảng 1290–1300
+  tu: 1290
+  den: 1300
+kichThuoc:
+  cao: 27.9
+  rong: 21
+chatLieu: Tempera và vàng lá trên gỗ
+noiTrungBay: Bảo tàng Metropolitan, New York, Mỹ
+truongPhai: gothic
+kyThuat:
+  - tempera
+  - vang-la
+mauTuong: "#4a3416"
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/438754
+  tai: https://images.metmuseum.org/CRDImages/ep/original/DP142735.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Tranh nhỏ trong khung gỗ cũ mạ vàng. Đức Mẹ áo xanh đậm, nét mặt buồn, bế Chúa Hài Đồng áo đỏ hồng. Em bé vươn tay
+    gạt tấm khăn trùm của mẹ. Phía dưới là một lan can đá vẽ giả.
+cauMoDau: Bức tranh chỉ cỡ một tờ giấy A4. Hãy nhìn bàn tay nhỏ của em bé trước.
+quanSat:
+  - hoi: Em bé đang làm gì với tấm khăn của mẹ?
+    goiY: Nhìn chỗ gần mắt Đức Mẹ.
+  - hoi: Hai mẹ con có nhìn nhau không?
+    goiY: Lần theo hướng mắt của từng người.
+chiTiet:
+  - id: ban-tay-em-be
+    ten: Bàn tay gạt khăn
+    x: 61
+    y: 37
+    phong: 3.5
+    loi: Em bé vươn tay nắm mép khăn của mẹ. Người thì thấy một đứa trẻ đang nghịch, người thì thấy một lời an ủi.
+  - id: guong-mat-me
+    ten: Gương mặt Đức Mẹ
+    x: 54
+    y: 32
+    phong: 3
+    loi: Mắt Đức Mẹ nhìn ra xa, không nhìn con. Da hơi xanh vì lớp lót dưới là màu đất xanh. Dưới ánh nến, da lại trông tự nhiên hơn.
+  - id: lan-can
+    ten: Lan can đá
+    x: 50
+    y: 87.5
+    phong: 2.5
+    loi: Hàng gờ đá này là vẽ, không phải thật. Nó như bậu cửa sổ giữa chỗ bạn đứng và thế giới trong tranh.
+  - id: ngoi-sao
+    ten: Ngôi sao trên vai áo
+    x: 29.5
+    y: 45
+    phong: 6
+    loi: Hai ngôi sao vàng, một trên vai, một trên khăn trùm. Nét mảnh như sợi chỉ thêu.
+    timDuoc: false
+  - id: canh-khung-duoi
+    ten: Cạnh dưới của khung
+    x: 28
+    y: 96
+    phong: 3
+    loi: Khung gỗ còn từ thời ấy. Cạnh dưới có vết cháy, do nến từng thắp phía trước khi người ta cầu nguyện.
+cauChuyen:
+  - loai: du-kien
+    chu: Tranh dùng để cầu nguyện riêng tại nhà, nên rất nhỏ. Những vết cháy trên khung cho biết nến từng được thắp ngay trước nó.
+    nguon: [herbert]
+  - loai: du-kien
+    chu: Bảo tàng Met mua tranh năm 2004 với giá khoảng 45 triệu đô la. Nhiều người ngạc nhiên vì một bức tranh bé như vậy lại đắt đến thế.
+    nguon: [herbert]
+  - loai: du-kien
+    chu: Duccio là họa sĩ hàng đầu của thành Siena, nước Ý. Ông học từ tranh thờ Byzantine, rồi làm cho nhân vật mềm mại và dịu dàng hơn.
+    nguon: [national-gallery, wga]
+yNghia:
+  - loai: dien-giai
+    chu: Cách hiểu quen thuộc là Duccio đem tình mẹ con đời thường vào tranh thờ. Nhà nghiên cứu John White hiểu khác. Theo ông, em bé đang an ủi mẹ, vì mẹ biết trước con mình sẽ chết.
+    nguon: [herbert]
+  - loai: dien-giai
+    chu: Lynley Anne Herbert nhắc rằng tranh thờ Byzantine đã có sẵn hình Đức Mẹ đau buồn, đưa khăn lên thấm nước mắt. Theo nhà nghiên cứu này, Duccio không cắt đứt với lối cũ mà làm nó sống lại. Ở đây, bàn tay con thay cho bàn tay mẹ.
+    nguon: [herbert]
+kyThuatTrongTranh:
+  tempera: Nhìn gần má và cổ Đức Mẹ. Sáng tối được dựng bằng những nét rất mảnh đặt sát nhau, vì màu pha lòng đỏ trứng khô quá nhanh để hòa.
+  vang-la: Cả nền là vàng lá. Vòng hào quang không vẽ bằng màu mà được khắc hoa văn thẳng vào lớp vàng, để ánh nến làm nó lấp lánh.
+kyThuatGanDung:
+  - mau-nuoc-duc
+  - phoi-canh-tuyen-tinh
+cauHoiNhanh:
+  hoi: Vì sao cạnh dưới của khung tranh có vết cháy?
+  dung: Nến được thắp phía trước khi cầu nguyện
+  sai:
+    - Nhà thờ từng bị cháy
+    - Họa sĩ hơ lửa cho màu mau khô
+    - Người ta định đốt tranh
+  giaiThich: Đây là tranh để cầu nguyện, không phải để treo ngắm. Vết cháy là dấu của những người từng thắp nến trước tranh.
+nguon:
+  - id: herbert
+    ten: "Lynley Anne Herbert, luận văn Đại học Delaware (2006): Duccio di Buoninsegna, Icon of Painters, or Painter of 'Icons'?"
+    url: https://udspace.udel.edu/bitstream/19716/27755/1/Duccio_di_Buoninsegna_Icon_of.pdf
+  - id: national-gallery
+    ten: "National Gallery, London: Duccio, The Virgin and Child with Saints Dominic and Aurea"
+    url: https://www.nationalgallery.org.uk/paintings/duccio-the-virgin-and-child-with-saints-dominic-and-aurea
+  - id: wga
+    ten: "Web Gallery of Art: tiểu sử Duccio di Buoninsegna"
+    url: https://www.wga.hu/bio_m/d/duccio/biograph.html

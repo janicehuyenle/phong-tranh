@@ -1,0 +1,26 @@
+ten: "Giấc ngủ trưa"
+tacGia: "Henri Manguin"
+nam: "1905"
+truongPhai: da-thu
+truongPhaiGanDung: [hau-an-tuong, an-tuong]
+
+viSao:
+  - "Thân cây tím, bóng xanh lam, khăn cam rực. Màu mạnh hơn ngoài đời."
+  - "Nét cọ to, để hở, không vuốt mịn."
+  - "Bóng râm cũng đầy màu, không dùng nâu hay đen."
+luuY: "Manguin học cùng Matisse và bày tranh cùng nhóm trong triển lãm năm 1905, nơi cái tên Dã thú ra đời. Màu của ông dịu hơn bạn bè, nên dễ nhầm với Ấn tượng."
+
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Henri_Manguin,_1905,_La_Sieste_(Le_repos,_Jeanne),_oil_on_canvas,_88.9_x_116.84_cm,_Villa_Flora,_Winterthur.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Henri_Manguin%2C_1905%2C_La_Sieste_%28Le_repos%2C_Jeanne%29%2C_oil_on_canvas%2C_88.9_x_116.84_cm%2C_Villa_Flora%2C_Winterthur.jpg/1920px-Henri_Manguin%2C_1905%2C_La_Sieste_%28Le_repos%2C_Jeanne%29%2C_oil_on_canvas%2C_88.9_x_116.84_cm%2C_Villa_Flora%2C_Winterthur.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một phụ nữ mặc đồ trắng ngủ trên ghế dài dưới tán cây. Một tấm khăn cam vắt ở đầu ghế. Phía sau là vườn cây xanh và mặt nước xanh lam."
+
+nguon:
+  - id: villa-flora
+    ten: "Kunst Museum Winterthur: danh mục tranh Villa Flora"
+    url: https://kmw.ch/content/uploads/2024/01/Bienvenue_Villa-Flora_Werkliste-0323.pdf
+  - id: wiki
+    ten: "Wikipedia: Henri Manguin"
+    url: https://en.wikipedia.org/wiki/Henri_Manguin

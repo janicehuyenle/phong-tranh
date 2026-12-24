@@ -1,0 +1,26 @@
+ten: "Mihrdukht bắn tên qua chiếc nhẫn"
+tacGia: "Không rõ tác giả, xưởng vẽ của vua Akbar"
+nam: "khoảng 1570"
+truongPhai: mughal
+truongPhaiGanDung: [tieu-hoa-ba-tu, rajput]
+
+viSao:
+  - "Nhà cửa đầy hoa văn gạch men, học từ tranh Ba Tư."
+  - "Cây cối rậm, có khối và có bóng, thật hơn tranh Ba Tư."
+  - "Cảnh chật kín, người nào cũng đang làm một việc."
+luuY: "Đây là một trang trong Hamzanama, bộ truyện phiêu lưu vua Akbar đặt vẽ. Bộ này có khoảng 1.400 tranh, làm mất 15 năm. Tranh vẽ trên vải và cao gần 70 cm, to hơn hẳn tranh trong sách thường."
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/825583
+  tai: https://images.metmuseum.org/CRDImages/is/original/DP-28155-001.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: "Cô gái áo đỏ đứng trên lầu cao bên phải, giương cung. Bên trái là một ngọn tháp hồng, trên đỉnh có con chim vàng. Ở giữa là vườn cây rậm và một bể nước."
+
+nguon:
+  - id: hodgkin
+    ten: "Bộ sưu tập Howard Hodgkin: Mihrdukht aims her arrow at the ring"
+    url: https://howard-hodgkin.com/indian-collection/artwork/mihrdukht-aims-her-arrow-at-the-ring
+  - id: met
+    ten: "Dữ liệu mở của bảo tàng Met: Mihrdukht Aims her Arrow at the Ring"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/825583

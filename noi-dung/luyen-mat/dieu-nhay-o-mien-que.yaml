@@ -1,0 +1,29 @@
+ten: "Điệu nhảy ở miền quê"
+tacGia: "Giovanni Domenico Tiepolo"
+nam: "khoảng 1755"
+truongPhai: rococo
+truongPhaiGanDung: [baroque]
+
+viSao:
+  - "Đề tài là vui chơi: nhảy múa, hóa trang trong vườn."
+  - "Lụa bóng, váy xòe, màu sáng."
+  - "Cử chỉ điệu đà như trên sân khấu."
+luuY: "Mấy người mặc đồ lạ là nhân vật hài kịch Ý. Khán giả Venice thời ấy nhìn quần áo là biết ngay ai là ai."
+
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/437812
+  tai: https://images.metmuseum.org/CRDImages/ep/original/DT8976.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: "Đám đông trong vườn vây quanh một đôi đang nhảy. Chàng mặc đồ đỏ, nàng váy vàng óng. Phía sau có người đội mũ trắng cao, người trèo thang, một chú chó đốm đứng xem."
+
+nguon:
+  - id: mnac
+    ten: "Bảo tàng Quốc gia Nghệ thuật Catalunya: The Minuet, Giandomenico Tiepolo (một bức cùng đề tài)"
+    url: https://www.museunacional.cat/en/colleccio/minuet/giandomenico-tiepolo/064989-000
+  - id: wga
+    ten: "Web Gallery of Art: Giovanni Domenico Tiepolo, Carnival Scene (một bức cùng đề tài)"
+    url: https://www.wga.hu/html_m/t/tiepolo/giandome/1/minuet1.html
+  - id: met
+    ten: "Dữ liệu mở của bảo tàng Met: A Dance in the Country"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/437812

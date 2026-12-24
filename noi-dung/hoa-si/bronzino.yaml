@@ -1,0 +1,19 @@
+ten: Bronzino
+nam:
+  sinh: 1503
+  mat: 1572
+sinhTai: Florence, Ý
+tieuSu:
+  - loai: du-kien
+    chu: Tên thật là Agnolo di Cosimo. Ông là học trò và con nuôi của họa sĩ Pontormo. Ông vẽ cho triều đình nhà Medici gần như cả đời.
+    nguon: [wga]
+  - loai: du-kien
+    chu: Ông nổi tiếng nhất nhờ chân dung lạnh lùng, sang trọng. Ông cũng là nhà thơ.
+    nguon: [wga, national-gallery]
+nguon:
+  - id: wga
+    ten: "Web Gallery of Art: tiểu sử Bronzino"
+    url: https://www.wga.hu/bio_m/b/bronzino/biograph.html
+  - id: national-gallery
+    ten: "National Gallery, London: Bronzino"
+    url: https://www.nationalgallery.org.uk/artists/bronzino

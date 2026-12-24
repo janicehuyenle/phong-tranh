@@ -1,0 +1,11 @@
+ten: Họa sĩ ở Boscotrecase
+namChu: cuối thế kỷ 1 trước Công nguyên, không ghi tên
+voDanh: true
+tieuSu:
+  - loai: dien-giai
+    chu: Không ai biết tên những người vẽ tường ở biệt thự này. So nét vẽ, nhà nghiên cứu von Blanckenhagen đoán có một người thầy và ít nhất một học trò cùng làm.
+    nguon: [blanckenhagen]
+nguon:
+  - id: blanckenhagen
+    ten: "P. H. von Blanckenhagen và C. Alexander: The Paintings from Boscotrecase (1962), chương III"
+    url: https://www.noteaccess.com/Texts/Boscotrecase/3.htm

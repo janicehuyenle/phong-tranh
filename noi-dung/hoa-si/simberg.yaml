@@ -1,0 +1,16 @@
+ten: Hugo Simberg
+nam:
+  sinh: 1873
+  mat: 1917
+sinhTai: Hamina, Phần Lan
+tieuSu:
+  - loai: du-kien
+    chu: Họa sĩ Phần Lan, học với Akseli Gallen-Kallela. Ông hay vẽ thần chết, quỷ nhỏ và thiên thần trong cảnh đời thường.
+    nguon: [grigorash]
+  - loai: du-kien
+    chu: Mẹ ông mất năm 1897. Vài năm sau ông suy sụp và phải vào viện. Khỏi bệnh, ông vẽ Thiên thần bị thương, bức nổi tiếng nhất của mình.
+    nguon: [grigorash]
+nguon:
+  - id: grigorash
+    ten: "Grigorash: The Garden of Death by Hugo Simberg (Atlantis Press)"
+    url: https://www.atlantis-press.com/article/125923465.pdf

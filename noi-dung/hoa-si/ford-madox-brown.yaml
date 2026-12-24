@@ -1,0 +1,19 @@
+ten: Ford Madox Brown
+nam:
+  sinh: 1821
+  mat: 1893
+sinhTai: Calais, Pháp
+tieuSu:
+  - loai: du-kien
+    chu: Họa sĩ người Anh, thân với nhóm Tiền Raphael nhưng không vào nhóm. Ông vẽ rất kỹ và rất chậm. Bức "Công việc" mất cả chục năm mới xong.
+    nguon: [ford, victorian-web]
+nguon:
+  - id: ford
+    ten: "Ford Madox Hueffer: Ford Madox Brown, a Record of his Life and Work (1896)"
+    url: https://archive.org/details/fordmadoxbrownre00ford
+  - id: victorian-web
+    ten: "The Victorian Web: The Last of England"
+    url: https://www.victorianweb.org/painting/fmb/paintings/frauenhofer2.html
+  - id: wiki
+    ten: "Wikipedia: Ford Madox Brown"
+    url: https://en.wikipedia.org/wiki/Ford_Madox_Brown

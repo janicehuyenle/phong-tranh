@@ -1,0 +1,98 @@
+ten: Mäda Primavesi
+tenGoc: Mäda Primavesi
+ngonNguGoc: de
+hoaSi: klimt
+nam:
+  hienThi: 1912–1913
+  tu: 1912
+  den: 1913
+kichThuoc:
+  cao: 149.9
+  rong: 110.5
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Metropolitan, New York, Mỹ
+truongPhai: ly-khai
+kyThuat:
+  - but-phap-tu-do
+mauTuong: "#4a3350"
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/436819
+  tai: https://images.metmuseum.org/CRDImages/ep/original/DP243354.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Cô bé váy trắng đứng dạng chân, tay chống ra sau, nhìn thẳng. Tóc nâu dài cài nơ xanh. Nền trên màu tím rắc hoa, nền
+    dưới màu kem có chim, cá và cây cỏ.
+cauMoDau: Cô bé chín tuổi này đứng như thể đây là phòng của mình. Hãy nhìn hai bàn chân.
+quanSat:
+  - hoi: Dáng đứng của Mäda cho bạn thấy cô bé là người thế nào?
+    goiY: Nhìn chân, tay, rồi tới mắt.
+  - hoi: Tìm con cá và mấy con chim trên nền.
+    goiY: Nhìn phần nền màu kem, quanh chân cô bé.
+chiTiet:
+  - id: anh-mat
+    ten: Ánh mắt
+    x: 50
+    y: 10
+    phong: 4
+    loi: Cô bé nhìn thẳng vào bạn, không cười làm duyên. Gương mặt vẽ kỹ, còn xung quanh thì phóng khoáng.
+  - id: chiec-no
+    ten: Chiếc nơ xanh
+    x: 59.5
+    y: 8.5
+    phong: 6
+    loi: Chỉ là những nét trắng và xanh quẹt nhanh. Sơn dày tới mức thấy cả vệt cọ.
+  - id: day-hoa
+    ten: Dải hoa trên váy
+    x: 51
+    y: 32.5
+    phong: 3.5
+    loi: Hoa hồng, hoa vàng, hoa tím chạy ngang ngực áo. Chúng giống hoa trên nền, nên người và nền như dính vào nhau.
+  - id: doi-chan
+    ten: Đôi chân dạng ra
+    x: 52
+    y: 91
+    phong: 2
+    loi: Chân mở rộng, đứng vững như một cái tháp. Klimt thử nhiều dáng khác rồi mới chọn dáng này.
+  - id: con-ca
+    ten: Con cá
+    x: 11
+    y: 84
+    phong: 5
+    loi: Một con cá tím nằm trên nền kem. Nền này không ra sàn nhà cũng không ra vườn, như tranh trong đầu một đứa trẻ.
+cauChuyen:
+  - loai: du-kien
+    chu: Klimt vẽ rất nhiều phụ nữ, nhưng đây là chân dung lớn duy nhất ông vẽ một đứa trẻ. Lúc đó Mäda chín tuổi.
+    nguon: [getty]
+  - loai: du-kien
+    chu: Cha cô bé là chủ ngân hàng Otto Primavesi, mẹ là diễn viên Eugenia. Hai người góp tiền cho Xưởng Vienna, nơi làm đồ dùng đẹp theo lối mới.
+    nguon: [getty, victorian-web]
+  - loai: du-kien
+    chu: Ông phác nhiều dáng khác nhau, có lúc cho cô bé ngồi ghế cao đung đưa chân. Cuối cùng ông chọn dáng đứng thẳng này.
+    nguon: [getty]
+yNghia:
+  - loai: dien-giai
+    chu: Bảo tàng Getty gọi dáng này là một cuộc đối mặt không khoan nhượng. Cô bé chiếm trọn bức tranh, không e dè như người ta vẫn chờ ở một bé gái.
+    nguon: [getty]
+  - loai: dien-giai
+    chu: Không còn vàng lá như thời Nụ hôn. Klimt đã sang Paris và chú ý tới Matisse. Nền tranh giờ là màu tươi, nét cọ mở, hợp với một đứa trẻ chín tuổi.
+    nguon: [getty, victorian-web]
+kyThuatTrongTranh:
+  but-phap-tu-do: Nhìn gần chiếc váy trắng. Nó là hàng trăm vệt trắng, xám, tím và xanh nhạt. Lùi xa mới thành những lớp vải bồng.
+kyThuatGanDung:
+  - net-co-roi
+  - impasto
+cauHoiNhanh:
+  hoi: Điều gì khiến bức này đặc biệt trong tranh Klimt?
+  dung: Là chân dung lớn duy nhất ông vẽ một đứa trẻ
+  sai:
+    - Là bức đầu tiên ông dùng vàng lá
+    - Là chân dung tự họa của ông
+    - Là bức nhỏ nhất ông từng vẽ
+  giaiThich: Klimt nổi tiếng vì chân dung phụ nữ. Mäda là đứa trẻ duy nhất ông vẽ ở cỡ lớn như vậy.
+nguon:
+  - id: getty
+    ten: "Bảo tàng Getty: Gustav Klimt, The Magic of Line, The Late Work"
+    url: https://www.getty.edu/art/exhibitions/klimt/late_work.html
+  - id: victorian-web
+    ten: "The Victorian Web: Mäda Primavesi (trích lời bảo tàng Met)"
+    url: https://victorianweb.org/decadence/painting/klimt/paintings/8.html

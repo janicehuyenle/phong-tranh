@@ -1,0 +1,110 @@
+ten: Giấc ngủ bị quấy
+tenGoc: The Interrupted Sleep
+ngonNguGoc: en
+hoaSi: boucher
+nam:
+  hienThi: "1750"
+  tu: 1750
+  den: 1750
+kichThuoc:
+  cao: 81.9
+  rong: 75.2
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Metropolitan, New York, Mỹ
+truongPhai: rococo
+kyThuat:
+  - but-phap-tu-do
+mauTuong: "#26352f"
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/435738
+  tai: https://images.metmuseum.org/CRDImages/ep/original/DP-414-001.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Cô gái chăn cừu mặc váy lụa ngủ gục bên bụi cây. Một chàng trai khăn đỏ đứng sau, đưa cọng rơm tới gần má cô. Bên phải
+    có chó, đàn cừu và giỏ hoa. Trong bóng tối bốn góc còn thấy viền hình bầu dục.
+cauMoDau: Một trò đùa sắp xảy ra. Tìm vật nhỏ nhất trong tranh gây ra nó.
+quanSat:
+  - hoi: Chàng trai cầm gì trong tay?
+    goiY: Nhìn rất gần, ngay cạnh má cô gái.
+  - hoi: Cô gái này có giống người chăn cừu thật không?
+    goiY: Nhìn váy lụa, hoa cài tóc và bàn chân sạch.
+chiTiet:
+  - id: cong-rom
+    ten: Cọng rơm
+    x: 32
+    y: 54
+    phong: 6
+    loi: Chàng sắp cù vào má cô bằng một cọng rơm mảnh. Cả câu chuyện nằm ở đây, chỉ bằng một nét sơn.
+  - id: co-gai-ngu
+    ten: Cô gái ngủ
+    x: 26.5
+    y: 56
+    phong: 3.5
+    loi: Má hồng, hoa cài tóc, áo lụa bóng. Boucher vẽ một giấc mơ về đồng quê, không vẽ người chăn cừu có thật.
+  - id: con-cho
+    ten: Con chó
+    x: 83
+    y: 80
+    phong: 4
+    loi: Nó ngoái lại nhìn mà không sủa. Kẻ canh cừu cũng mặc cho trò đùa diễn ra.
+  - id: gio-hoa
+    ten: Giỏ hoa
+    x: 62.5
+    y: 64
+    phong: 4.5
+    loi: Mỗi bông hoa chỉ là vài nét cọ nhanh. Hồng, xanh nhạt, kem là những màu hay gặp của Rococo.
+  - id: chu-ky
+    ten: Chữ ký trên gỗ
+    x: 5
+    y: 42
+    phong: 6
+    loi: Boucher ký tên lên mảng gỗ tối ở mép trái. Phải phóng to mới đọc được.
+chiTietTrangChinh: co-gai-ngu
+cauChuyen:
+  - loai: du-kien
+    chu: Tranh có một bức đi đôi tên là "Lá thư tình". Cả hai vẽ cho bà de Pompadour, người tình của vua Louis XV và là người bảo trợ lớn của Boucher.
+    nguon: [national-gallery]
+  - loai: du-kien
+    chu: Chúng được treo phía trên cửa ở lâu đài Bellevue. Lâu đài nhỏ này xây năm 1750 để bà và nhà vua gặp nhau riêng tư.
+    nguon: [national-gallery]
+  - loai: du-kien
+    chu: Cảnh này được ưa thích tới mức gần mười năm sau, có người chép lại lên một chiếc hộp vàng đựng thuốc lá bột.
+    nguon: [wallace]
+yNghia:
+  - loai: dien-giai
+    chu: Boucher không quan tâm tới đời sống làng quê thật. Cô chăn cừu của ông là một hình ảnh lý tưởng, để người giàu mơ về một cuộc sống nhẹ nhàng.
+    nguon: [wga-thu]
+  - loai: dien-giai
+    chu: Cuối đời, Boucher bị nhà văn Diderot chê là giả tạo. Ông thì đùa rằng thiên nhiên "quá xanh và thiếu sáng". Bức này cho thấy ông thích sân khấu hơn đời thật.
+    nguon: [wga-tieu-su]
+kyThuatTrongTranh:
+  but-phap-tu-do: Nhìn giỏ hoa và lông chó. Nét cọ ngắn, nhanh, lùi ra xa mới thành cánh hoa và lông mượt.
+kyThuatGanDung:
+  - men-son-dau
+  - phoi-canh-khong-khi
+  - net-co-roi
+  - chiaroscuro
+cauHoiNhanh:
+  hoi: Bức tranh này ban đầu được làm để treo ở đâu?
+  dung: Trên cửa, trong lâu đài của bà de Pompadour
+  sai:
+    - Trong một nhà thờ ở Paris
+    - Trong nhà một người chăn cừu
+    - Ngoài cổng chợ
+  giaiThich: Tranh Rococo hay làm cho phòng riêng của giới quý tộc. Đề tài vì thế cũng nhẹ nhàng, tình tứ.
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: xưởng Boucher, The Billet-Doux"
+    url: https://www.nationalgallery.org.uk/paintings/studio-of-francois-boucher-the-billet-doux
+  - id: wga
+    ten: "Web Gallery of Art: Boucher, The Interrupted Sleep"
+    url: https://www.wga.hu/html_m/b/boucher/2/i_sleep.html
+  - id: wga-thu
+    ten: "Web Gallery of Art: Boucher, The Love Letter"
+    url: https://www.wga.hu/html_m/b/boucher/2/i_letter.html
+  - id: wga-tieu-su
+    ten: "Web Gallery of Art: tiểu sử François Boucher"
+    url: https://www.wga.hu/bio_m/b/boucher/biograph.html
+  - id: wallace
+    ten: "Wallace Collection, London: hộp đựng thuốc lá bột 1759–1760"
+    url: https://wallacelive.wallacecollection.org/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=64167&viewType=detailView

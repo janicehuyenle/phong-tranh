@@ -1,0 +1,28 @@
+haiBen:
+  - mughal
+  - rajput
+tranh:
+  - vua-jahangir-va-vi-thanh-sufi
+  - krishna-nang-nui
+viSaoNham: "Cùng ở Ấn Độ, cùng thời, cùng khổ nhỏ và cùng thứ màu lì trên giấy. Họa sĩ hai bên còn học lẫn nhau."
+
+tieuChi:
+  - ten: Đề tài hay gặp
+    trai: Vua, triều đình, sự kiện có thật
+    phai: Thần Krishna, thơ, chuyện tình
+  - ten: Gương mặt
+    trai: Chân dung, nhận ra được từng người
+    phai: Một kiểu mặt đẹp chung cho mọi người
+  - ten: Màu
+    trai: Tả khối, tả bóng, chuyển màu êm
+    phai: Mảng phẳng, tươi và mạnh
+
+meo: "Hỏi: tranh muốn tả một người có thật hay kể chuyện thần linh? Người có thật thì nghĩ tới Mughal. Thần Krishna thì nghĩ tới Rajput."
+
+nguon:
+  - id: coomaraswamy
+    ten: "Ananda Coomaraswamy: Rajput Painting (1916)"
+    url: https://archive.org/details/rajputpaintingbe01coom
+  - id: cleveland
+    ten: "Bảo tàng Nghệ thuật Cleveland: Krishna Lifting Mount Govardhan"
+    url: https://clevelandart.org/art/2001.45

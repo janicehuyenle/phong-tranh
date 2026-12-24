@@ -1,0 +1,101 @@
+ten: Lần cuối nhìn nước Anh
+tenGoc: The Last of England
+ngonNguGoc: en
+hoaSi: ford-madox-brown
+nam:
+  hienThi: "1855"
+  tu: 1852
+  den: 1855
+kichThuoc:
+  cao: 82.5
+  rong: 75
+chatLieu: Sơn dầu trên gỗ
+noiTrungBay: Bảo tàng và Phòng tranh Birmingham, Anh
+truongPhai: tien-raphael
+kyThuat:
+  - men-son-dau
+mauTuong: "#3a2a24"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_The_Last_of_England_-_Google_Art_Project.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Ford_Madox_Brown_-_The_Last_of_England_-_Google_Art_Project.jpg/3840px-Ford_Madox_Brown_-_The_Last_of_England_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tranh gần tròn. Một đôi vợ chồng ngồi sát nhau trên thuyền, dưới chiếc ô đen, gió thổi dải khăn hồng bay ngang. Người
+    chồng cau có, người vợ nhìn thẳng. Phía sau chen chúc người di cư, xa xa là vách đá trắng nước Anh.
+cauMoDau: Trong tranh có một em bé gần như bị giấu kín. Thử tìm bàn tay nhỏ xíu của em.
+quanSat:
+  - hoi: Có mấy bàn tay đang nắm nhau?
+    goiY: Nhìn hai chỗ, một ở giữa áo choàng xám, một ở phía dưới bên trái.
+  - hoi: Hai vợ chồng có ngoái lại nhìn quê nhà không?
+    goiY: Tìm vách đá trắng, rồi xem mắt họ hướng về đâu.
+chiTiet:
+  - id: tay-em-be
+    ten: Bàn tay em bé
+    x: 67
+    y: 52
+    phong: 6
+    loi: Người mẹ nắm mấy ngón tay bé xíu thò ra dưới áo choàng. Cả em bé chỉ hiện ra ở chỗ này.
+  - id: hai-guong-mat
+    ten: Hai gương mặt
+    x: 53
+    y: 30
+    phong: 2.5
+    loi: Người chồng cay đắng, người vợ buồn mà bình tĩnh hơn. Họa sĩ lấy chính mình và vợ là Emma làm mẫu.
+  - id: hai-ban-tay
+    ten: Hai bàn tay vợ chồng
+    x: 40
+    y: 74
+    phong: 4.5
+    loi: Tay cô đeo găng đen, tay anh để trần, tím lại vì lạnh. Họa sĩ cố ý vẽ da người vào những ngày rét.
+  - id: bap-cai
+    ten: Bắp cải treo quanh thuyền
+    x: 72
+    y: 91
+    phong: 3.5
+    loi: Rau dự trữ cho chuyến đi. Người rành đi biển nhìn là biết chuyến này rất dài.
+  - id: nguoi-chui-rua
+    ten: Người giơ nắm đấm
+    x: 17
+    y: 17
+    phong: 4.5
+    loi: Anh ta chửi rủa quê hương vì mình thất bại. Bên cạnh là ông bạn say rượu gật gù tán thành.
+cauChuyen:
+  - loai: du-kien
+    chu: Năm 1852, bạn của họa sĩ là nhà điêu khắc Thomas Woolner bỏ sang Úc tìm vàng. Brown bắt đầu bức tranh trong năm đó, đúng lúc người Anh di cư đông nhất.
+    nguon: [victorian-web, ford]
+  - loai: du-kien
+    chu: Ông vẽ phần lớn ngoài trời, chọn những hôm xám xịt, để có đúng thứ ánh sáng trên biển ngày âm u. Vì phải đợi thời tiết nên tranh mất ba năm mới xong.
+    nguon: [ford]
+  - loai: du-kien
+    chu: Brown vẽ theo lối Tiền Raphael và thân với nhóm này, nhưng chưa bao giờ là thành viên.
+    nguon: [victorian-web, csmonitor]
+yNghia:
+  - loai: dien-giai
+    chu: Brown viết rằng ông cố ý chọn một đôi vợ chồng có học, vì họ hiểu rõ mình đang mất gì. Người chồng nghiền ngẫm hy vọng đã vỡ. Người vợ đỡ hơn, vì những người cô yêu đang đi cùng cô.
+    nguon: [ford]
+  - loai: dien-giai
+    chu: Khung tranh gần tròn, chiếc ô, vòng tay, tất cả ôm lấy ba người. Bên ngoài là gió lạnh và biển. Gia đình trở thành quê hương duy nhất còn lại.
+    nguon: [csmonitor, ford]
+kyThuatTrongTranh:
+  men-son-dau: Nhìn dải khăn hồng và giọt nước trên ô. Màu trong và rực, mặt sơn nhẵn, từng sợi len trên áo choàng cũng đếm được.
+kyThuatGanDung:
+  - chiaroscuro
+  - impasto
+cauHoiNhanh:
+  hoi: Những bắp cải treo quanh thuyền cho biết điều gì?
+  dung: Chuyến đi sẽ rất dài
+  sai:
+    - Đây là thuyền chở rau ra chợ
+    - Thuyền sắp cập bến
+    - Hai vợ chồng là nông dân
+  giaiThich: Chính họa sĩ giải thích như vậy. Rau là đồ ăn dự trữ cho nhiều tuần trên biển.
+nguon:
+  - id: ford
+    ten: "Ford Madox Hueffer: Ford Madox Brown, a Record of his Life and Work (1896), trích lời họa sĩ năm 1865"
+    url: https://archive.org/details/fordmadoxbrownre00ford
+  - id: victorian-web
+    ten: "The Victorian Web: The Last of England (Erin Frauenhofer, Đại học Brown)"
+    url: https://www.victorianweb.org/painting/fmb/paintings/frauenhofer2.html
+  - id: csmonitor
+    ten: "The Christian Science Monitor (1981): bài về The Last of England"
+    url: https://www.csmonitor.com/1981/0616/061608.html

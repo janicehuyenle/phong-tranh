@@ -1,0 +1,14 @@
+ten: Họa sĩ xứ Kangra
+namChu: thế kỷ 18, không ghi tên
+voDanh: true
+tieuSu:
+  - loai: du-kien
+    chu: Kangra là một vương quốc nhỏ dưới chân dãy Himalaya, miền bắc Ấn Độ. Tranh thường không ghi tên người vẽ. Họa sĩ làm việc cho các ông vua Rajput của vùng này.
+    nguon: [cleveland, met]
+nguon:
+  - id: cleveland
+    ten: "Bảo tàng Nghệ thuật Cleveland: Krishna Lifting Mount Govardhan"
+    url: https://clevelandart.org/art/2001.45
+  - id: met
+    ten: "Enfilade, đăng thông cáo của bảo tàng Met: Divine Pleasures, Painting from India's Rajput Courts"
+    url: https://enfilade18thc.com/2016/06/24/exhibition-divine-pleasures-painting-from-indias-rajput-courts/
