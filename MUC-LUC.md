@@ -1,0 +1,29 @@
+# Mục lục các session
+
+Mỗi session một dòng, cũ ở trên, mới ở dưới. Ngày là ngày bắt đầu. Xem chi tiết một commit: `git show <mã>`.
+Trạng thái hiện tại và việc còn lại nằm ở [TIEN-DO.md](TIEN-DO.md).
+
+| Ngày | Tên session | Đã làm gì | Commit |
+|---|---|---|---|
+| 22/12/2026 | Phòng tranh: ứng dụng học tranh | Dựng app giai đoạn 1–4, viết đợt 1 và đợt 2, tạo TIEN-DO.md | 39e0e7e, 4b15443, 5dca71f, e82740f, bfd5269, 14ee88a, 33fe95f, 507094e |
+| 22/12/2026 | TIEN-DO.md đợt 3 | Soạn danh sách đợt 3, được duyệt | 82ac97c, 8bfbe9a |
+| 22/12/2026 | Viết 10 bài và 18 tranh luyện mắt đợt 3 | Viết đợt 3, đưa lên mạng | d9d9523, bf3dadc |
+| 22/12/2026 | Đề xuất đợt 4: bài học và tranh | Soạn danh sách đợt 4, được duyệt | e1b8cc9, b4e0104 |
+| 23/12/2026 | Đợt 4: 10 bài học và 14 tranh luyện mắt | Viết đợt 4 | 58af3b6, fcaf66e |
+| 23/12/2026 | TIEN-DO.md review và deploy | Đưa đợt 4 lên mạng | 3946627 |
+| 23/12/2026 | Kiểm chứng TIEN-DO.md | Kiểm chứng 13 đoạn "cần kiểm tra", sửa 5 đoạn, đưa lên mạng | 191b846, 60a2742 |
+| 23/12/2026 | Đề xuất nội dung tiếp theo | Soạn danh sách đợt 5, được duyệt | 6e8fb40 |
+| 23/12/2026 | Đợt 5: Gothic và Kiểu cách | Viết đợt 5 | f29a413 |
+| 23/12/2026 | TIEN-DO.md deployment | Đưa đợt 5 lên mạng; soạn danh sách đợt 6, được duyệt | be956ff, 307d915 |
+| 23/12/2026 | Viết bài đợt 6 | Viết đợt 6, đưa lên mạng; trang chính mới "Đêm ở bảo tàng" có câu đố | 88a18b0, c239f3a, 8cdd0ab, d32bd2c |
+| 23/12/2026 | Ôn tập: đa dạng câu hỏi và gợi ý game | Thêm kiểu câu hỏi ôn tập, đưa lên mạng; trò Thám tử tranh | fd0622a, 51031ed, b8f684f |
+| 23/12/2026 | Trò Ghép đôi | Trò Ghép đôi và trò Tìm trong tranh | d58d0df, 2465f93, f5303a5 |
+| 23/12/2026 | Danh sách đợt 7 chưa viết bài | Soạn danh sách đợt 7, được duyệt | 5592b37 |
+| 23/12/2026 | Bài học và tranh luyện mắt đợt 7 | Viết đợt 7; soạn danh sách đợt 8, được duyệt | 9bfdf80, f721533 |
+| 23/12/2026 | Bài học và tranh luyện mắt đợt 8 | Viết đợt 8; làm lại giao diện Khám phá | c5ce50e, 42a093f |
+| 23/12/2026 | Đưa Khám phá và trò chơi lên mạng | Đưa Khám phá mới, đợt 7, đợt 8 và ba trò chơi lên mạng; trò Dòng thời gian | 7d05191, dcbccdf, 0b01e9b |
+| 23/12/2026 | Làm lại trang Của tôi: hành lang bảo tàng | Trang Của tôi thành mảng tường; ôn tập và trò chơi đổi sang nền đen vàng; đưa lên mạng | c772dbb, 0de8e74, 39c4e57, 211264a, f5353ec, 4bfd8b3 |
+| 23/12/2026 | Danh sách tranh đợt 9 | Soạn danh sách đợt 9 | 1bdca4f |
+| 23/12/2026 | Viết bài đợt 9 | Viết đợt 9; thay nguồn Wikipedia ở đoạn diễn giải của đợt 9 và 10 bài cũ đầu tiên | 861932f, aea95ae, 2de7b3a |
+| 24/12/2026 | Nguồn uy tín cho 10 bài tiếp theo | Thêm nguồn uy tín cho 10 bài cũ (từ Las Meninas); đang làm 10 bài nữa (từ Vườn mận ở Kameido) | 169a3d5, phần sau chưa commit |
+| 24/12/2026 | MUC-LUC.md và CLAUDE.md setup | Tạo mục lục session, ghi lại các session cũ, thêm quy định vào CLAUDE.md | 6d509bf |
