@@ -104,7 +104,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Đợt 9: đã viết xong, chờ chủ dự án đồng ý rồi đưa lên mạng.
 3. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
-4. Đợt 10: chưa soạn danh sách.
+4. Đợt 10: đã soạn danh sách ngày 24/12/2026, chờ chủ dự án duyệt (xem mục "Danh sách đợt 10").
 
 ### Trường phái còn ít tranh luyện mắt
 
@@ -194,6 +194,48 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 - Người đẹp (Miindo): 820 × 1996 (luyện mắt)
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt. Phú Xuân sơn cư (3000 × 880, thấp) và Cầu thang vàng (quét từ sách in, phóng to thấy hạt mực) cũng vậy.
+
+## Danh sách đợt 10, CHỜ DUYỆT
+
+Soạn ngày 24/12/2026, chưa viết bài nào. Năm và tác giả lấy theo trang ảnh, khi viết phải kiểm lại bằng nguồn. Không thêm trường phái hay kỹ thuật mới.
+
+### Bài học (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Cỡ ảnh | Giấy phép |
+|---|---|---|---|---|---|---|---|
+| 1 | Trận chiến của Alexander | Nghệ nhân khảm ở Pompeii | khoảng 100 trước Công nguyên | La Mã cổ đại | [Commons](https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg) | 3562 × 2133 | Public domain |
+| 2 | Chúa Kitô ở Sinai | Không rõ tác giả | thế kỷ 6 | Byzantine và tranh thánh | [Commons](https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg) | 2023 × 3774 | Public domain |
+| 3 | Bồ Đề Đạt Ma | Hakuin Ekaku | thế kỷ 18 | Thủy mặc Nhật Bản | [Commons](https://commons.wikimedia.org/wiki/File:Hakuin_Ekaku_-_Bodhidharma_%28Daruma%29.jpg) | 3842 × 6566 | Public domain |
+| 4 | Đôi tình nhân | Riza-yi Abbasi | 1630 | Tiểu họa Ba Tư | [The Met](https://www.metmuseum.org/art/collection/search/451023) | 4012 × 6088 (bản Commons) | CC0 |
+| 5 | Bình hoa | Rachel Ruysch | 1698 | Hoàng kim Hà Lan | [Commons](https://commons.wikimedia.org/wiki/File:Still_Life_with_Bouquet_of_Flowers_%28SM_540%29.png) | 3741 × 4947 | Public domain (Bảo tàng Städel) |
+| 6 | Đêm ở Yoshiwara | Katsushika Ōi | trước 1860 | Ukiyo-e | [Commons](https://commons.wikimedia.org/wiki/File:Yoshiwara_K%C5%8Dshisakinozu.jpg) | 4096 × 2726 | Public domain |
+| 7 | Chân dung mẹ họa sĩ | James McNeill Whistler | 1871 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg) | 5897 × 5247 | Public domain |
+| 8 | Hiện hình | Gustave Moreau | 1876–1877 (bản Harvard) | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Gustave_Moreau_-_l%27Apparition.jpg) | 4060 × 4845 | Public domain |
+| 9 | Big Ben | André Derain | 1906 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Big_Ben,_par_Andr%C3%A9_Derain.webp) | 2956 × 2400 | Public domain |
+| 10 | Tự họa trong áo lính | Ernst Ludwig Kirchner | 1915 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg) | 2400 × 2775 | Public domain |
+
+### Tranh luyện mắt (9 bức)
+
+Mỗi bức thêm cho một trường phái đang chỉ có 4 bức.
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Cỡ ảnh | Giấy phép |
+|---|---|---|---|---|---|---|---|
+| 1 | Khu vườn ở biệt thự Livia | Không rõ tác giả | cuối thế kỷ 1 trước Công nguyên | La Mã cổ đại | [Commons](https://commons.wikimedia.org/wiki/File:Villa_of_Livia_-_Garden_fresco_005.jpg) | 11309 × 6525, phải cắt bỏ trần và lan can | CC0 |
+| 2 | Đức Mẹ trong vườn hồng | Stefan Lochner | khoảng 1440–1442 | Gothic | [Commons](https://commons.wikimedia.org/wiki/File:Stefan_Lochner_Madonna_im_Rosenhag.jpg) | 1805 × 2232 | Public domain |
+| 3 | Xây lâu đài Khavarnaq | Kamal ud-Din Behzad | khoảng 1494–1495 | Tiểu họa Ba Tư | [Commons](https://commons.wikimedia.org/wiki/File:Kamal-ud-din_Bihzad_-_Construction_of_the_fort_of_Kharnaq.jpg) | 3676 × 4906 | Public domain |
+| 4 | Cây hồng | Sakai Hōitsu | 1816 | Rinpa | [The Met](https://www.metmuseum.org/art/collection/search/45392) | chưa đo | CC0 |
+| 5 | Tình tháng Tư | Arthur Hughes | 1855–1856 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:Arthur_Hughes_-_April_Love_-_Google_Art_Project.jpg) | 4284 × 7620 | Public domain |
+| 6 | Đôi mắt nhắm | Odilon Redon | 1890 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Closed_Eyes_-_Google_Art_Project.jpg) | 3822 × 4723 | Public domain |
+| 7 | Ngày 14 tháng 7 | Albert Marquet | 1906 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Fourteenth_of_July_Albert_Marquet_%281906%29.jpg) | 1024 × 1272, nhỏ | Public domain |
+| 8 | Chân dung Alexander Sacharoff | Alexej von Jawlensky | 1909 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Jawlensky_Sakharoff.jpg) | 3828 × 4004 | Public domain |
+| 9 | Thiên nga số 17 | Hilma af Klint | 1915 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:Hilma_af_Klint,_1915,_Svanen,_No._17.jpg) | 3307 × 3283 | Public domain |
+
+### Cần nhớ
+
+- Hiện hình: nàng Salome gần như khỏa thân, có đầu người bị chém. Tự họa trong áo lính: có người mẫu khỏa thân và bàn tay cụt. Đêm ở Yoshiwara: cảnh khu lầu xanh, không hở hang.
+- Dự phòng: Senecio (Klee, xem đợt 8), Cơn giông (Giorgione, xem đợt 9).
+- Đã loại: Cầu Charing Cross (Derain, [Commons](https://commons.wikimedia.org/wiki/File:Charing_Cross_Bridge_by_Andre_Derain_(52259664204).jpg)) và Londres, Westminster (Derain), vì ảnh chụp là CC BY-SA; Lý ngư vọng nguyệt, vì ảnh tìm được chỉ 500 × 992.
+- Trận chiến của Alexander: người chụp ghi thêm CC BY-SA 3.0 cho nơi không công nhận ảnh chụp tác phẩm phẳng là phạm vi công cộng.
 
 ## Thay đổi so với danh sách đợt 9 đã duyệt
 
