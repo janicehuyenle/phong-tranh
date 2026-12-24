@@ -28,3 +28,4 @@ Trạng thái hiện tại và việc còn lại nằm ở [TIEN-DO.md](TIEN-DO.
 | 24/12/2026 | Nguồn uy tín cho 10 bài tiếp theo | Thêm nguồn uy tín cho 10 bài cũ (từ Las Meninas), 10 bài từ Vườn mận ở Kameido và 10 bài từ Judith I | 169a3d5, f0571f3, c3b4980 |
 | 24/12/2026 | MUC-LUC.md và CLAUDE.md setup | Tạo mục lục session, ghi lại các session cũ, thêm quy định vào CLAUDE.md | 6d509bf |
 | 24/12/2026 | Nguồn uy tín cho 10 bài, từ Lư Sơn cao | Thêm nguồn uy tín cho đoạn diễn giải của 10 bài cũ (từ Lư Sơn cao tới Chúng ta từ đâu đến), 21 đoạn | 1e17bb8 |
+| 24/12/2026 | Nguồn uy tín cho 10 bài, từ Hoàng hậu Theodora | Thêm nguồn uy tín cho đoạn diễn giải của 10 bài cũ (từ Hoàng hậu Theodora tới Sóng dữ), 22 đoạn | dc357e7 |
