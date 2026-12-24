@@ -25,5 +25,5 @@ Trạng thái hiện tại và việc còn lại nằm ở [TIEN-DO.md](TIEN-DO.
 | 23/12/2026 | Làm lại trang Của tôi: hành lang bảo tàng | Trang Của tôi thành mảng tường; ôn tập và trò chơi đổi sang nền đen vàng; đưa lên mạng | c772dbb, 0de8e74, 39c4e57, 211264a, f5353ec, 4bfd8b3 |
 | 23/12/2026 | Danh sách tranh đợt 9 | Soạn danh sách đợt 9 | 1bdca4f |
 | 23/12/2026 | Viết bài đợt 9 | Viết đợt 9; thay nguồn Wikipedia ở đoạn diễn giải của đợt 9 và 10 bài cũ đầu tiên | 861932f, aea95ae, 2de7b3a |
-| 24/12/2026 | Nguồn uy tín cho 10 bài tiếp theo | Thêm nguồn uy tín cho 10 bài cũ (từ Las Meninas) và 10 bài nữa (từ Vườn mận ở Kameido) | 169a3d5, f0571f3 |
+| 24/12/2026 | Nguồn uy tín cho 10 bài tiếp theo | Thêm nguồn uy tín cho 10 bài cũ (từ Las Meninas), 10 bài từ Vườn mận ở Kameido và 10 bài từ Judith I | 169a3d5, f0571f3, c3b4980 |
 | 24/12/2026 | MUC-LUC.md và CLAUDE.md setup | Tạo mục lục session, ghi lại các session cũ, thêm quy định vào CLAUDE.md | 6d509bf |
