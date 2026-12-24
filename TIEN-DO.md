@@ -13,7 +13,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, chủ dự án đồng ý, đã đưa lên mạng ngày 24/12/2026.
 - Đợt 10: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày, kèm phần nguồn mới của bài cũ.
 - Đợt 11: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày.
-- Đợt 12, phần Thái Lan: đã viết xong 4 bài học và 4 tranh luyện mắt ngày 24/12/2026, đã commit trên máy, chưa lên mạng, chờ chủ dự án thử.
+- Đợt 12, phần Thái Lan: đã viết xong 4 bài học và 4 tranh luyện mắt ngày 24/12/2026, đã commit trên máy; chờ đủ cả đợt mới lên mạng.
 - App có 124 bài học, 160 tranh luyện mắt, 31 trường phái, 23 kỹ thuật và 30 cặp so sánh (tính cả phần Thái Lan của đợt 12).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -107,7 +107,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
-4. Đợt 12: phần Thái Lan đã viết xong, chủ dự án thử, đồng ý thì đưa lên mạng. Còn phải soạn danh sách 6 bài học và khoảng 4 tranh luyện mắt khác, không lấy tranh Ấn Độ, gửi chủ dự án duyệt.
+4. Đợt 12: phần Thái Lan đã viết xong. Danh sách 6 bài học và 4 tranh luyện mắt của các nước khác đang chờ duyệt; duyệt xong thì viết, rồi đưa cả đợt lên mạng một lần khi chủ dự án đồng ý.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -200,6 +200,34 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 - Ngày 14 tháng 7: 1024 × 1272 (luyện mắt)
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt. Phú Xuân sơn cư (3000 × 880, thấp) và Cầu thang vàng (quét từ sách in, phóng to thấy hạt mực) cũng vậy.
+
+## Danh sách đợt 12, phần các nước khác, CHỜ DUYỆT
+
+Soạn ngày 24/12/2026. Chủ dự án muốn chờ đủ cả đợt 12 rồi mới đưa lên mạng một lần, nên phần Thái Lan cũng chưa lên. Không có tranh Ấn Độ. Đều thuộc trường phái đã có trong app. Chưa viết bài nào.
+
+### 6 bài học
+
+| # | Tranh | Tác giả | Năm | Trường phái đề nghị | Ảnh (Public domain) | Nguồn đã mở thử |
+|---|---|---|---|---|---|---|
+| 1 | Bắt giữ hoàng thân Diponegoro | Raden Saleh, Indonesia | 1857 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Raden_Saleh_-_Diponegoro_arrest.jpg), 5255 × 3307 | National Gallery Singapore (bài của Elly Kent); W. Kraus, tạp chí Archipel 69 (2005), toàn văn trên Persée |
+| 2 | Người huấn luyện rùa | Osman Hamdi Bey, Thổ Nhĩ Kỳ | 1906 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg), 9492 × 17758 | Encyclopedia of Romantic Nationalism (Đại học Amsterdam); DailyArt Magazine |
+| 3 | Thung lũng Mexico nhìn từ dãy Santa Isabel | José María Velasco, Mexico | 1875 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg), 8856 × 6081 | National Gallery London (trang triển lãm 2025 và thông cáo báo chí) |
+| 4 | Bụi nhảy múa trong nắng | Vilhelm Hammershøi, Đan Mạch | 1900 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Hammersh%C3%B8i_Dust_motes_dancing.jpg), 1609 × 1890 | Kho Hammershøi của bảo tàng SMK; cần thêm nguồn về ý nghĩa |
+| 5 | Điệu nhảy đêm hạ chí | Anders Zorn, Thụy Điển | 1897 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Midsommardans.jpg), 2603 × 3547 | Nationalmuseum Stockholm: trang chỉ đọc được tên tranh, cần thêm nguồn |
+| 6 | Bên hồ | Kuroda Seiki, Nhật Bản | 1897 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Kuroda-seiki-kohan00-6-1b.jpeg), 3945 × 3230 | The Eclectic Light Company; trang Tobunken không mở được, cần thêm nguồn bảo tàng |
+
+### 4 tranh luyện mắt
+
+| # | Tranh | Tác giả | Năm | Trường phái đề nghị | Ảnh (Public domain) | Nguồn đã mở thử |
+|---|---|---|---|---|---|---|
+| A | Người chơi đàn (O Violeiro) | José Ferraz de Almeida Júnior, Brazil | 1899 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_The_Guitar_Player_-_Google_Art_Project.jpg), 4161 × 3420 | R. Naves, tạp chí Novos Estudos (SciELO) |
+| B | U sầu (Melancholia) | Jacek Malczewski, Ba Lan | 1890–1894 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Malczewski_Jacek_Melancholia.jpg), 2362 × 1368 | Bảo tàng Quốc gia Poznań |
+| C | Cây cầu (Ponte) | Amadeo de Souza-Cardoso, Bồ Đào Nha | khoảng 1914 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Amadeo_de_Souza_Cardoso_-_Untitled_%28Ponte%29_-_Google_Art_Project.jpg), 4173 × 3404 | Bảo tàng Gulbenkian: chưa tìm ra trang của đúng bức này |
+| D | Cây tuyết tùng cô đơn | Tivadar Csontváry Kosztka, Hungary | 1907 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:The_Lonely_Cedar.jpg), 3162 × 2519, phải cắt khung | MaNDA (kho số hóa Hungary); trường phái mới thấy ghi ở Wikipedia, cần nguồn tốt hơn |
+
+- Dự phòng: Tơ trời mùa thu (Józef Chełmoński, Ba Lan, 1875), Đêm trăng trên sông Dnieper (Arkhip Kuindzhi, 1880, ảnh rất tối).
+- Đã loại: Những kỵ sĩ (Souza-Cardoso), vì ảnh trên Commons là hình chữ nhật còn tranh ở Pompidou là 100 × 100 cm, tức ảnh bị cắt; Đời sống Paris (Juan Luna, Philippines), vì ảnh chỉ 1002 × 706; Spoliarium (Juan Luna), vì cảnh xác đấu sĩ và ảnh tối.
+- Không đọc tự động được: Smarthistory, culture.pl, Bảo tàng Thyssen, Evrensel.
 
 ## Thay đổi so với danh sách tranh Thái Lan đợt 12 đã duyệt
 
