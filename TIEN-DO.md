@@ -107,7 +107,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
-4. Đợt 13: soạn danh sách 10 bài cho chủ dự án duyệt. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
+4. Đợt 13: đã soạn danh sách 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, đang chờ chủ dự án duyệt (xem mục bên dưới). Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -200,6 +200,46 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 - Ngày 14 tháng 7: 1024 × 1272 (luyện mắt)
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt. Phú Xuân sơn cư (3000 × 880, thấp) và Cầu thang vàng (quét từ sách in, phóng to thấy hạt mực) cũng vậy.
+
+## Danh sách đợt 13, CHỜ DUYỆT
+
+Soạn ngày 24/12/2026. Chủ dự án muốn thêm tranh Úc, tranh nổi tiếng, nguồn vững; không có tranh Ấn Độ. Không trùng bức nào đã có, đều thuộc trường phái đã có. Chưa viết bài nào.
+
+### 10 bài học
+
+| # | Tranh | Tác giả | Năm | Trường phái đề nghị | Ảnh (Public domain, trừ chỗ ghi khác) | Nguồn |
+|---|---|---|---|---|---|---|
+| 1 | Xén lông cừu (Shearing the Rams) | Tom Roberts, Úc | 1890 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Tom_Roberts_-_Shearing_the_rams_-_Google_Art_Project.jpg), 6065 × 4034 | Đã mở: [NGV](https://www.ngv.vic.gov.au/explore/collection/work/2920/) (ghi Ấn tượng Úc, trường Heidelberg), [bài nghiên cứu của NGV](https://www.ngv.vic.gov.au/essay/tom-robertss-shearing-the-rams-the-hidden-tradition/) |
+| 2 | Mùa hè vàng, Eaglemont (Golden Summer) | Arthur Streeton, Úc | 1889 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Arthur_Streeton_-_Golden_summer,_Eaglemont_-_Google_Art_Project.jpg), 5077 × 2659 | Đã mở: [National Gallery London](https://www.nationalgallery.org.uk/artists/arthur-streeton) (gọi ông là họa sĩ Ấn tượng Úc hàng đầu). Trang NGA Canberra chưa mở được |
+| 3 | Người khai hoang (The Pioneer) | Frederick McCubbin, Úc | 1904 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Frederick_McCubbin_-_The_pioneer_-_Google_Art_Project.jpg), 8034 × 5741 | Đã mở: [NGV](https://www.ngv.vic.gov.au/explore/collection/work/5990) (ghi Ấn tượng Úc, trường Heidelberg), [trang riêng của NGV](https://www.ngv.vic.gov.au/frederick-mccubbin-the-pioneer-1904) |
+| 4 | Nhìn từ đỉnh núi Kosciusko | Eugene von Guérard, Úc (gốc Áo) | 1863 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Eugene_VON_GU%C3%89Rard_-_North-east_view_from_the_northern_top_of_Mount_Kosciusko_-_Google_Art_Project.jpg), 4922 × 2845 | Đã mở: [NGV](https://www.ngv.vic.gov.au/school_resource/mount-kosciusko/), [Art Gallery of NSW](https://www.artgallery.nsw.gov.au/collection/artists/von-guerard-eugene/) (nói rõ Lãng mạn) |
+| 5 | Mùa xuân (Primavera) | Sandro Botticelli, Ý | khoảng 1480 | Phục Hưng | [Commons](https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg), 4926 × 3236 | Đã mở: [Uffizi](https://www.uffizi.it/en/artworks/botticelli-spring) |
+| 6 | Mùa gặt (The Harvesters) | Pieter Bruegel Cha, Nam Hà Lan | 1565 | Phục Hưng Bắc Âu | [Commons](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg), 30000 × 21851 | Đã đọc dữ liệu mở của [The Met](https://www.metmuseum.org/art/collection/search/435809); trang bài viết chưa mở được |
+| 7 | Bão trên biển Galilee | Rembrandt, Hà Lan | 1633 | Hà Lan thế kỷ 17 | [Commons](https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg), 3002 × 3731 | Đã mở: [Bảo tàng Gardner, trang vụ trộm](https://www.gardnermuseum.org/theft); trang riêng của bức chưa mở được |
+| 8 | Căn phòng ngủ (bản Chicago) | Vincent van Gogh, Hà Lan | 1889 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Bedroom_-_Google_Art_Project.jpg), 7171 × 5596 | Mới thấy qua tìm kiếm: [Viện Nghệ thuật Chicago](https://archive.artic.edu/van-gogh-bedrooms/about-paintings) |
+| 9 | Mặt trời, mặt trăng và năm ngọn núi (Irworobongdo) | Không rõ tác giả, Hàn Quốc | không rõ | Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Irworobongdo.jpg), 8030 × 3472 | Mới thấy qua tìm kiếm: [Bảo tàng Đại học Princeton](https://artmuseum.princeton.edu/art/collections/objects/86033) |
+| 10 | Cỗ máy hót líu lo (Twittering Machine) | Paul Klee, Thụy Sĩ – Đức | 1922 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Paul-klee-twittering-machine-1.jpg), 4581 × 6144, CC0 | Mới thấy qua tìm kiếm: [MoMA](https://www.moma.org/collection/works/37347) (xếp vào nhóm Biểu hiện Đức), [Smarthistory](https://smarthistory.org/paul-klee-twittering-machine-die-zwitscher-maschine) |
+
+### 8 tranh luyện mắt
+
+| # | Tranh | Tác giả | Năm | Trường phái đề nghị | Ảnh (Public domain, trừ chỗ ghi khác) | Nguồn |
+|---|---|---|---|---|---|---|
+| A | Kỳ nghỉ ở Mentone | Charles Conder, Úc (gốc Anh) | 1888 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Charles_Conder_-_A_holiday_at_Mentone_-_Google_Art_Project.jpg), 3501 × 2570 | Đã mở: [AGSA](https://www.agsa.sa.gov.au/collection-publications/collection/works/a-holiday-at-mentone/23882/) (gọi là kiệt tác Ấn tượng Úc) |
+| B | Đàn cừu xổng (A break away!) | Tom Roberts, Úc | 1891 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Tom_Roberts_-_A_break_away%21_-_Google_Art_Project.jpg), 4732 × 3877 | Đã mở: [NGV](https://www.ngv.vic.gov.au/explore/collection/meet-the-australian-impressionists/) |
+| C | Vịnh Milford Sound | Eugene von Guérard, Úc (gốc Áo) | 1877–1879 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Eugene_von_Guerard_-_Milford_Sound.jpg), 15721 × 8862 | Đã mở: [Art Gallery of NSW](https://www.artgallery.nsw.gov.au/collection/artists/von-guerard-eugene/) |
+| D | Người đàn bà che ô | Claude Monet, Pháp | 1875 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg), 6001 × 7455 | Mới thấy qua tìm kiếm: [NGA Washington](https://www.nga.gov/collection/art-object-page.61379.html) |
+| E | Quang cảnh Delft | Johannes Vermeer, Hà Lan | khoảng 1660–1661 | Hà Lan thế kỷ 17 | [Commons](https://commons.wikimedia.org/wiki/File:Vermeer-view-of-delft.jpg), 3000 × 2491 | Mới thấy qua tìm kiếm: [Mauritshuis](https://www.mauritshuis.nl/en/our-collection/artworks/92-view-of-delft) |
+| F | Bữa tối ở Emmaus | Caravaggio, Ý | 1601 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg), 5946 × 4226 | Đã mở: [National Gallery London](https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus) |
+| G | Ông bà Andrews | Thomas Gainsborough, Anh | khoảng 1750 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg), 7301 × 4231 | Đã mở: [National Gallery London](https://www.nationalgallery.org.uk/paintings/thomas-gainsborough-mr-and-mrs-andrews); chưa thấy bảo tàng gọi thẳng là Rococo |
+| H | Bão dưới chân núi Phú Sĩ | Katsushika Hokusai, Nhật Bản | khoảng 1830–1832 | Ukiyo-e | [The Met](https://www.metmuseum.org/art/collection/search/36492), CC0, chưa đo cỡ ảnh | Đã đọc dữ liệu mở của The Met |
+
+Ghi chú khi soạn:
+
+- "Ấn tượng Úc" (trường Heidelberg) xếp chung vào Ấn tượng, trong bài nói rõ chỗ khác với Pháp. Người khai hoang kể chuyện nhiều hơn tả ánh sáng, nên `truongPhaiGanDung` cần có Hiện thực.
+- Nguồn "mới thấy qua tìm kiếm" phải mở đọc thật trước khi viết. Trang của Chicago, NGA Washington, MoMA, Princeton, Smarthistory chặn công cụ tải tự động.
+- Irworobongdo: ảnh không ghi năm và nơi giữ, cần tìm thêm. Các nguồn lệch nhau về thời điểm bắt đầu dùng loại bình phong này.
+- Đã loại: Chân dung Terentius Neo (Pompeii), vì ảnh phạm vi công cộng tìm được chỉ 908 × 998.
+- Dự phòng: Fire's On (Arthur Streeton, Úc, 1891), [Commons](https://commons.wikimedia.org/wiki/File:Arthur_Streeton_-_Fire%27s_on_-_Google_Art_Project.jpg), 19724 × 30000, PD.
 
 ## Danh sách đợt 12, phần các nước khác, ĐÃ DUYỆT
 
