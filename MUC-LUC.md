@@ -30,4 +30,4 @@ Trạng thái hiện tại và việc còn lại nằm ở [TIEN-DO.md](TIEN-DO.
 | 24/12/2026 | Nguồn uy tín cho 10 bài, từ Lư Sơn cao | Thêm nguồn uy tín cho đoạn diễn giải của 10 bài cũ (từ Lư Sơn cao tới Chúng ta từ đâu đến), 21 đoạn | 1e17bb8 |
 | 24/12/2026 | Nguồn uy tín cho 10 bài, từ Hoàng hậu Theodora | Thêm nguồn uy tín cho đoạn diễn giải của 10 bài cũ (từ Hoàng hậu Theodora tới Sóng dữ), 22 đoạn | dc357e7 |
 | 24/12/2026 | Nguồn uy tín cho 7 bài cuối, từ Người đàn bà đội mũ | Thêm nguồn uy tín cho đoạn diễn giải của 7 bài cũ cuối (từ Người đàn bà đội mũ tới Con quỷ ngồi), 13 đoạn; hết danh sách | af3cb88 |
-| 24/12/2026 | Danh sách tranh đợt 10 | Soạn danh sách đợt 10 (10 bài học, 9 tranh luyện mắt), chờ duyệt | a95bb7b |
+| 24/12/2026 | Danh sách tranh đợt 10 | Soạn danh sách đợt 10, được duyệt; viết xong 10 bài học, 9 tranh luyện mắt, hạn chế Wikipedia | a95bb7b, 65237bd |
