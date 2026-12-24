@@ -7,11 +7,11 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Đang ở đâu
 
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
-- Giai đoạn 5 (thêm nội dung) đã viết xong 10 đợt. Đợt 1–8 đã lên mạng.
+- Giai đoạn 5 (thêm nội dung) đã viết xong 10 đợt, tất cả đã lên mạng.
 - Đợt 7: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 8: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
-- Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. CHƯA đưa lên mạng, chờ chủ dự án đồng ý.
-- Đợt 10: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 24/12/2026, đã commit trên máy. CHƯA đưa lên mạng, chờ chủ dự án thử và đồng ý.
+- Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, chủ dự án đồng ý, đã đưa lên mạng ngày 24/12/2026.
+- Đợt 10: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày, kèm phần nguồn mới của bài cũ.
 - App có 110 bài học, 148 tranh luyện mắt, 29 trường phái, 23 kỹ thuật và 28 cặp so sánh (tính cả đợt 9 và 10).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -102,10 +102,11 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 
 ## Việc còn lại
 
-1. Chủ dự án dùng thử bản trên mạng (trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
-2. Đợt 9: đã viết xong, chờ chủ dự án đồng ý rồi đưa lên mạng.
-3. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
-4. Đợt 10: đã viết xong ngày 24/12/2026, chờ chủ dự án thử rồi đưa lên mạng cùng đợt 9 và phần nguồn mới.
+1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
+2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
+3. Đợt 11: chưa có danh sách, soạn thì phải để chủ dự án duyệt trước.
+
+Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
 ### Trường phái còn ít tranh luyện mắt
 
