@@ -83,14 +83,14 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Gương phản chiếu ai? Có người nói vua và hoàng hậu đang đứng làm mẫu, đúng chỗ bạn đứng. Có
-      người nói gương chỉ soi lại bức tranh đang vẽ dở trên khung vải.
+    chu: "Gương phản chiếu ai? Có người nói vua và hoàng hậu đang đứng đúng chỗ bạn. Nhà nghiên cứu David Stork dựng lại căn phòng bằng máy tính và thấy cách đó không khớp: gương phải đang soi bức tranh trên khung vải. Simon Altmann ở Oxford lại cho rằng tấm gương chưa từng có thật, Velázquez tự nghĩ ra nó."
     nguon:
-      - wiki
+      - stork
+      - altmann
   - loai: dien-giai
-    chu: Nhiều người coi đây là bức tranh nói về chính việc vẽ. Họa sĩ Luca Giordano gọi nó là "thần học
-      của hội họa".
+    chu: "Nhiều người coi đây là bức tranh nói về chính việc vẽ. Theo nhà sử học Jonathan Brown, Velázquez đã phải vất vả để được triều đình nhìn nhận là quý tộc, là người sáng tạo chứ không chỉ là thợ. Trong tranh, ông đứng đầy tự tin trước giá vẽ. Về sau, họa sĩ Luca Giordano gọi bức này là \"thần học của hội họa\"."
     nguon:
+      - brown
       - wiki
 
 kyThuatTrongTranh:
@@ -121,3 +121,12 @@ nguon:
   - id: velazquez
     ten: "Wikipedia: Diego Velázquez"
     url: https://en.wikipedia.org/wiki/Diego_Velázquez
+  - id: stork
+    ten: "David Stork: Diego Velázquez, Las Meninas, dựng lại xưởng vẽ bằng máy tính"
+    url: https://diatrope.com/stork/VelazquezMeninas.html
+  - id: altmann
+    ten: "Simon Altmann: The Illusion of Mirrors, Velázquez's Las Meninas (European Review, 2013, bản tóm tắt)"
+    url: https://www.cambridge.org/core/journals/european-review/article/illusion-of-mirrors-velazquezs-las-meninas/18402E54F7EC3A65ECE70216A0E85304
+  - id: brown
+    ten: "Jonathan Brown viết về sách In the Shadow of Velázquez (The Page 99 Test, 2014)"
+    url: https://page99test.blogspot.com/2014/07/jonathan-browns-in-shadow-of-velazquez.html

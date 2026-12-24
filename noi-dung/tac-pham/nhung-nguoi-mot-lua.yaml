@@ -83,11 +83,10 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: 'Một nhà phê bình mỉa mai rằng họ đứng như "ba nữ thần số mệnh của cảnh nghèo". Ông định chê,
-      nhưng vô tình nói đúng: Millet cho họ dáng vẻ trang nghiêm như tượng.'
+    chu: "Cùng một bức tranh, hai cách nhìn. Nhà phê bình Saint-Victor chê ba người phụ nữ xấu xí mà làm ra vẻ to tát, và gọi họ là \"ba nữ thần số mệnh của cảnh nghèo\". Còn nhà văn Edmond About thấy tranh lớn lao, tĩnh lặng, và xúc động như trước một bức tranh tôn giáo xưa."
     nguon:
+      - cartwright
       - wiki
-      - wiki-fr
 
 kyThuatTrongTranh:
   phoi-canh-khong-khi: Ba người phụ nữ sẫm và rõ nét. Đống lúa, xe và đám thợ gặt phía sau thì nhạt,
@@ -116,3 +115,6 @@ nguon:
   - id: millet
     ten: "Wikipedia: Jean-François Millet"
     url: https://en.wikipedia.org/wiki/Jean-François_Millet
+  - id: cartwright
+    ten: "Julia Cartwright: Jean François Millet, His Life and Letters, trang 177 (Internet Archive)"
+    url: https://archive.org/stream/gri_33125007586635/gri_33125007586635_djvu.txt

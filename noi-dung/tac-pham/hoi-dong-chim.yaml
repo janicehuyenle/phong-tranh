@@ -82,10 +82,10 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Mỗi con chim tượng trưng cho một thói xấu giữ chân con người. Chuyến bay là hành trình vượt qua
-      chính mình.
+    chu: "Bầy chim thường được hiểu là những người đi tìm chân lý. Muốn qua các thung lũng, chúng phải bỏ lại điểm yếu của mình. Nhiều con gục giữa đường vì không thắng nổi ham muốn. Những con tới nơi thì gặp chính mình, nên chuyến bay cũng là chuyến đi vào bên trong."
     nguon:
-      - wiki
+      - columbia
+      - summermatter
 
 kyThuatTrongTranh:
   mau-nuoc-duc: "Đá xanh tím, chim trắng, lá xanh: mỗi mảng màu đều và kín, nên chi tiết nhỏ vẫn sắc nét."
@@ -113,3 +113,9 @@ nguon:
   - id: tieu-hoa
     ten: "Wikipedia: Persian miniature"
     url: https://en.wikipedia.org/wiki/Persian_miniature
+  - id: columbia
+    ten: "Đại học Columbia, World Epics: Attar, The Conference of the Birds"
+    url: https://edblogs.columbia.edu/worldepics/project/attar-the-conference-of-the-birds
+  - id: summermatter
+    ten: "A. Summermatter: Attar of Nishapur's Seven Valleys (Spiritual Psychology and Counseling, 2016)"
+    url: https://openaccess.marmara.edu.tr/bitstreams/c82d13d9-8db1-4d94-bd05-81dcb165077f/download

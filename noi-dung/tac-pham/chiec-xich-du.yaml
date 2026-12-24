@@ -88,15 +88,17 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Chiếc giày rơi, bức tượng ra dấu im lặng, con chó sủa: chi tiết nào cũng nháy mắt với người
-      xem rằng đây là chuyện vụng trộm."
+    chu: "Chi tiết nào cũng nháy mắt với người xem rằng đây là chuyện vụng trộm. Chiếc giày bay đi, chàng trai giơ mũ đáp lại. Con chó sủa là do Fragonard thêm vào, không có trong lời đặt hàng. Wallace Collection cho rằng bức tượng như đang bình luận câu chuyện. Viện Getty thì thấy nó ra dấu giữ bí mật."
     nguon:
-      - wiki
+      - wallace-tranh
+      - wallace-ho-so
+      - getty
   - loai: dien-giai
-    chu: Các nhà tư tưởng thời đó chê loại tranh này phù phiếm, và đòi một nghệ thuật nghiêm túc hơn.
-      Lời đáp là Tân cổ điển, như bức Cái chết của Marat.
+    chu: "Không phải ai cũng thích lối vẽ này. Năm 1765, nhà tư tưởng Diderot chê Boucher, thầy của Fragonard, là giả tạo, và cho rằng gu vẽ xuống dốc theo đạo đức. Ông muốn một nghệ thuật nghiêm túc hơn. Tân cổ điển, như bức Cái chết của Marat, sau này đi theo hướng ấy."
     nguon:
-      - wiki
+      - diderot
+      - wallace-boucher
+      - unstuffed
 
 kyThuatTrongTranh:
   but-phap-tu-do: Nhìn thật gần vào váy và lá cây. Đó là những nét cọ nhanh, cong, chồng lên nhau, không vuốt nhẵn.
@@ -126,3 +128,21 @@ nguon:
   - id: fragonard
     ten: "Wikipedia: Jean-Honoré Fragonard"
     url: https://en.wikipedia.org/wiki/Jean-Honoré_Fragonard
+  - id: wallace-tranh
+    ten: "Wallace Collection, London: Les hasards heureux de l'escarpolette"
+    url: https://www.wallacecollection.org/explore/collection/search-the-collection/les-hazards-heureux-de-lescarpolette-swing/
+  - id: wallace-ho-so
+    ten: "Wallace Collection Online: The Swing (P430)"
+    url: https://wallacelive.wallacecollection.org/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=65364&viewType=detailView
+  - id: getty
+    ten: "Viện Getty, CONA: The Swing"
+    url: https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700008414
+  - id: diderot
+    ten: "Đại học Paris Nanterre: Boucher's Painting Seen by Diderot (Salon 1765 và 1767)"
+    url: https://combat-des-lumieres.parisnanterre.fr/Salon2/data/en/S2-V12_en.pdf
+  - id: wallace-boucher
+    ten: "Wallace Collection, London: The Painting"
+    url: https://www.wallacecollection.org/explore/explore-in-depth/fragonards-the-swing/origins-of-the-swing/the-painting/
+  - id: unstuffed
+    ten: "Art History Unstuffed: Enlightenment Artistic Styles"
+    url: https://arthistoryunstuffed.com/enlightenment-artistic-styles/

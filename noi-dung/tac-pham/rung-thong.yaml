@@ -85,15 +85,15 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Vùng biển Noto quê ông có những rừng thông như thế. Có thể ông vẽ lại ký ức, bằng lối vẽ mực
-      học từ Trung Quốc.
+    chu: "Đây là rừng thông nào? Kuroda Taizō, từng phụ trách chuyên môn ở bảo tàng Idemitsu, nghĩ tới Noto, quê biển của họa sĩ. Theo ông, Tōhaku vẽ một mạch cảnh cũ trong ký ức, lúc đang hoang mang về chính mình. Bảo tàng Quốc gia Tokyo thì nhắc rằng cũng có người đoán là những bãi thông nổi tiếng khác."
     nguon:
-      - wiki-ja
+      - kuroda
+      - colbase
   - loai: dien-giai
-    chu: 'Tōhaku quý những bức tranh "yên tĩnh": mưa đêm, tuyết, sương khói. Rừng thông có lẽ là bức gần
-      nhất với điều ông tìm.'
+    chu: "Tōhaku học cách vẽ sương và không khí từ tranh mực của Mục Khê, một nhà sư Trung Quốc. Nhưng theo Kuroda, ông muốn có một lối tranh mực của riêng người Nhật. Vì vậy ông chọn cây thông, thứ cây ở bờ biển Nhật nào cũng gặp."
     nguon:
-      - wiki-ja
+      - kuroda
+      - bunka
 
 kyThuatTrongTranh:
   thuy-mac: Cây gần vẽ mực đậm, nét khô và gắt. Cây xa chỉ còn mực loãng như hơi nước.
@@ -119,3 +119,12 @@ nguon:
   - id: wiki
     ten: "Wikipedia: Hasegawa Tōhaku"
     url: https://en.wikipedia.org/wiki/Hasegawa_Tōhaku
+  - id: kuroda
+    ten: "Artscape: Kuroda Taizō nói về Rừng thông (2008, tiếng Nhật)"
+    url: https://artscape.jp/artscape/artreport/tankyu/080615_01.html
+  - id: colbase
+    ten: "Canon Tsuzuri Project: 松林図屏風, dẫn lời giải thích của ColBase (các bảo tàng quốc gia Nhật Bản)"
+    url: https://global.canon/ja/tsuzuri/works/05.html
+  - id: bunka
+    ten: "Cục Văn hóa Nhật Bản, Cultural Heritage Online: 松林図屏風"
+    url: https://online.bunka.go.jp/heritages/detail/456847

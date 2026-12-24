@@ -84,14 +84,15 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Người khá giả, sinh viên, thợ thuyền cùng tiến lên. Có thể hiểu rằng tự do là chuyện của mọi
-      tầng lớp.
+    chu: "Bảo tàng Louvre gợi ý đọc mỗi nhân vật như một phần của nhân dân: người thợ xưởng cầm kiếm, người thợ cả đội mũ cao, người thợ xây từ quê lên, cậu bé đội mũ sinh viên. Nhìn quần áo là đoán ra. Tất cả cùng đi theo một ý tưởng."
     nguon:
-      - wiki
+      - louvre-hoc
   - loai: dien-giai
-    chu: "Cô vừa là nữ thần, vừa là một phụ nữ bình dân: chân trần, tay cầm súng. Về sau cô được xem như
-      Marianne, hình ảnh của nước Pháp."
+    chu: "Cô vừa là ý tưởng, vừa là người thật. Gương mặt nghiêng kiểu Hy Lạp và vầng sáng vàng sau đầu làm cô gần như một nữ thần. Nhưng cô đi chân trần, áo lấm bẩn, như một phụ nữ bình dân. Về sau cô được xem như Marianne, hình ảnh của nước Pháp."
     nguon:
+      - louvre-hoc
+      - louvre-bao-chi
+      - ebsco
       - wiki
 
 kyThuatTrongTranh:
@@ -123,3 +124,12 @@ nguon:
   - id: delacroix
     ten: "Wikipedia: Eugène Delacroix"
     url: https://en.wikipedia.org/wiki/Eugène_Delacroix
+  - id: louvre-hoc
+    ten: "Bảo tàng Louvre: hồ sơ dạy học về La Liberté guidant le peuple (PDF)"
+    url: https://api-www.louvre.fr/sites/default/files/2024-09/Dossier%20p%C3%A9dagogique%20Libert%C3%A9%20FR.pdf
+  - id: louvre-bao-chi
+    ten: "Bảo tàng Louvre: thông cáo về lần phục chế năm 2024"
+    url: https://presse.louvre.fr/retour-en-salle-de-la-liberte-guidant-le-peuple-restauree/?lang=fr
+  - id: ebsco
+    ten: "EBSCO Research Starters: Liberty Leading the People"
+    url: https://ebsco.com/research-starters/visual-arts/liberty-leading-people-delacroix

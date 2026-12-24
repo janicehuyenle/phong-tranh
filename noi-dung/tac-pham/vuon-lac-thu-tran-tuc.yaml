@@ -90,15 +90,14 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Cách hiểu thường gặp nhất: đây là lời răn. Sa vào thú vui thì kết cục là tấm bên phải. Địa
-      ngục có đàn và sáo khổng lồ, có lẽ vì thời đó nhạc hay bị gắn với ham muốn."
+    chu: "Cách hiểu lâu đời nhất: đây là lời răn. Nhà nghiên cứu Walter Gibson cho rằng khu vườn là một thiên đường giả, nơi người ta sa vào ham muốn. Kết cục là tấm bên phải. Ở đó có đàn và sáo khổng lồ, vì thời ấy âm nhạc hay bị gắn với chuyện yêu đương."
     nguon:
-      - wiki
+      - gibson
   - loai: dien-giai
-    chu: "Cách hiểu khác: tấm giữa là thế giới có thể đã có, nếu con người không bị đuổi khỏi địa đàng.
-      Để ý xem, ở đó không có trẻ con, cũng không có người già."
+    chu: "Cách hiểu khác, của nhà sử học Hans Belting: tấm giữa là thế giới có thể đã có, nếu con người không phạm tội và bị đuổi khỏi địa đàng. Để ý xem, trong vườn không có trẻ con. Với Gibson, chính điều đó lại cho thấy khu vườn có gì sai."
     nguon:
-      - wiki
+      - belting
+      - gibson
 
 kyThuatTrongTranh:
   phoi-canh-khong-khi: Nhìn dải núi xa ở tấm trái và tấm giữa. Càng xa càng xanh và nhạt, nên khu vườn
@@ -125,3 +124,9 @@ nguon:
   - id: bosch
     ten: "Wikipedia: Hieronymus Bosch"
     url: https://en.wikipedia.org/wiki/Hieronymus_Bosch
+  - id: gibson
+    ten: "Walter S. Gibson: The Garden of Earthly Delights, The Iconography of the Central Panel (Netherlands Yearbook for History of Art, 1973)"
+    url: https://www.uvm.edu/~hag/bosch/gibson-bosch-iconography.pdf
+  - id: belting
+    ten: "Nhà xuất bản Penguin Random House: giới thiệu sách Hieronymus Bosch của Hans Belting"
+    url: https://penguinrandomhouse.com/books/571101/hieronymus-bosch-by-hans-belting

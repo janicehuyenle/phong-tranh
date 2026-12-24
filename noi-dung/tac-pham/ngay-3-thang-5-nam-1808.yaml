@@ -88,15 +88,15 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Tranh chiến trận trước đó thường có anh hùng và vinh quang. Ở đây chỉ có người sợ hãi và một cỗ
-      máy giết người. Vì vậy nhiều người coi đây là một trong những bức tranh hiện đại đầu tiên.
+    chu: "Nhà phê bình Robert Hughes gọi đây là hình ảnh chiến tranh thật sự hiện đại đầu tiên. Lính chỉ là một hàng lưng, không tên, chạy đều như máy. Còn những người sắp chết thì ai cũng có gương mặt riêng. Goya đứng về phía nạn nhân, không vẽ anh hùng."
     nguon:
-      - wiki
+      - hughes
+      - oup
   - loai: dien-giai
-    chu: "Dáng giơ tay giống Chúa chịu nạn. Nhưng không có phép màu nào: người đã chết nằm ngay cạnh, và
-      hàng người chờ tới lượt vẫn còn dài."
+    chu: "Dáng giơ tay gợi tới Chúa trên thập giá, hình ảnh mà người Tây Ban Nha theo Công giáo nhận ra ngay. Nhưng Hughes thấy một điểm khác: Chúa chịu đựng, còn người này vung tay ra, vừa tuyệt vọng vừa thách thức."
     nguon:
-      - wiki
+      - oup
+      - hughes
 
 kyThuatTrongTranh:
   chiaroscuro: Cả cảnh chỉ có một chiếc đèn lồng. Nó rọi vào người sắp chết và để những người lính
@@ -122,3 +122,9 @@ nguon:
   - id: goya
     ten: "Wikipedia: Francisco Goya"
     url: https://en.wikipedia.org/wiki/Francisco_Goya
+  - id: hughes
+    ten: "Robert Hughes: The Liberal Goya (The New York Review of Books, 1989)"
+    url: https://substack.nybooks.com/p/the-liberal-goya-1989
+  - id: oup
+    ten: "Kandice Rawlings: Goya's Third of May, 1808 (Nhà xuất bản Đại học Oxford, 2012)"
+    url: https://blog.oup.com/2012/05/goyas-third-of-may-1808/

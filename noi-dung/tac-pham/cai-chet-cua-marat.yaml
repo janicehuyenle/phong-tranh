@@ -90,15 +90,14 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "David vẽ một chính khách như vẽ một vị thánh tử đạo: ánh sáng dịu, cánh tay buông, gương mặt
-      thanh thản. Ông muốn trao cho nền cộng hòa sự thiêng liêng vốn của nhà thờ và nhà vua."
+    chu: "David vẽ một chính khách như vẽ một vị thánh tử đạo. Theo bảo tàng Louvre, dáng người chết lấy từ bức Hạ xác Chúa của Caravaggio. Tấm vải liệm và vết máu gợi tới cái chết của Chúa Jesus. Người khác lại thấy ở đây một bức Pietà, cảnh Đức Mẹ ôm xác con, của thời Cách mạng."
     nguon:
-      - wiki
+      - louvre
+      - chnm
   - loai: dien-giai
-    chu: Vì thế, đây vừa là lời tiếc thương, vừa là tranh tuyên truyền. Nó đẹp, nhưng chỉ kể một phía.
+    chu: "Đây vừa là lời tiếc thương, vừa là tranh tuyên truyền. Dòng chữ đề tặng là của một người bạn. Nhưng David cũng là đại biểu Quốc hội, và tranh được treo ngay trong phòng họp, để nhắc các đại biểu phải giữ lòng với nền cộng hòa."
     nguon:
-      - wiki
-      - david
+      - louvre
 
 kyThuatTrongTranh:
   chiaroscuro: Ánh sáng dịu chiếu lên mặt và cánh tay, còn nửa trên bức tranh chìm trong bóng tối.
@@ -125,3 +124,9 @@ nguon:
   - id: david
     ten: "Wikipedia: Jacques-Louis David"
     url: https://en.wikipedia.org/wiki/Jacques-Louis_David
+  - id: louvre
+    ten: "Bảo tàng Louvre: Une icône de la Révolution (triển lãm Jacques-Louis David)"
+    url: https://www.louvre.fr/expositions-et-evenements/expositions/jacques-louis-david/oeuvres-en-lumiere/une-icone-de-la-revolution
+  - id: chnm
+    ten: "Đại học George Mason, Liberty, Equality, Fraternity: The Death of Marat"
+    url: https://www.revolution.chnm.org/d/632
