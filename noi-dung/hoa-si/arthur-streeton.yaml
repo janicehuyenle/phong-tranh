@@ -1,0 +1,15 @@
+ten: "Arthur Streeton"
+nam:
+  sinh: 1867
+  mat: 1943
+tieuSu:
+  - loai: du-kien
+    chu: "Ông học vẽ buổi tối từ năm 15 tuổi, ban ngày làm thư ký rồi học nghề in. Ông đọc sách dạy vẽ và tập vẽ ngoài trời."
+    nguon: [national-gallery]
+  - loai: du-kien
+    chu: "Gặp Tom Roberts trên bãi biển Mentone, ông được rủ vào trại vẽ. Sau này ông sống ở Anh khoảng ba mươi năm, và được phong tước hiệp sĩ năm 1937."
+    nguon: [national-gallery]
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: Arthur Streeton"
+    url: "https://www.nationalgallery.org.uk/artists/arthur-streeton"

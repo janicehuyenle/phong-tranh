@@ -1,0 +1,23 @@
+ten: "Quang cảnh Delft"
+tacGia: "Johannes Vermeer"
+nam: "khoảng 1660–1661"
+truongPhai: ha-lan
+truongPhaiGanDung: [hien-thuc, baroque]
+viSao:
+  - "Trời chiếm hơn nửa tranh, đường chân trời thấp: rất Hà Lan."
+  - "Một thành phố bình thường, không thần thoại, không Kinh Thánh."
+  - "Ánh sáng tả tinh tế: phía trước nằm trong bóng mây, phía sau rực nắng."
+luuY: "Đây là quê của Vermeer. Tháp nhà thờ được nắng rọi là Nhà thờ Mới. Vermeer dời nó về gần giữa tranh cho nổi bật hơn ngoài đời."
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Vermeer-view-of-delft.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Vermeer-view-of-delft.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Thành phố có tường gạch, mái đỏ và tháp nhà thờ soi bóng xuống mặt nước lặng. Bầu trời rộng có mây trắng, trên cùng là mây xám. Phía trước, vài người nhỏ xíu đứng trên bờ cát cạnh thuyền."
+nguon:
+  - id: essential-vermeer
+    ten: "Essential Vermeer: View of Delft"
+    url: "https://www.essentialvermeer.com/catalogue/view_of_delft.html"
+  - id: wiki
+    ten: "Wikipedia: View of Delft"
+    url: "https://en.wikipedia.org/wiki/View_of_Delft"

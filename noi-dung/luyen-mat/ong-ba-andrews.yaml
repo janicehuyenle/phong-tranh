@@ -1,0 +1,26 @@
+ten: "Ông bà Andrews"
+tacGia: "Thomas Gainsborough"
+nam: "khoảng 1750"
+truongPhai: rococo
+truongPhaiGanDung: [ha-lan, lang-man, tan-co-dien, hien-thuc]
+viSao:
+  - "Váy lụa xanh nhạt óng ánh, xòe rộng như một đóa hoa."
+  - "Dáng ngồi, dáng đứng điệu đà, thảnh thơi giữa vườn."
+  - "Ghế sắt uốn cong kiểu cách, đúng gu trang trí thế kỷ 18."
+luuY: "Gainsborough học phong cách Rococo từ một họa sĩ Pháp ở London, nhưng cũng mê phong cảnh Hà Lan. Vì thế nửa phải tranh trông rất Hà Lan. Cánh đồng ấy phần lớn là đất của ông Andrews."
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/5/52/Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Bên trái, dưới gốc sồi, một người đàn ông đội mũ ba góc cầm súng đứng tựa ghế, cạnh con chó săn. Người vợ mặc váy xanh nhạt xòe rộng ngồi trên ghế sắt uốn cong. Bên phải là cánh đồng lúa đã gặt, đồi và trời nhiều mây."
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: Mr and Mrs Andrews"
+    url: "https://www.nationalgallery.org.uk/paintings/thomas-gainsborough-mr-and-mrs-andrews"
+  - id: ng-rococo
+    ten: "National Gallery, London: từ điển thuật ngữ, Rococo"
+    url: "https://www.nationalgallery.org.uk/paintings/glossary/rococo"
+  - id: wiki
+    ten: "Wikipedia: Mr and Mrs Andrews"
+    url: "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews"

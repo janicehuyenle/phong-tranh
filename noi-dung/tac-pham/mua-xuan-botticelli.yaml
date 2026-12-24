@@ -1,0 +1,107 @@
+ten: "Mùa xuân (Primavera)"
+tenGoc: "Primavera"
+ngonNguGoc: it
+hoaSi: botticelli
+nam:
+  hienThi: "khoảng 1480"
+  tu: 1478
+  den: 1482
+kichThuoc:
+  cao: 202
+  rong: 314
+chatLieu: "Màu keo trứng (tempera) trên gỗ"
+noiTrungBay: "Phòng tranh Uffizi, Florence, Ý"
+truongPhai: phuc-hung
+kyThuat:
+  - tempera
+mauTuong: "#23302a"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/3/3c/Botticelli-primavera.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Chín nhân vật thần thoại trong vườn cam tối, dưới chân đầy hoa. Ở giữa là thần Vệ Nữ khoác vải đỏ, trên đầu có thần tình yêu bịt mắt giương cung. Bên trái, ba nàng váy mỏng nắm tay nhảy múa, cạnh một chàng áo đỏ giơ tay lên mây. Bên phải, một thần gió da xanh ôm lấy một cô gái, cạnh nữ thần mặc váy hoa."
+cauMoDau: "Đây là một câu chuyện đọc từ phải sang trái, bắt đầu bằng một cơn gió."
+quanSat:
+  - hoi: "Có một người trong tranh không nhìn thấy gì. Ai vậy?"
+    goiY: "Nhìn lên phía trên đầu người đứng giữa."
+  - hoi: "Ai là người duy nhất quay lưng lại với tất cả?"
+    goiY: "Tìm ở mép bên trái."
+chiTiet:
+  - id: ve-nu
+    ten: "Thần Vệ Nữ"
+    x: 52
+    y: 30
+    phong: 3.5
+    loi: "Nữ thần tình yêu đứng lùi lại một chút. Cành lá sau lưng mở ra thành vòm, như hào quang."
+  - id: than-gio
+    ten: "Thần gió Zephyr"
+    x: 83
+    y: 29
+    phong: 3.5
+    loi: "Gió tây mang màu xanh lạnh, má phồng lên. Gió ôm lấy nàng tiên Chloris."
+  - id: flora
+    ten: "Nữ thần hoa Flora"
+    x: 66.5
+    y: 38
+    phong: 3.5
+    loi: "Váy đầy hoa, tay ôm hoa trong lòng. Theo bảo tàng Uffizi, đây chính là Chloris sau khi hóa thành nữ thần."
+  - id: ba-nang
+    ten: "Ba nàng Duyên Dáng"
+    x: 28.5
+    y: 35
+    phong: 2.6
+    loi: "Ba nữ thần nắm tay nhau múa vòng tròn. Lớp vải mỏng tới mức nhìn xuyên qua được."
+  - id: cupid
+    ten: "Thần tình yêu bịt mắt"
+    x: 51
+    y: 7
+    phong: 4
+    loi: "Cupid bắn tên mà không nhìn. Tình yêu đến với ai, chẳng ai đoán được."
+  - id: mercury
+    ten: "Thần Mercury"
+    x: 10
+    y: 36
+    phong: 3
+    loi: "Đi giày có cánh, giơ gậy chạm vào mây. Ông là sứ giả của các thần."
+chiTietTrangChinh: flora
+cauChuyen:
+  - loai: du-kien
+    chu: "Bên phải, thần gió Zephyr ôm nàng tiên Chloris. Nàng hóa thành Flora, nữ thần mùa xuân, đứng ngay bên cạnh. Botticelli vẽ một người hai lần để kể trước và sau."
+    nguon: [uffizi]
+  - loai: du-kien
+    chu: "Cuối thế kỷ 15, tranh treo trong nhà một người em họ của Lorenzo de' Medici ở Florence, phía trên một chiếc ghế dài kiêm rương. Gia tộc Medici giàu và có quyền nhất thành phố."
+    nguon: [uffizi]
+  - loai: du-kien
+    chu: "Người ta đếm được ít nhất 42 loài cây và hoa nhận ra được tên. Có lẽ Botticelli đã xem các tập cây ép khô để vẽ cho đúng."
+    nguon: [uffizi]
+yNghia:
+  - loai: dien-giai
+    chu: "Ý nghĩa đầy đủ của tranh vẫn là bí ẩn. Bảo tàng Uffizi chỉ nói chắc một điều: đây là bức tranh mừng tình yêu, hòa bình và sung túc."
+    nguon: [uffizi]
+  - loai: dien-giai
+    chu: "National Gallery nhận xét: tranh thần thoại của Botticelli kết hợp nét vẽ trang trí, có lẽ học từ nghề kim hoàn, với sự hài hòa của nghệ thuật cổ. Hãy để ý các đường viền uốn mềm quanh tay và vải."
+    nguon: [national-gallery]
+kyThuatTrongTranh:
+  tempera: "Tempera khô rất nhanh nên phải vẽ bằng nhiều nét mảnh. Phóng to mái tóc và vải mỏng của ba nàng, bạn sẽ thấy từng sợi, từng nếp rõ nét."
+kyThuatGanDung:
+  - vang-la
+  - men-son-dau
+cauHoiNhanh:
+  hoi: "Nàng Chloris bị thần gió ôm rồi biến thành ai?"
+  dung: "Flora, nữ thần mùa xuân"
+  sai:
+    - "Vệ Nữ, nữ thần tình yêu"
+    - "Một cây cam"
+    - "Một trong ba nàng Duyên Dáng"
+  giaiThich: "Flora đứng ngay cạnh, mặc váy đầy hoa. Hai hình là một người, trước và sau khi biến đổi."
+nguon:
+  - id: uffizi
+    ten: "Uffizi, Florence: Spring (Primavera)"
+    url: "https://www.uffizi.it/en/artworks/botticelli-spring"
+  - id: national-gallery
+    ten: "National Gallery, London: Sandro Botticelli"
+    url: "https://www.nationalgallery.org.uk/artists/sandro-botticelli"
+  - id: wiki
+    ten: "Wikipedia: Primavera (Botticelli)"
+    url: "https://en.wikipedia.org/wiki/Primavera_(Botticelli)"

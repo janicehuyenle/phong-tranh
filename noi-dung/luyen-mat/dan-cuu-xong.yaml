@@ -1,0 +1,26 @@
+ten: "Đàn cừu xổng"
+tacGia: "Tom Roberts"
+nam: "1891"
+truongPhai: an-tuong
+truongPhaiGanDung: [hien-thuc, lang-man]
+viSao:
+  - "Nắng và bụi hòa vào nhau, cảnh xa nhòe trong hơi nóng."
+  - "Màu sáng và khô của đất hạn, không có nền nâu tối kiểu xưởng vẽ."
+  - "Khoảnh khắc bị bắt đúng lúc: ngựa nghiêng, cừu lao xuống dốc."
+luuY: "Đàn cừu khát đang lao về phía hồ nước. Người cưỡi ngựa cố chặn, sợ chúng giẫm lên nhau. Người và ngựa vẽ kỹ hơn Ấn tượng Pháp, nên dễ nhầm với Hiện thực. Các bảo tàng xếp Roberts vào nhóm Ấn tượng Úc."
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Tom_Roberts_-_A_break_away!_-_Google_Art_Project.jpg"
+  tai: "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Tom_Roberts_-_A_break_away%21_-_Google_Art_Project.jpg/3840px-Tom_Roberts_-_A_break_away%21_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Đàn cừu trắng xám lao xuống dốc trong bụi mù màu cam. Ở phía trước, một người cưỡi ngựa nâu nghiêng hẳn sang bên, vung tay cố chặn chúng. Phía sau là cây bạch đàn cao, hàng rào gỗ và đồng cỏ khô dưới trời xanh thẫm."
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: Australia's Impressionists (2016)"
+    url: "https://www.nationalgallery.org.uk/exhibitions/past/australia-s-impressionists"
+  - id: ngv
+    ten: "Bảo tàng Quốc gia Victoria (NGV): Meet the Australian Impressionists"
+    url: "https://www.ngv.vic.gov.au/explore/collection/meet-the-australian-impressionists/"
+  - id: wiki
+    ten: "Wikipedia: A break away!"
+    url: "https://en.wikipedia.org/wiki/A_break_away!"

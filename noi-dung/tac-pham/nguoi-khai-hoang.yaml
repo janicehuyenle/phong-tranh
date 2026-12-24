@@ -1,0 +1,111 @@
+ten: "Người khai hoang"
+tenGoc: "The Pioneer"
+ngonNguGoc: en
+hoaSi: mccubbin
+nam:
+  hienThi: "1904"
+  tu: 1904
+  den: 1904
+kichThuoc:
+  cao: 225
+  rong: 295.7
+chatLieu: "Sơn dầu trên vải, ba tấm"
+noiTrungBay: "Phòng tranh Quốc gia Victoria (NGV), Melbourne, Úc"
+truongPhai: an-tuong
+kyThuat:
+  - phoi-canh-khong-khi
+mauTuong: "#3a4030"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Frederick_McCubbin_-_The_pioneer_-_Google_Art_Project.jpg"
+  tai: "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Frederick_McCubbin_-_The_pioneer_-_Google_Art_Project.jpg/3840px-Frederick_McCubbin_-_The_pioneer_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Ba tấm tranh đặt cạnh nhau, đều là cảnh rừng bạch đàn. Tấm trái: một phụ nữ váy xanh ngồi chống má, phía sau chồng nhóm lửa cạnh xe ngựa. Tấm giữa: người chồng ngồi trên thân cây đổ, người vợ đứng bế con. Tấm phải: một người đàn ông quỳ bên nấm mộ có cây thập tự gỗ, xa xa hiện ra một thành phố."
+cauMoDau: "Ba tấm tranh, một khu rừng, một đời người. Tấm cuối có một nấm mộ không tên."
+quanSat:
+  - hoi: "Từ tấm này sang tấm kia, điều gì đã đổi?"
+    goiY: "Nhìn khoảng trống giữa các thân cây ở phía xa."
+  - hoi: "Theo bạn, ai nằm dưới mộ? Ai đang quỳ?"
+    goiY: "Không có đáp án chắc chắn. Họa sĩ không chịu trả lời."
+chiTiet:
+  - id: nguoi-vo
+    ten: "Người vợ ngồi nghĩ"
+    x: 9
+    y: 60
+    phong: 4
+    loi: "Họ vừa tới nơi. Chị chống má, chưa biết cuộc sống ở đây sẽ ra sao."
+  - id: nhom-lua
+    ten: "Người chồng nhóm lửa"
+    x: 14.8
+    y: 52
+    phong: 6
+    loi: "Anh cúi nhóm lửa đun nước. Sau lưng là chiếc xe chở cả gia tài."
+  - id: me-be-con
+    ten: "Người mẹ bế con"
+    x: 62.5
+    y: 47
+    phong: 4
+    loi: "Vài năm đã qua. Đứa bé trên vai chị là cách họa sĩ báo cho ta biết điều đó."
+  - id: ngoi-nha
+    ten: "Ngôi nhà nhỏ"
+    x: 51.7
+    y: 36.7
+    phong: 7
+    loi: "Rừng đã được phát quang một khoảng. Họ có nhà rồi."
+  - id: nam-mo
+    ten: "Bên nấm mộ"
+    x: 83.5
+    y: 60.5
+    phong: 4
+    loi: "Một người đàn ông gạt cỏ quanh cây thập tự gỗ."
+  - id: thanh-pho
+    ten: "Thành phố phía xa"
+    x: 88
+    y: 33
+    phong: 6
+    loi: "Melbourne hiện ra giữa hai hàng cây. Họa sĩ thêm nó vào sau, khi tranh chưa bán được."
+chiTietTrangChinh: me-be-con
+cauChuyen:
+  - loai: du-kien
+    chu: "Tranh đọc từ trái sang phải như truyện. Đôi vợ chồng tới rừng, rồi có con và dựng được nhà. Ở tấm cuối, một người tìm thấy nấm mộ, còn phía xa một thành phố đang mọc lên."
+    nguon: [ngv-trang]
+  - loai: du-kien
+    chu: "McCubbin vẽ ngoài trời gần nhà ở Mount Macedon. Tranh cao hơn hai mét, nên ông đào rãnh để hạ tấm vải xuống. Vợ ông, bà Annie, ngồi làm mẫu."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Lần đầu trưng bày, tranh không ai mua. Một người bạn khuyên thêm thành phố vào tấm bên phải. Ông làm theo, và năm sau bảo tàng NGV mua."
+    nguon: [wiki]
+yNghia:
+  - loai: dien-giai
+    chu: "Ba tấm ghép là kiểu tranh thờ trong nhà thờ. Theo bảo tàng NGV, McCubbin mượn kiểu ấy để người khai hoang bình thường cũng được kính trọng như thánh."
+    nguon: [ngv-trang, ngv]
+  - loai: dien-giai
+    chu: "Tranh ra đời vài năm sau khi các vùng của Úc hợp thành một nước, năm 1901. Thành phố phía xa cho thấy công sức của người đi trước đã thành hình."
+    nguon: [ngv, ngv-trang]
+  - loai: dien-giai
+    chu: "Không ai chắc người dưới mộ là ai, cũng không chắc người quỳ là chồng, là con, hay một người lạ. Chính chỗ bỏ ngỏ này làm người ta nhớ tranh."
+    nguon: [ngv-trang]
+kyThuatTrongTranh:
+  phoi-canh-khong-khi: "Ở tấm bên phải, cây gần thì nâu sẫm, còn thành phố chỉ là những vệt hồng và xanh nhạt. Độ nhạt ấy đẩy nó ra rất xa."
+kyThuatGanDung:
+  - but-phap-tu-do
+  - net-co-roi
+  - impasto
+cauHoiNhanh:
+  hoi: "Vì sao McCubbin chia tranh thành ba tấm như tranh thờ?"
+  dung: "Để tôn vinh người khai hoang"
+  sai:
+    - "Vì vải vẽ hồi đó quá nhỏ"
+    - "Để bán riêng từng tấm"
+    - "Vì nhà thờ đặt vẽ"
+  giaiThich: "Tranh ba tấm vốn dành cho chuyện thánh. Dùng nó cho người dân thường là một cách nói rằng họ cũng đáng kính."
+nguon:
+  - id: ngv-trang
+    ten: "NGV, Melbourne: Frederick McCubbin, The pioneer 1904"
+    url: "https://www.ngv.vic.gov.au/frederick-mccubbin-the-pioneer-1904"
+  - id: ngv
+    ten: "NGV, Melbourne: The pioneer (trang bộ sưu tập)"
+    url: "https://www.ngv.vic.gov.au/explore/collection/work/5990"
+  - id: wiki
+    ten: "Wikipedia: The Pioneer (painting)"
+    url: "https://en.wikipedia.org/wiki/The_Pioneer_(painting)"

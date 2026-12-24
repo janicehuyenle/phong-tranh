@@ -1,0 +1,23 @@
+ten: "Bữa tối ở Emmaus"
+tacGia: "Caravaggio"
+nam: "1601"
+truongPhai: baroque
+truongPhaiGanDung: [ha-lan]
+viSao:
+  - "Đèn như chiếu từ một phía, nền gần như đen."
+  - "Đúng giây kịch tính nhất: người chồm dậy, người dang tay."
+  - "Tay và giỏ quả như thò ra khỏi tranh, kéo ta vào bàn ăn."
+luuY: "Hai môn đồ vừa nhận ra người ăn cùng là Chúa Jesus đã sống lại. Caravaggio vẽ họ như người lao động, áo rách. Họa sĩ Hà Lan học lối chiếu sáng này, nên hai bên dễ nhầm."
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/4/4d/1602-3_Caravaggio%2CSupper_at_Emmaus_National_Gallery%2C_London.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Bốn người quanh bàn ăn trong phòng tối. Ở giữa, Chúa Jesus trẻ, không râu, áo đỏ, giơ tay ban phước. Một người áo xanh chồm dậy khỏi ghế, một người dang rộng hai tay. Chủ quán đội mũ trắng đứng nhìn. Giỏ quả nằm sát mép bàn."
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: The Supper at Emmaus"
+    url: "https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus"
+  - id: wiki
+    ten: "Wikipedia: Supper at Emmaus (Caravaggio, London)"
+    url: "https://en.wikipedia.org/wiki/Supper_at_Emmaus_(Caravaggio,_London)"

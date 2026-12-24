@@ -7,14 +7,15 @@ App: https://janicehuyenle.github.io/phong-tranh/
 ## Đang ở đâu
 
 - Giai đoạn 1–4 đã xong: khung app, ôn tập, khám phá, dùng khi mất mạng.
-- Giai đoạn 5 (thêm nội dung) đã viết xong 11 đợt, tất cả đã lên mạng.
+- Giai đoạn 5 (thêm nội dung) đã viết xong 13 đợt; đợt 1–12 đã lên mạng, đợt 13 chờ chủ dự án thử.
 - Đợt 7: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 8: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, chủ dự án đồng ý, đã đưa lên mạng ngày 24/12/2026.
 - Đợt 10: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày, kèm phần nguồn mới của bài cũ.
 - Đợt 11: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày.
 - Đợt 12 đã viết xong cả 10 bài học và 8 tranh luyện mắt (4 + 4 của Thái Lan, 6 + 4 của các nước khác) ngày 24/12/2026. Đã lên mạng 24/12/2026.
-- App có 130 bài học, 164 tranh luyện mắt, 31 trường phái, 23 kỹ thuật và 30 cặp so sánh (tính cả đợt 12).
+- Đợt 13: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, đã commit trên máy. Chưa đưa lên mạng, chờ chủ dự án thử.
+- App có 140 bài học, 172 tranh luyện mắt, 31 trường phái, 23 kỹ thuật và 30 cặp so sánh (tính cả đợt 13).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -107,7 +108,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
-4. Đợt 13: đã soạn danh sách 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, chủ dự án đã duyệt cả 18 bức cùng ngày (xem mục bên dưới). Việc tiếp theo: viết bài. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
+4. Đợt 13: đã viết xong ngày 24/12/2026. Việc tiếp theo: chủ dự án thử, đồng ý thì đưa lên mạng; sau đó soạn danh sách đợt 14 cho duyệt. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -203,7 +204,7 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 
 ## Danh sách đợt 13, ĐÃ DUYỆT
 
-Soạn ngày 24/12/2026. Chủ dự án muốn thêm tranh Úc, tranh nổi tiếng, nguồn vững; không có tranh Ấn Độ. Không trùng bức nào đã có, đều thuộc trường phái đã có. Chủ dự án duyệt cả 18 bức cùng ngày. Chưa viết bài nào.
+Soạn ngày 24/12/2026. Chủ dự án muốn thêm tranh Úc, tranh nổi tiếng, nguồn vững; không có tranh Ấn Độ. Không trùng bức nào đã có, đều thuộc trường phái đã có. Chủ dự án duyệt cả 18 bức cùng ngày; đã viết xong, không đổi bức nào (xem "Thay đổi so với danh sách đợt 13").
 
 ### 10 bài học
 
@@ -280,6 +281,24 @@ Ghi chú sau khi viết:
 - Dự phòng: Tơ trời mùa thu (Józef Chełmoński, Ba Lan, 1875), Đêm trăng trên sông Dnieper (Arkhip Kuindzhi, 1880, ảnh rất tối).
 - Đã loại: Những kỵ sĩ (Souza-Cardoso), vì ảnh trên Commons là hình chữ nhật còn tranh ở Pompidou là 100 × 100 cm, tức ảnh bị cắt; Đời sống Paris (Juan Luna, Philippines), vì ảnh chỉ 1002 × 706; Spoliarium (Juan Luna), vì cảnh xác đấu sĩ và ảnh tối.
 - Không đọc tự động được: Smarthistory, culture.pl, Bảo tàng Thyssen, Evrensel.
+
+## Thay đổi so với danh sách đợt 13 đã duyệt
+
+Viết xong ngày 24/12/2026, không đổi bức nào. Thêm họa sĩ Tom Roberts, Arthur Streeton, Frederick McCubbin, Eugene von Guérard, Bruegel Cha, Paul Klee và họa sĩ vô danh `hoa-si-cung-dinh-joseon`. Bốn bài của Úc xếp xen với các bài khác trong lộ trình. Những điều cần nhớ:
+
+- **Nguồn diễn giải còn yếu**, nếu tìm được nguồn tốt hơn thì thay:
+  - Cỗ máy hót líu lo: dựa vào trang The History of Art của Tom Gurney (tóm lại MoMA và các nhà nghiên cứu) và Wikipedia. Đoạn về Arthur Danto chỉ có Wikipedia. Trang MoMA và Smarthistory không đọc tự động được. Wikipedia ghi tranh bị gọi là "suy đồi" năm 1933; bài theo mốc 1937 của Tom Gurney.
+  - Bão trên biển Galilee: ý hai nửa sáng tối và ý lòng tin dựa vào The Art Inspector, không phải bảo tàng.
+  - Mùa hè vàng: đoạn diễn giải dựa vào bài của David Hansen trên Times Literary Supplement.
+- Mùa hè vàng: trong một kết quả tìm kiếm có nói về sau Streeton ghi "vẽ ở Box Hill, 1888", nhưng trang đó không mở được. Trên tranh ký Eaglemont 1889 nên giữ 1889.
+- Kosciusko: hai trang của NGV lệch nhau về ngày lên núi (11 hay 19/11/1862) và số ngày người đi lạc, nên bài chỉ ghi tháng. Không ghi kích thước.
+- Bình phong năm ngọn núi: trang ảnh không ghi năm, nơi giữ, kích thước. Bài nói rõ điều này. Nguồn là Viện Nghiên cứu Hàn Quốc học và Yonhap, tiếng Hàn.
+- Căn phòng ngủ: các ý về màu phai và tường xiên là của Bảo tàng Van Gogh, nói về bản đầu ở Amsterdam. Trang của Chicago không đọc được.
+- Mùa gặt: đoạn "cảm giác chung" lấy từ lời bảo tàng Vienna nói về Thợ săn trong tuyết, cùng bộ; bài ghi rõ như vậy.
+- Ông bà Andrews: chưa có trang bảo tàng nào gọi thẳng là Rococo. Wikipedia nói ông học Rococo từ Gravelot. `truongPhaiGanDung` có Hà Lan, Lãng mạn, Tân cổ điển và Hiện thực để không ra làm đáp án sai.
+- Vịnh Milford Sound: trang Art Gallery of NSW lần này không đọc lại được; dùng bài nghiên cứu của NGV và Wikipedia, cả hai nói về họa sĩ nhiều hơn về bức này.
+- Người đàn bà che ô, Quang cảnh Delft: trang NGA Washington và Mauritshuis không đọc được; dùng National Gallery London, Essential Vermeer và Wikipedia.
+- Ảnh đã cắt viền, tải lại từ đầu thì phải cắt lại (% ảnh gốc: trái, trên, phải, dưới): `nhin-tu-dinh-kosciusko` 0,7 – 2,6 – 99,1 – 98,3; `vinh-milford-sound` 0,3 – 1 – 99,8 – 99,3; `co-may-hot-liu-lo` 0 – 0 – 100 – 98,4 (bỏ dòng chữ của một trang web dính ở mép dưới); `bao-duoi-nui-phu-si` 1,9 – 3,1 – 96 – 97,2.
 
 ## Thay đổi so với danh sách tranh Thái Lan đợt 12 đã duyệt
 
@@ -512,9 +531,9 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 294 bức: 253 ảnh Public domain, 41 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 312 bức: 269 ảnh Public domain, 43 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
-## Bài học (130 bức, xếp theo lộ trình)
+## Bài học (140 bức, xếp theo lộ trình)
 
 ### Bức mẫu, giai đoạn 1 (10 bức)
 
@@ -713,7 +732,22 @@ Xếp xen vào giữa các bài đợt 11 trong lộ trình, để không học 
 | 9 | Bên hồ<br>`ben-ho` | Kuroda Seiki | 1897 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Kuroda-seiki-kohan00-6-1b.jpeg) | Public domain |
 | 10 | Bụi nhảy múa trong nắng<br>`bui-nhay-mua-trong-nang` | Vilhelm Hammershøi | 1900 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Hammersh%C3%B8i_Dust_motes_dancing.jpg) | Public domain |
 
-## Tranh luyện mắt (164 bức)
+### Giai đoạn 5, đợt 13 (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Mùa xuân (Primavera)<br>`mua-xuan-botticelli` | Sandro Botticelli | khoảng 1480 | Phục Hưng Ý | [Commons](https://commons.wikimedia.org/wiki/File:Botticelli-primavera.jpg) | Public domain |
+| 2 | Xén lông cừu<br>`xen-long-cuu` | Tom Roberts | 1890 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Tom_Roberts_-_Shearing_the_rams_-_Google_Art_Project.jpg) | Public domain |
+| 3 | Mặt trời, mặt trăng và năm ngọn núi<br>`mat-troi-mat-trang-nam-ngon-nui` | Không rõ tác giả | không rõ năm | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Irworobongdo.jpg) | Public domain |
+| 4 | Bão trên biển Galilee<br>`bao-tren-bien-galilee` | Rembrandt van Rijn | 1633 | Hoàng kim Hà Lan (thời Baroque) | [Commons](https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg) | Public domain |
+| 5 | Mùa hè vàng, Eaglemont<br>`mua-he-vang-eaglemont` | Arthur Streeton | 1889 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Arthur_Streeton_-_Golden_summer,_Eaglemont_-_Google_Art_Project.jpg) | Public domain |
+| 6 | Cỗ máy hót líu lo<br>`co-may-hot-liu-lo` | Paul Klee | 1922 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Paul-klee-twittering-machine-1.jpg) | CC0 |
+| 7 | Mùa gặt<br>`mua-gat` | Pieter Bruegel Cha | 1565 | Phục Hưng Bắc Âu | [Commons](https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg) | Public domain |
+| 8 | Người khai hoang<br>`nguoi-khai-hoang` | Frederick McCubbin | 1904 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Frederick_McCubbin_-_The_pioneer_-_Google_Art_Project.jpg) | Public domain |
+| 9 | Căn phòng ngủ<br>`can-phong-ngu` | Vincent van Gogh | 1889 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Bedroom_-_Google_Art_Project.jpg) | Public domain |
+| 10 | Nhìn từ đỉnh núi Kosciusko<br>`nhin-tu-dinh-kosciusko` | Eugene von Guérard | 1863 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Eugene_VON_GU%C3%89Rard_-_North-east_view_from_the_northern_top_of_Mount_Kosciusko_-_Google_Art_Project.jpg) | Public domain |
+
+## Tranh luyện mắt (172 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -945,3 +979,16 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 6 | U sầu<br>`u-sau-malczewski` | Jacek Malczewski | 1890–1894 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Malczewski_Jacek_Melancholia.jpg) | Public domain |
 | 7 | Ở Moulin Rouge<br>`o-moulin-rouge` | Henri de Toulouse-Lautrec | 1892–1895 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec,_At_the_Moulin_Rouge.jpg) | Public domain |
 | 8 | Dạo bước bên bờ biển<br>`dao-buoc-ben-bo-bien` | Joaquín Sorolla | 1909 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg) | Public domain |
+
+### Giai đoạn 5, đợt 13 (8 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Kỳ nghỉ ở Mentone<br>`ky-nghi-o-mentone` | Charles Conder | 1888 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Charles_Conder_-_A_holiday_at_Mentone_-_Google_Art_Project.jpg) | Public domain |
+| 2 | Đàn cừu xổng<br>`dan-cuu-xong` | Tom Roberts | 1891 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Tom_Roberts_-_A_break_away!_-_Google_Art_Project.jpg) | Public domain |
+| 3 | Vịnh Milford Sound<br>`vinh-milford-sound` | Eugene von Guérard | 1877–1879 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Eugene_von_Guerard_-_Milford_Sound.jpg) | Public domain |
+| 4 | Người đàn bà che ô<br>`nguoi-dan-ba-che-o` | Claude Monet | 1875 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg) | Public domain |
+| 5 | Quang cảnh Delft<br>`quang-canh-delft` | Johannes Vermeer | khoảng 1660–1661 | Hoàng kim Hà Lan (thời Baroque) | [Commons](https://commons.wikimedia.org/wiki/File:Vermeer-view-of-delft.jpg) | Public domain |
+| 6 | Bữa tối ở Emmaus<br>`bua-toi-o-emmaus` | Caravaggio | 1601 | Baroque | [Commons](https://commons.wikimedia.org/wiki/File:1602-3_Caravaggio,Supper_at_Emmaus_National_Gallery,_London.jpg) | Public domain |
+| 7 | Ông bà Andrews<br>`ong-ba-andrews` | Thomas Gainsborough | khoảng 1750 | Rococo | [Commons](https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg) | Public domain |
+| 8 | Bão dưới chân núi Phú Sĩ<br>`bao-duoi-nui-phu-si` | Katsushika Hokusai | khoảng 1830–1832 | Ukiyo-e (phù thế hội) | [The Met](https://www.metmuseum.org/art/collection/search/36492) | CC0 |

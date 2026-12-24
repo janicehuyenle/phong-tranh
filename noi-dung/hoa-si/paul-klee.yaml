@@ -1,0 +1,16 @@
+ten: "Paul Klee"
+nam:
+  sinh: 1879
+  mat: 1940
+sinhTai: "Münchenbuchsee, Thụy Sĩ"
+tieuSu:
+  - loai: du-kien
+    chu: "Sinh ở Thụy Sĩ, sống nhiều năm ở Đức. Bố mẹ đều làm nhạc, và chính ông chơi vĩ cầm giỏi từ nhỏ."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Ông dạy ở trường Bauhaus cùng Kandinsky. Tranh ông thường nhỏ, hóm hỉnh, đôi khi như trẻ con vẽ."
+    nguon: [wiki]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Paul Klee"
+    url: "https://en.wikipedia.org/wiki/Paul_Klee"

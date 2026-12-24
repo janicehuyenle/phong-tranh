@@ -1,0 +1,26 @@
+ten: "Bão dưới chân núi Phú Sĩ"
+tacGia: "Katsushika Hokusai"
+nam: "khoảng 1830–1832"
+truongPhai: ukiyo-e
+truongPhaiGanDung: [rinpa]
+viSao:
+  - "Mảng màu phẳng, viền gọn: dấu hiệu của tranh khắc gỗ."
+  - "Màu xanh đậm nhạt dần trên trời, in bằng bản gỗ."
+  - "Có khung chữ nhật ghi tên bộ tranh và chữ ký ở góc trái."
+luuY: "Tranh thuộc bộ Ba mươi sáu cảnh núi Phú Sĩ, cùng bộ với Sóng lừng. Đỉnh núi trời quang, dưới chân thì chớp giật. Rinpa cũng phẳng, nhưng là tranh vẽ tay, hay dùng nền vàng."
+anh:
+  nguon: "https://www.metmuseum.org/art/collection/search/36492"
+  tai: "https://images.metmuseum.org/CRDImages/as/original/DP140976.jpg"
+  giayPhep: CC0
+  ghiCong: "The Metropolitan Museum of Art"
+  moTa: "Núi Phú Sĩ hình nón đỏ nâu, đỉnh có vệt tuyết trắng, vươn lên giữa trời quang. Mây trắng cuộn ở lưng chừng. Chân núi đen thẫm, có tia chớp đỏ cam ngoằn ngoèo ở góc dưới bên phải."
+nguon:
+  - id: met
+    ten: "The Met: dữ liệu mở về bức Storm below Mount Fuji"
+    url: "https://collectionapi.metmuseum.org/public/collection/v1/objects/36492"
+  - id: cleveland
+    ten: "Bảo tàng Cleveland: South Wind, Clear Sky (tranh cùng bộ)"
+    url: "https://www.clevelandart.org/art/1930.189"
+  - id: wiki
+    ten: "Wikipedia: Thirty-six Views of Mount Fuji"
+    url: "https://en.wikipedia.org/wiki/Thirty-six_Views_of_Mount_Fuji"

@@ -1,0 +1,107 @@
+ten: "Mùa gặt"
+tenGoc: "The Harvesters"
+ngonNguGoc: en
+hoaSi: bruegel
+nam:
+  hienThi: "1565"
+  tu: 1565
+  den: 1565
+kichThuoc:
+  cao: 119
+  rong: 162
+chatLieu: "Sơn dầu trên gỗ sồi"
+noiTrungBay: "Bảo tàng Nghệ thuật Metropolitan, New York, Mỹ"
+truongPhai: phuc-hung-bac-au
+kyThuat:
+  - phoi-canh-khong-khi
+mauTuong: "#4a3f1e"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg"
+  tai: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg/3840px-Pieter_Bruegel_the_Elder-_The_Harvesters_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Cánh đồng lúa mì vàng óng giữa mùa hè. Bên trái, vài người đang cắt lúa và ôm bình nước. Dưới một gốc cây lớn bên phải, một nhóm nông dân ngồi ăn trưa, một người đàn ông nằm ngủ dang chân. Xa xa là làng, hồ nước, cánh đồng xanh và biển có thuyền."
+cauMoDau: "Không vua chúa, không thánh thần. Nhân vật nổi bật nhất đang ngủ."
+quanSat:
+  - hoi: "Ai đang làm, ai đang nghỉ?"
+    goiY: "So bên trái với bên phải gốc cây."
+  - hoi: "Trời hôm ấy nóng hay mát? Bạn đoán nhờ đâu?"
+    goiY: "Nhìn màu trời, rồi tìm người đang uống nước."
+chiTiet:
+  - id: nguoi-ngu
+    ten: "Người ngủ dưới gốc cây"
+    x: 58
+    y: 85
+    phong: 4
+    loi: "Anh ngả lưng, dang chân, há miệng ngủ. Mệt tới mức chẳng cần chiếu."
+  - id: bua-trua
+    ten: "Bữa trưa của thợ gặt"
+    x: 79
+    y: 80
+    phong: 3
+    loi: "Họ ngồi trên bó lúa, ăn bánh mì và húp bát. Một người ngửa cổ uống cạn bình."
+  - id: nguoi-cat-lua
+    ten: "Người vung lưỡi hái"
+    x: 22.5
+    y: 75
+    phong: 5
+    loi: "Lưng cong theo nhịp cắt. Lúa cao gần bằng người."
+  - id: nguoi-xach-nuoc
+    ten: "Người xách bình nước"
+    x: 34
+    y: 71
+    phong: 6
+    loi: "Anh đi lên theo lối nhỏ giữa ruộng, hai tay hai bình. Người dưới gốc cây chắc đang mong."
+  - id: bien-xa
+    ten: "Biển và thuyền phía xa"
+    x: 39
+    y: 34.5
+    phong: 5
+    loi: "Cảng biển mờ trong hơi nóng. Từ gốc cây tới đó phải mấy giờ đi bộ."
+  - id: lang-nho
+    ten: "Người chơi trên bãi cỏ"
+    x: 41.5
+    y: 48.5
+    phong: 7
+    loi: "Những chấm nhỏ này là dân làng đang vui chơi. Có người gặt thì cũng có người nghỉ."
+chiTietTrangChinh: nguoi-ngu
+cauChuyen:
+  - loai: du-kien
+    chu: "Một nhà buôn ở Antwerp tên Niclaes Jongelinck đặt cả bộ tranh các mùa cho ngôi nhà ngoại ô của mình. Có lẽ bộ này gồm sáu bức, mỗi bức một quãng trong năm."
+    nguon: [getty]
+  - loai: du-kien
+    chu: "Năm bức còn lại tới nay, giờ ở New York, Vienna và Prague. Mùa gặt là lúc cuối hè, tháng 7 và tháng 8. Bức nổi tiếng nhất trong bộ là Thợ săn trong tuyết, cảnh mùa đông."
+    nguon: [getty, khm]
+  - loai: du-kien
+    chu: "Năm 1594, thành phố Antwerp mua lại bộ tranh làm quà tặng hoàng thân Ernst. Từ đó tranh đi qua tay hoàng đế ở Prague và Vienna."
+    nguon: [getty]
+yNghia:
+  - loai: dien-giai
+    chu: "Trước đó, tranh phong cảnh thường cần một cớ tôn giáo. Theo Viện Getty, Bruegel bỏ cái cớ ấy đi. Ông tả đúng cảnh làng quê mình thấy, không tô đẹp. Vì vậy bộ tranh được coi là bước ngoặt của hội họa phương Tây."
+    nguon: [getty]
+  - loai: dien-giai
+    chu: "Nói về một bức cùng bộ, bảo tàng Vienna nhận xét: hay nhất không phải là các chi tiết cộng lại, mà là cảm giác chung. Bức tuyết cho ta thấy lạnh. Bức này cũng vậy, chỉ khác là nóng."
+    nguon: [khm]
+kyThuatTrongTranh:
+  phoi-canh-khong-khi: "Đi từ gốc cây ra biển: lúa vàng đậm, rồi làng xanh dịu, rồi mặt nước xám nhạt gần như tan vào trời. Màu nhạt dần kéo mắt ta đi rất xa."
+kyThuatGanDung:
+  - men-son-dau
+  - phoi-canh-tuyen-tinh
+cauHoiNhanh:
+  hoi: "Mùa gặt vốn là một phần của bộ tranh về điều gì?"
+  dung: "Các mùa trong năm"
+  sai:
+    - "Cuộc đời Chúa Jesus"
+    - "Bảy tội lỗi"
+    - "Các thành phố lớn"
+  giaiThich: "Bộ tranh tả các quãng trong năm. Thợ săn trong tuyết, cảnh mùa đông, cũng thuộc bộ này."
+nguon:
+  - id: getty
+    ten: "Viện nghiên cứu Getty, CONA: The Harvesters"
+    url: "https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700000317"
+  - id: khm
+    ten: "Bảo tàng Lịch sử Nghệ thuật Vienna: Hunters in the Snow (tranh cùng bộ)"
+    url: "https://www.khm.at/en/artworks/hunters-in-the-snow-winter-327"
+  - id: met
+    ten: "The Met: dữ liệu mở về bức The Harvesters"
+    url: "https://collectionapi.metmuseum.org/public/collection/v1/objects/435809"

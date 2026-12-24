@@ -1,0 +1,106 @@
+ten: "Căn phòng ngủ"
+tenGoc: "La Chambre à coucher"
+ngonNguGoc: fr
+hoaSi: van-gogh
+nam:
+  hienThi: "1889"
+  tu: 1889
+  den: 1889
+kichThuoc:
+  cao: 72
+  rong: 90
+chatLieu: "Sơn dầu trên vải"
+noiTrungBay: "Viện Nghệ thuật Chicago, Mỹ"
+truongPhai: hau-an-tuong
+kyThuat:
+  - impasto
+mauTuong: "#24406b"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Bedroom_-_Google_Art_Project.jpg"
+  tai: "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Vincent_van_Gogh_-_The_Bedroom_-_Google_Art_Project.jpg/3840px-Vincent_van_Gogh_-_The_Bedroom_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Căn phòng nhỏ tường xanh lam. Bên phải là chiếc giường gỗ vàng to, gối vàng nhạt, chăn đỏ. Bên trái có hai ghế vàng, bàn gỗ nhỏ bày bình nước và chai lọ, gương và cửa sổ xanh lá khép hờ. Trên tường treo tranh hơi nghiêng. Sàn nhà vệt xanh lá và nâu hồng."
+cauMoDau: "Hai cái gối, hai cái ghế, nhưng chẳng có ai trong phòng."
+quanSat:
+  - hoi: "Căn phòng này làm bạn thấy yên hay thấy chông chênh?"
+    goiY: "Nhìn góc tường phía trong, rồi nhìn sàn nhà."
+  - hoi: "Màu nào chỉ xuất hiện ở đúng một chỗ?"
+    goiY: "Một mảng rất chói trên giường."
+chiTiet:
+  - id: chan-do
+    ten: "Tấm chăn đỏ"
+    x: 55.2
+    y: 47
+    phong: 4.5
+    loi: "Mảng đỏ duy nhất trong phòng. Mắt ta bị kéo về đây trước tiên."
+  - id: hai-chan-dung
+    ten: "Hai chân dung trên tường"
+    x: 70.5
+    y: 5.5
+    phong: 4.5
+    loi: "Người bên trái có râu, gợi lại một bức tự họa của chính Van Gogh. Người bên phải thì chưa ai chắc là ai."
+  - id: chiec-ghe
+    ten: "Chiếc ghế gần ta"
+    x: 8.5
+    y: 61
+    phong: 2.6
+    loi: "Ghế gỗ mặt đan cói. Nét viền sẫm ôm quanh từng thanh gỗ."
+    timDuoc: false
+  - id: ban-rua-mat
+    ten: "Bàn rửa mặt"
+    x: 24.5
+    y: 34
+    phong: 4
+    loi: "Bình nước, chậu, ly và mấy chai lọ. Toàn đồ dùng hằng ngày."
+  - id: cua-so
+    ten: "Cửa sổ khép hờ"
+    x: 30.5
+    y: 14
+    phong: 3.2
+    loi: "Khung xanh lá đậm. Ánh vàng lọt vào qua các ô kính."
+chiTietTrangChinh: chan-do
+cauChuyen:
+  - loai: du-kien
+    chu: "Đây là phòng ngủ của Van Gogh ở Arles, miền Nam nước Pháp. Ông vẽ bản đầu tháng 10 năm 1888, sau mấy ngày ốm nằm liệt giường."
+    nguon: [wiki, van-gogh-museum]
+  - loai: du-kien
+    chu: "Bản đầu bị hỏng vì nước lụt lúc ông nằm viện. Tháng 9 năm 1889, ông vẽ lại một bản cùng cỡ. Đó chính là bức bạn đang xem."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Sau đó ông vẽ thêm một bản nhỏ tặng mẹ và em gái. Ba bản nay ở ba nơi: Amsterdam, Chicago và Paris."
+    nguon: [wiki]
+yNghia:
+  - loai: dien-giai
+    chu: "Van Gogh viết cho em trai Theo rằng ở đây màu sắc phải làm hết mọi việc: gợi ra sự nghỉ ngơi, giấc ngủ. Nhìn tranh thì đầu óc phải được nghỉ."
+    nguon: [thu-theo]
+  - loai: dien-giai
+    chu: "Ông cố ý bỏ bóng đổ và tô màu phẳng, giống tranh in Nhật mà ông rất mê. Thư của ông nói rõ điều này."
+    nguon: [thu-theo, van-gogh-museum]
+  - loai: dien-giai
+    chu: "Phòng trông méo một phần vì ngoài đời nó méo thật: bức tường trong cùng xây xiên. Bảo tàng Van Gogh cũng cho biết trong bản đầu, màu đã phai. Tường vốn tím, không phải xanh."
+    nguon: [van-gogh-museum]
+kyThuatTrongTranh:
+  impasto: "Phóng to chiếc gối và sàn nhà. Sơn dày đến mức thấy rõ từng đường lông cọ, có chỗ nổi gờ lên như bơ phết trên bánh mì."
+kyThuatGanDung:
+  - net-co-roi
+  - phoi-canh-tuyen-tinh
+  - but-phap-tu-do
+cauHoiNhanh:
+  hoi: "Van Gogh muốn bức tranh này gợi lên cảm giác gì?"
+  dung: "Nghỉ ngơi, giấc ngủ"
+  sai:
+    - "Sợ hãi"
+    - "Nhớ biển"
+    - "Vội vã"
+  giaiThich: "Ông viết trong thư cho Theo rằng nhìn tranh thì đầu óc phải được nghỉ."
+nguon:
+  - id: van-gogh-museum
+    ten: "Bảo tàng Van Gogh, Amsterdam: The Bedroom (bản đầu)"
+    url: "https://www.vangoghmuseum.nl/en/collection/s0047V1962"
+  - id: thu-theo
+    ten: "Thư Van Gogh gửi Theo, 16/10/1888 (bản tiếng Anh, WebExhibits)"
+    url: "https://webexhibits.org/vangogh/letter/18/554.htm"
+  - id: wiki
+    ten: "Wikipedia: Bedroom in Arles"
+    url: "https://en.wikipedia.org/wiki/Bedroom_in_Arles"

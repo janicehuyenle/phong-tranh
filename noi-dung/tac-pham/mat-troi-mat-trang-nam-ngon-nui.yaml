@@ -1,0 +1,114 @@
+ten: "Mặt trời, mặt trăng và năm ngọn núi"
+tenGoc: "일월오봉도 (Irworobongdo)"
+ngonNguGoc: ko
+hoaSi: hoa-si-cung-dinh-joseon
+nam:
+  hienThi: "không rõ năm"
+chatLieu: "Bình phong gấp, vẽ màu"
+noiTrungBay: "Trang ảnh không ghi nơi giữ bức này. Nhiều bình phong cùng loại ở Bảo tàng Cố cung Quốc gia, Seoul."
+truongPhai: joseon
+kyThuat:
+  - mau-nuoc-duc
+mauTuong: "#262a5c"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Irworobongdo.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/d/d1/Irworobongdo.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Bình phong rộng, hai bên đối xứng. Năm ngọn núi xanh lá viền lam đứng giữa trời xanh thẫm. Mặt trăng trắng bên trái, mặt trời đỏ bên phải. Hai thác nước trắng đổ xuống biển sóng hình vảy cá. Hai góc là những cây thông thân đỏ."
+cauMoDau: "Bức tranh này chỉ đủ nghĩa khi có một người ngồi phía trước: nhà vua."
+quanSat:
+  - hoi: "Thử gấp đôi bức tranh trong đầu. Hai nửa có khớp nhau không?"
+    goiY: "Chỉ có hai vật tròn là khác nhau."
+  - hoi: "Đây là ngày hay đêm?"
+    goiY: "Mặt trời và mặt trăng cùng có mặt."
+chiTiet:
+  - id: mat-troi
+    ten: "Mặt trời đỏ"
+    x: 71.7
+    y: 12.2
+    phong: 6
+    loi: "Một hình tròn đỏ phẳng, không tia, không bóng. Luôn nằm bên phải."
+  - id: mat-trang
+    ten: "Mặt trăng trắng"
+    x: 28.3
+    y: 12.5
+    phong: 6
+    loi: "Mặt trăng tròn cùng cỡ với mặt trời. Hai bên ngang nhau, không ai lấn ai."
+  - id: dinh-giua
+    ten: "Ngọn núi giữa"
+    x: 50
+    y: 22
+    phong: 3.5
+    loi: "Ngọn cao nhất, đứng đúng giữa. Ngai vua đặt ngay phía trước."
+  - id: thac-nuoc
+    ten: "Thác nước"
+    x: 21.5
+    y: 58
+    phong: 4
+    loi: "Nước rơi thành những dải trắng xanh thẳng tắp, đổ xuống biển. Bên kia cũng có một thác y như vậy."
+    timDuoc: false
+  - id: cay-thong
+    ten: "Cây thông thân đỏ"
+    x: 10
+    y: 45
+    phong: 2.5
+    loi: "Thân đỏ rực, tán tròn sẫm. Mỗi bên hai cây, đứng canh hai góc."
+    timDuoc: false
+  - id: song-vay-ca
+    ten: "Sóng hình vảy cá"
+    x: 43
+    y: 92
+    phong: 4
+    loi: "Sóng lặp lại đều như hoa văn trên vải. Bọt trắng xòe ra như ngón tay."
+    timDuoc: false
+chiTietTrangChinh: mat-troi
+cauChuyen:
+  - loai: du-kien
+    chu: "Loại bình phong này đặt sau ngai vua trong các cung điện Joseon. Người ta cũng đặt nó sau chân dung của vua đã mất."
+    nguon: [aks, sillok]
+  - loai: du-kien
+    chu: "Khi vẽ các buổi lễ có vua dự, có khi chỗ vua ngồi chỉ thấy ngai và bình phong. Nhìn bình phong là biết vua ở đó."
+    nguon: [aks]
+  - loai: du-kien
+    chu: "Thời Nhật chiếm đóng, bình phong ở điện Injeongjeon bị thay bằng tranh phượng hoàng kiểu Nhật. Năm 1964, một bức năm ngọn núi được đặt lại chỗ cũ."
+    nguon: [yonhap]
+  - loai: du-kien
+    chu: "Người vẽ là họa sĩ trong cung, không ghi tên. Tới nay còn khoảng 20 bức cùng loại, và hiếm bức nào biết chắc năm vẽ."
+    nguon: [sillok, aks-jeonju]
+yNghia:
+  - loai: dien-giai
+    chu: "Tranh là hình ảnh vũ trụ mà nhà vua cai quản. Mặt trời, mặt trăng là dương và âm. Năm ngọn núi ứng với ngũ hành: kim, mộc, thủy, hỏa, thổ."
+    nguon: [aks-jeonju]
+  - loai: dien-giai
+    chu: "Nhiều nhà nghiên cứu nghĩ tranh bắt nguồn từ một bài thơ cổ trong Kinh Thi, chúc vua bền như núi và lâu như trời trăng. Nhưng không có tài liệu nào thời ấy giải thích rõ."
+    nguon: [aks, sillok]
+  - loai: dien-giai
+    chu: "Tranh Joseon bạn từng gặp thường nhẹ nhàng, nhiều khoảng trống. Tranh trong cung thì ngược lại: màu rực, kín, đối xứng. Nó cần trang nghiêm hơn là giống thật."
+    nguon: [sillok]
+kyThuatTrongTranh:
+  mau-nuoc-duc: "Màu dày và đều, che kín nền. Xanh lá, xanh lam, đỏ, trắng nằm thành từng mảng có viền rõ, nên từ cuối điện nhìn lên vẫn thấy."
+kyThuatGanDung:
+  - tempera
+  - khac-go-mau
+cauHoiNhanh:
+  hoi: "Bình phong năm ngọn núi thường đặt ở đâu?"
+  dung: "Sau ngai vua"
+  sai:
+    - "Trong nhà nông dân"
+    - "Trước cổng chùa"
+    - "Trên thuyền chiến"
+  giaiThich: "Vua ngồi phía trước, thành tâm điểm của trời, đất, núi và nước."
+nguon:
+  - id: aks
+    ten: "Bách khoa Văn hóa Dân tộc Hàn Quốc (Viện Nghiên cứu Hàn Quốc học): Irworobongdo (tiếng Hàn)"
+    url: "https://encykorea.aks.ac.kr/Article/E0047296"
+  - id: aks-jeonju
+    ten: "Bách khoa Văn hóa Dân tộc Hàn Quốc: Irworobongdo ở Gyeonggijeon (tiếng Hàn)"
+    url: "https://encykorea.aks.ac.kr/Article/E0076318"
+  - id: sillok
+    ten: "Viện Nghiên cứu Hàn Quốc học, Sillokwiki: Obongdo (tiếng Hàn)"
+    url: "https://dh.aks.ac.kr/sillokwiki/index.php/%EC%98%A4%EB%B4%89%EB%8F%84(%E4%BA%94%E5%B3%B0%E5%9C%96)"
+  - id: yonhap
+    ten: "Yonhap: bảo tàng Cố cung Hàn Quốc trưng bày lại bức bình phong của điện Injeongjeon (tiếng Hàn, 2025)"
+    url: "https://v.daum.net/v/20251110090230772"

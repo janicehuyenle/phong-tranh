@@ -1,0 +1,19 @@
+ten: "Eugene von Guérard"
+nam:
+  sinh: 1811
+  mat: 1901
+sinhTai: "Vienna, Áo"
+tieuSu:
+  - loai: du-kien
+    chu: "Sinh ở Vienna, học vẽ phong cảnh ở Düsseldorf, Đức. Năm 1852 ông sang Úc đào vàng, không giàu được nên quay lại vẽ."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Đầu thập niên 1860, ông được coi là họa sĩ phong cảnh hàng đầu ở Úc. Cây cỏ trong tranh ông đúng tới mức sau này có nơi dựa vào đó để trồng lại rừng."
+    nguon: [wiki]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Eugene von Guerard"
+    url: "https://en.wikipedia.org/wiki/Eugene_von_Guerard"
+  - id: ngv-essay
+    ten: "NGV: A brush with fidelity, three works by Eugène von Guérard"
+    url: "https://www.ngv.vic.gov.au/essay/a-brush-with-fidelity-three-works-by-eugene-von-guerard/"

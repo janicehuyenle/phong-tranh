@@ -1,0 +1,99 @@
+ten: "Nhìn từ đỉnh núi Kosciusko"
+tenGoc: "North-east view from the northern top of Mount Kosciusko"
+ngonNguGoc: en
+hoaSi: von-guerard
+nam:
+  hienThi: "1863"
+  tu: 1863
+  den: 1863
+chatLieu: "Sơn dầu trên vải"
+noiTrungBay: "Phòng tranh Quốc gia Úc, Canberra"
+truongPhai: lang-man
+kyThuat:
+  - phoi-canh-khong-khi
+mauTuong: "#34363f"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Eugene_VON_GU%C3%89Rard_-_North-east_view_from_the_northern_top_of_Mount_Kosciusko_-_Google_Art_Project.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/3/35/Eugene_VON_GU%C3%89Rard_-_North-east_view_from_the_northern_top_of_Mount_Kosciusko_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Cảnh rất rộng nhìn từ đỉnh núi. Gần ta là những tảng đá granit xám lớn, có vài người rất nhỏ, một người khoác áo choàng đứng giơ tay. Giữa tranh là sườn cỏ vàng nâu xen tuyết trắng. Xa xa núi nối núi tới chân trời. Góc trái mây đen kéo tới."
+cauMoDau: "Góc trái có một cơn bão. Ít phút sau, nó suýt giết cả đoàn."
+quanSat:
+  - hoi: "Bạn đếm được mấy người?"
+    goiY: "Họ chỉ nhỏ bằng hòn đá. Tìm ở dải đá sát mép dưới."
+  - hoi: "Nửa trái và nửa phải bầu trời khác nhau thế nào?"
+    goiY: "Một bên sắp mưa, một bên còn nắng."
+chiTiet:
+  - id: nguoi-ao-choang
+    ten: "Người khoác áo choàng"
+    x: 35.6
+    y: 83
+    phong: 5.5
+    loi: "Người này đứng trên tảng đá, giơ tay về phía trước. So với núi, ông chỉ là một chấm."
+  - id: con-bao
+    ten: "Cơn bão kéo tới"
+    x: 17
+    y: 18
+    phong: 2.5
+    loi: "Mây đen dồn về từ góc trái, phía xa đã thấy vệt mưa rơi."
+  - id: khe-tuyet
+    ten: "Tuyết trong khe núi"
+    x: 93
+    y: 54
+    phong: 3
+    loi: "Tuyết còn đọng thành vệt dài. Tháng 11 ở Úc là cuối xuân."
+  - id: dinh-xa
+    ten: "Ngọn núi ở chân trời"
+    x: 36
+    y: 32.5
+    phong: 5
+    loi: "Dãy xa nhất nhạt và xanh hơn hẳn. Mắt ta tự hiểu là nó ở rất xa."
+  - id: da-granit
+    ten: "Đống đá granit"
+    x: 7
+    y: 56
+    phong: 3
+    loi: "Từng vết nứt, từng mặt đá được tả kỹ, như ghi chép của nhà địa chất."
+    timDuoc: false
+chiTietTrangChinh: nguoi-ao-choang
+cauChuyen:
+  - loai: du-kien
+    chu: "Tháng 11 năm 1862, von Guérard theo nhà khoa học Đức Georg von Neumayer lên ngọn núi cao nhất nước Úc. Đoàn đi đo từ trường của trái đất, còn ông vẽ."
+    nguon: [ngv, ngv-essay]
+  - loai: du-kien
+    chu: "Đang trên đỉnh thì bão ập tới. Cả đoàn chạy xuống. Anh trợ lý Brinkmann quay lại lấy tấm bản đồ bỏ quên rồi mất tích."
+    nguon: [ngv]
+  - loai: du-kien
+    chu: "Tìm mãi không thấy, mọi người đành về. Đầu tháng 12, anh lảo đảo xuất hiện, đói lả, nhưng vẫn mang đủ những ống đo khí áp bằng thủy tinh."
+    nguon: [ngv]
+  - loai: du-kien
+    chu: "Về xưởng, họa sĩ ghép hai bản phác thảo thành bức tranh này."
+    nguon: [ngv]
+yNghia:
+  - loai: dien-giai
+    chu: "Theo bảo tàng NGV, người được vẽ thật nhỏ để ta thấy thiên nhiên to lớn và mạnh tới đâu. Đó là một ý rất Lãng mạn."
+    nguon: [ngv]
+  - loai: dien-giai
+    chu: "Von Guérard vừa mơ mộng vừa chính xác. Bài nghiên cứu của NGV viết rằng ông học theo nhà khoa học Humboldt: phải nhìn thiên nhiên thật kỹ rồi mới thấy hết vẻ đẹp của nó."
+    nguon: [ngv-essay]
+kyThuatTrongTranh:
+  phoi-canh-khong-khi: "Đá dưới chân thì xám đậm, rõ từng vết nứt. Đồi giữa ngả nâu đỏ. Dãy cuối cùng chỉ còn xanh tím nhạt, lẫn vào trời."
+kyThuatGanDung:
+  - chiaroscuro
+  - men-son-dau
+cauHoiNhanh:
+  hoi: "Đoàn người leo lên đỉnh Kosciusko để làm gì?"
+  dung: "Đo từ trường trái đất"
+  sai:
+    - "Tìm vàng"
+    - "Săn thú"
+    - "Dựng nhà thờ"
+  giaiThich: "Đây là chuyến khảo sát khoa học của Georg von Neumayer. Họa sĩ đi cùng để ghi lại cảnh vật."
+nguon:
+  - id: ngv
+    ten: "NGV, Melbourne: Mount Kosciusko (tài liệu cho trường học)"
+    url: "https://www.ngv.vic.gov.au/school_resource/mount-kosciusko/"
+  - id: ngv-essay
+    ten: "NGV: A brush with fidelity, three works by Eugène von Guérard"
+    url: "https://www.ngv.vic.gov.au/essay/a-brush-with-fidelity-three-works-by-eugene-von-guerard/"

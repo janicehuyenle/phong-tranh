@@ -1,0 +1,103 @@
+ten: "Mùa hè vàng, Eaglemont"
+tenGoc: "Golden Summer, Eaglemont"
+ngonNguGoc: en
+hoaSi: arthur-streeton
+nam:
+  hienThi: "1889"
+  tu: 1889
+  den: 1889
+kichThuoc:
+  cao: 81.3
+  rong: 152.6
+chatLieu: "Sơn dầu trên vải"
+noiTrungBay: "Phòng tranh Quốc gia Úc, Canberra"
+truongPhai: an-tuong
+kyThuat:
+  - net-co-roi
+  - phoi-canh-khong-khi
+mauTuong: "#2f4a66"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Arthur_Streeton_-_Golden_summer,_Eaglemont_-_Google_Art_Project.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/4/4c/Arthur_Streeton_-_Golden_summer%2C_Eaglemont_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Đồng cỏ khô vàng rực trải dài dưới trời xanh. Bên phải, một người chăn cừu áo trắng đứng quay lưng trong bóng râm giữa đàn cừu. Giữa tranh là một cây bạch đàn cao. Xa xa có rừng xanh sẫm và dãy núi xanh lam. Trên trời có mảnh trăng mờ."
+cauMoDau: "Trời hạn, cỏ cháy khô. Chàng họa sĩ 21 tuổi nhìn ra toàn vàng."
+quanSat:
+  - hoi: "Đang là mấy giờ trong ngày?"
+    goiY: "Nhìn bóng râm trên cỏ dài hay ngắn. Rồi tìm mặt trăng."
+  - hoi: "Bức tranh có thể chia làm hai màu chính. Đó là hai màu nào?"
+    goiY: "So nửa trên với nửa dưới."
+chiTiet:
+  - id: nguoi-chan-cuu
+    ten: "Người chăn cừu"
+    x: 82.7
+    y: 65
+    phong: 5
+    loi: "Áo trắng, mũ nâu, đứng trong bóng râm. Chỉ vài nét cọ là đủ thành người."
+  - id: mat-trang
+    ten: "Mảnh trăng ban ngày"
+    x: 43.2
+    y: 8.8
+    phong: 6
+    loi: "Trăng mờ đã lên khi trời còn sáng. Rất dễ bỏ sót."
+  - id: cay-bach-dan
+    ten: "Cây bạch đàn"
+    x: 58
+    y: 17
+    phong: 3
+    loi: "Thân cây sáng, lá thưa ngả vàng. Đây là loài cây quen thuộc nhất của nước Úc."
+  - id: con-chim
+    ten: "Con chim trong bóng râm"
+    x: 64.6
+    y: 89.5
+    phong: 6.5
+    loi: "Một chú chim đen trắng đậu ngay gần ta. Nó giúp mắt đo được cánh đồng sâu tới đâu."
+  - id: nui-xanh
+    ten: "Dãy núi xanh"
+    x: 61
+    y: 36.5
+    phong: 5
+    loi: "Dãy Dandenong ở phía xa. Màu xanh lam lạnh làm cỏ trông càng nóng."
+chiTietTrangChinh: nguoi-chan-cuu
+cauChuyen:
+  - loai: du-kien
+    chu: "Streeton ở nhờ một căn nhà gỗ cũ trên đồi Eaglemont, ngoại ô Melbourne. Bạn bè như Tom Roberts và Charles Conder tới ở và vẽ cùng. Ông vẽ bức này ngay ngoài trời, giữa mùa hạn."
+    nguon: [wiki]
+  - loai: giai-thoai
+    chu: "Một tối, ông thấy sơn dày quá nên cầm dao định cạo bớt. Roberts can: cứ để yên. Về sau ông rất biết ơn lời khuyên ấy."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Tranh được treo ở Học viện Hoàng gia London năm 1891. Streeton là họa sĩ sinh ở Úc đầu tiên có tranh ở đó."
+    nguon: [national-gallery, wiki]
+yNghia:
+  - loai: dien-giai
+    chu: "Nhà nghiên cứu David Hansen viết rằng Streeton phết những mảng lớn cho đất và trời bằng cọ đầu vuông, đẫm sơn. Rồi ông chấm phẩy cỏ cây ở phía trước để mắt ta có chỗ bám."
+    nguon: [hansen]
+  - loai: dien-giai
+    chu: "Màu xanh và vàng này dần thành hình ảnh quen thuộc của nước Úc. Hansen nhắc thêm một điều tranh không kể: vùng đất ấy vốn của người Wurundjeri, thổ dân sống ở đây từ trước."
+    nguon: [hansen]
+kyThuatTrongTranh:
+  net-co-roi: "Phóng to bãi cỏ. Bạn sẽ thấy vệt vàng, kem, tím nhạt nằm cạnh nhau, không vuốt mịn. Lùi ra xa, chúng thành cỏ khô lấp lóa."
+  phoi-canh-khong-khi: "Cỏ gần thì ấm và rõ từng nét. Rừng xa sẫm lại, núi cuối cùng chỉ còn một dải xanh lam nhạt."
+kyThuatGanDung:
+  - but-phap-tu-do
+  - impasto
+cauHoiNhanh:
+  hoi: "Hai màu nào làm nên bức Mùa hè vàng?"
+  dung: "Vàng và xanh lam"
+  sai:
+    - "Đỏ và đen"
+    - "Hồng và xám"
+    - "Xanh lá và trắng"
+  giaiThich: "Cỏ khô vàng rực bên dưới, trời và núi xanh lam bên trên. Hai màu đối nhau nên tranh trông rất nắng."
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: Arthur Streeton"
+    url: "https://www.nationalgallery.org.uk/artists/arthur-streeton"
+  - id: hansen
+    ten: "David Hansen, Times Literary Supplement: Naturalism and nationalism (2021, bản lưu ở Đại học Quốc gia Úc)"
+    url: "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/4f4e2f85-9b77-4d93-a78f-9d9591859139/content"
+  - id: wiki
+    ten: "Wikipedia: Golden Summer, Eaglemont"
+    url: "https://en.wikipedia.org/wiki/Golden_Summer,_Eaglemont"

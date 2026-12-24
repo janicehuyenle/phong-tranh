@@ -1,0 +1,101 @@
+ten: "Cỗ máy hót líu lo"
+tenGoc: "Die Zwitscher-Maschine"
+ngonNguGoc: de
+hoaSi: paul-klee
+nam:
+  hienThi: "1922"
+  tu: 1922
+  den: 1922
+kichThuoc:
+  cao: 64.1
+  rong: 48.3
+chatLieu: "Vẽ chuyển màu dầu, màu nước và mực trên giấy"
+noiTrungBay: "Bảo tàng Nghệ thuật Hiện đại (MoMA), New York, Mỹ"
+truongPhai: bieu-hien
+kyThuat:
+  - muc-mau-nhat
+mauTuong: "#3d4a56"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Paul-klee-twittering-machine-1.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Paul-klee-twittering-machine-1.jpg"
+  giayPhep: CC0
+  ghiCong: "Wikimedia Commons"
+  moTa: "Bốn con chim gầy như que diêm đứng trên một sợi dây cong. Con nào cũng há mỏ, lưỡi thò ra thành hình thù lạ. Sợi dây nối với một tay quay bên phải. Nền loang màu xanh lam, viền hồng và tím. Bên dưới có một khung chữ nhật màu hồng."
+cauMoDau: "Quay tay cầm thì chim hót. Hay là chim kêu cứu?"
+quanSat:
+  - hoi: "Nếu quay cái tay cầm, theo bạn chuyện gì xảy ra?"
+    goiY: "Lần theo sợi dây từ tay cầm tới chân từng con chim."
+  - hoi: "Tranh này vui hay đáng sợ?"
+    goiY: "Nhìn mắt chim, rồi nhìn cái khung phía dưới."
+chiTiet:
+  - id: tay-quay
+    ten: "Tay quay"
+    x: 80
+    y: 67.5
+    phong: 5
+    loi: "Tay cầm như của chiếc hộp nhạc. Không thấy ai đang quay."
+  - id: chim-cham-than
+    ten: "Con chim ngẩng đầu"
+    x: 36
+    y: 33
+    phong: 4.5
+    loi: "Lưỡi nó dựng thẳng như dấu chấm than. Có lẽ con này hót to nhất."
+  - id: chim-gu-dau
+    ten: "Con chim gục đầu"
+    x: 48
+    y: 45.5
+    phong: 6
+    loi: "Đầu cúi, lưỡi rũ xuống như móc câu. Nó mệt rồi chăng?"
+  - id: chim-mui-ten
+    ten: "Con chim lưỡi nhọn"
+    x: 62.5
+    y: 46.5
+    phong: 6
+    loi: "Lưỡi phóng ra như mũi tên. Tiếng hót này chắc chói tai lắm."
+  - id: khung-hong
+    ten: "Cái khung phía dưới"
+    x: 42
+    y: 83.5
+    phong: 2.8
+    loi: "Sân khấu, cái bàn, hay miệng hố? Klee không nói."
+chiTietTrangChinh: chim-cham-than
+cauChuyen:
+  - loai: du-kien
+    chu: "Klee vẽ bức này năm 1922, khi đang dạy ở Bauhaus, một trường nghệ thuật và thiết kế rất mới của Đức."
+    nguon: [wiki]
+  - loai: du-kien
+    chu: "Một bảo tàng ở Berlin mua tranh năm 1923. Năm 1937, chính quyền Đức Quốc xã tịch thu nó và đem bêu trong triển lãm \"nghệ thuật suy đồi\", tên họ dùng để chê nghệ thuật hiện đại."
+    nguon: [historyofart]
+  - loai: du-kien
+    chu: "Năm 1939, tranh được bán qua tay người buôn. Bảo tàng MoMA ở New York mua lại."
+    nguon: [historyofart, wiki]
+  - loai: du-kien
+    chu: "Klee rất giỏi vĩ cầm. Bức tranh về âm thanh này lại gợi hứng cho nhiều nhà soạn nhạc sau ông."
+    nguon: [wiki]
+yNghia:
+  - loai: dien-giai
+    chu: "MoMA cho rằng tranh ghép thiên nhiên với máy móc một cách thô bạo: chim bị buộc vào dây, bên dưới như có cái bẫy. Vì thế tranh vừa ngộ nghĩnh vừa bất an."
+    nguon: [historyofart, wiki]
+  - loai: dien-giai
+    chu: "Triết gia Arthur Danto lại thấy hài hước: chế ra cả cỗ máy chỉ để có tiếng chim, thứ mà thiên nhiên cho không. Klee không để lại lời giải thích, nên bạn được chọn."
+    nguon: [wiki]
+kyThuatTrongTranh:
+  muc-mau-nhat: "Nét đen mảnh lo phần hình, màu nước loãng lo phần không khí. Nét được in chuyển: Klee lót một tờ giấy phết màu dầu giữa bản vẽ và giấy tranh, rồi đồ lại hình bằng kim. Tay tì vào đâu, chỗ đó lem thành vết đen."
+kyThuatGanDung:
+  - khoang-trong
+  - hinh-hoc
+cauHoiNhanh:
+  hoi: "Những vết đen lem nhem trên nền tranh từ đâu ra?"
+  dung: "Do cách in chuyển nét"
+  sai:
+    - "Tranh từng bị cháy"
+    - "Người khác vẽ thêm vào"
+    - "Mốc bám lâu năm"
+  giaiThich: "Klee đồ hình qua một tờ giấy phết màu dầu. Chỗ nào bị tì tay, màu cũng dính xuống theo."
+nguon:
+  - id: historyofart
+    ten: "Tom Gurney, The History of Art: Twittering Machine (tóm lại tư liệu của MoMA và các nhà nghiên cứu)"
+    url: "https://www.thehistoryofart.org/paul-klee/twittering-machine"
+  - id: wiki
+    ten: "Wikipedia: Twittering Machine"
+    url: "https://en.wikipedia.org/wiki/Twittering_Machine"

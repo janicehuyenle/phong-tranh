@@ -1,0 +1,23 @@
+ten: "Người đàn bà che ô"
+tacGia: "Claude Monet"
+nam: "1875"
+truongPhai: an-tuong
+truongPhaiGanDung: [hau-an-tuong]
+viSao:
+  - "Vệt cọ nhanh và rời: mây, cỏ, váy đều như đang bay."
+  - "Bóng trên váy trắng có màu xanh và tím, không phải xám đen."
+  - "Gương mặt chỉ phác qua. Gió và nắng mới là điều đáng vẽ."
+luuY: "Người che ô là Camille, vợ Monet. Cậu bé là con trai Jean. Ta nhìn từ dưới dốc lên, nên họ in hẳn lên nền trời."
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg"
+  tai: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/3840px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Một phụ nữ váy trắng, mạng che mặt bay trong gió, cầm ô xanh lá đứng trên dốc cỏ, nhìn xuống phía ta. Sau lưng là trời xanh đầy mây trắng. Xa hơn có một cậu bé đội mũ, chỉ thấy từ bụng trở lên."
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: Claude Monet"
+    url: "https://www.nationalgallery.org.uk/artists/claude-monet"
+  - id: wiki
+    ten: "Wikipedia: Woman with a Parasol – Madame Monet and Her Son"
+    url: "https://en.wikipedia.org/wiki/Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son"

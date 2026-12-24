@@ -1,0 +1,111 @@
+ten: "Bão trên biển Galilee"
+tenGoc: "Christ in the Storm on the Sea of Galilee"
+ngonNguGoc: en
+hoaSi: rembrandt
+nam:
+  hienThi: "1633"
+  tu: 1633
+  den: 1633
+kichThuoc:
+  cao: 160
+  rong: 128
+chatLieu: "Sơn dầu trên vải"
+noiTrungBay: "Bị lấy cắp năm 1990 từ Bảo tàng Isabella Stewart Gardner, Boston, Mỹ. Chưa tìm lại được."
+truongPhai: ha-lan
+kyThuat:
+  - chiaroscuro
+mauTuong: "#1f2a33"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/f/f3/Rembrandt_Christ_in_the_Storm_on_the_Lake_of_Galilee.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Con thuyền gỗ bị sóng hất dựng mũi lên. Bên trái, sóng trắng và mây hửng vàng chiếu sáng năm người đang níu cột buồm và dây. Bên phải, đuôi thuyền chìm trong bóng tối, một nhóm người vây quanh Chúa Jesus. Có người gục đầu ra mạn thuyền."
+cauMoDau: "Muốn xem tranh thật ư? Không được đâu. Kẻ trộm đã cắt nó khỏi khung."
+quanSat:
+  - hoi: "Giữa cơn hoảng loạn, ai là người bình tĩnh nhất?"
+    goiY: "Tìm ở phần tối của con thuyền."
+  - hoi: "Có một người đang nhìn thẳng vào bạn. Bạn thấy chưa?"
+    goiY: "Một tay anh giữ mũ, một tay nắm dây."
+chiTiet:
+  - id: nguoi-nhin-ta
+    ten: "Người nhìn thẳng ra ngoài"
+    x: 49.3
+    y: 73.5
+    phong: 7
+    loi: "Đây là chính Rembrandt. Ông tự vẽ mình vào thuyền, một tay giữ mũ."
+  - id: chua-jesus
+    ten: "Chúa Jesus"
+    x: 65
+    y: 73.5
+    phong: 6
+    loi: "Ngài vừa bị đánh thức, nét mặt vẫn bình thản. Quanh đầu có ánh sáng rất mờ."
+  - id: cot-buom
+    ten: "Những người giữ cột buồm"
+    x: 38
+    y: 60
+    phong: 3.5
+    loi: "Sóng ập vào người, buồm đã rách. Họ là những người nhận nhiều ánh sáng nhất."
+  - id: nguoi-say-song
+    ten: "Người say sóng"
+    x: 55
+    y: 80
+    phong: 6
+    loi: "Anh gục đầu ra mạn thuyền. Tranh thánh mà có cả người nôn, rất đời thường."
+  - id: khoang-troi
+    ten: "Khoảng trời hửng"
+    x: 35
+    y: 33
+    phong: 2.5
+    loi: "Mây đen hở ra một mảng vàng và xanh. Bão sắp tan chăng?"
+chiTietTrangChinh: cot-buom
+cauChuyen:
+  - loai: du-kien
+    chu: "Kinh Thánh kể: Chúa Jesus đang ngủ trên thuyền thì bão nổi. Các môn đồ sợ quá, đánh thức ngài. Ngài bảo gió và biển hãy lặng, thế là lặng."
+    nguon: [art-inspector, wiki]
+  - loai: du-kien
+    chu: "Theo chuyện thì thuyền có 13 người. Trong tranh có 14. Người dư ra là Rembrandt, và chỉ mình ông nhìn về phía ta."
+    nguon: [art-inspector]
+  - loai: du-kien
+    chu: "Rạng sáng 18 tháng 3 năm 1990, hai kẻ mặc đồ cảnh sát lừa bảo vệ mở cửa bảo tàng Gardner. Chúng lấy 13 món, trong đó bức này bị cắt khỏi khung. Vụ án tới nay chưa phá được."
+    nguon: [gardner]
+  - loai: du-kien
+    chu: "Đây là bức tranh biển duy nhất của Rembrandt mà người ta biết."
+    nguon: [vanderbilt, wiki]
+yNghia:
+  - loai: dien-giai
+    chu: "Tranh chia làm hai nửa: bên sáng thì người ta vật lộn với buồm, bên tối thì người ta tìm tới Chúa. Có người đọc đây là lời nhắc về lòng tin khi mọi thứ quanh mình sụp đổ."
+    nguon: [art-inspector]
+  - loai: dien-giai
+    chu: "National Gallery cho biết Rembrandt thời kỳ này chịu ảnh hưởng từ lối chiếu sáng kịch tính của Caravaggio, họa sĩ Ý. Ở đây ông dùng nó cho cả trời và biển."
+    nguon: [national-gallery]
+kyThuatTrongTranh:
+  chiaroscuro: "Ánh sáng chỉ rọi vào mũi thuyền và ngọn sóng. Phần còn lại chìm dần vào tối. Chính chỗ sáng gắt cạnh chỗ tối làm cơn bão đáng sợ."
+kyThuatGanDung:
+  - tenebrism
+  - impasto
+  - but-phap-tu-do
+cauHoiNhanh:
+  hoi: "Rembrandt tự vẽ mình ở đâu trong tranh?"
+  dung: "Trong thuyền, tay giữ mũ, nhìn ra ngoài"
+  sai:
+    - "Đứng trên bờ"
+    - "Đang giương buồm ở mũi thuyền"
+    - "Ông không có trong tranh"
+  giaiThich: "Ông là người thứ 14 trên thuyền, và là người duy nhất nhìn thẳng về phía ta."
+nguon:
+  - id: gardner
+    ten: "Bảo tàng Isabella Stewart Gardner, Boston: vụ trộm năm 1990"
+    url: "https://www.gardnermuseum.org/theft"
+  - id: national-gallery
+    ten: "National Gallery, London: Rembrandt"
+    url: "https://www.nationalgallery.org.uk/artists/rembrandt"
+  - id: vanderbilt
+    ten: "Thư viện Đại học Vanderbilt: Storm on the Sea of Galilee"
+    url: "https://diglib.library.vanderbilt.edu/act-imagelink.pl?RC=57953"
+  - id: art-inspector
+    ten: "The Art Inspector: Christ in the storm on the Sea of Galilee"
+    url: "https://the-artinspector.com/post/rembrandt-christ-in-the-storm-on-the-sea-of-galilee"
+  - id: wiki
+    ten: "Wikipedia: The Storm on the Sea of Galilee"
+    url: "https://en.wikipedia.org/wiki/The_Storm_on_the_Sea_of_Galilee"

@@ -1,0 +1,23 @@
+ten: "Kỳ nghỉ ở Mentone"
+tacGia: "Charles Conder"
+nam: "1888"
+truongPhai: an-tuong
+truongPhaiGanDung: [hien-thuc, hau-an-tuong]
+viSao:
+  - "Cát trắng lóa, bóng đổ ngắn và gọn: nắng gắt giữa trưa là nhân vật chính."
+  - "Cảnh đi chơi biển thường ngày, không có câu chuyện lớn nào."
+  - "Cầu tàu cắt ngang cả khung hình, một lối bố cục học từ tranh in Nhật."
+luuY: "Conder mới 20 tuổi khi vẽ bức này ở bãi biển gần Melbourne, Úc. Chiếc ô lật ngửa trên cát cũng là ô Nhật."
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Charles_Conder_-_A_holiday_at_Mentone_-_Google_Art_Project.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/b/b5/Charles_Conder_-_A_holiday_at_Mentone_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Bãi cát trắng dưới trời xanh. Một phụ nữ váy nâu đội mũ đỏ ngồi ghế đọc sách, một người đàn ông nằm duỗi trên cát, một người đội mũ chóp cao đứng nhìn ra biển. Phía sau là cầu tàu trắng có người đi dạo."
+nguon:
+  - id: agsa
+    ten: "Bảo tàng Nghệ thuật Nam Úc: A holiday at Mentone"
+    url: "https://www.agsa.sa.gov.au/collection-publications/collection/works/a-holiday-at-mentone/23882/"
+  - id: wiki
+    ten: "Wikipedia: A holiday at Mentone"
+    url: "https://en.wikipedia.org/wiki/A_holiday_at_Mentone"

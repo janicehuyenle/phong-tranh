@@ -1,0 +1,103 @@
+ten: "Xén lông cừu"
+tenGoc: "Shearing the Rams"
+ngonNguGoc: en
+hoaSi: tom-roberts
+nam:
+  hienThi: "1890"
+  tu: 1888
+  den: 1890
+kichThuoc:
+  cao: 122.4
+  rong: 183.3
+chatLieu: "Sơn dầu trên vải"
+noiTrungBay: "Phòng tranh Quốc gia Victoria (NGV), Melbourne, Úc"
+truongPhai: an-tuong
+kyThuat:
+  - phoi-canh-tuyen-tinh
+  - impasto
+mauTuong: "#4b2a22"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Tom_Roberts_-_Shearing_the_rams_-_Google_Art_Project.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/9/91/Tom_Roberts_-_Shearing_the_rams_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: "Wikimedia Commons"
+  moTa: "Bên trong một nhà kho gỗ. Ở giữa, người thợ râu đen mặc áo hồng cúi gập người xén lông một con cừu đực. Bên trái, một cậu bé ôm bộ lông vừa xén, một người khác giữ con cừu đứng. Bên phải, một ông già râu trắng ngồi xem. Phía sau còn nhiều thợ đang làm."
+cauMoDau: "Muốn có đúng làn bụi trong nhà kho, họa sĩ trả tiền cho hai cô bé để họ đá bụi lên."
+quanSat:
+  - hoi: "Mắt bạn dừng ở ai đầu tiên? Vì sao?"
+    goiY: "Quanh người đó có một khoảng sàn trống khá rộng."
+  - hoi: "Ánh sáng vào nhà kho từ những chỗ nào?"
+    goiY: "Tìm các khe hở ở vách cuối và ô cửa bên phải."
+chiTiet:
+  - id: nguoi-tho-chinh
+    ten: "Người thợ áo hồng"
+    x: 46
+    y: 60
+    phong: 3
+    loi: "Lưng gập, một tay ghì con cừu, một tay đẩy kéo. Mặt anh khuất một nửa vì đang chăm chú làm."
+  - id: dua-tre-cuoi
+    ten: "Đứa trẻ đang cười"
+    x: 59.5
+    y: 36
+    phong: 6
+    loi: "Đứa bé cầm que và xô nhựa hắc ín, để bôi khi cừu bị đứt da. Người ngồi làm mẫu là một bé gái tên Susan Bourne."
+  - id: ong-gia
+    ten: "Ông già râu trắng"
+    x: 94
+    y: 50
+    phong: 4
+    loi: "Ông ngồi chồm hổm xem mọi người làm. Trông ông rất hài lòng."
+  - id: cau-be-om-long
+    ten: "Cậu bé ôm bộ lông"
+    x: 11
+    y: 46
+    phong: 3.5
+    loi: "Cả bộ lông cừu cuộn thành một ôm lớn. Cậu đi chân đất."
+  - id: khe-nang
+    ten: "Khe nắng ở vách sau"
+    x: 62
+    y: 21
+    phong: 6
+    loi: "Vài vệt sơn vàng rất dày. Đứng xa, chúng thành nắng gắt ngoài trời."
+chiTietTrangChinh: nguoi-tho-chinh
+cauChuyen:
+  - loai: du-kien
+    chu: "Mùa xuân năm 1888, Roberts tới trại cừu Brocklesby ở bang New South Wales. Ông vẽ khoảng 70 đến 80 phác thảo về ánh sáng, con cừu và người thợ."
+    nguon: [ngv-essay]
+  - loai: du-kien
+    chu: "Mùa xuân năm sau, ông dựng tấm vải ngay trong nhà kho, chọn từng người thợ rồi xếp dáng cho họ. Tranh hoàn thành ở xưởng vẽ tại Melbourne năm 1890."
+    nguon: [ngv-essay]
+  - loai: du-kien
+    chu: "Lúc ông vẽ, nhà kho đang trống. Ông trả cho bé Susan Bourne và chị em của bé mỗi người sáu xu để đá bụi lên, cho giống không khí mùa xén lông."
+    nguon: [ngv]
+yNghia:
+  - loai: dien-giai
+    chu: "Lông cừu khi ấy nuôi sống cả nước Úc. Theo bảo tàng NGV, tranh ra đời lúc người Úc đang đi tìm hình ảnh riêng của mình, và họ thấy nó trong công việc đồng áng."
+    nguon: [ngv]
+  - loai: dien-giai
+    chu: "Nhà nghiên cứu Leigh Astbury nhận xét: Roberts biến người thợ thành anh hùng. Không ai trong tranh mệt mỏi hay lấm lem, dù ngoài đời đây là việc rất cực."
+    nguon: [ngv-essay]
+  - loai: dien-giai
+    chu: "Đây là \"Ấn tượng Úc\", không giống hẳn tranh Pháp. Hình người vẫn rõ khối, viền gọn. Cái ông học được là vẽ tại chỗ và để ý ánh sáng."
+    nguon: [ngv, ngv-essay]
+kyThuatTrongTranh:
+  phoi-canh-tuyen-tinh: "Nhìn các tấm ván sàn và hàng cột. Chúng chạy chéo vào sâu, người thợ cũng nhỏ dần theo. Nhờ vậy nhà kho trông dài hun hút."
+  impasto: "Khe nắng ở vách sau được đắp bằng sơn màu đất vàng thật dày. Sơn nổi lên bắt sáng, nên trông chói như nắng thật."
+kyThuatGanDung:
+  - chiaroscuro
+  - but-phap-tu-do
+cauHoiNhanh:
+  hoi: "Roberts trả tiền cho hai cô bé để làm gì?"
+  dung: "Đá bụi lên trong nhà kho"
+  sai:
+    - "Giữ con cừu đứng yên"
+    - "Pha màu cho ông"
+    - "Canh cửa nhà kho"
+  giaiThich: "Nhà kho lúc ấy đang trống. Ông cần làn bụi để nhớ lại đúng không khí mùa xén lông."
+nguon:
+  - id: ngv
+    ten: "NGV, Melbourne: Shearing the rams"
+    url: "https://www.ngv.vic.gov.au/explore/collection/work/2920/"
+  - id: ngv-essay
+    ten: "Leigh Astbury, NGV: Tom Roberts's Shearing the rams, the hidden tradition (1978)"
+    url: "https://www.ngv.vic.gov.au/essay/tom-robertss-shearing-the-rams-the-hidden-tradition/"

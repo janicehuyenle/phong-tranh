@@ -1,0 +1,22 @@
+ten: "Tom Roberts"
+nam:
+  sinh: 1856
+  mat: 1931
+sinhTai: "Dorchester, Anh"
+tieuSu:
+  - loai: du-kien
+    chu: "Sinh ở Anh, sang Úc năm 1869. Ông làm phụ việc cho thợ ảnh, tối đi học vẽ, rồi về Anh học tiếp từ năm 1881."
+    nguon: [wiki, ngv-essay]
+  - loai: du-kien
+    chu: "Cùng McCubbin, Streeton và Conder, ông lập các trại vẽ ngoài trời quanh Melbourne. Nhóm này mở đầu cho Ấn tượng Úc."
+    nguon: [wiki, national-gallery]
+nguon:
+  - id: wiki
+    ten: "Wikipedia: Tom Roberts"
+    url: "https://en.wikipedia.org/wiki/Tom_Roberts"
+  - id: ngv-essay
+    ten: "Leigh Astbury, NGV: Tom Roberts's Shearing the rams, the hidden tradition (1978)"
+    url: "https://www.ngv.vic.gov.au/essay/tom-robertss-shearing-the-rams-the-hidden-tradition/"
+  - id: national-gallery
+    ten: "National Gallery, London: Arthur Streeton"
+    url: "https://www.nationalgallery.org.uk/artists/arthur-streeton"
