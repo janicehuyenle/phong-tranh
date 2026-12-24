@@ -75,11 +75,10 @@ cauChuyen:
     nguon:
       - ng-fresco
   - loai: dien-giai
-    chu: Năm 1990, bác sĩ Frank Meshberger cho rằng tấm áo quanh Chúa có hình bộ não người, như thể món
-      quà trao cho Adam là trí tuệ. Đây là một giả thuyết thú vị, chưa có bằng chứng Michelangelo
-      chủ ý.
+    chu: "Năm 1990, bác sĩ Frank Meshberger cho rằng tấm áo quanh Chúa có hình bộ não người, như thể món quà trao cho Adam là cả trí tuệ. Đây là một giả thuyết thú vị, chưa có bằng chứng Michelangelo chủ ý."
     nguon:
-      - wiki-adam
+      - sciam
+      - johns-hopkins
 
 yNghia:
   - loai: dien-giai
@@ -127,3 +126,9 @@ nguon:
   - id: wiki-adam
     ten: "Wikipedia: The Creation of Adam"
     url: https://en.wikipedia.org/wiki/The_Creation_of_Adam
+  - id: sciam
+    ten: "Scientific American: Michelangelo's Secret Message in the Sistine Chapel"
+    url: https://www.scientificamerican.com/blog/guest-blog/michelangelos-secret-message-in-the-sistine-chapel-a-juxtaposition-of-god-and-the-human-brain/
+  - id: johns-hopkins
+    ten: "Đại học Johns Hopkins (EurekAlert): hình giải phẫu trên trần Sistine"
+    url: https://www.eurekalert.org/news-releases/692501

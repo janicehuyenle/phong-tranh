@@ -72,9 +72,10 @@ cauChuyen:
       - ng-sfumato
       - wiki
   - loai: dien-giai
-    chu: Mắt ta không tìm được ranh giới nên nét mặt cứ như đang đổi.
+    chu: "Giáo sư Margaret Livingstone ở Harvard giải thích bằng cách mắt ta hoạt động. Khi nhìn vào mắt bà, ta chỉ thấy miệng bằng khóe mắt, chỗ không bắt được nét nhỏ. Ta thấy bóng ở gò má nhiều hơn, nên bà như cười tươi hơn. Nhìn thẳng vào miệng thì nụ cười nhạt đi."
     nguon:
-      - wiki
+      - harvard
+      - zavagno
   - loai: du-kien
     chu: Năm 1911, Vincenzo Peruggia, một người Ý từng làm việc ở Louvre, lấy trộm bức tranh vì cho rằng
       nó thuộc về nước Ý. Hai năm sau tranh mới được tìm thấy. Báo chí khắp thế giới đưa tin, và một
@@ -83,9 +84,8 @@ cauChuyen:
       - wiki
 
 yNghia:
-  - loai: dien-giai
-    chu: Leonardo đặt đường chân trời ngang tầm mắt người mẫu. Nhờ vậy con người và phong cảnh như nối
-      vào nhau, và bức chân dung thêm phần bí ẩn.
+  - loai: du-kien
+    chu: "Leonardo đặt đường chân trời ngang tầm mắt người mẫu, nên người và phong cảnh như dính vào nhau."
     nguon:
       - wiki
   - loai: giai-thoai
@@ -93,6 +93,10 @@ yNghia:
       người mẫu luôn vui. Nhưng Vasari chưa từng nhìn thấy bức tranh.
     nguon:
       - louvre
+  - loai: dien-giai
+    chu: "Walter Pater, nhà phê bình Anh thế kỷ 19, viết rằng bà già hơn cả những tảng đá quanh mình. Với ông, gương mặt ấy như chứa mọi điều loài người từng sống qua. Đó là cảm nhận của Pater, không phải lời của Leonardo."
+    nguon:
+      - pater
 
 kyThuatTrongTranh:
   sfumato: "Nhìn khóe miệng và đuôi mắt: không có đường viền nào, chỉ có bóng tan dần."
@@ -119,3 +123,12 @@ nguon:
   - id: wiki
     ten: "Wikipedia: Mona Lisa"
     url: https://en.wikipedia.org/wiki/Mona_Lisa
+  - id: harvard
+    ten: "Harvard Gazette: Ways of seeing (Margaret Livingstone, 2012)"
+    url: https://news.harvard.edu/gazette/story/2012/11/ways-of-seeing
+  - id: zavagno
+    ten: "Zavagno và cộng sự: Looking Into Mona Lisa's Smiling Eyes (Frontiers in Human Neuroscience, 2022)"
+    url: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283865/
+  - id: pater
+    ten: "Walter Pater: The Renaissance, chương về Leonardo (Victorian Web)"
+    url: https://victorianweb.org/authors/pater/renaissance/6.html

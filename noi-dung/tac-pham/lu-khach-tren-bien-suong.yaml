@@ -84,14 +84,14 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Nhiều người xem đây là lúc một người dừng lại nghĩ về đời mình: đã lên tới đỉnh, nhưng phía
-      trước vẫn mờ."
+    chu: "Nhiều người xem đây là lúc một người đã tới đích và nhìn về điều đang chờ phía trước. Viện Lịch sử Đức viết thêm: ánh nhìn của người ấy cho thế giới một ý nghĩa, mà thế giới vẫn là bí ẩn, chìm trong sương."
     nguon:
-      - wiki
+      - winterthur
+      - ghdi
   - loai: dien-giai
-    chu: "Cũng có người thấy ý chính trị: tranh nói lên lòng yêu nước và mong muốn tự do của Friedrich."
+    chu: "Cũng có người thấy ý chính trị. Bộ đồ ấy là kiểu \"Đức cổ\", theo bảo tàng ở Winterthur thì thời đó bị cấm vì lý do chính trị. Mặc nó vào tranh có thể là một cách lên tiếng."
     nguon:
-      - wiki
+      - winterthur
 
 kyThuatTrongTranh:
   phoi-canh-khong-khi: Tảng đá dưới chân nâu sẫm, rõ từng khe. Càng ra xa, núi càng nhạt và xanh, tới lúc tan vào trời.
@@ -121,3 +121,9 @@ nguon:
   - id: friedrich
     ten: "Wikipedia: Caspar David Friedrich"
     url: https://en.wikipedia.org/wiki/Caspar_David_Friedrich
+  - id: winterthur
+    ten: "Kunst Museum Winterthur: Der Wanderer über dem Nebelmeer (tiếng Đức)"
+    url: https://www.kmw.ch/ausstellungen/friedrich/digital/wanderer/
+  - id: ghdi
+    ten: "Viện Lịch sử Đức, Washington (GHDI): Wanderer above a Sea of Fog"
+    url: https://germanhistorydocs.org/en/from-vormaerz-to-prussian-dominance-1815-1866/ghdi:image-2211

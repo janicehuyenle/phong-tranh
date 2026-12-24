@@ -79,15 +79,18 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Ngọn sóng thường được tả như một con quái vật, với bọt nước là móng vuốt chực vồ lấy người chèo
-      thuyền.
+    chu: "Bọt sóng xòe ra như những ngón tay có vuốt, chực vồ lấy người chèo thuyền. Bài viết của bảo tàng NGV ở Úc ví con sóng như một sinh vật đang săn mồi, còn mấy người trên thuyền thì mãi kẹt giữa sống và chết."
     nguon:
-      - wiki
+      - ngv-capp
   - loai: dien-giai
-    chu: Sóng chỉ tồn tại trong tích tắc, còn núi Phú Sĩ là hình ảnh trung tâm của cả bộ tranh. Đặt cạnh
-      nhau, con người trông rất nhỏ bé.
+    chu: "Sóng vừa thấy đã tan, còn núi thì đứng đó mãi. Người Nhật xưa coi Phú Sĩ là núi thiêng, và Hokusai tin nó là nguồn của sự bất tử. Nhà nghiên cứu Christine Guth thấy ở đây một trò đùa táo bạo: con sóng chớp nhoáng lại giành sân khấu của ngọn núi thiêng."
     nguon:
-      - wiki
+      - ngv-phu-si
+      - guth
+  - loai: dien-giai
+    chu: "Nhiều người tưởng đây là sóng thần. Theo Guth, các nhà sử học Nhật không đồng ý: không có dấu hiệu nào cho thấy Hokusai nghĩ tới sóng thần. Đây là sóng lớn do gió ngoài khơi."
+    nguon:
+      - guth
 
 kyThuatTrongTranh:
   khac-go-mau: Đường viền xanh rõ nét và các mảng màu phẳng là dấu vết của ván khắc. Mỗi màu cần một lượt in.
@@ -113,3 +116,12 @@ nguon:
   - id: wiki-ukiyo-e
     ten: "Wikipedia: Ukiyo-e"
     url: https://en.wikipedia.org/wiki/Ukiyo-e
+  - id: ngv-capp
+    ten: "National Gallery of Victoria: Mem Capp, Hokusai and The great wave"
+    url: https://www.ngv.vic.gov.au/essay/hokusai-and-the-great-wave/
+  - id: ngv-phu-si
+    ten: "National Gallery of Victoria, Art Bulletin of Victoria 44: The old man, Mount Fuji and the sea"
+    url: https://www.ngv.vic.gov.au/essay/the-old-man-mount-fuji-and-the-sea/
+  - id: guth
+    ten: "Getty: Christine Guth, Why the Iconic Great Wave Swept the World"
+    url: https://www.getty.edu/news/why-the-iconic-great-wave-swept-the-world/

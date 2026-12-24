@@ -77,14 +77,13 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Trong tranh không có chàng trai nào. Nhưng người Nhật xưa thuộc truyện, nên chỉ cần thấy cầu và
-      hoa là nhớ ra nỗi nhớ nhà.
+    chu: "Trong tranh không có chàng trai nào. Nhưng ai thuộc truyện thì chỉ cần thấy hoa và cầu là nhớ ra chàng, và nỗi nhớ người vợ ở lại kinh đô. Bảo tàng Nezu nói về đôi bình phong kia cũng vậy: hoa diên vĩ mời ta tự nghĩ tiếp câu chuyện."
     nguon:
-      - wiki
+      - nezu
   - loai: dien-giai
-    chu: Người ta tin rằng các bản sao tranh diên vĩ của Kōrin đã ảnh hưởng tới Van Gogh, kể cả khi ông
-      vẽ hoa diên vĩ.
+    chu: "Van Gogh cũng vẽ hoa diên vĩ, và bảo tàng Getty cho biết ông mê hoa này trong tranh in Nhật. Có người tin ông chịu ảnh hưởng của chính Kōrin, qua sách in lại tranh. Điều đó có thể, nhưng chưa có bằng chứng chắc chắn."
     nguon:
+      - getty
       - wiki
 
 kyThuatTrongTranh:
@@ -115,3 +114,9 @@ nguon:
   - id: rinpa
     ten: "Wikipedia: Rinpa school"
     url: https://en.wikipedia.org/wiki/Rinpa_school
+  - id: nezu
+    ten: "Bảo tàng Nezu, Tokyo: National Treasure Irises Screens, A Legacy of Poetic Allusion"
+    url: https://www.nezu-muse.or.jp/en/exhibitions/view-49.html
+  - id: getty
+    ten: "Getty: Irises at the Getty"
+    url: https://www.getty.edu/news/irises-at-the-getty/

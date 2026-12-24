@@ -87,10 +87,14 @@ yNghia:
     nguon:
       - wiki
   - loai: dien-giai
-    chu: Ai là Matthew? Đa số nói là người có râu, vì ông cũng xuất hiện trong hai bức bên cạnh. Một số
-      người nói là chàng trai đếm tiền. Tranh để ngỏ cho bạn chọn.
+    chu: "Ai là Matthew? Giới nghiên cứu vẫn còn cãi nhau. Irving Lavin chọn người có râu. Theo ông, trước đó chưa ai vẽ Matthew là một chàng trai không râu, hay không hay biết mình được gọi. Phe kia chọn chàng trai cúi xuống đống tiền. Có người còn nghĩ Caravaggio cố tình đánh lừa ta."
     nguon:
-      - wiki
+      - lavin
+      - khi
+  - loai: dien-giai
+    chu: "Giáo hoàng Francis từng hay tới ngắm bức này. Ông thấy mình trong Matthew: người giữ chặt tiền như muốn nói \"không, không phải tôi\", mà vẫn được Chúa nhìn tới."
+    nguon:
+      - america
 
 kyThuatTrongTranh:
   tenebrism: Hơn nửa bức tranh gần như đen. Một vệt sáng xiên từ bên phải vào, chạm từng khuôn mặt và
@@ -119,3 +123,12 @@ nguon:
   - id: tenebrism
     ten: "Wikipedia: Tenebrism"
     url: https://en.wikipedia.org/wiki/Tenebrism
+  - id: lavin
+    ten: "Irving Lavin: Caravaggio Revolutionary (Viện Nghiên cứu Cao cấp Princeton, 2001)"
+    url: https://publications.ias.edu/sites/default/files/Lavin_CaravaggioRevolutionary_2001.pdf
+  - id: khi
+    ten: "Viện Lịch sử Nghệ thuật ở Florence: Jürgen Müller, Who is Matthew? (2025)"
+    url: https://www.khi.fi.it/en/aktuelles/veranstaltungen/2025/07/who-is-matthew.php
+  - id: america
+    ten: "Tạp chí America: phỏng vấn Giáo hoàng Francis (2013)"
+    url: https://www.americamagazine.org/faith/2013/09/30/big-heart-open-god-interview-pope-francis

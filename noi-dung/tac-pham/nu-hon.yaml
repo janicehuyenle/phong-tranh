@@ -77,15 +77,18 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Nhà sử học nghệ thuật Werner Hofmann cho rằng sự căng thẳng nam và nữ được chuyển hết vào hoa
-      văn: chữ nhật đối với hình tròn."
+    chu: "Áo chàng là hình chữ nhật, áo nàng là hình tròn và hoa. Eric Kandel, nhà khoa học thần kinh, đọc chúng như ký hiệu của nam và nữ, hòa vào nhau trong tấm áo vàng chung. Đây là cách hiểu phổ biến nhất."
     nguon:
-      - wiki-de
+      - finestre
   - loai: giai-thoai
     chu: Người ta hay kể đôi tình nhân là Klimt và bạn đời Emilie Flöge. Không có bằng chứng nào xác
       nhận điều này.
     nguon:
       - wiki
+  - loai: dien-giai
+    chu: "Nhà nghiên cứu Sergey Kruglikov thấy cách hiểu ấy chưa đủ. Ông cho rằng tranh kể một chuyện cụ thể trong thần thoại Hy Lạp: thần rượu Dionysus gặp nàng Ariadne trên đảo Naxos. Đây là ý kiến riêng của ông."
+    nguon:
+      - kruglikov
 
 kyThuatTrongTranh:
   vang-la: Nền và áo phủ vàng nên phẳng và lóa sáng như tranh khảm. Chỉ da thịt được vẽ có khối.
@@ -108,3 +111,9 @@ nguon:
   - id: wiki-de
     ten: "Wikipedia (tiếng Đức): Der Kuss"
     url: https://de.wikipedia.org/wiki/Der_Kuss_(Klimt)
+  - id: finestre
+    ten: "Tạp chí Finestre sull'Arte (tiếng Đức): Klimts Der Kuss, có dẫn Eric Kandel"
+    url: https://www.finestresullarte.info/de/reisenotizbucher/2279v_klimts-der-kuss-die-idylle-der-sich-zwei-liebende-zartlich-hingeben.php
+  - id: kruglikov
+    ten: "Tạp chí Art & Culture Studies, số 4 (2022): Sergey Kruglikov về The Kiss (tiếng Nga)"
+    url: https://artculturestudies.sias.ru/upload/iblock/081/hk_2022_4_140_kruglikov.pdf

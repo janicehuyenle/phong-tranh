@@ -82,10 +82,13 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Quách Hy viết rằng núi mỗi mùa một vẻ, và núi mùa xuân như đang mỉm cười. Trong tranh, cây chưa
-      có lá nhưng sương đã nhẹ và nước đã chảy.
+    chu: "Quách Hy viết rằng núi mỗi mùa một vẻ, và núi mùa xuân như đang mỉm cười. Theo một bài trên Quang Minh nhật báo, ta thấy nụ cười ấy ngay trong tranh: suối vừa tan băng, cây mới nhú mầm, sương nhẹ bay lên."
     nguon:
-      - quach-hy
+      - quang-minh
+  - loai: dien-giai
+    chu: "Ông còn viết rằng có núi để đi qua, có núi để ngắm, có núi để dạo chơi, có núi để ở. Vì thế xem tranh này cũng là một chuyến đi của tâm hồn, không chỉ của đôi mắt."
+    nguon:
+      - quang-minh
 
 kyThuatTrongTranh:
   thuy-mac: Mực nhạt chồng nhiều lớp cho đá có khối. Chỗ để lụa trống trở thành sương.
@@ -118,3 +121,6 @@ nguon:
   - id: uw
     ten: "Đại học Washington: Hội họa Trung Quốc"
     url: https://depts.washington.edu/chinaciv/painting/4pmtguox.htm
+  - id: quang-minh
+    ten: "Quang Minh nhật báo (tiếng Trung), 16/3/2017: 春山澹冶而如笑, về Đầu xuân của Quách Hy"
+    url: https://epaper.gmw.cn/gmrb/html/2017-03/16/nw.D110000gmrb_20170316_2-12.htm

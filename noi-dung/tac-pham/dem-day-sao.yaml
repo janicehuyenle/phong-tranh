@@ -70,10 +70,10 @@ cauChuyen:
     nguon:
       - wiki
   - loai: dien-giai
-    chu: Ngôi làng là do ông thêm vào, tháp nhà thờ nhọn giống ở quê hương Hà Lan hơn là ở miền nam nước
-      Pháp.
+    chu: "Ngôi làng là do ông sắp đặt lại. Nhiều người thấy tháp nhà thờ nhọn giống ở quê hương Hà Lan của ông. Richard Thomson, người viết sách về bức này cho bảo tàng MoMA, thì dè dặt hơn: nhà thờ ở Saint-Rémy cũng có tháp nhọn. Điều chắc chắn là ông đã đổi mái vòm thật thành mái dốc."
     nguon:
-      - wiki
+      - thomson
+      - luminet
   - loai: dien-giai
     chu: Trường phái Ấn tượng ghi lại ánh sáng mắt thấy. Van Gogh dùng màu và nét cọ để nói điều mình
       cảm thấy. Sơn đắp dày, từng vệt cuộn theo một dòng chảy. Con đường đó dẫn thẳng tới trường
@@ -84,10 +84,9 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Cây bách hay được trồng ở nghĩa trang vùng Địa Trung Hải. Vì thế có nhà nghiên cứu xem nó là
-      hình ảnh của cái chết, vươn từ đất lên trời.
+    chu: "Cây bách hay được trồng ở nghĩa trang vùng này, nên nhiều người xem nó là hình ảnh của cái chết. Thomson nhắc điều ngược lại: người ta trồng nó ở đó vì nó xanh quanh năm, gợi sự sống mãi. Ông đọc cả bức tranh như lời ngợi ca sức mạnh của thiên nhiên."
     nguon:
-      - wiki
+      - thomson
   - loai: du-kien
     chu: Chính Van Gogh không hài lòng với bức này. Trong thư gửi Theo, ông coi nó là một thất bại.
     nguon:
@@ -120,3 +119,9 @@ nguon:
   - id: wiki
     ten: "Wikipedia: The Starry Night"
     url: https://en.wikipedia.org/wiki/The_Starry_Night
+  - id: thomson
+    ten: "MoMA: Richard Thomson, Vincent van Gogh: The Starry Night"
+    url: https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/Thomson_Van_Gogh_The_Starry_Night.pdf
+  - id: luminet
+    ten: "Jean-Pierre Luminet, nhà vật lý thiên văn: The Starry Night at St-Rémy-de-Provence"
+    url: https://blogs.futura-sciences.com/e-luminet/2021/06/26/the-starry-nights-of-vincent-van-gogh-4-the-starry-nigh-at-st-remy-de-provence-2-2/

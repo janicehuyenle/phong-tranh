@@ -78,9 +78,9 @@ cauChuyen:
     nguon:
       - wiki
   - loai: dien-giai
-    chu: Botticelli chọn đường nét uyển chuyển thay vì sự chính xác.
+    chu: "Botticelli chọn đường nét uyển chuyển thay vì sự chính xác. Nhà sử học nghệ thuật Bernard Berenson ví những đường tóc bay, áo bay, sóng gợn ở đây như nhạc: chúng làm ta thấy chuyển động, dù không cần giống thật."
     nguon:
-      - wiki
+      - berenson
 
 yNghia:
   - loai: dien-giai
@@ -122,3 +122,6 @@ nguon:
   - id: wiki
     ten: "Wikipedia: The Birth of Venus"
     url: https://en.wikipedia.org/wiki/The_Birth_of_Venus
+  - id: berenson
+    ten: "Bernard Berenson: The Florentine Painters of the Renaissance (Internet Archive)"
+    url: https://archive.org/stream/florentinepainte00bereuoft/florentinepainte00bereuoft_djvu.txt
