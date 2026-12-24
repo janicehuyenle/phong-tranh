@@ -104,7 +104,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
-3. Đợt 11: chưa có danh sách, soạn thì phải để chủ dự án duyệt trước.
+3. Đợt 11: đã soạn danh sách ngày 24/12/2026, đang chờ chủ dự án duyệt (xem mục "Danh sách đợt 11, CHỜ DUYỆT").
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -197,6 +197,57 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 - Ngày 14 tháng 7: 1024 × 1272 (luyện mắt)
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt. Phú Xuân sơn cư (3000 × 880, thấp) và Cầu thang vàng (quét từ sách in, phóng to thấy hạt mực) cũng vậy.
+
+## Danh sách đợt 11, CHỜ DUYỆT
+
+Soạn ngày 24/12/2026, chưa viết bài nào. Đã đối chiếu với `noi-dung/`, không trùng bức nào. Đã xem tận mắt từng ảnh và đọc giấy phép ở trang ảnh hoặc dữ liệu mở của bảo tàng. Năm và tác giả lấy theo đó, khi viết phải kiểm lại bằng nguồn. Tên tiếng Việt là tạm đặt.
+
+Đề nghị thêm một trường phái mới: Rajput (tranh các triều đình Hindu ở Ấn Độ, gồm cả vùng Pahari dưới chân Himalaya). Cần kèm cặp so sánh Mughal – Rajput và xem lại `truongPhaiGanDung` của tranh Mughal, Ba Tư. Không thêm kỹ thuật mới.
+
+### Bài học (10 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Cỡ ảnh | Giấy phép |
+|---|---|---|---|---|---|---|---|
+| 1 | Perseus và Andromeda | Không rõ tác giả, ở Boscotrecase | cuối thế kỷ 1 trước Công nguyên | La Mã cổ đại | [The Met](https://www.metmuseum.org/art/collection/search/250945) | 2523 × 3857 | CC0 |
+| 2 | Đức Mẹ và Chúa Hài Đồng | Duccio | khoảng 1290–1300 | Gothic | [The Met](https://www.metmuseum.org/art/collection/search/438754) | 2697 × 3542, có cả khung | CC0 |
+| 3 | Chân dung một chàng trai trẻ | Bronzino | thập niên 1530 | Kiểu cách | [The Met](https://www.metmuseum.org/art/collection/search/435802) | 3120 × 3973 | CC0 |
+| 4 | Lối đi dây thường xuân (Ivy Lane) | Fukae Roshū | thế kỷ 18 | Rinpa | [Cleveland](https://clevelandart.org/art/1954.127) | 12837 × 6373 | CC0 |
+| 5 | Giấc ngủ bị quấy | François Boucher | 1750 | Rococo | [The Met](https://www.metmuseum.org/art/collection/search/435738) | 3619 × 4000, phải cắt viền | CC0 |
+| 6 | Krishna nâng núi Govardhan | Không rõ tác giả, xứ Kangra | khoảng 1780–1790 | Rajput, Ấn Độ (mới) | [Cleveland](https://clevelandart.org/art/2001.45) | 4347 × 5964 | CC0 |
+| 7 | Lần cuối nhìn nước Anh | Ford Madox Brown | 1855 | Tiền Raphael | [Commons](https://commons.wikimedia.org/wiki/File:Ford_Madox_Brown_-_The_Last_of_England_-_Google_Art_Project.jpg) | 8859 × 9916 | Public domain |
+| 8 | Khu vườn của Thần Chết | Hugo Simberg | 1896 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Hugo_Simberg_-_The_Garden_of_Death_-_Google_Art_Project.jpg) | 4001 × 3609 | Public domain |
+| 9 | Mäda Primavesi | Gustav Klimt | 1912–1913 | Ly khai Vienna | [The Met](https://www.metmuseum.org/art/collection/search/436819) | 2876 × 3877 | CC0 |
+| 10 | Bố cục đỏ, xanh và vàng | Piet Mondrian | 1930 | Trừu tượng | [Commons](https://commons.wikimedia.org/wiki/File:Piet_Mondriaan,_1930_-_Mondrian_Composition_II_in_Red,_Blue,_and_Yellow.jpg) | 5918 × 6000, phải cắt viền | Public domain |
+
+### Tranh luyện mắt (8 bức)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Cỡ ảnh | Giấy phép |
+|---|---|---|---|---|---|---|---|
+| 1 | Krishna chơi hội Holi | Không rõ tác giả, vùng Pahari | khoảng 1770 | Rajput, Ấn Độ (mới) | [Cleveland](https://clevelandart.org/art/2018.104) | 7498 × 5527 | CC0 |
+| 2 | Markandeya thấy Krishna giữa biển vũ trụ | Không rõ tác giả, xứ Basohli | khoảng 1680 | Rajput, Ấn Độ (mới) | [Cleveland](https://clevelandart.org/art/1967.241) | 6826 × 9422 | CC0 |
+| 3 | Hoàng tử Amar Singh cưỡi voi | Bậc thầy chấm điểm xứ Mewar (Mewar Stipple Master) | khoảng 1695 | Rajput, Ấn Độ (mới) | [Cleveland](https://clevelandart.org/art/2018.140) | 8316 × 5593 | CC0 |
+| 4 | Mihrdukht bắn tên qua chiếc nhẫn (Hamzanama) | Không rõ tác giả | khoảng 1570 | Mughal | [The Met](https://www.metmuseum.org/art/collection/search/825583) | 3143 × 4000 | CC0 |
+| 5 | Ba vua thờ lạy (Giotto) | Giotto | có thể khoảng 1320 | Gothic | [The Met](https://www.metmuseum.org/art/collection/search/436504) | 3885 × 4000 | CC0 |
+| 6 | Điệu nhảy ở miền quê | Giovanni Domenico Tiepolo | khoảng 1755 | Rococo | [The Met](https://www.metmuseum.org/art/collection/search/437812) | 3811 × 2405 | CC0 |
+| 7 | Người đánh cá nghèo | Pierre Puvis de Chavannes | 1881 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Pierre_Puvis_de_Chavannes_-_The_Poor_Fisherman_-_Google_Art_Project.jpg) | 4935 × 4019 | Public domain |
+| 8 | Giấc ngủ trưa | Henri Manguin | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Henri_Manguin,_1905,_La_Sieste_%28Le_repos,_Jeanne%29,_oil_on_canvas,_88.9_x_116.84_cm,_Villa_Flora,_Winterthur.jpg) | 4434 × 3424 | Public domain |
+
+### Nguồn để viết bài
+
+- Đã mở đọc được, có phần diễn giải: Krishna nâng núi (trang Cleveland; Philadelphia có bài về [một bức khác cùng tích](https://www.philamuseum.org/objects/96052)); Ivy Lane (trang Cleveland); Khu vườn của Thần Chết ([bài nghiên cứu của Grigorash](https://www.atlantis-press.com/article/125923465.pdf)); Mäda Primavesi ([Getty](https://www.getty.edu/art/exhibitions/klimt/late_work.html)); Lần cuối nhìn nước Anh ([Christian Science Monitor](https://www.csmonitor.com/1981/0616/061608.html), là báo, chưa phải nguồn bảo tàng).
+- Mondrian: [hồ sơ của Kunsthaus Zürich](https://collection.kunsthaus.ch/multimedia/5/2455-en.pdf) đọc được, nhưng phần lớn là dữ kiện, cần tìm thêm nguồn diễn giải.
+- Còn khó: Perseus, Duccio, Bronzino, Boucher. The Met có trang viết về cả bốn bức nhưng chặn đọc tự động (lỗi 429); dữ liệu mở của họ chỉ có dữ kiện, không có lời bình. Manh mối chưa đọc: bài trên [tạp chí MDPI](https://mdpi.com/2076-0752/8/2/68) cho Perseus, [Commonweal](https://www.commonwealmagazine.org/what-child-0) cho Duccio, Web Gallery of Art và sách ở Internet Archive cho Bronzino, Boucher. Tìm không ra nguồn uy tín thì hỏi lại chủ dự án để đổi bức.
+- Chặn đọc tự động: Birmingham Museums, Art UK, Smarthistory, Orsay, NGA. Fitzwilliam báo lỗi 503 lúc thử.
+
+### Cần nhớ
+
+- Không có tranh hở hang. Khu vườn của Thần Chết có bộ xương nhưng hiền lành. Người đánh cá nghèo có em bé không mặc đồ, rất nhỏ.
+- Perseus và Andromeda tối và mờ, hình người nhỏ, nên chọn chi tiết phóng to cẩn thận.
+- Duccio gần cả Byzantine, cần ghi vào `truongPhaiGanDung` nếu dùng làm tranh đoán. Bức Ba vua thờ lạy trùng tên với bức của Gentile da Fabriano đã có, nên phải đặt id khác.
+- Giấc ngủ trưa: trang Commons ghi ảnh lấy từ một trang báo, phạm vi công cộng vì tranh in trước 1923 và họa sĩ mất năm 1949.
+- Khu vườn của Thần Chết, Lần cuối nhìn nước Anh, Người đánh cá nghèo: file trên Commons vốn từ Google Art Project, giống 44 file trong `noi-dung/` đang dùng. Chỉ lấy ảnh từ Commons.
+- Dự phòng: Nữ công tước de Broglie (Ingres, [The Met](https://www.metmuseum.org/art/collection/search/459106), 3019 × 4000, CC0), Senecio (Klee, xem đợt 8), Cơn giông (Giorgione, xem đợt 9).
+- Đã loại: Bãi biển Sainte-Adresse (Dufy, 1908–1909), vì vẽ lúc ông đã rời lối Dã thú; Đường dạo biển (Dufy, 1906), vì ảnh chụp là CC BY-SA. Chưa thêm tranh Việt Nam, Lập thể vì chưa tìm bức có ảnh phù hợp.
 
 ## Thay đổi so với danh sách đợt 10 đã duyệt
 
