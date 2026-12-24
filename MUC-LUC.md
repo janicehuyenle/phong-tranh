@@ -31,4 +31,4 @@ Trạng thái hiện tại và việc còn lại nằm ở [TIEN-DO.md](TIEN-DO.
 | 24/12/2026 | Nguồn uy tín cho 10 bài, từ Hoàng hậu Theodora | Thêm nguồn uy tín cho đoạn diễn giải của 10 bài cũ (từ Hoàng hậu Theodora tới Sóng dữ), 22 đoạn | dc357e7 |
 | 24/12/2026 | Nguồn uy tín cho 7 bài cuối, từ Người đàn bà đội mũ | Thêm nguồn uy tín cho đoạn diễn giải của 7 bài cũ cuối (từ Người đàn bà đội mũ tới Con quỷ ngồi), 13 đoạn; hết danh sách | af3cb88 |
 | 24/12/2026 | Danh sách tranh đợt 10 | Soạn danh sách đợt 10, được duyệt; viết xong 10 bài học, 9 tranh luyện mắt, hạn chế Wikipedia; đưa đợt 9 và 10 lên mạng | a95bb7b, 65237bd, b63d728 |
-| 24/12/2026 | Danh sách tranh đợt 11 | Soạn danh sách đợt 11, được duyệt; viết xong 9 bài học, 8 tranh luyện mắt, trường phái Rajput; còn 1 bài chờ chọn tranh thay vì bức Mondrian bị trùng; chưa lên mạng | a69ac28, e0951e4, 9dfdba5, bd49208 |
+| 24/12/2026 | Danh sách tranh đợt 11 | Soạn danh sách đợt 11, được duyệt; viết xong 10 bài học, 8 tranh luyện mắt, trường phái Rajput; thay bức Mondrian bị trùng bằng tranh Ingres; chưa lên mạng | a69ac28, e0951e4, 9dfdba5, bd49208, ae895cd |
