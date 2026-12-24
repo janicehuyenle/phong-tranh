@@ -1,0 +1,26 @@
+ten: "Dạo bước bên bờ biển"
+tacGia: "Joaquín Sorolla"
+nam: "1909"
+truongPhai: an-tuong
+truongPhaiGanDung: [hien-thuc, hau-an-tuong]
+
+viSao:
+  - "Nắng ngoài trời là nhân vật chính: váy trắng ngả xanh và tím trong bóng râm."
+  - "Biển và cát chỉ là những vệt cọ dài, lộ rõ."
+  - "Khung hình như ảnh chụp vội, cắt ngang cả chiếc mũ."
+luuY: "Sorolla hay được gọi là họa sĩ Ấn tượng của Tây Ban Nha. Hai người trong tranh là vợ và con gái ông, trên bãi biển Valencia."
+
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/d/d9/Joaqu%C3%ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Hai phụ nữ mặc váy trắng đi trên cát, sau lưng là biển xanh. Người bên trái giữ tấm khăn che mặt đang bay và cầm ô trắng. Người bên phải cầm mũ rơm, quay mặt nhìn ra."
+
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: Sorolla, Spanish Master of Light (2019)"
+    url: "https://www.nationalgallery.org.uk/exhibitions/past/sorolla"
+  - id: dailyart
+    ten: "Zuzanna Stańska, DailyArt Magazine: Strolling along the Seashore by Joaquín Sorolla"
+    url: "https://www.dailyartmagazine.com/joaquin-sorolla-strolling-along-seashore"

@@ -1,0 +1,26 @@
+ten: "Ở Moulin Rouge"
+tacGia: "Henri de Toulouse-Lautrec"
+nam: "1892–1895"
+truongPhai: hau-an-tuong
+truongPhaiGanDung: [bieu-hien, an-tuong]
+
+viSao:
+  - "Màu theo cảm xúc: gương mặt bên phải xanh lè dưới ánh đèn."
+  - "Hình có viền rõ, mảng màu phẳng, không tan vào ánh sáng như tranh Ấn tượng."
+  - "Khung hình cắt ngang mặt người và lan can, làm ta thấy như đang đứng ngay trong quán."
+luuY: "Dễ nhầm với Ấn tượng vì cũng vẽ cảnh ăn chơi ở Paris. Người đàn ông rất thấp đứng phía sau chính là họa sĩ."
+
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec,_At_the_Moulin_Rouge.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/e/e4/Henri_de_Toulouse-Lautrec%2C_At_the_Moulin_Rouge.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Quán đêm ánh đèn xanh lục. Một nhóm người đội mũ ngồi quanh bàn, có một phụ nữ tóc cam quay lưng. Sát mép phải là gương mặt một phụ nữ khác, xanh lè, môi đỏ. Một lan can gỗ chạy chéo ở góc trái."
+
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: Henri de Toulouse-Lautrec"
+    url: "https://www.nationalgallery.org.uk/artists/henri-de-toulouse-lautrec"
+  - id: wiki
+    ten: "Wikipedia: At the Moulin Rouge"
+    url: "https://en.wikipedia.org/wiki/At_the_Moulin_Rouge"

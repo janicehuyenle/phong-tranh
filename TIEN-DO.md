@@ -13,8 +13,8 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, chủ dự án đồng ý, đã đưa lên mạng ngày 24/12/2026.
 - Đợt 10: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày, kèm phần nguồn mới của bài cũ.
 - Đợt 11: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày.
-- Đợt 12 đã viết xong 10 bài học và 6 tranh luyện mắt (4 + 4 của Thái Lan, 6 + 2 của các nước khác) ngày 24/12/2026. Còn 2 tranh luyện mắt thay thế đang chờ duyệt. Đã commit trên máy, chưa lên mạng.
-- App có 130 bài học, 162 tranh luyện mắt, 31 trường phái, 23 kỹ thuật và 30 cặp so sánh (tính cả đợt 12).
+- Đợt 12 đã viết xong cả 10 bài học và 8 tranh luyện mắt (4 + 4 của Thái Lan, 6 + 4 của các nước khác) ngày 24/12/2026. Đã commit trên máy, chưa lên mạng, chờ chủ dự án đồng ý.
+- App có 130 bài học, 164 tranh luyện mắt, 31 trường phái, 23 kỹ thuật và 30 cặp so sánh (tính cả đợt 12).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -107,7 +107,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
-4. Đợt 12: chờ duyệt 2 tranh thay thế (Ở Moulin Rouge, Dạo bước bên bờ biển), viết xong và chủ dự án đồng ý thì đưa cả đợt lên mạng một lần. Đợt 13 cần danh sách mới, hạn chế tranh Ấn Độ.
+4. Đợt 12 đã viết đủ; chủ dự án đồng ý thì đưa cả đợt lên mạng một lần. Đợt 13 cần danh sách mới, hạn chế tranh Ấn Độ.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -203,7 +203,7 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 
 ## Danh sách đợt 12, phần các nước khác, ĐÃ DUYỆT
 
-Soạn ngày 24/12/2026. Chủ dự án muốn chờ đủ cả đợt 12 rồi mới đưa lên mạng một lần, nên phần Thái Lan cũng chưa lên. Không có tranh Ấn Độ. Đều thuộc trường phái đã có trong app. Chủ dự án duyệt cả 10 bức cùng ngày; đã viết xong, không đổi bức nào.
+Soạn ngày 24/12/2026. Chủ dự án muốn chờ đủ cả đợt 12 rồi mới đưa lên mạng một lần, nên phần Thái Lan cũng chưa lên. Không có tranh Ấn Độ. Đều thuộc trường phái đã có trong app. Chủ dự án duyệt cả 10 bức cùng ngày; đã viết xong. Sau đó đổi hai bức C và D, xem ghi chú bên dưới.
 
 ### 6 bài học
 
@@ -233,7 +233,7 @@ Ghi chú sau khi viết:
 - Bên hồ: Ấn tượng ở đây là lối pha trộn, trong bài có nói rõ. Nguồn lệch nhau về tuổi Teruko (23 hay 24) và chuyện lúc ấy hai người đã cưới chưa.
 - Người huấn luyện rùa: tên nhạc cụ (ney, nakkare) lấy từ Wikipedia. Xếp Hiện thực vì lối vẽ hàn lâm tả thật.
 - Bắt giữ Diponegoro: bài của Werner Kraus trên Persée chỉ đọc được phần mở đầu, nên không ghi làm nguồn.
-- **Đã loại C (Cây cầu) và D (Cây tuyết tùng cô đơn)** ngày 24/12/2026: chủ dự án muốn thay những bức không nổi tiếng mà nguồn về trường phái lại yếu. Đề nghị thay, CHỜ DUYỆT:
+- **Đã loại C (Cây cầu) và D (Cây tuyết tùng cô đơn)** ngày 24/12/2026: chủ dự án muốn thay những bức không nổi tiếng mà nguồn về trường phái lại yếu. Thay bằng hai bức sau, chủ dự án đã duyệt, đã viết xong cùng ngày:
   - Ở Moulin Rouge (At the Moulin Rouge), Henri de Toulouse-Lautrec, Pháp, 1892–1895, Hậu Ấn tượng, Viện Nghệ thuật Chicago. [Commons](https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec,_At_the_Moulin_Rouge.jpg), 1392 × 1218, PD. Nguồn đã đọc: [National Gallery London về họa sĩ](https://www.nationalgallery.org.uk/artists/henri-de-toulouse-lautrec) (gọi thẳng là Hậu Ấn tượng), [Wikipedia](https://en.wikipedia.org/wiki/At_the_Moulin_Rouge).
   - Dạo bước bên bờ biển (Paseo a orillas del mar), Joaquín Sorolla, Tây Ban Nha, 1909, Ấn tượng, Bảo tàng Sorolla, Madrid. [Commons](https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg), 4832 × 4894, PD. Nguồn đã đọc: [National Gallery London](https://www.nationalgallery.org.uk/exhibitions/past/sorolla) (gọi ông là họa sĩ Ấn tượng của Tây Ban Nha, có đoạn về đúng bức này), [DailyArt](https://www.dailyartmagazine.com/joaquin-sorolla-strolling-along-seashore).
 - Ảnh đã cắt viền (% ảnh gốc: trái, trên, phải, dưới): `bui-nhay-mua-trong-nang` 1,7 – 2,6 – 98 – 98; `ben-ho` 0,8 – 1 – 99,2 – 98,8. Hai ảnh rất lớn (`nguoi-huan-luyen-rua`, `thung-lung-mexico`) dùng bản rộng 3840 điểm của Commons.
@@ -472,7 +472,7 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 292 bức: 251 ảnh Public domain, 41 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 294 bức: 253 ảnh Public domain, 41 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
 ## Bài học (130 bức, xếp theo lộ trình)
 
@@ -673,7 +673,7 @@ Xếp xen vào giữa các bài đợt 11 trong lộ trình, để không học 
 | 9 | Bên hồ<br>`ben-ho` | Kuroda Seiki | 1897 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Kuroda-seiki-kohan00-6-1b.jpeg) | Public domain |
 | 10 | Bụi nhảy múa trong nắng<br>`bui-nhay-mua-trong-nang` | Vilhelm Hammershøi | 1900 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Hammersh%C3%B8i_Dust_motes_dancing.jpg) | Public domain |
 
-## Tranh luyện mắt (162 bức)
+## Tranh luyện mắt (164 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -903,3 +903,5 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 4 | Cỗ xe bay của vua Nemi<br>`xe-bay-cua-vua-nemi` | Không rõ tác giả | khoảng 1860–1880 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%285_of_21%29.jpg) | Public domain |
 | 5 | Người chơi đàn<br>`nguoi-choi-dan-violeiro` | José Ferraz de Almeida Júnior | 1899 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_The_Guitar_Player_-_Google_Art_Project.jpg) | Public domain |
 | 6 | U sầu<br>`u-sau-malczewski` | Jacek Malczewski | 1890–1894 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Malczewski_Jacek_Melancholia.jpg) | Public domain |
+| 7 | Ở Moulin Rouge<br>`o-moulin-rouge` | Henri de Toulouse-Lautrec | 1892–1895 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec,_At_the_Moulin_Rouge.jpg) | Public domain |
+| 8 | Dạo bước bên bờ biển<br>`dao-buoc-ben-bo-bien` | Joaquín Sorolla | 1909 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg) | Public domain |
