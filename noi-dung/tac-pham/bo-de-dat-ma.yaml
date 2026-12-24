@@ -1,0 +1,95 @@
+ten: Bồ Đề Đạt Ma
+tenGoc: 半身達磨
+ngonNguGoc: ja
+hoaSi: hakuin
+nam:
+  hienThi: khoảng 1767
+  tu: 1767
+  den: 1767
+kichThuoc:
+  cao: 192
+  rong: 112.5
+chatLieu: Mực và màu trên giấy
+noiTrungBay: Chùa Manju-ji, tỉnh Ōita, Nhật Bản
+truongPhai: thuy-mac-nhat-ban
+kyThuat:
+  - thuy-mac
+  - but-phap-tu-do
+mauTuong: "#1f2a30"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Hakuin_Ekaku_-_Bodhidharma_%28Daruma%29.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Hakuin_Ekaku_-_Bodhidharma_%28Daruma%29.jpg/3840px-Hakuin_Ekaku_-_Bodhidharma_%28Daruma%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Khuôn mặt khổng lồ của một nhà sư trán hói, mắt trợn tròn nhìn lên, mũi to, râu xám. Áo đỏ viền mực đen dày. Nền đen,
+    góc trên bên trái có mấy chữ Hán màu trắng.
+cauMoDau: Một nhà sư ngoài 80 tuổi vẽ vị tổ của mình, to hơn cả người thật.
+quanSat:
+  - hoi: Ông ấy đang giận, đang sợ hay đang buồn cười?
+    goiY: Che đôi mắt lại, rồi mở ra xem khác thế nào.
+  - hoi: Tìm chỗ nét mực đậm nhất trên khuôn mặt.
+    goiY: Chỉ có vài chỗ thôi, và chỗ nào cũng làm mặt sống hẳn lên.
+chiTiet:
+  - id: doi-mat
+    ten: Con mắt
+    x: 63
+    y: 34
+    phong: 2.4
+    timDuoc: false
+    loi: Mắt mở tròn, nhìn chếch lên. Lòng trắng không tô màu, đó là giấy để nguyên.
+  - id: chu-trang
+    ten: Dòng chữ trắng
+    x: 15
+    y: 16
+    phong: 2.8
+    loi: Chữ được viết trước bằng chất không thấm mực, rồi quét mực đen lên. Mực không bám, nên chữ hiện ra màu trắng.
+  - id: vang-tran
+    ten: Vầng trán
+    x: 60
+    y: 17
+    phong: 1.8
+    loi: Trán chiếm một phần lớn khuôn mặt. Quanh đầu còn những nét xám nhạt, là nét phác lúc đầu mà ông cứ để đó.
+  - id: ao-do
+    ten: Áo đỏ
+    x: 45
+    y: 82
+    phong: 1.6
+    loi: Viền áo là vài nhát cọ lớn, đen và nhanh. Màu đỏ này khiến tranh có biệt danh "Daruma đỏ".
+cauChuyen:
+  - loai: du-kien
+    chu: "Bồ Đề Đạt Ma, tiếng Nhật gọi là Daruma, là nhà sư Ấn Độ được coi là người mang Thiền sang Trung Quốc. Thiền là nhánh Phật giáo coi trọng việc ngồi yên và tự nhìn vào mình."
+    nguon: [japan-society]
+  - loai: giai-thoai
+    chu: "Chuyện kể vua Lương Vũ Đế hỏi ông: ta xây nhiều chùa, được bao nhiêu công đức? Ông đáp: không có công đức gì. Vua hỏi: vậy người trước mặt ta là ai? Ông đáp: không biết."
+    nguon: [japan-society]
+  - loai: du-kien
+    chu: Hakuin vẽ rất nhiều tranh Daruma. Bức này vẽ lúc ngoài 80 tuổi, là một trong những bức lớn nhất và nổi tiếng nhất. Giấy phải ghép nhiều tờ mới đủ.
+    nguon: [artscape, bunkamura]
+yNghia:
+  - loai: dien-giai
+    chu: "Dòng chữ trắng có nghĩa: chỉ thẳng vào lòng người, thấy bản tính mình thì thành Phật. Tức là đừng tìm Phật ở đâu xa, Phật ở ngay trong lòng mình."
+    nguon: [artscape, bunkamura]
+kyThuatTrongTranh:
+  thuy-mac: So hàng mi đen đặc với nét xám quanh mắt. Cùng là mực, chỉ khác lượng nước. Màu đỏ thêm vào sau, mực vẫn giữ vai chính.
+  but-phap-tu-do: Nhìn viền áo dưới cằm. Nhát cọ to và nhanh, không sửa lại. Ông vẽ như người viết chữ.
+kyThuatGanDung:
+  - muc-mau-nhat
+  - khoang-trong
+cauHoiNhanh:
+  hoi: Dòng chữ trắng trong tranh nói gì?
+  dung: Nhìn vào lòng mình sẽ thấy Phật
+  sai:
+    - Tên ngôi chùa đặt vẽ tranh
+    - Lời chúc vua sống lâu
+    - Bài thơ về mùa thu
+  giaiThich: Đó là câu cốt lõi của Thiền. Khuôn mặt to nhìn chằm chằm kia như đang nhắc bạn làm điều đó.
+nguon:
+  - id: artscape
+    ten: "Artscape: Hakuin Ekaku, Daruma (chùa Manju-ji)"
+    url: https://artscape.jp/study/art-achive/10137098_1982.html
+  - id: bunkamura
+    ten: "Bảo tàng Bunkamura, Tokyo: triển lãm Hakuin"
+    url: https://www.bunkamura.co.jp/museum/exhibition/12_hakuin/works.html
+  - id: japan-society
+    ten: "Japan Society: None Whatsoever, Zen Paintings from the Gitter-Yelen Collection"
+    url: https://japansociety.org/wp-content/uploads/2024/03/NoneWhatsoever_ExhGuide_Mobile.pdf

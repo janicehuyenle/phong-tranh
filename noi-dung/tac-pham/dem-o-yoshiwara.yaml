@@ -1,0 +1,108 @@
+ten: Đêm ở Yoshiwara
+tenGoc: 吉原格子先之図
+ngonNguGoc: ja
+hoaSi: katsushika-oi
+nam:
+  hienThi: khoảng 1818–1860
+  tu: 1818
+  den: 1860
+kichThuoc:
+  cao: 26.3
+  rong: 39.4
+chatLieu: Màu vẽ tay trên giấy
+noiTrungBay: Bảo tàng Ukiyo-e Ōta, Tokyo, Nhật Bản
+truongPhai: ukiyo-e
+kyThuat:
+  - chiaroscuro
+mauTuong: "#4a2520"
+xemDenTrang: true
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Yoshiwara_K%C5%8Dshisakinozu.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Yoshiwara_K%C5%8Dshisakinozu.jpg/3840px-Yoshiwara_K%C5%8Dshisakinozu.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Cảnh đêm trước một ngôi nhà có song gỗ. Bên trong sáng rực, các cô gái mặc kimono đỏ ngồi thành hàng. Bên ngoài, khách
+    đứng thành những bóng đen, vài người cầm đèn lồng hắt sáng xuống đất.
+cauMoDau: Trong nhà thì rực rỡ, ngoài phố thì tối đen. Chỉ có hàng song gỗ ngăn ở giữa.
+quanSat:
+  - hoi: Đếm xem có bao nhiêu nguồn sáng trong tranh.
+    goiY: Tìm cả đèn trong nhà lẫn đèn người ta cầm trên tay.
+  - hoi: Bạn thấy rõ mặt được mấy người?
+    goiY: Nhiều khuôn mặt bị song gỗ che mất.
+chiTiet:
+  - id: co-gai
+    ten: Cô gái áo đỏ trong nhà
+    x: 81
+    y: 12
+    phong: 4
+    loi: Đây là một trong số rất ít khuôn mặt nhìn rõ. Tóc cài đầy trâm, áo đỏ sáng lên dưới ánh đèn.
+  - id: den-lon
+    ten: Chiếc đèn lồng lớn
+    x: 82.5
+    y: 61
+    phong: 4.5
+    loi: Đèn hắt một vòng sáng lên mặt đất, ngay dưới đáy lại có bóng tối. Trên đèn có chữ "Ō", chữ đầu trong tên Ōi.
+  - id: den-tron
+    ten: Đèn lồng tròn của em bé
+    x: 36.5
+    y: 78
+    phong: 6
+    loi: Đèn này mang chữ "i", chữ thứ hai trong tên bà. Đứa trẻ soi đường cho cô gái đi sau.
+  - id: den-dai
+    ten: Đèn lồng dài
+    x: 32
+    y: 65
+    phong: 6
+    loi: Đèn này ghi chữ "Ei", tên thật của bà. Ba chiếc đèn cộng lại thành một chữ ký giấu kín.
+  - id: bong-den
+    ten: Bóng người sau song
+    x: 34
+    y: 42
+    phong: 4
+    loi: Một cô gái tới sát song nói chuyện với khách. Ta chỉ thấy bóng đen của cô, với những chiếc trâm vàng.
+cauChuyen:
+  - loai: du-kien
+    chu: Yoshiwara là khu lầu xanh của Edo, tên cũ của Tokyo. Ngôi nhà này tên là Izumiya. Buổi tối, các cô gái phải ngồi sau song cho khách ngoài phố nhìn vào.
+    nguon: [ota, artexhibition]
+  - loai: du-kien
+    chu: Nhiều tranh ukiyo-e là tranh khắc gỗ, in ra nhiều bản. Bức này thì vẽ tay, trên đời chỉ có một.
+    nguon: [ota]
+  - loai: du-kien
+    chu: Tranh không có chữ ký ở góc như thường lệ. Ba chữ trên ba chiếc đèn lồng mới là chữ ký, nên người ta biết chắc tranh của Ōi, con gái Hokusai.
+    nguon: [ota-ds, aica]
+yNghia:
+  - loai: dien-giai
+    chu: Người ngoài thấy Yoshiwara là "thành phố không có đêm". Các cô gái bên trong thì gọi đó là cõi khổ. Tranh có cả hai, ánh sáng rực rỡ và bóng tối ngay cạnh.
+    nguon: [artexhibition, aica]
+  - loai: dien-giai
+    chu: Chữ ký giấu trong đèn cho thấy bà không chỉ là người phụ việc cho cha. Bà tự hào là một họa sĩ thật sự.
+    nguon: [aica]
+kyThuatTrongTranh:
+  chiaroscuro: Nhìn vòng sáng quanh đèn lồng lớn. Ánh sáng nhạt dần ra xa, và người đứng trước đèn thành bóng đen. Tranh Nhật thời ấy ít khi vẽ bóng như vậy. Bà học từ tranh phương Tây.
+kyThuatGanDung:
+  - khac-go-mau
+  - bokashi
+  - mau-nuoc-duc
+  - tenebrism
+  - phoi-canh-tuyen-tinh
+cauHoiNhanh:
+  hoi: Họa sĩ giấu chữ ký của mình ở đâu?
+  dung: Trên ba chiếc đèn lồng
+  sai:
+    - Trong hoa văn áo kimono
+    - Trên những song gỗ
+    - Dưới bóng cây trước nhà
+  giaiThich: Ba chữ là Ō, i và Ei. Hai chữ đầu ghép thành tên họa sĩ, chữ sau là tên thật.
+nguon:
+  - id: ota
+    ten: "Bảo tàng Ukiyo-e Ōta: Night Scene in the Yoshiwara"
+    url: https://www.ukiyoe-ota-muse.jp/yoshiwarakoushi-eng/
+  - id: ota-ds
+    ten: "Bảo tàng Ukiyo-e Ōta: danh sách tranh tiêu biểu (tiếng Nhật)"
+    url: https://www.ukiyoe-ota-muse.jp/collection/list05/
+  - id: aica
+    ten: "AICA Nhật Bản (hội phê bình nghệ thuật): bài về Katsushika Ōi"
+    url: https://critique.aicajapan.com/1920
+  - id: artexhibition
+    ten: "Art Exhibition Japan: Đêm ở Yoshiwara của Katsushika Ōi"
+    url: https://artexhibition.jp/topics/news/20231108-AEJ1683622/

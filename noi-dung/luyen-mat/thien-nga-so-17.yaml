@@ -1,0 +1,24 @@
+ten: Thiên nga số 17
+tacGia: Hilma af Klint
+nam: "1915"
+truongPhai: truu-tuong
+truongPhaiGanDung: []
+viSao:
+  - Tên là thiên nga, nhưng không thấy con thiên nga nào. Chỉ có hình tròn trên nền đỏ.
+  - Hình tròn chia đôi, bên đen trắng, bên nhiều màu. Các mặt đối lập đặt cạnh nhau.
+  - Màu phẳng, không có chiều sâu.
+luuY: Bức đầu bộ có hai con thiên nga thật, một đen một trắng. Càng về sau chúng càng tan thành hình học. Với bà, thiên nga là hình ảnh của hai nửa hợp lại làm một.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Hilma_af_Klint,_1915,_Svanen,_No._17.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/0/00/Hilma_af_Klint%2C_1915%2C_Svanen%2C_No._17.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Nền đỏ, ở giữa là hình tròn lớn chia đôi theo chiều dọc. Nửa trái có vòng trắng và đen, nửa phải có vòng xanh lam, vàng và
+    hồng.
+nguon:
+  - id: agnsw
+    ten: "Bảo tàng Nghệ thuật New South Wales: Hilma af Klint, The Swan"
+    url: https://www.artgallery.nsw.gov.au/artboards/hilma/the-swan/
+  - id: moderna
+    ten: "Moderna Museet, Stockholm: Hilma af Klint, Symbols"
+    url: https://www.modernamuseet.se/en/stockholm/exhibitions/hilma-af-klint-2013/symbols/

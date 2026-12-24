@@ -1,0 +1,22 @@
+ten: Ernst Ludwig Kirchner
+nam:
+  sinh: 1880
+  mat: 1938
+sinhTai: Aschaffenburg, Đức
+tieuSu:
+  - loai: du-kien
+    chu: Ông thuộc nhóm "Cây cầu" (Die Brücke), lập ở Dresden năm 1905. Nhóm chống lại lối vẽ giống thật kiểu trường lớp, và là một cái nôi của tranh Biểu hiện.
+    nguon: [historynet]
+  - loai: du-kien
+    chu: Từ năm 1917 ông sống ở Davos, vùng núi Thụy Sĩ. Đức Quốc xã gọi tranh ông là "suy đồi". Ông tự kết thúc đời mình năm 1938.
+    nguon: [historynet, ghdi]
+nguon:
+  - id: historynet
+    ten: "MHQ/HistoryNet: bài của giáo sư Leonard V. Smith, đại học Oberlin"
+    url: https://historynet.com/the-fallen-star-of-german-artist-ernst-ludwig-kirchner/
+  - id: ghdi
+    ten: "Viện Lịch sử Đức (GHDI): Self-Portrait as a Soldier"
+    url: https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:image-1671
+  - id: artstory
+    ten: "The Art Story: Ernst Ludwig Kirchner"
+    url: https://www.theartstory.org/artist/kirchner-ernst-ludwig/

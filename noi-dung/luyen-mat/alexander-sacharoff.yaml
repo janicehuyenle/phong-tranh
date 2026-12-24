@@ -1,0 +1,24 @@
+ten: Chân dung Alexander Sacharoff
+tacGia: Alexej von Jawlensky
+nam: "1909"
+truongPhai: bieu-hien
+truongPhaiGanDung:
+  - da-thu
+viSao:
+  - Mặt trắng bệch, mắt viền đen, áo đỏ rực. Màu tạo cảm xúc chứ không tả thật.
+  - Nét viền đậm và vẽ rất nhanh, nền chỉ phác qua.
+  - Ánh mắt nhìn thẳng, hơi khiêu khích, là điều chính của tranh.
+luuY: Sacharoff là một vũ công. Trước giờ diễn anh ghé xưởng vẽ, đã trang điểm sẵn. Jawlensky vẽ xong chưa đầy nửa giờ. Anh mang tranh đi ngay khi sơn còn ướt, sợ bạn mình lại sửa.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Jawlensky_Sakharoff.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Jawlensky_Sakharoff.jpg/1920px-Jawlensky_Sakharoff.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Người có mặt trắng, tóc đen, mắt kẻ đen đậm, môi đỏ hơi cười, mặc áo đỏ rực, trước ngực có bông hoa đỏ. Nền xanh ngọc phác vội.
+nguon:
+  - id: lenbachhaus
+    ten: "Bảo tàng Lenbachhaus, München: Bildnis des Tänzers Alexander Sacharoff"
+    url: https://www.lenbachhaus.de/en/digital/collection-online/detail/bildnis-des-taenzers-alexander-sacharoff-30018179
+  - id: obelisk
+    ten: "Obelisk Art History: Portrait of Alexander Sakharoff"
+    url: https://www.arthistoryproject.com/artists/alexej-von-jawlensky/portrait-of-alexander-sakharoff/

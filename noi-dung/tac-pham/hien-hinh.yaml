@@ -1,0 +1,103 @@
+ten: Hiện hình
+tenGoc: L'Apparition
+ngonNguGoc: fr
+hoaSi: moreau
+nam:
+  hienThi: 1876–1877
+  tu: 1876
+  den: 1877
+kichThuoc:
+  cao: 55.9
+  rong: 46.7
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Nghệ thuật Harvard, Cambridge, Mỹ
+truongPhai: tuong-trung
+kyThuat:
+  - chiaroscuro
+mauTuong: "#4a3a20"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Gustave_Moreau_-_l%27Apparition.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gustave_Moreau_-_l%27Apparition.jpg/3840px-Gustave_Moreau_-_l%27Apparition.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Trong một cung điện tối màu vàng nâu, một cô gái đội vương miện, đeo đầy trang sức, giơ tay chỉ lên. Trước mặt cô, một cái đầu
+    đàn ông lơ lửng giữa vòng sáng chói, máu chảy xuống. Bên phải là một người lính cầm gươm.
+cauMoDau: Một cái đầu lơ lửng giữa cung điện, tỏa sáng. Hình như chỉ mình cô gái nhìn thấy nó.
+quanSat:
+  - hoi: Ai trong tranh đang nhìn cái đầu, và ai không?
+    goiY: Tìm cả hai người ngồi trong bóng tối bên trái.
+  - hoi: Tìm con vật nằm trên sàn.
+    goiY: Ngay sau chân cô gái, màu gần như chìm vào nền.
+chiTiet:
+  - id: cai-dau
+    ten: Cái đầu tỏa sáng
+    x: 62
+    y: 53
+    phong: 3.5
+    loi: Đây là đầu Thánh Gioan Tẩy Giả. Vòng sáng quanh đầu cho biết ông là thánh. Những tia sáng là nét cọ khô quét rất nhanh.
+  - id: salome
+    ten: Nàng Salome
+    x: 32
+    y: 71
+    phong: 2.6
+    loi: Cô giơ tay chỉ thẳng vào cái đầu. Không rõ cô đang gọi nó tới hay đang xua nó đi.
+  - id: dao-phu
+    ten: Người đao phủ
+    x: 88
+    y: 68
+    phong: 4
+    loi: Anh ta đứng im như tượng, gươm dựng thẳng, lưỡi còn máu. Không có vẻ gì là anh thấy cái đầu.
+  - id: con-bao
+    ten: Con báo
+    x: 43
+    y: 89
+    phong: 5
+    loi: Con báo nằm bên chân Salome. Nó thêm vẻ xa lạ và nguy hiểm cho căn phòng.
+  - id: vua-herod
+    ten: Người ngồi trong bóng tối
+    x: 15
+    y: 56
+    phong: 4
+    loi: Vua Herod và hoàng hậu ngồi bên trái, chìm gần hết trong màu nâu. Người có quyền nhất lại mờ nhất.
+cauChuyen:
+  - loai: du-kien
+    chu: Theo Kinh Thánh, Salome nhảy cho cha dượng là vua Herod xem. Vua thích quá, hứa cho cô một điều ước. Nghe lời mẹ, cô xin cái đầu của Thánh Gioan, người đã chê trách cuộc hôn nhân của mẹ cô.
+    nguon: [harvard]
+  - loai: du-kien
+    chu: Trong chuyện, cái đầu được đặt trên một chiếc đĩa. Cảnh nó bay lên và tỏa sáng là do Moreau nghĩ ra.
+    nguon: [harvard, harvard2]
+  - loai: du-kien
+    chu: Moreau vẽ cảnh này nhiều bản. Bản màu nước ở Paris được trưng bày năm 1876. Bản bạn đang xem là sơn dầu, nay ở Harvard.
+    nguon: [eclectic, harvard]
+yNghia:
+  - loai: dien-giai
+    chu: Đây có thể là một ảo giác hay một giấc mơ xấu của Salome. Cô đã có điều mình xin, và giờ nó không buông tha cô.
+    nguon: [harvard2]
+  - loai: dien-giai
+    chu: Nhà văn Huysmans tả một bản của tranh này trong tiểu thuyết năm 1884. Với ông và nhiều người cùng thời, Salome là "femme fatale", tiếng Pháp chỉ người đàn bà đẹp mang tai họa. Cách nhìn ấy nói về nỗi sợ của đàn ông thời đó nhiều không kém về Salome.
+    nguon: [harvard]
+kyThuatTrongTranh:
+  chiaroscuro: Cả cung điện tối và nâu. Ánh sáng mạnh nhất không tới từ đèn, mà từ chính cái đầu. Vì vậy mắt bạn tới đó trước tiên, trước cả nàng Salome.
+kyThuatGanDung:
+  - tenebrism
+  - but-phap-tu-do
+  - impasto
+  - men-son-dau
+cauHoiNhanh:
+  hoi: Cái đầu lơ lửng trong tranh là của ai?
+  dung: Thánh Gioan Tẩy Giả
+  sai:
+    - Vua Herod
+    - Người khổng lồ Goliath
+    - Quái vật Medusa
+  giaiThich: Salome xin đầu ông làm phần thưởng cho điệu nhảy. Vòng sáng quanh đầu cho biết ông là thánh.
+nguon:
+  - id: harvard
+    ten: "Bảo tàng Nghệ thuật Harvard: The Apparition"
+    url: https://harvardartmuseums.org/art/299926
+  - id: harvard2
+    ten: "Bảo tàng Nghệ thuật Harvard: My Favorite Object, The Apparition"
+    url: https://harvardartmuseums.org/article/my-favorite-object-mick-cusimano
+  - id: eclectic
+    ten: "The Eclectic Light Company: The bicentenary of Gustave Moreau, 1872–78"
+    url: https://eclecticlight.co/2026/04/02/the-bicentenary-of-gustave-moreau-1872-78/

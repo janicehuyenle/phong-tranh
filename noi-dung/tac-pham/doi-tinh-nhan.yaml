@@ -1,0 +1,102 @@
+ten: Đôi tình nhân
+tenGoc: The Lovers
+ngonNguGoc: en
+hoaSi: riza-yi-abbasi
+nam:
+  hienThi: "1630"
+  tu: 1630
+  den: 1630
+kichThuoc:
+  cao: 17.5
+  rong: 11.1
+chatLieu: Màu nước đục, mực và vàng trên giấy
+noiTrungBay: Bảo tàng Metropolitan, New York, Mỹ
+truongPhai: tieu-hoa-ba-tu
+kyThuat:
+  - mau-nuoc-duc
+mauTuong: "#6b4526"
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/451023
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Reza_Abbasi_-_Two_Lovers_%281630%29.jpg/3840px-Reza_Abbasi_-_Two_Lovers_%281630%29.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Hai người ôm nhau trên nền nâu có cây cỏ vẽ bằng vàng. Áo tím nâu và áo xanh lục quấn vào nhau. Hai khuôn mặt áp sát, một
+    người đội khăn xanh lam. Quanh họ có bình rượu, trái cây và một dòng chữ Ba Tư.
+cauMoDau: Hai người, một đường viền. Thử tìm xem tay nào của ai.
+quanSat:
+  - hoi: Đếm xem có bao nhiêu bàn tay, và mỗi bàn tay là của ai.
+    goiY: Lần theo màu tay áo.
+  - hoi: Lấy ngón tay vẽ theo viền ngoài của cả hai người. Có chỗ nào bị ngắt không?
+    goiY: Bắt đầu từ chiếc khăn xanh.
+chiTiet:
+  - id: hai-khuon-mat
+    ten: Hai khuôn mặt
+    x: 62
+    y: 31.5
+    phong: 3
+    loi: Má áp má, nhưng hai người không nhìn nhau. Hai gương mặt gần như giống hệt nhau, miệng nhỏ, mày cong.
+  - id: day-lung
+    ten: Dải thắt lưng vàng
+    x: 44
+    y: 60.5
+    phong: 3
+    loi: Nút thắt và nếp vải lượn như nét chữ viết tay. Nét của Riza lúc dày lúc mảnh, giống nét bút thư pháp.
+  - id: dong-chu
+    ten: Dòng chữ
+    x: 15
+    y: 44
+    phong: 3.6
+    loi: Họa sĩ ghi ngày vẽ xong và ký tên. Năm 1039 theo lịch Hồi giáo, tức là năm 1630.
+  - id: binh-ruou
+    ten: Bình rượu
+    x: 12
+    y: 80
+    phong: 4
+    loi: Bình thủy tinh trong suốt, rượu đỏ còn lưng nửa. Bên cạnh là mấy quả vàng.
+  - id: dia-trai-cay
+    ten: Đĩa trái cây
+    x: 56
+    y: 90.5
+    phong: 3.5
+    loi: Đĩa vẽ bằng vàng, chỉ vài nét. Cảnh vật nhạt đi để hai người nổi lên.
+cauChuyen:
+  - loai: du-kien
+    chu: Tranh nhỏ hơn một trang vở. Lúc này Riza đã ngoài 60 tuổi, gần cuối đời, và là một trong những họa sĩ nổi tiếng nhất Ba Tư. Tranh được vẽ ở Isfahan, kinh đô thời ấy.
+    nguon: [getty, smithsonian]
+  - loai: du-kien
+    chu: Trước đó tranh Ba Tư thường nằm trong sách, minh họa truyện vua và anh hùng. Riza hay vẽ tranh rời, từng tờ một, về người trẻ đẹp và người đang yêu. Các họa sĩ sau ông làm theo.
+    nguon: [smithsonian2, getty]
+  - loai: du-kien
+    chu: Tranh của ông được ưa chuộng tới mức nhiều người giả chữ ký của ông để bán được giá hơn.
+    nguon: [smithsonian2]
+yNghia:
+  - loai: dien-giai
+    chu: Hai thân hình được gói trong cùng một đường viền, như thể không gì tách ra được. Tình yêu ở đây nằm trong nét vẽ, không cần nét mặt phải nói.
+    nguon: [getty]
+  - loai: dien-giai
+    chu: Vua Safi lên ngôi năm 1629, một năm trước bức tranh. Có nhà nghiên cứu cho rằng dưới thời ông, người ta thoải mái hơn với chuyện yêu đương, nên tranh dám thân mật hơn.
+    nguon: [getty]
+kyThuatTrongTranh:
+  mau-nuoc-duc: Nhìn chiếc áo xanh lục. Màu phủ đều và kín, không thấy giấy. Trên đó họa sĩ mới thêm nét nếp vải mảnh như sợi tóc.
+kyThuatGanDung:
+  - vang-la
+  - muc-mau-nhat
+  - khoang-trong
+cauHoiNhanh:
+  hoi: Tranh rời của Riza khác gì tranh Ba Tư trước đó?
+  dung: Không minh họa truyện, chỉ vẽ một hai người
+  sai:
+    - Vẽ trên tường cung điện
+    - Chỉ dùng mực đen
+    - Vẽ cảnh ra trận
+  giaiThich: Tranh Ba Tư trước đó thường nằm trong sách truyện. Riza vẽ từng tờ riêng về người trẻ và người yêu nhau.
+nguon:
+  - id: getty
+    ten: "Viện Nghiên cứu Getty (CONA): The Lovers, Riza-yi Abbasi"
+    url: https://www.getty.edu/cona/CONAFullSubject.aspx?subid=700000067
+  - id: smithsonian
+    ten: "Bảo tàng Nghệ thuật châu Á Smithsonian: Visual Poetry, Riza Abbasi"
+    url: https://archive.asia.si.edu/exhibitions/online/VisualPoetry/riza1.htm
+  - id: smithsonian2
+    ten: "Bảo tàng Nghệ thuật châu Á Smithsonian: Visual Poetry, tranh của Riza Abbasi"
+    url: https://archive.asia.si.edu/exhibitions/online/VisualPoetry/riza2.htm

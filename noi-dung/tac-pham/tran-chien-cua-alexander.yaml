@@ -1,0 +1,102 @@
+ten: Trận chiến của Alexander
+tenGoc: Mosaico di Alessandro
+ngonNguGoc: it
+hoaSi: nghe-nhan-pompeii
+nam:
+  hienThi: khoảng 100 trước Công nguyên
+  tu: -120
+  den: -80
+kichThuoc:
+  cao: 313
+  rong: 583
+chatLieu: Khảm đá
+noiTrungBay: Bảo tàng Khảo cổ học Quốc gia Napoli, Ý
+truongPhai: la-ma
+kyThuat:
+  - kham
+mauTuong: "#5a4630"
+xemDenTrang: true
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/6/69/Battle_of_Issus_mosaic_-_Museo_Archeologico_Nazionale_-_Naples_2013-05-16_16-25-06_BW.jpg
+  giayPhep: Public domain
+  ghiCong: Berthold Werner, Wikimedia Commons
+  moTa: Bức khảm đá rất rộng, nhiều chỗ đã mất. Bên trái, một chàng trai tóc rối cưỡi ngựa nâu lao tới. Bên phải, một ông vua đội
+    khăn vàng đứng trên xe ngựa, vươn tay về phía sau. Giữa hai người là ngựa ngã, lính ngã và rừng giáo dài.
+cauMoDau: Hai vị vua nhìn thấy nhau giữa trận. Một người lao tới, một người sắp bỏ chạy.
+quanSat:
+  - hoi: Trong đám đông này, ai là người chiến thắng?
+    goiY: Nhìn hướng ngựa chạy, và hướng mắt của hai vị vua.
+  - hoi: Tranh ghép bằng đá, vậy chỗ nào trông như có bóng tối và ánh sáng?
+    goiY: Thử nhìn mông con ngựa ở giữa.
+chiTiet:
+  - id: alexander
+    ten: Alexander
+    x: 24.5
+    y: 38
+    phong: 5
+    loi: Alexander Đại đế, vua xứ Macedonia, không đội mũ giáp. Mắt mở to, nhìn thẳng tới. Riêng khuôn mặt này đã dùng nhiều sắc đá hồng khác nhau.
+  - id: darius
+    ten: Vua Darius
+    x: 62.5
+    y: 31
+    phong: 5
+    loi: Darius III, vua Ba Tư, đứng cao nhất tranh. Ông vươn tay về phía sau, còn người đánh xe đã vung roi cho ngựa quay đi.
+  - id: cay-kho
+    ten: Cây khô
+    x: 33
+    y: 28
+    phong: 4
+    loi: Cả bãi chiến trường chỉ có một cái cây, trụi hết lá. Đây là một manh mối để đoán xem đây là trận nào.
+  - id: ngua-quay-lung
+    ten: Con ngựa quay lưng
+    x: 58
+    y: 58
+    phong: 4
+    loi: Con ngựa quay mông về phía bạn, đầu hướng vào trong tranh. Vẽ thế này rất khó, vì thân ngựa phải ngắn lại mà vẫn ra khối.
+  - id: chiec-khien
+    ten: Khuôn mặt trong khiên
+    x: 66
+    y: 65
+    phong: 6
+    loi: Một người lính ngã xuống, tay chống vào chiếc khiên bóng. Trên mặt khiên có một khuôn mặt, như soi trong gương.
+cauChuyen:
+  - loai: du-kien
+    chu: "Bức khảm được tìm thấy năm 1831 ở Pompeii, thành phố bị núi lửa vùi lấp. Nó không treo trên tường mà là sàn của một căn phòng, trong ngôi biệt thự gọi là Nhà Thần Nông."
+    nguon: [mann, plos]
+  - loai: du-kien
+    chu: Tranh có khoảng 1,9 triệu mẩu đá. Mỗi mẩu chỉ vài milimét. Các nhà khoa học đếm được mười màu, và đá có thể đến từ nhiều vùng quanh Địa Trung Hải.
+    nguon: [plos, archaeology]
+  - loai: du-kien
+    chu: Người ta cãi nhau 12 năm xem có nên dời bức khảm đi không. Cuối cùng, ngày 16 tháng 11 năm 1844, nó được kéo về Napoli trên một chiếc xe có 16 con bò.
+    nguon: [mann]
+yNghia:
+  - loai: dien-giai
+    chu: Nhiều nhà nghiên cứu cho rằng đây là bản chép bằng đá của một bức tranh Hy Lạp vẽ khoảng 315 trước Công nguyên, có thể của Philoxenos xứ Eretria. Bức gốc đã mất. Nhờ người La Mã chép lại, ta còn đoán được hội họa Hy Lạp hay tới đâu.
+    nguon: [plos]
+  - loai: dien-giai
+    chu: Phần lớn cho đây là trận Issus năm 333 trước Công nguyên, vì cái cây khô gợi tới một tên gọi khác của trận này. Cũng có người nghĩ là trận Gaugamela, hai năm sau.
+    nguon: [plos]
+kyThuatTrongTranh:
+  kham: Phóng to mặt Alexander. Các mẩu đá xếp thành hàng cong theo má và mũi, nên nhìn xa giống như nét cọ. Muốn chỗ tối thì thợ đổi sang đá sẫm hơn, từng chút một.
+kyThuatGanDung:
+  - chiaroscuro
+  - fresco
+cauHoiNhanh:
+  hoi: Lúc ở Pompeii, bức khảm này nằm ở đâu?
+  dung: Trên sàn nhà
+  sai:
+    - Trên trần nhà thờ
+    - Trên tường thành
+    - Dưới đáy bể bơi
+  giaiThich: Nó là sàn một căn phòng trong Nhà Thần Nông. Ở bảo tàng, người ta mới treo nó lên tường.
+nguon:
+  - id: mann
+    ten: "Bảo tàng Khảo cổ học Quốc gia Napoli: The Restoration of the Mosaic of Alexander"
+    url: https://www.museoarcheologiconapoli.it/en/the-restoration-of-the-mosaic-of-alexander/
+  - id: plos
+    ten: "PLOS ONE (2025): nghiên cứu các mẩu đá của bức khảm Alexander"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11734927/
+  - id: archaeology
+    ten: "Archaeology Magazine: Restoration of the Alexander Mosaic Reveals Tile Sources"
+    url: https://archaeology.org/news/2025/01/22/restoration-of-the-alexander-mosaic-reveals-tile-sources/

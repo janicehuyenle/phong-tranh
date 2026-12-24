@@ -1,0 +1,19 @@
+ten: Rachel Ruysch
+nam:
+  sinh: 1664
+  mat: 1750
+sinhTai: Den Haag, Hà Lan
+tieuSu:
+  - loai: du-kien
+    chu: Cha bà là giáo sư giải phẫu và thực vật, có cả một bộ sưu tập mẫu vật nổi tiếng. Từ 15 tuổi bà học vẽ với Willem van Aelst, một bậc thầy tranh hoa.
+    nguon: [rijks, staedel]
+  - loai: du-kien
+    chu: Năm 1701, bà là người phụ nữ đầu tiên được vào hội họa sĩ Confrerie Pictura. Năm 1708 bà thành họa sĩ cung đình ở Düsseldorf. Ngoài 80 tuổi bà vẫn vẽ.
+    nguon: [rijks]
+nguon:
+  - id: rijks
+    ten: "Rijksmuseum: Rachel Ruysch"
+    url: https://www.rijksmuseum.nl/en/story/rachel-ruysch-10
+  - id: staedel
+    ten: "Bảo tàng Städel: Still Life with Bouquet of Flowers"
+    url: https://sammlung.staedelmuseum.de/en/work/still-life-with-bouquet-of-flowers

@@ -1,0 +1,19 @@
+ten: James McNeill Whistler
+nam:
+  sinh: 1834
+  mat: 1903
+sinhTai: Lowell, Mỹ
+tieuSu:
+  - loai: du-kien
+    chu: Ông là người Mỹ, có vài năm tuổi nhỏ ở Nga vì cha xây đường sắt cho Nga hoàng. Bị trường quân sự West Point đuổi, ông sang Paris rồi London làm họa sĩ.
+    nguon: [conversation]
+  - loai: du-kien
+    chu: Ông cho rằng tranh không cần kể chuyện hay dạy đạo đức, chỉ cần đẹp. Vì vậy ông đặt tên tranh như tên bản nhạc, hoặc theo màu chính của nó.
+    nguon: [conversation]
+nguon:
+  - id: conversation
+    ten: "The Conversation: bài của Daniel Sutherland, người viết tiểu sử Whistler"
+    url: https://theconversation.com/the-extraordinary-life-of-whistlers-mother-42027
+  - id: wiki
+    ten: "Wikipedia: James McNeill Whistler (nơi sinh)"
+    url: https://en.wikipedia.org/wiki/James_McNeill_Whistler

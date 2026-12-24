@@ -1,0 +1,14 @@
+ten: Họa sĩ tranh thánh ở Sinai
+namChu: thế kỷ 6, không ghi tên
+voDanh: true
+tieuSu:
+  - loai: du-kien
+    chu: Bức tranh không ghi tên người vẽ. Nó được giữ ở tu viện Thánh Catherine, dưới chân núi Sinai, Ai Cập.
+    nguon: [getty]
+  - loai: dien-giai
+    chu: Nhà nghiên cứu Kurt Weitzmann cho rằng tranh được vẽ ở Constantinople, kinh đô Byzantine, nay là Istanbul. Nếu đúng vậy, người vẽ là một bậc thầy ở kinh đô.
+    nguon: [getty]
+nguon:
+  - id: getty
+    ten: "Nelson & Collins, Icons from Sinai (Bảo tàng Getty, 2006), trích trên COJS"
+    url: https://cojs.org/justinian_icons_from_sinai-_6th_century/

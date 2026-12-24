@@ -1,0 +1,22 @@
+ten: Gustave Moreau
+nam:
+  sinh: 1826
+  mat: 1898
+sinhTai: Paris, Pháp
+tieuSu:
+  - loai: du-kien
+    chu: Trong lúc nhiều họa sĩ Pháp ra ngoài trời vẽ đời thường, ông vẽ thần thoại và Kinh Thánh như những giấc mơ. Ông vẽ nàng Salome nhiều lần.
+    nguon: [harvard2, eclectic]
+  - loai: du-kien
+    chu: Ông còn là người thầy giỏi. Matisse và Marquet, hai họa sĩ Dã thú sau này, gặp nhau chính ở xưởng của ông.
+    nguon: [muma]
+nguon:
+  - id: harvard2
+    ten: "Bảo tàng Nghệ thuật Harvard: My Favorite Object, The Apparition"
+    url: https://harvardartmuseums.org/article/my-favorite-object-mick-cusimano
+  - id: eclectic
+    ten: "The Eclectic Light Company: The bicentenary of Gustave Moreau, 1872–78"
+    url: https://eclecticlight.co/2026/04/02/the-bicentenary-of-gustave-moreau-1872-78/
+  - id: muma
+    ten: "Bảo tàng MuMa, Le Havre: Marquet, Le Havre, le bassin"
+    url: https://www.muma-lehavre.fr/en/node/1861

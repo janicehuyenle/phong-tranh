@@ -1,0 +1,16 @@
+ten: André Derain
+nam:
+  sinh: 1880
+  mat: 1954
+sinhTai: Chatou, Pháp
+tieuSu:
+  - loai: du-kien
+    chu: Mùa hè 1905, ở tuổi 25, ông vẽ ở làng chài Collioure với màu sắc hoàn toàn tự do. Mùa thu năm ấy, một nhà phê bình gọi nhóm của ông là "thú dữ". Tên trường phái Dã thú ra đời từ đó.
+    nguon: [troyes]
+  - loai: du-kien
+    chu: Ông chỉ vẽ kiểu Dã thú vài năm, tới khoảng 1907 thì đổi hướng. Ông còn nặn tượng và vẽ đồ gốm.
+    nguon: [troyes]
+nguon:
+  - id: troyes
+    ten: "Bảo tàng Nghệ thuật Hiện đại Troyes: hồ sơ triển lãm Derain (PDF)"
+    url: https://musees-troyes.com/wp-content/uploads/2026/10/AideVisiteDerainVF.pdf

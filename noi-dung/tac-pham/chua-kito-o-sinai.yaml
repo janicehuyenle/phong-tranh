@@ -1,0 +1,99 @@
+ten: Chúa Kitô ở Sinai
+tenGoc: Christ Pantocrator
+ngonNguGoc: en
+hoaSi: hoa-si-icon-sinai
+nam:
+  hienThi: thế kỷ 6
+  tu: 500
+  den: 550
+kichThuoc:
+  cao: 84
+  rong: 45.5
+chatLieu: Sáp màu nóng trên gỗ
+noiTrungBay: Tu viện Thánh Catherine, Sinai, Ai Cập
+truongPhai: byzantine
+kyThuat:
+  - sap-mau-nong
+mauTuong: "#3b2a2e"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Spas_vsederzhitel_sinay.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/4/4a/Spas_vsederzhitel_sinay.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Chân dung Chúa Jesus nhìn thẳng, tóc dài và râu nâu sẫm, áo tím thẫm. Sau đầu là vòng sáng vàng lớn. Tay phải giơ lên ban
+    phước, tay trái ôm cuốn sách bìa vàng nạm đá.
+cauMoDau: Đây là một trong những bức chân dung Chúa Jesus cổ nhất còn lại. Hai bên mặt không giống nhau.
+quanSat:
+  - hoi: Lấy tay che nửa trái khuôn mặt, rồi đổi sang nửa phải. Hai nửa khác nhau thế nào?
+    goiY: Chú ý lông mày và bên má có bóng.
+  - hoi: Nếu bỏ vòng sáng đi, người này có giống một người thật không?
+    goiY: Tìm bọng mắt và chỗ da ửng hồng.
+chiTiet:
+  - id: khuon-mat
+    ten: Hai nửa khuôn mặt
+    x: 43
+    y: 27
+    phong: 3
+    loi: Một bên phẳng và sáng, lông mày cong êm. Bên kia có bóng dưới má, lông mày nhướng lên. Mặt vì thế sống động hơn hẳn một khuôn mặt cân đều.
+  - id: ban-tay
+    ten: Bàn tay ban phước
+    x: 27
+    y: 72
+    phong: 3.2
+    loi: Tay phải giơ lên ban phước cho người xem. Lớp màu ở phần dưới tranh đã mòn nhiều.
+  - id: cuon-sach
+    ten: Cuốn sách
+    x: 74
+    y: 71
+    phong: 2
+    loi: Sách Phúc Âm, tức sách kể đời Chúa Jesus. Bìa vàng nạm đá sẫm và ngọc trai, xếp thành hình thánh giá.
+  - id: vong-sang
+    ten: Vòng sáng vàng
+    x: 80
+    y: 15
+    phong: 2.4
+    loi: Vòng sáng sau đầu cho biết đây là bậc thánh. Nhìn sát mép, bạn sẽ thấy những bông hoa nhỏ dập nổi trên vàng.
+  - id: buc-tuong
+    ten: Bức tường phía sau
+    x: 88
+    y: 43
+    phong: 3.2
+    loi: Sau vai có một bức tường uốn vào trong, kiểu nhà thời cổ. Tranh thánh về sau thường bỏ cảnh này, chỉ để nền vàng.
+cauChuyen:
+  - loai: du-kien
+    chu: Tranh vẽ bằng bột màu trộn sáp ong nung chảy. Người vẽ chân dung xác ướp Ai Cập mấy thế kỷ trước cũng dùng cách này, như bức Cậu bé Eutyches.
+    nguon: [getty, iconography]
+  - loai: du-kien
+    chu: Suốt nhiều thế kỷ, người hành hương chạm và hôn lên tranh, nên phần dưới bị mòn. Mãi tới năm 1962, tranh được lau sạch và cả thế giới mới biết tới nó.
+    nguon: [getty]
+  - loai: dien-giai
+    chu: Nhà nghiên cứu Kurt Weitzmann cho rằng đây là quà của hoàng đế Justinian, người đã xây tu viện ở Sinai. Chưa có giấy tờ nào chứng minh chắc chắn.
+    nguon: [getty]
+yNghia:
+  - loai: dien-giai
+    chu: Trên mạng hay nói hai nửa mặt là hai bản tính của Chúa, một nửa người và một nửa thần. Nhưng không có tài liệu nào thời đó viết vậy. Chân dung xác ướp Ai Cập cũng hay có hai nửa mặt lệch nhau.
+    nguon: [iconography]
+  - loai: dien-giai
+    chu: Khuôn mặt nghiêm, tóc dài, râu rậm này có gốc từ tượng thần Zeus của người Hy Lạp. Các họa sĩ mượn dáng vẻ của vị thần cao nhất để người xem hiểu ngay về quyền uy.
+    nguon: [getty]
+kyThuatTrongTranh:
+  sap-mau-nong: Nhìn gò má và trán. Màu dày, chuyển từ hồng sang vàng nhạt, còn thấy vệt cọ. Sáp cho lớp da có độ mềm và ấm.
+kyThuatGanDung:
+  - vang-la
+  - tempera
+  - men-son-dau
+cauHoiNhanh:
+  hoi: Vì sao phần dưới bức tranh bị mòn?
+  dung: Người hành hương chạm và hôn lên tranh
+  sai:
+    - Tranh từng bị ngập nước biển
+    - Họa sĩ chưa vẽ xong
+    - Người ta cạo màu để lấy vàng
+  giaiThich: Với người tin, tranh thánh không chỉ để ngắm. Họ tới gần, chạm và hôn.
+nguon:
+  - id: getty
+    ten: "Nelson & Collins, Icons from Sinai (Bảo tàng Getty, 2006), trích trên COJS"
+    url: https://cojs.org/justinian_icons_from_sinai-_6th_century/
+  - id: iconography
+    ten: "Christian Iconography: Pantocrator at St. Catherine's (dẫn Chatzidakis)"
+    url: https://www.christianiconography.info/Wikimedia%20Commons/pantocratorStCatherines.html

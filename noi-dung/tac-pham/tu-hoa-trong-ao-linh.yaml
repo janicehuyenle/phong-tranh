@@ -1,0 +1,95 @@
+ten: Tự họa trong áo lính
+tenGoc: Selbstbildnis als Soldat
+ngonNguGoc: de
+hoaSi: kirchner
+nam:
+  hienThi: "1915"
+  tu: 1915
+  den: 1915
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Nghệ thuật Allen Memorial, Oberlin, Mỹ
+truongPhai: bieu-hien
+kyThuat:
+  - but-phap-tu-do
+mauTuong: "#1d3357"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/9/9a/Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một người lính mặt dài màu vàng, mắt xanh không có tròng, ngậm điếu thuốc, mặc quân phục xanh. Tay phải giơ lên chỉ còn cổ tay
+    cụt màu đỏ. Sau lưng là một phụ nữ khỏa thân và những bức tranh.
+cauMoDau: Bàn tay cầm cọ của họa sĩ đã bị cắt cụt. Ngoài đời, bàn tay ấy vẫn còn nguyên.
+quanSat:
+  - hoi: Hai người trong tranh có nhìn nhau không?
+    goiY: Lần theo hướng mắt của từng người.
+  - hoi: Đôi mắt người lính thiếu điều gì?
+    goiY: So với mắt của bạn trong gương.
+chiTiet:
+  - id: doi-mat
+    ten: Đôi mắt
+    x: 34
+    y: 27.5
+    phong: 2.8
+    loi: Mắt tô kín một màu xanh, không có con ngươi. Người lính nhìn mà như không thấy gì.
+  - id: co-tay-cut
+    ten: Cổ tay cụt
+    x: 50
+    y: 84
+    phong: 3
+    loi: Vết cắt đỏ tươi, nhưng không có máu chảy. Đây là tay phải, bàn tay ông dùng để vẽ.
+  - id: so-75
+    ten: Số 75 trên vai áo
+    x: 16
+    y: 65
+    phong: 4
+    loi: Số của trung đoàn pháo binh 75, đơn vị thật của Kirchner.
+  - id: nguoi-mau
+    ten: Người mẫu
+    x: 62
+    y: 25
+    phong: 2
+    loi: Người mẫu đứng ngay sau lưng, trong xưởng vẽ. Cô quay mặt đi, và họa sĩ cũng không quay lại nhìn cô.
+  - id: dieu-thuoc
+    ten: Điếu thuốc
+    x: 33
+    y: 46.5
+    phong: 5
+    loi: Điếu thuốc trễ xuống bên môi, chưa thấy khói. Cả khuôn mặt như hết sức lực.
+cauChuyen:
+  - loai: du-kien
+    chu: Kirchner vào lính tháng 5 năm 1915, giữa Thế chiến thứ nhất. Ông làm việc phía sau chiến tuyến và rất quý con ngựa mình chăm. Chỉ vài tháng sau ông suy sụp, và tới tháng 12 thì được cho về hẳn.
+    nguon: [historynet, ghdi]
+  - loai: du-kien
+    chu: Ông không hề bị thương. Bàn tay cụt là tưởng tượng.
+    nguon: [historynet, ghdi]
+  - loai: du-kien
+    chu: Năm 1936, Đức Quốc xã tịch thu bức tranh. Năm sau họ đem bày trong triển lãm "Nghệ thuật suy đồi" để chế giễu, và đổi tên nó thành "Lính và gái điếm".
+    nguon: [historynet]
+yNghia:
+  - loai: dien-giai
+    chu: Bàn tay cụt là nỗi sợ lớn nhất của một họa sĩ, sợ rằng chiến tranh đã lấy mất khả năng vẽ của mình.
+    nguon: [ghdi]
+  - loai: dien-giai
+    chu: Nhiều người coi đây là bức tranh phản chiến. Nhà sử học Leonard Smith thì thận trọng hơn. Theo ông, tranh nói về sự bất lực của riêng Kirchner nhiều hơn là về cuộc chiến.
+    nguon: [historynet]
+kyThuatTrongTranh:
+  but-phap-tu-do: Nhìn mảng đỏ hồng bên trái và lưng áo xanh. Nét cọ thô, góc cạnh, sơn quét vội. Màu da vàng và nền cam không giống thật, nhưng làm bạn thấy bất an.
+kyThuatGanDung:
+  - impasto
+  - net-co-roi
+cauHoiNhanh:
+  hoi: Vì sao Kirchner vẽ mình bị cụt tay?
+  dung: Ông sợ chiến tranh lấy mất khả năng vẽ của mình
+  sai:
+    - Ông bị thương ngoài mặt trận
+    - Ông bị tai nạn trong xưởng vẽ
+    - Ông vẽ một người lính khác
+  giaiThich: Ông không hề bị thương. Vết cụt là hình ảnh của nỗi sợ trong đầu ông.
+nguon:
+  - id: historynet
+    ten: "MHQ/HistoryNet: bài của giáo sư Leonard V. Smith, đại học Oberlin"
+    url: https://historynet.com/the-fallen-star-of-german-artist-ernst-ludwig-kirchner/
+  - id: ghdi
+    ten: "Viện Lịch sử Đức (GHDI): Self-Portrait as a Soldier"
+    url: https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:image-1671

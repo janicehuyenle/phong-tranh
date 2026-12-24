@@ -1,0 +1,24 @@
+ten: Khu vườn ở biệt thự Livia
+tacGia: Không rõ tác giả
+nam: cuối thế kỷ 1 trước Công nguyên
+truongPhai: la-ma
+truongPhaiGanDung: []
+viSao:
+  - Vẽ thẳng lên tường, vữa đã nứt và phai theo thời gian.
+  - Có hàng rào thấp phía trước, cây gần rõ, cây xa mờ xanh. Người La Mã thích vẽ tường như mở ra cảnh thật.
+  - Chỉ có vườn, cây trái và chim, không có người hay câu chuyện nào.
+luuY: Livia là vợ hoàng đế Augustus. Tranh phủ kín bốn bức tường của một căn phòng nằm dưới mặt đất, nên ngồi trong hầm mà như ngồi giữa vườn.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Villa_of_Livia_-_Garden_fresco_005.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Villa_of_Livia_-_Garden_fresco_005.jpg/3840px-Villa_of_Livia_-_Garden_fresco_005.jpg
+  giayPhep: CC0
+  ghiCong: Wikimedia Commons, đã cắt bớt phần tường và lan can
+  moTa: Bức tường vẽ khu vườn rậm rạp dưới trời xanh lam. Có cây lá sẫm, quả vàng, vài con chim đang bay. Phía trước là bờ tường thấp
+    màu hồng nhạt và hàng rào đan.
+nguon:
+  - id: athens
+    ten: "Athens Journal of Architecture (2024): Castaldi, bài về phòng vườn ở biệt thự Livia"
+    url: https://www.athensjournals.gr/architecture/2024-10-3-4-Castaldi.pdf
+  - id: svac
+    ten: "SVAC Journal (2019): Sevilla-Sadeh, Escapism and the Sublime"
+    url: https://journalonarts.org/wp-content/uploads/2020/01/SVACij-Vol6_No2-2019_Sevilla-Sadeh_Escapism-and-the-Sublime.pdf

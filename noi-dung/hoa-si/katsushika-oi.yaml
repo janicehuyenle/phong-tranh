@@ -1,0 +1,19 @@
+ten: Katsushika Ōi
+namChu: không rõ năm sinh–mất, sống ở thế kỷ 19
+tieuSu:
+  - loai: du-kien
+    chu: Bà là con gái của Hokusai, người vẽ Sóng lừng ngoài khơi Kanagawa. Bà giúp cha vẽ, nhưng cũng ký tên mình trên tranh riêng. Tên thật của bà là Ei.
+    nguon: [ota, aica]
+  - loai: du-kien
+    chu: Hokusai từng nói rằng vẽ phụ nữ đẹp thì con gái giỏi hơn mình. Ngày nay chỉ còn biết khoảng mười tác phẩm của bà.
+    nguon: [ota, artexhibition]
+nguon:
+  - id: ota
+    ten: "Bảo tàng Ukiyo-e Ōta: Night Scene in the Yoshiwara"
+    url: https://www.ukiyoe-ota-muse.jp/yoshiwarakoushi-eng/
+  - id: aica
+    ten: "AICA Nhật Bản (hội phê bình nghệ thuật): bài về Katsushika Ōi"
+    url: https://critique.aicajapan.com/1920
+  - id: artexhibition
+    ten: "Art Exhibition Japan: Đêm ở Yoshiwara của Katsushika Ōi"
+    url: https://artexhibition.jp/topics/news/20231108-AEJ1683622/

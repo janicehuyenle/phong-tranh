@@ -1,0 +1,17 @@
+ten: Nghệ nhân khảm ở Pompeii
+namChu: khoảng thế kỷ 2–1 trước Công nguyên, không ghi tên
+voDanh: true
+tieuSu:
+  - loai: du-kien
+    chu: Không ai biết tên những người thợ đã ghép bức khảm Alexander. Chỉ biết họ làm sàn cho Nhà Thần Nông, một ngôi nhà rất lớn ở Pompeii.
+    nguon: [plos, mann]
+  - loai: du-kien
+    chu: Họ ghép bằng những mẩu đá chỉ vài milimét, đi theo đường lượn của hình. Cách ghép tinh vi này có tên Latin là "opus vermiculatum".
+    nguon: [plos]
+nguon:
+  - id: plos
+    ten: "PLOS ONE (2025): nghiên cứu các mẩu đá của bức khảm Alexander"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11734927/
+  - id: mann
+    ten: "Bảo tàng Khảo cổ học Quốc gia Napoli: The Restoration of the Mosaic of Alexander"
+    url: https://www.museoarcheologiconapoli.it/en/the-restoration-of-the-mosaic-of-alexander/

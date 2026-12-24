@@ -1,0 +1,99 @@
+ten: Big Ben
+tenGoc: Big Ben, Londres
+ngonNguGoc: fr
+hoaSi: derain
+nam:
+  hienThi: "1906"
+  tu: 1906
+  den: 1906
+kichThuoc:
+  cao: 79
+  rong: 98
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Nghệ thuật Hiện đại, Troyes, Pháp
+truongPhai: da-thu
+kyThuat:
+  - net-co-roi
+mauTuong: "#1f3f7a"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Big_Ben,_par_Andr%C3%A9_Derain.webp
+  tai: https://upload.wikimedia.org/wikipedia/commons/2/2f/Big_Ben%2C_par_Andr%C3%A9_Derain.webp
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Tháp đồng hồ Big Ben và tòa nhà Quốc hội Anh màu xanh lam đậm bên sông. Trời là những nét cọ xanh lam, xanh lục và hồng, có mặt
+    trời vàng viền đỏ. Trên sông có thuyền buồm xanh lá và vệt nắng vàng cam.
+cauMoDau: London nổi tiếng xám xịt và nhiều sương mù. Derain tới, và tô nó xanh lam, xanh lá với vàng cam.
+quanSat:
+  - hoi: Đây là sáng sớm hay chiều tà?
+    goiY: Bảo tàng cũng không chắc đâu. Tìm lý do cho câu trả lời của bạn.
+  - hoi: Nét cọ trên trời và nét cọ dưới nước khác nhau thế nào?
+    goiY: Một bên tỏa ra, một bên nằm ngang.
+chiTiet:
+  - id: mat-troi
+    ten: Mặt trời
+    x: 19.5
+    y: 6.8
+    phong: 5
+    loi: Mặt trời vàng viền đỏ. Nét cọ quanh nó tỏa ra như pháo hoa, đỏ và hồng lẫn vào xanh.
+  - id: thap-dong-ho
+    ten: Tháp đồng hồ
+    x: 54
+    y: 20
+    phong: 3.2
+    loi: Mặt trời ở phía sau nên tháp chỉ còn là một khối xanh lam. Mặt đồng hồ là một vòng xanh nhạt, không có kim.
+  - id: buom-xanh
+    ten: Cánh buồm xanh lá
+    x: 37
+    y: 67
+    phong: 3.5
+    loi: Màu xanh lá chói đặt ngay trước nền xanh lam. Derain không cần buồm thật có màu đó hay không.
+  - id: vet-nang
+    ten: Vệt nắng trên sông
+    x: 25
+    y: 89
+    phong: 3
+    loi: Nắng là những viên gạch vàng, cam, hồng xếp chồng lên nhau. Giữa các nét còn hở nền sáng.
+  - id: cay-cau
+    ten: Cây cầu
+    x: 80
+    y: 62
+    phong: 3
+    loi: Cầu có trụ màu hồng cam, vòm màu vàng. Bóng dưới gầm cầu là xanh thẫm chứ không phải xám.
+cauChuyen:
+  - loai: du-kien
+    chu: Ông Vollard, một người buôn tranh ở Paris, thấy tranh London của Monet rất được ưa thích. Ông liền cử Derain sang London để vẽ thành phố theo cách của mình.
+    nguon: [troyes-mam]
+  - loai: du-kien
+    chu: Một năm trước đó, tranh của Derain, Matisse và các bạn gây ồn ào ở một triển lãm tại Paris. Một nhà phê bình gọi họ là "thú dữ", tiếng Pháp là "fauves".
+    nguon: [troyes-derain]
+yNghia:
+  - loai: dien-giai
+    chu: Màu ở đây không kể lại London trông ra sao. Nó kể ánh sáng mạnh tới đâu và cảm giác của người vẽ. Theo bảo tàng ở Troyes, thành phố trở nên không thật, gần như trong mơ.
+    nguon: [troyes-mam]
+  - loai: dien-giai
+    chu: Về mùa hè 1905, Derain từng ví màu sắc như những thỏi thuốc nổ, phải phóng ra ánh sáng. Nhìn bầu trời quanh mặt trời là hiểu ông muốn nói gì.
+    nguon: [troyes-derain]
+kyThuatTrongTranh:
+  net-co-roi: Màu lấy gần như thẳng từ ống, đặt thành từng nét rời. Khác tranh Chấm màu, các nét ở đây to nhỏ và chạy nhiều hướng, chứ không đều đặn.
+kyThuatGanDung:
+  - cham-mau
+  - but-phap-tu-do
+  - impasto
+cauHoiNhanh:
+  hoi: Vì sao Derain sang London vẽ?
+  dung: Một người buôn tranh cử ông đi, sau thành công của Monet
+  sai:
+    - Ông trốn nghĩa vụ quân sự
+    - Nữ hoàng Anh mời ông vẽ chân dung
+    - Ông đi học kiến trúc
+  giaiThich: Vollard muốn có những bức London mới, khác hẳn tranh sương mù của Monet. Và ông được đúng như vậy.
+nguon:
+  - id: troyes-mam
+    ten: "Bảo tàng Nghệ thuật Hiện đại Troyes: hồ sơ giới thiệu bộ sưu tập (PDF)"
+    url: https://musees-troyes.com/wp-content/uploads/2025/10/AideVisiteMAMbd.pdf
+  - id: troyes-derain
+    ten: "Bảo tàng Nghệ thuật Hiện đại Troyes: hồ sơ triển lãm Derain (PDF)"
+    url: https://musees-troyes.com/wp-content/uploads/2026/10/AideVisiteDerainVF.pdf
+  - id: pop
+    ten: "Bộ Văn hóa Pháp (POP): Big Ben, Derain"
+    url: https://pop.culture.gouv.fr/notice/joconde/000PE028457

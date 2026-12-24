@@ -1,0 +1,28 @@
+ten: Cây hồng
+tacGia: Sakai Hōitsu
+nam: "1816"
+truongPhai: rinpa
+truongPhaiGanDung:
+  - thuy-mac-nhat-ban
+viSao:
+  - Một cái cây vươn chéo từ góc này sang góc kia, còn lại để trống.
+  - Thân cây có mảng mực loang vào nhau khi còn ướt, một cách làm quen của Rinpa.
+  - Quả đỏ, lá sẫm, đồi xanh là những mảng màu gọn như hoa văn trang trí.
+luuY: Tranh nằm trên bình phong hai tấm. Hōitsu sống ở Edo, sau Kōrin khoảng một thế kỷ. Ông mê Kōrin tới mức in cả sách tranh của Kōrin để giỗ trăm năm.
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/45392
+  tai: https://images.metmuseum.org/CRDImages/as/original/DT966.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Bình phong hai tấm nền giấy ngả vàng. Một cây hồng khẳng khiu mọc từ góc trái, cành vươn sang phải, còn vài quả đỏ và ít lá. Dưới
+    gốc là cỏ thu và triền đồi xanh.
+nguon:
+  - id: met
+    ten: "Bảo tàng Met (dữ liệu mở): Persimmon Tree"
+    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/45392
+  - id: bijutsu
+    ten: "Tạp chí Bijutsu Techō: Sakai Hōitsu (tiếng Nhật)"
+    url: https://bijutsutecho.com/artists/144
+  - id: jpsearch
+    ten: "Japan Search: Sakai Hōitsu, phòng trưng bày trực tuyến (tiếng Nhật)"
+    url: https://jpsearch.go.jp/gallery/ndl-1loJAJPEbmg

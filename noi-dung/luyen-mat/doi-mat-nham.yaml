@@ -1,0 +1,23 @@
+ten: Đôi mắt nhắm
+tacGia: Odilon Redon
+nam: "1890"
+truongPhai: tuong-trung
+truongPhaiGanDung: []
+viSao:
+  - Người nhắm mắt, như đang ngủ hay đang mơ. Tranh nói về điều bên trong, không phải điều nhìn thấy.
+  - Không rõ đây là đâu. Khuôn mặt nổi lên trên mặt nước như một hòn đảo.
+  - Màu xanh xám rất mỏng và nhạt, viền tan vào nền.
+luuY: Gương mặt gợi tới Camille, vợ họa sĩ. Trước bức này Redon nổi tiếng vì tranh đen trắng. Khoảng năm 1890 ông mới bắt đầu trưng tranh màu.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Odilon_Redon_-_Closed_Eyes_-_Google_Art_Project.jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/5/5e/Odilon_Redon_-_Closed_Eyes_-_Google_Art_Project.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Khuôn mặt lớn tóc nâu dài, mắt nhắm, đầu nghiêng, nhô lên khỏi một mặt nước phẳng sáng ánh bạc. Nền xanh tím nhạt.
+nguon:
+  - id: vgm
+    ten: "Bảo tàng Van Gogh: Odilon Redon, In Heaven or Closed Eyes"
+    url: https://catalogues.vangoghmuseum.com/contemporaries-of-van-gogh-1/cat125
+  - id: pop
+    ten: "Bộ Văn hóa Pháp (POP): Les Yeux clos, Redon"
+    url: https://pop.culture.gouv.fr/notice/joconde/000PE004044

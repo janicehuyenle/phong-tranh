@@ -1,0 +1,102 @@
+ten: Chân dung mẹ họa sĩ
+tenGoc: "Arrangement in Grey and Black No. 1"
+ngonNguGoc: en
+hoaSi: whistler
+nam:
+  hienThi: "1871"
+  tu: 1871
+  den: 1871
+kichThuoc:
+  cao: 144.3
+  rong: 162.4
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Orsay, Paris, Pháp
+truongPhai: hien-thuc
+kyThuat:
+  - khoang-trong
+mauTuong: "#3c3f3b"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Whistlers_Mother_high_res.jpg
+  tai: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Whistlers_Mother_high_res.jpg/3840px-Whistlers_Mother_high_res.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Một bà cụ ngồi nghiêng, mặc áo đen dài, đội khăn ren trắng, tay đặt trên đùi. Tường xám, trên tường có khung tranh nhỏ. Bên
+    trái là tấm rèm tối có hoa văn trắng.
+cauMoDau: Ai cũng gọi đây là tranh người mẹ. Riêng họa sĩ thì gọi là "Sắp đặt xám và đen".
+quanSat:
+  - hoi: Có mấy hình chữ nhật trong tranh?
+    goiY: Rèm, khung tranh, chân tường, và cả bục kê chân.
+  - hoi: Bà cụ đang nghĩ gì?
+    goiY: Nhìn miệng và hai bàn tay, rồi tự đoán.
+chiTiet:
+  - id: khuon-mat
+    ten: Khuôn mặt
+    x: 76
+    y: 20
+    phong: 3.5
+    loi: Mặt nghiêng, mắt nhìn thẳng ra ngoài khung. Đây là chỗ duy nhất có sắc hồng ấm.
+  - id: ban-tay
+    ten: Đôi tay
+    x: 60.5
+    y: 49
+    phong: 5
+    loi: Tay đặt yên trên chiếc khăn ren. Màu mỏng tới mức vẫn thấy sớ vải bên dưới.
+  - id: khung-tranh
+    ten: Khung tranh trên tường
+    x: 44
+    y: 13
+    phong: 3
+    loi: Đây là tranh in cảnh sông Thames ở London, do chính Whistler làm.
+  - id: tam-rem
+    ten: Tấm rèm
+    x: 15
+    y: 55
+    phong: 2.6
+    loi: Hoa văn trắng bạc lấm tấm như mưa trên nền đen. Rèm buông thẳng, cân với bóng áo đen ở bên phải.
+  - id: buc-ke-chan
+    ten: Bục kê chân
+    x: 28
+    y: 84
+    phong: 4
+    loi: Chi tiết nhỏ nhưng thân tình. Bà đã già, ngồi lâu cần chỗ để chân.
+cauChuyen:
+  - loai: du-kien
+    chu: Bà Anna Whistler lúc ấy gần 67 tuổi, sống cùng con trai ở London. Một người mẫu không tới được, nên Whistler nhờ mẹ.
+    nguon: [glasgow, conversation]
+  - loai: du-kien
+    chu: Lúc đầu bà phải đứng. Đứng lâu mệt quá, ông mới cho bà ngồi. Tranh vẽ mất khoảng ba tháng.
+    nguon: [glasgow]
+  - loai: du-kien
+    chu: Viện Hàn lâm London suýt không nhận tranh. Một thành viên dọa từ chức thì họ mới chịu treo. Hai mươi năm sau, nước Pháp mua bức này với giá 4.000 franc.
+    nguon: [glasgow]
+  - loai: du-kien
+    chu: Bà Anna không phải một bà cụ yếu ớt chỉ ngồi nhà. Bà đã vượt Đại Tây Dương 11 lần, từng sống ở Nga, và giúp con trai bán tranh.
+    nguon: [conversation]
+yNghia:
+  - loai: dien-giai
+    chu: "Whistler bảo rằng với ông đây là chân dung mẹ, nhưng người ngoài cần gì biết đó là ai. Ông muốn người xem nhìn màu xám, màu đen và các hình khối, như nghe một bản nhạc không lời."
+    nguon: [glasgow, conversation]
+  - loai: dien-giai
+    chu: Dù vậy, ngay từ năm 1888 nhà thơ Swinburne đã nói bức tranh đầy tình cảm. Ngày nay nhiều người xem nó là biểu tượng của tình mẹ, đúng điều họa sĩ không định vẽ.
+    nguon: [glasgow, conversation]
+kyThuatTrongTranh:
+  khoang-trong: Mảng tường xám trước mặt bà để trống gần hết. Nó cho ánh mắt bà một khoảng rộng để nhìn, và làm cả căn phòng im lặng.
+kyThuatGanDung:
+  - hinh-hoc
+  - men-son-dau
+  - but-phap-tu-do
+cauHoiNhanh:
+  hoi: Vì sao Whistler đặt tên tranh là "Sắp đặt xám và đen"?
+  dung: Ông muốn người xem chú ý màu sắc và bố cục
+  sai:
+    - Mẹ ông không cho ghi tên
+    - Ông chỉ còn hai màu sơn
+    - Tranh vẽ cho một đám tang
+  giaiThich: Ông tin tranh không cần kể chuyện, chỉ cần đẹp như một bản nhạc. Nhưng người xem vẫn cứ thấy một người mẹ.
+nguon:
+  - id: glasgow
+    ten: "Đại học Glasgow, danh mục tranh Whistler: Portrait of the Painter's Mother"
+    url: https://www.whistlerpaintings.gla.ac.uk/catalogue/printdisplay/?mid=y101
+  - id: conversation
+    ten: "The Conversation: bài của Daniel Sutherland, người viết tiểu sử Whistler"
+    url: https://theconversation.com/the-extraordinary-life-of-whistlers-mother-42027

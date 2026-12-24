@@ -1,0 +1,19 @@
+ten: Hakuin Ekaku
+nam:
+  sinh: 1685
+  mat: 1768
+sinhTai: Hara, nay thuộc Numazu, Nhật Bản
+tieuSu:
+  - loai: du-kien
+    chu: Ông là nhà sư Thiền, không phải họa sĩ chuyên nghiệp. Lúc 11 tuổi, nghe giảng về địa ngục, cậu bé sợ tới mức quyết định đi tu.
+    nguon: [artscape]
+  - loai: du-kien
+    chu: Năm 33 tuổi ông trụ trì chùa Shōin-ji ở quê nhà. Ông dạy người thường bằng tranh và chữ. Câu đố Thiền nổi tiếng về tiếng vỗ của một bàn tay là của ông.
+    nguon: [artscape, japan-society]
+nguon:
+  - id: artscape
+    ten: "Artscape: Hakuin Ekaku, Daruma (chùa Manju-ji)"
+    url: https://artscape.jp/study/art-achive/10137098_1982.html
+  - id: japan-society
+    ten: "Japan Society: None Whatsoever, Zen Paintings from the Gitter-Yelen Collection"
+    url: https://japansociety.org/wp-content/uploads/2024/03/NoneWhatsoever_ExhGuide_Mobile.pdf

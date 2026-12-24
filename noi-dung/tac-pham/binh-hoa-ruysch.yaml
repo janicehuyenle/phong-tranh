@@ -1,0 +1,102 @@
+ten: Bình hoa
+tenGoc: Stilleben mit Blumenstrauß
+ngonNguGoc: de
+hoaSi: rachel-ruysch
+nam:
+  hienThi: "1698"
+  tu: 1698
+  den: 1698
+kichThuoc:
+  cao: 57.6
+  rong: 44.6
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Städel, Frankfurt, Đức
+truongPhai: ha-lan
+kyThuat:
+  - chiaroscuro
+mauTuong: "#26322a"
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Still_Life_with_Bouquet_of_Flowers_%28SM_540%29.png
+  tai: https://upload.wikimedia.org/wikipedia/commons/7/77/Still_Life_with_Bouquet_of_Flowers_%28SM_540%29.png
+  giayPhep: Public domain
+  ghiCong: Bảo tàng Städel, Wikimedia Commons
+  moTa: Bó hoa rực rỡ trong bình thủy tinh trên bàn đá, nền tối. Ở giữa là bông hồng trắng lớn, quanh có hoa anh túc đỏ cam, hoa diên
+    vĩ trắng. Một bông hồng rủ xuống mép bàn, bên bướm, sâu và bông lúa.
+cauMoDau: Nhìn hoa thôi thì chưa đủ. Trong bó hoa này còn mấy con vật đang trốn.
+quanSat:
+  - hoi: Tìm ba con vật nhỏ trong tranh.
+    goiY: Một con trên cao, một con ở giữa, một con dưới bàn.
+  - hoi: Bông nào đang nở rộ, bông nào sắp tàn?
+    goiY: Nhìn bông hồng rủ xuống mép bàn.
+chiTiet:
+  - id: hoa-hong-trang
+    ten: Bông hồng trắng
+    x: 41
+    y: 56
+    phong: 3
+    timDuoc: false
+    loi: Chỗ sáng nhất tranh. Từ đây mắt bạn đi vòng ra những bông đỏ và cam chung quanh.
+  - id: con-buom
+    ten: Con bướm
+    x: 44
+    y: 72
+    phong: 5
+    loi: Bướm trắng đậu ngay dưới hoa, cánh có hai chấm đen. Bà vẽ kỹ tới mức thấy cả râu và chân.
+  - id: chuon-chuon
+    ten: Con chuồn chuồn
+    x: 40
+    y: 13.5
+    phong: 6
+    loi: Thân xanh mảnh, cánh gần như tan vào nền tối. Rất dễ bỏ sót nó.
+  - id: con-sau
+    ten: Con sâu
+    x: 69
+    y: 86.5
+    phong: 7
+    loi: Con sâu vàng cuộn tròn trên bàn đá. Có hoa đẹp thì cũng có con ăn lá.
+  - id: bong-lua
+    ten: Bông lúa
+    x: 50
+    y: 83
+    phong: 4.5
+    loi: Một bông lúa chín cong xuống mép bàn, chỗ sáng nhất ở phần dưới tranh.
+cauChuyen:
+  - loai: du-kien
+    chu: Cha của Rachel Ruysch là giáo sư về cơ thể người và cây cỏ. Nhà bà đầy mẫu vật, nên từ nhỏ bà đã quen quan sát như một nhà khoa học. Ngày nay người ta vẫn nhận ra được từng loài hoa bà vẽ.
+    nguon: [staedel, rijks]
+  - loai: du-kien
+    chu: Bà được học với họa sĩ Willem van Aelst, điều hiếm có với con gái thời ấy. Tranh của bà nổi tiếng khắp châu Âu.
+    nguon: [staedel, rijks]
+  - loai: du-kien
+    chu: Trong vài bức tranh, bà còn gắn cả cánh bướm thật, và dùng rêu in lên sơn. Thiên nhiên đi thẳng vào tranh.
+    nguon: [rijks]
+yNghia:
+  - loai: dien-giai
+    chu: Tranh hoa Hà Lan thường nhắc rằng cái đẹp chóng tàn. Người ta gọi loại tranh ấy là "vanitas", tiếng Latin nghĩa là hư ảo. Hoa đang nở, hoa đang héo và con sâu nằm cạnh nhau.
+    nguon: [smarthistory]
+  - loai: dien-giai
+    chu: Nhưng Bảo tàng Städel thấy ở bức này ý tàn phai đã lùi ra sau. Điều chính là niềm vui được ngắm thiên nhiên thật kỹ.
+    nguon: [staedel]
+kyThuatTrongTranh:
+  chiaroscuro: Nền gần như đen, còn những bông ở giữa được chiếu sáng. Nhờ vậy cả bó hoa như nhô ra khỏi mặt tranh.
+kyThuatGanDung:
+  - men-son-dau
+  - tenebrism
+cauHoiNhanh:
+  hoi: Nhờ đâu Rachel Ruysch vẽ cây cỏ và côn trùng đúng tới vậy?
+  dung: Cha bà là nhà khoa học, trong nhà đầy mẫu vật
+  sai:
+    - Bà chép lại từ sách cổ La Mã
+    - Bà chụp ảnh hoa rồi vẽ theo
+    - Bà làm vườn cho nhà vua
+  giaiThich: Cha bà dạy về cơ thể người và cây cỏ. Bà lớn lên giữa bộ sưu tập mẫu vật của ông.
+nguon:
+  - id: staedel
+    ten: "Bảo tàng Städel: Still Life with Bouquet of Flowers"
+    url: https://sammlung.staedelmuseum.de/en/work/still-life-with-bouquet-of-flowers
+  - id: rijks
+    ten: "Rijksmuseum: Rachel Ruysch"
+    url: https://www.rijksmuseum.nl/en/story/rachel-ruysch-10
+  - id: smarthistory
+    ten: "Giáo trình đại học Utah Valley/Smarthistory: Rachel Ruysch, Flower Still-Life"
+    url: https://uen.pressbooks.pub/arth2720/chapter/rachel-ruysch-flower-still-life/

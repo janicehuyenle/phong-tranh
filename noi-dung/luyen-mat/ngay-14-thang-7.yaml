@@ -1,0 +1,26 @@
+ten: Ngày 14 tháng 7
+tacGia: Albert Marquet
+nam: "1906"
+truongPhai: da-thu
+truongPhaiGanDung:
+  - hau-an-tuong
+  - bieu-hien
+viSao:
+  - Cờ đỏ, cam, xanh là những mảng màu nguyên, to và phẳng.
+  - Nhà cửa màu tím và hồng, viền bằng nét đen vội.
+  - Người đi đường chỉ là vài vệt cọ.
+luuY: Ngày 14 tháng 7 là quốc khánh Pháp. Marquet vẽ ở thành phố cảng Le Havre, cùng lúc với bạn là Raoul Dufy. Ông trầm màu hơn Matisse và Derain, nên dễ nhầm sang Hậu Ấn tượng.
+anh:
+  nguon: https://commons.wikimedia.org/wiki/File:Fourteenth_of_July_Albert_Marquet_(1906).jpg
+  tai: https://upload.wikimedia.org/wikipedia/commons/e/e6/Fourteenth_of_July_Albert_Marquet_%281906%29.jpg
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: Phố đông treo đầy cờ. Ở giữa là lá cờ Pháp lớn rủ dọc, bên phải là lá cờ đỏ to. Dãy nhà cao màu tím hồng, bên dưới là những bóng
+    người nhỏ.
+nguon:
+  - id: muma
+    ten: "Bảo tàng MuMa, Le Havre: hồ sơ triển lãm Marquet ở Normandie (PDF)"
+    url: https://www.muma-lehavre.fr/sites/default/files/atoms/files/cp_marquet_en_normandie_web.pdf
+  - id: muma2
+    ten: "Bảo tàng MuMa, Le Havre: Marquet, Le Havre, le bassin"
+    url: https://www.muma-lehavre.fr/en/node/1861
