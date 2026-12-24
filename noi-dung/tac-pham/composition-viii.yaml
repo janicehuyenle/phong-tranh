@@ -82,16 +82,16 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Ông tin mỗi hình và mỗi màu có một "âm thanh" riêng. Vòng tròn là hình bình yên nhất. Màu vàng
-      gắt hơn khi nằm trong tam giác nhọn, màu xanh sâu hơn khi nằm trong hình tròn.
+    chu: "Kandinsky tin mỗi hình có một \"âm thanh\" bên trong, và màu làm nó vang lên khác đi. Ông viết rằng màu gắt
+      như vàng nghe mạnh hơn trong hình nhọn như tam giác. Màu sâu như xanh dương thì đậm thêm trong hình tròn."
     nguon:
-      - kandinsky
-      - wiki-it
+      - sach-kandinsky
   - loai: dien-giai
-    chu: Vì vậy tranh không giấu câu đố nào. Bạn không cần giải nó, chỉ cần nhìn xem các hình đẩy, kéo
-      và giữ thăng bằng với nhau ra sao.
+    chu: "Với ông, hình trừu tượng vẫn mang cảm xúc. Theo Bảo tàng Guggenheim Bilbao, tam giác là mạnh mẽ và lấn tới,
+      hình vuông là yên ổn, còn hình tròn thuộc về tâm linh và vũ trụ. Bạn thử nhìn từng hình xem mình có thấy vậy
+      không."
     nguon:
-      - kandinsky
+      - guggenheim
 
 kyThuatTrongTranh:
   hinh-hoc: Tròn, tam giác, nửa vòng tròn, lưới ô vuông, đường thẳng. Cả bức tranh chỉ dùng những thứ đó.
@@ -119,3 +119,9 @@ nguon:
   - id: kandinsky
     ten: "Wikipedia: Wassily Kandinsky"
     url: https://en.wikipedia.org/wiki/Wassily_Kandinsky
+  - id: sach-kandinsky
+    ten: "Kandinsky, On the Spiritual in Art (bản tiếng Anh, Internet Archive)"
+    url: https://archive.org/stream/onspiritualinart00kand/onspiritualinart00kand_djvu.txt
+  - id: guggenheim
+    ten: "Guggenheim Bilbao: Cosmic Realms, Russia to the Bauhaus"
+    url: https://www.guggenheim-bilbao.eus/en/exhibition/cosmic-realms-russia-to-the-bauhaus-gallery-307

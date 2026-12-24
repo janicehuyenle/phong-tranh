@@ -90,10 +90,12 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Phía trước, cô là một người lặng lẽ. Trong gương, cô là người bán hàng đang tiếp khách. Có thể
-      Manet muốn đặt hai con người đó cạnh nhau.
+    chu: "Phía trước, cô như tách khỏi đám đông và nhìn thẳng vào ta. Trong gương, cô lại đang đứng trước một vị
+      khách. Vậy ta là ai, có phải là vị khách ấy không? Theo Bảo tàng Getty, Manet không cho ta một chỗ đứng chắc
+      chắn nào để hiểu trọn cảnh này."
     nguon:
-      - wiki
+      - courtauld-xem-ky
+      - getty
   - loai: dien-giai
     chu: Cô đứng giữa rượu, hoa và cam, như thể cũng là một món được bày ra. Vài nhà nghiên cứu cho rằng
       tranh nói về việc mọi thứ ở thành phố hiện đại đều có thể mua.
@@ -101,10 +103,12 @@ yNghia:
       - wiki
       - courtauld
   - loai: dien-giai
-    chu: "Gương, người xem, ai đang nhìn ai: trò chơi này nối với Những cung nữ của Velázquez, họa sĩ mà
-      Manet rất ngưỡng mộ."
+    chu: "Manet rất ngưỡng mộ Velázquez, gọi ông là \"họa sĩ của các họa sĩ\". Nhà sử học nghệ thuật Carol Armstrong
+      từng đặt bức này cạnh \"Những cung nữ\" của Velázquez khi giảng bài, vì cả hai đều có tấm gương ở phía sau.
+      Một bên là cung vua, một bên là chốn ăn chơi."
     nguon:
-      - wiki
+      - artforum
+      - nyrb
 
 kyThuatTrongTranh:
   but-phap-tu-do: So cô gái với đám đông phía sau. Cô được vẽ kỹ, còn đám đông chỉ là những vệt cọ vội.
@@ -132,3 +136,15 @@ nguon:
   - id: wiki
     ten: "Wikipedia: A Bar at the Folies-Bergère"
     url: https://en.wikipedia.org/wiki/A_Bar_at_the_Folies-Bergère
+  - id: courtauld-xem-ky
+    ten: "Courtauld Gallery: A closer look, A Bar at the Folies-Bergère (PDF)"
+    url: https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf
+  - id: getty
+    ten: "Getty Museum: Manet's Bar at the Folies-Bergère"
+    url: https://getty.edu/art/exhibitions/manet_bar
+  - id: artforum
+    ten: "Artforum: Carol Armstrong viết về triển lãm Manet ở Prado"
+    url: https://www.artforum.com/features/carol-armstrong-2-219462/
+  - id: nyrb
+    ten: "The New York Review of Books: The Painter's Painter (Velázquez)"
+    url: https://www.nybooks.com/articles/2010/09/30/painters-painter-velazquez-after-350-years/

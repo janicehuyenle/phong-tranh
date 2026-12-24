@@ -73,10 +73,10 @@ cauChuyen:
     nguon:
       - wiki
   - loai: dien-giai
-    chu: Một nhà nghiên cứu cho rằng chị đang làm bánh pudding từ bánh mì cũ và sữa. Rót phải thật đều tay, vì sai
-      lượng là hỏng.
+    chu: "Chị đang nấu gì? Nhà sử học nghệ thuật Harry Rand đoán là bánh pudding từ bánh mì cũ và sữa, nên phải rót
+      thật đều tay. Không phải ai cũng đồng ý. Có thể chị chỉ nấu món bánh mì sữa đơn giản cho trẻ nhỏ."
     nguon:
-      - wiki
+      - essential-vermeer
 
 yNghia:
   - loai: dien-giai
@@ -115,3 +115,6 @@ nguon:
   - id: wiki
     ten: "Wikipedia: The Milkmaid (Vermeer)"
     url: https://en.wikipedia.org/wiki/The_Milkmaid_(Vermeer)
+  - id: essential-vermeer
+    ten: "Essential Vermeer: The Milkmaid (trang chuyên khảo về Vermeer)"
+    url: https://essentialvermeer.com/catalogue/milkmaid.html

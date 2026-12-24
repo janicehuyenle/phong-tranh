@@ -91,10 +91,12 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Trước đó, họa sĩ hay đặt Judas ngồi riêng một phía bàn cho dễ nhận. Leonardo để ông ngồi lẫn với mọi
-      người. Kẻ phản bội trông cũng giống bất cứ ai, và bạn phải tự tìm ra.
+    chu: "Nhiều bức Bữa tiệc ly trước đó ở Florence đặt Judas ngồi riêng một phía bàn, nhìn là biết. Leonardo cho
+      Judas ngồi cùng phía với mọi người, chung nhóm với Peter và John. Muốn tìm ra, bạn phải để ý bàn tay đang
+      nắm túi tiền."
     nguon:
-      - wiki
+      - leader
+      - finestre
   - loai: dien-giai
     chu: Bốn nhóm ba người, ba ô cửa sổ. Nhiều người cho rằng số ba gợi tới Chúa Ba Ngôi trong đạo Thiên Chúa.
     nguon:
@@ -129,3 +131,9 @@ nguon:
   - id: lumen
     ten: "Lumen Learning, Art History II: The Last Supper"
     url: https://courses.lumenlearning.com/suny-arthistory2/chapter/the-last-supper/
+  - id: leader
+    ten: "Anne Leader, nhà sử học nghệ thuật: Good Friday Shadows"
+    url: https://anneleader.substack.com/p/good-friday-shadows
+  - id: finestre
+    ten: "Finestre sull'Arte: Florence's monumental Last Supper paintings"
+    url: https://www.finestresullarte.info/en/works-and-artists/florence-s-monumental-last-supper-paintings-when-the-last-supper-found-its-way-into-the-refectories-of-the-convents

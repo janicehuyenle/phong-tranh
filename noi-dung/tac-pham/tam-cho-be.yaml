@@ -81,15 +81,16 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Vẽ mẹ và con là đề tài cũ, thường là Đức Mẹ và Chúa Hài Đồng. Cassatt giữ vẻ trang nghiêm ấy, nhưng nhân vật
-      là hai người bình thường trong một căn phòng bình thường.
+    chu: "Mẹ và con là đề tài cũ, thường là Đức Mẹ và Chúa Hài Đồng. Cassatt từng sang Ý chép tranh Đức Mẹ của
+      Correggio. Theo tạp chí Apollo, bà mượn bố cục thời Phục hưng rồi cho nó da thịt thật. Ở đây chỉ còn hai
+      người bình thường trong một căn phòng."
     nguon:
-      - wiki
+      - apollo
   - loai: dien-giai
-    chu: Bà không vẽ người mẹ như một hình ảnh đẹp để ngắm. Bà vẽ việc người mẹ làm, và vẽ nó như một việc quan trọng.
+    chu: "Có người chê tranh mẹ con của Cassatt là ngọt ngào, dễ bán. Nhà sử học nghệ thuật Linda Nochlin không chịu
+      vậy. Theo Nochlin, các bức này thường được quan sát rất tươi mới, và hiểu tình mẹ con theo cách hiện đại."
     nguon:
-      - wiki
-      - cassatt
+      - lrb
 
 kyThuatTrongTranh:
   net-co-roi: Lại gần, sọc váy và tấm thảm là những vệt cọ thô đặt cạnh nhau. Riêng da em bé được vẽ mịn hơn, nên nổi
@@ -120,3 +121,9 @@ nguon:
   - id: wikidata
     ten: "Wikidata: The Child's Bath (1910.2)"
     url: https://www.wikidata.org/wiki/Q3172226
+  - id: apollo
+    ten: "Tạp chí Apollo: How Mary Cassatt created a school of her own"
+    url: https://apollo-magazine.com/how-mary-cassatt-created-a-school-of-her-own/
+  - id: lrb
+    ten: "London Review of Books: Linda Nochlin viết về Mary Cassatt"
+    url: https://www.lrb.co.uk/the-paper/v21/n08/linda-nochlin/plucking-the-fruits-of-knowledge

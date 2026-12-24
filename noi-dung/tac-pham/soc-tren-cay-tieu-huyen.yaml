@@ -88,10 +88,11 @@ yNghia:
     nguon:
       - thu-vien-anh
   - loai: dien-giai
-    chu: Cũng có cách đọc khác. Cây là cây sự sống, còn người trèo là một nhà tu Hồi giáo đang tìm đường lên. Lại có
-      người đoán anh ta là họa sĩ đi kiếm lông sóc làm bút.
+    chu: "Murad Khan Mumtaz, vừa là họa sĩ vừa là nhà nghiên cứu, đọc khác hẳn. Đây là một nhà tu Hồi giáo khổ hạnh
+      đang trèo lên cây sự sống, không phải thợ săn. Dấu hiệu là những vết bỏng nhỏ trên cánh tay, dấu nhập môn
+      của một dòng tu."
     nguon:
-      - wiki
+      - mumtaz
 
 kyThuatTrongTranh:
   mau-nuoc-duc: Màu dày và kín nên từng chiếc lá năm cánh có viền sắc, lá này đè lên lá kia mà không lem.
@@ -116,3 +117,6 @@ nguon:
   - id: wiki
     ten: "Wikipedia: Squirrels in a Plane Tree"
     url: https://en.wikipedia.org/wiki/Squirrels_in_a_Plane_Tree
+  - id: mumtaz
+    ten: "Hyphen: phỏng vấn Murad Khan Mumtaz"
+    url: https://hyphenonline.com/2025/01/10/murad-khan-mumtaz-theres-a-huge-european-bias-in-art-scholarship/

@@ -89,10 +89,11 @@ yNghia:
     nguon:
       - quang-minh
   - loai: dien-giai
-    chu: Nghê Toản từng nói ông vẽ để trút điều trong lòng, chẳng bận tâm giống hay không giống. Cảnh vắng này có thể
-      là tâm trạng của ông hơn là một nơi có thật.
+    chu: "Nghê Toản từng viết rằng ông vẽ trúc chỉ để gửi gắm điều trong lòng, giống hay không giống thì chẳng bận
+      tâm. Theo nhà nghiên cứu Chu Lương Chí ở Đại học Bắc Kinh, những bờ sông vắng của ông cũng vậy. Chúng ghi
+      lại cảm nhận của một khoảnh khắc, hơn là tả một nơi có thật."
     nguon:
-      - wiki
+      - bac-kinh
 
 kyThuatTrongTranh:
   thuy-mac: Bút gần khô, mực nhạt, kéo nghiêng qua giấy tạo thành mặt đá. Chỉ vài chấm đậm trên núi và lá cây.
@@ -122,3 +123,6 @@ nguon:
   - id: hkbu
     ten: "Thư viện Đại học Baptist Hồng Kông: The Jung-hsi Studio"
     url: https://bcc.lib.hkbu.edu.hk/artcollection/nr1-44/
+  - id: bac-kinh
+    ten: "Tạp chí Đại học Bắc Kinh, 2017: nghiên cứu về \"không gian tuyệt đối\" của Nghê Toản (PDF)"
+    url: https://fh.pku.edu.cn/docs/2018-11/20181108110628917749.pdf

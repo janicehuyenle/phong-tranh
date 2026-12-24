@@ -85,16 +85,18 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Ông không tả ngọn núi trông ra sao vào hôm đó. Ông tìm cái khung vững chắc bên dưới, thứ không đổi theo nắng
-      mưa.
+    chu: "Cézanne nói ông muốn biến tranh Ấn tượng thành thứ vững chắc và bền lâu, như tranh trong bảo tàng. Vì vậy ở
+      đây ta khó thấy một khoảnh khắc nắng mưa, mà thấy cái khung chắc nịch của ngọn núi."
     nguon:
+      - national-gallery
       - wiki
   - loai: dien-giai
-    chu: Vài năm sau, Picasso và Braque đi tiếp từ những mảng màu này và bẻ hẳn đồ vật thành khối. Vì thế nhiều người
-      coi Cézanne là cây cầu dẫn sang Lập thể.
+    chu: "Cézanne mất năm 1906. Mùa hè 1908, Braque tới đúng vùng L'Estaque mà ông từng vẽ để làm việc. Maurice
+      Tuchman, trong một bài nói ở Guggenheim, nói Cézanne ảnh hưởng tới Lập thể còn nhiều hơn cả điêu khắc châu
+      Phi."
     nguon:
-      - wiki
-      - cezanne
+      - nyrb
+      - guggenheim
 
 kyThuatTrongTranh:
   net-co-roi: Khác với chấm màu lung linh của Monet, mỗi nhát cọ ở đây vuông vức như một viên gạch. Đặt cạnh nhau, chúng
@@ -130,3 +132,12 @@ nguon:
   - id: philadelphia
     ten: "Philadelphia Museum of Art: Mont Sainte-Victoire"
     url: https://philamuseum.org/collection/object/102997
+  - id: national-gallery
+    ten: "National Gallery, London: Paul Cezanne"
+    url: https://www.nationalgallery.org.uk/artists/paul-cezanne
+  - id: nyrb
+    ten: "The New York Review of Books: Taking a Wrench to Reality (Julian Bell)"
+    url: https://www.nybooks.com/articles/2014/12/04/cubism-taking-wrench-reality/
+  - id: guggenheim
+    ten: "Guggenheim: On Cubism, bài nói của Maurice Tuchman, 1964 (PDF)"
+    url: https://www.guggenheim.org/wp-content/uploads/2018/08/615213T22_01_On-Cubism.pdf

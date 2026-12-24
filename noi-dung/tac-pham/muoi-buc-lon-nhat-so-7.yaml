@@ -91,10 +91,11 @@ yNghia:
       - wiki
       - moderna
   - loai: dien-giai
-    chu: Bà vẽ những bức này trước tranh trừu tượng thuần túy của Kandinsky vài năm. Vì vậy tên bà hay được nhắc
-      tới khi người ta hỏi ai vẽ trừu tượng đầu tiên.
+    chu: "Sách thường ghi tranh trừu tượng ra đời khoảng 1910–1913, với Kandinsky. Hilma af Klint bắt đầu loạt tranh
+      của mình từ 1906. Vì vậy Trung tâm Pompidou ở Paris coi bà là một trong những người mở đường lớn của tranh
+      trừu tượng."
     nguon:
-      - wiki
+      - pompidou
 
 kyThuatTrongTranh:
   tempera: Màu keo trứng khô rất nhanh nên phải tính trước rồi vẽ một mạch. Mặt tranh lì, không bóng như sơn dầu.
@@ -123,3 +124,6 @@ nguon:
   - id: wiki
     ten: "Wikipedia: Hilma af Klint"
     url: https://en.wikipedia.org/wiki/Hilma_af_Klint
+  - id: pompidou
+    ten: "Centre Pompidou: Hilma af Klint, the unsung pioneer of abstraction"
+    url: https://www.centrepompidou.fr/en/magazine/article/hilma-af-klint-the-unsung-pioneer-of-abstraction

@@ -86,10 +86,10 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Đặt một vật thật gần rồi để mắt tìm lối nhìn qua: cách này ngày nay ta gặp hoài trong ảnh chụp
-      và phim. Với họa sĩ châu Âu thế kỷ 19, nó rất mới lạ."
+    chu: "Một thân cây to bị cắt ngang, đặt sát mắt, rồi ta mới nhìn qua nó ra xa. Theo nhà báo Martin Bailey, người
+      chuyên viết về Van Gogh, có lẽ Gauguin đã học từ thân cây này khi vẽ \"Thị kiến sau bài giảng\" năm 1888."
     nguon:
-      - wiki
+      - art-newspaper
 
 kyThuatTrongTranh:
   khac-go-mau: Viền rõ, mảng màu phẳng, mỗi màu in riêng một lượt.
@@ -115,3 +115,6 @@ nguon:
   - id: bokashi
     ten: "Wikipedia: Bokashi (printing)"
     url: https://en.wikipedia.org/wiki/Bokashi_(printing)
+  - id: art-newspaper
+    ten: "The Art Newspaper: Van Gogh's love of Hiroshige (Martin Bailey)"
+    url: https://www.theartnewspaper.com/2025/04/18/van-goghs-love-of-hiroshige-the-japanese-master-of-the-landscape
