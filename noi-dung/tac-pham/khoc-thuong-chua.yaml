@@ -90,17 +90,17 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Cái cây khô như cũng chịu tang. Nhưng cây trụi lá mùa đông rồi sẽ xanh lại vào mùa xuân, nên
-      nó còn gợi việc Chúa sống lại.
+    chu: "Cái cây trụi lá như cũng chịu tang. Nhưng nhìn kỹ thì cành có chồi. Trang mỹ thuật Geometrie Fluide đọc đó
+      là hy vọng, là đường đi từ cái chết sang sự sống đời đời."
     nguon:
-      - wiki-it
+      - arte-svelata
+      - geometrie
   - loai: dien-giai
-    chu: 'Trước Giotto, tranh thánh ở Ý theo lối Byzantine, tức lối vẽ của đế quốc Đông La Mã: người dẹt
-      và trang nghiêm. Giotto cho họ thân hình nặng và cảm xúc. Vì vậy có sách xếp ông vào Gothic, có
-      sách gọi ông là người mở đường cho Phục Hưng.'
+    chu: "Trước Giotto, tranh thánh ở Ý theo lối Byzantine, tức lối vẽ của đế quốc Đông La Mã, trang nghiêm và ít
+      khối. National Gallery ở London gọi Giotto là người giải phóng hội họa Ý khỏi lối ấy. Người trong tranh ông
+      có sức nặng, có nét mặt, và đứng trong không gian đáng tin."
     nguon:
-      - wiki
-      - giotto
+      - national-gallery
 
 kyThuatTrongTranh:
   fresco: 'Vẽ lên vữa ướt nên phải làm từng phần, trước khi vữa khô. Hãy nhìn nền trời: chỗ xanh đậm,
@@ -133,3 +133,12 @@ nguon:
   - id: giotto
     ten: 'Wikipedia: Giotto'
     url: https://en.wikipedia.org/wiki/Giotto
+  - id: arte-svelata
+    ten: "Arte Svelata: Il compianto del Cristo morto di Giotto (tiếng Ý)"
+    url: https://www.artesvelata.it/compianto-cristo-morto-giotto/
+  - id: geometrie
+    ten: "Geometrie Fluide: Giotto, Compianto sul Cristo morto (tiếng Ý)"
+    url: https://www.geometriefluide.com/it/compianto-giotto-scrovegni/
+  - id: national-gallery
+    ten: "National Gallery, London: Giotto"
+    url: https://www.nationalgallery.org.uk/artists/giotto

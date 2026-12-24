@@ -94,13 +94,16 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Nhớ Hoa diên vĩ của Kōrin không? Cũng nền vàng, hoa xanh, lá xanh, cũng không có đất. Nhưng diên vĩ đứng thẳng thành từng cụm, còn bìm bìm thì xoáy cuộn khắp nơi."
+    chu: "Nhớ Hoa diên vĩ của Kōrin không? Báo Nikkei viết rằng màu của bức này có lẽ dựa vào đó: nền vàng, hoa xanh
+      đậm, lá xanh. Nhưng diên vĩ mọc thành từng cụm nhịp nhàng, còn khoảng 150 bông bìm bìm thì leo tỏa khắp
+      nơi."
     nguon:
-      - kiitsu
+      - nikkei
   - loai: dien-giai
-    chu: Một loài hoa mau tàn đặt trên nền vàng, thứ không phai. Cái chóng qua được giữ lại.
+    chu: "Người chơi hoa ở Nhật yêu bìm bìm vì nó chóng tàn, nhắc ta quý lúc này. Kiitsu lại đặt nó trên nền vàng,
+      thứ không phai. Bạn có thấy như ông muốn giữ một buổi sáng ở lại không?"
     nguon:
-      - hoa
+      - ohara
 
 kyThuatTrongTranh:
   vang-la: Vàng lá phủ kín, không có trời hay tường. Trên nền ấy, màu xanh lam gần như bật ra khỏi bình phong.
@@ -132,3 +135,9 @@ nguon:
   - id: ten-hoa
     ten: "Wiktionary: 朝顔"
     url: https://en.wiktionary.org/wiki/朝顔
+  - id: nikkei
+    ten: "Báo Nikkei, 2016: về triển lãm Suzuki Kiitsu ở Bảo tàng Suntory (tiếng Nhật)"
+    url: https://www.nikkei.com/article/DGXMZO07124500S6A910C1000000/
+  - id: ohara
+    ten: "Trường cắm hoa Ohara, chi hội Central Ohio: Morning-Glory"
+    url: https://www.oharaikebanacolumbus.com/blog-posts/celebrating-the-morning-glory-the-flower-of-the-month-for-july

@@ -95,10 +95,11 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Nền vàng xóa mất căn phòng. Không còn tường, không còn giờ giấc, chỉ còn hai người trong một
-      nơi thiêng liêng.
+    chu: "Uffizi nhận xét rằng khung cảnh quanh hai người không được vẽ rõ, chỉ có vài món đồ. Phần còn lại là nền
+      vàng. Trong tranh thánh thời trung cổ, nền vàng thường gợi cõi trời, chứ không phải một căn phòng."
     nguon:
-      - wiki-it
+      - uffizi
+      - northwestern
   - loai: dien-giai
     chu: 'Ghế chạm khắc, vải quý, sàn đá, cuốn sách: đều là đồ của nhà giàu thế kỷ 14. Họa sĩ kể chuyện
       Kinh Thánh bằng thứ người thời ông nhận ra.'
@@ -136,3 +137,6 @@ nguon:
   - id: wiki-it
     ten: 'Wikipedia tiếng Ý: Annunciazione tra i santi Ansano e Margherita'
     url: https://it.wikipedia.org/wiki/Annunciazione_tra_i_santi_Ansano_e_Margherita
+  - id: northwestern
+    ten: "Đại học Northwestern: Caravans of Gold, tranh nền vàng của Ý"
+    url: https://caravans.library.northwestern.edu/works/30/

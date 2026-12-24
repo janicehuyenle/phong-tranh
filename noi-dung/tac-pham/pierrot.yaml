@@ -93,14 +93,16 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Nhiều người thấy ở đây một chàng hề buồn, thậm chí là nỗi buồn của chính họa sĩ.
+    chu: "Nhiều người thấy ở đây một chàng hề buồn, thậm chí là nỗi buồn của chính họa sĩ. Theo nhà nghiên cứu Judy
+      Sund, đó là cách nghĩ của người đời sau gán cho Watteau, khi ông đã mất từ lâu."
     nguon:
-      - wiki
+      - macksey
   - loai: dien-giai
-    chu: Người khác phản đối. Thời Watteau, Pierrot chỉ là anh chàng khờ. Hình ảnh "chú hề buồn" mãi thế kỷ 19 mới có, và có
-      thể ta đang nhìn bức tranh bằng con mắt của người đời sau.
+    chu: "Thời Watteau, Pierrot là anh hầu pha trò cho khán giả cười. Theo Louvre, từ những năm 1820, diễn viên kịch
+      câm Deburau mới biến Pierrot thành người mơ mộng, nghiêm hơn, có lúc bi thảm. Người ta nhìn bức tranh qua
+      hình ảnh mới ấy."
     nguon:
-      - wiki
+      - louvre-bao-chi
 
 kyThuatTrongTranh:
   but-phap-tu-do: Phóng to cổ áo ren của người cưỡi lừa và chiếc nơ trên giày. Chỉ vài vệt sơn nhanh, lùi ra thì thành ren
@@ -129,3 +131,9 @@ nguon:
   - id: wiki
     ten: "Wikipedia: Pierrot (Watteau)"
     url: https://en.wikipedia.org/wiki/Pierrot_(Watteau)
+  - id: macksey
+    ten: "The Macksey Journal (Đại học Johns Hopkins), 2021: bài về Watteau và Pierrot, dẫn Judy Sund (PDF)"
+    url: https://mackseyjournal.scholasticahq.com/api/v1/articles/27863-the-painter-the-sad-clown-and-the-poet-an-inquiry-of-watteau-and-pierrot-s-linkage-in-tablada-s-poetry.pdf
+  - id: louvre-bao-chi
+    ten: "Bảo tàng Louvre: hồ sơ báo chí A New Look at Watteau, 2024 (PDF)"
+    url: https://presse.louvre.fr/wp-content/uploads/2024/08/99d6899f54dabe94b4dd2ec16b2160d2.pdf

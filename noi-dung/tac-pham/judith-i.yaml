@@ -83,9 +83,12 @@ cauChuyen:
       - klimt-db
       - wiki
   - loai: dien-giai
-    chu: Khuôn mặt này rất giống Adele Bloch-Bauer, người sau đó được Klimt vẽ trong một bức chân dung dát vàng nổi tiếng.
+    chu: "Người mẫu là ai? Nhiều người thấy khuôn mặt này rất giống Adele Bloch-Bauer, người sau đó được Klimt vẽ
+      trong bức chân dung dát vàng nổi tiếng. Tạp chí Finestre sull'Arte viết chính là cô. Trang Gustav Klimt Home
+      thì nhắc rằng điều này chưa bao giờ được xác nhận."
     nguon:
-      - wiki
+      - finestre
+      - klimt-home
 
 yNghia:
   - loai: dien-giai
@@ -95,10 +98,12 @@ yNghia:
       - klimt-db
       - klimt
   - loai: dien-giai
-    chu: "Thử đặt cạnh Judith của Artemisia Gentileschi. Ở đó Judith đang cắt cổ vị tướng, người hầu gồng tay ghì ông xuống. Ở đây mọi thứ đã xong, chỉ còn vẻ đắc thắng."
+    chu: "Thử đặt cạnh Judith của Artemisia Gentileschi ở Bảo tàng Uffizi. Ở đó, thanh gươm đang cắm vào cổ vị tướng,
+      máu bắn cả lên người Judith. Ở đây mọi thứ đã xong. Cái đầu bị đẩy ra tận mép tranh, chỉ còn vẻ quyến rũ của
+      cô chiếm hết chỗ."
     nguon:
-      - wiki
-      - gentileschi
+      - uffizi
+      - klimt-db
 
 kyThuatTrongTranh:
   vang-la: Vàng nằm ở nền, vòng cổ, vạt áo, rồi tràn cả ra khung. Da mặt vẽ mềm và có khối, còn vàng thì phẳng lì. Hai thứ
@@ -136,3 +141,12 @@ nguon:
   - id: gentileschi
     ten: "Wikipedia: Judith Slaying Holofernes (Artemisia Gentileschi, Naples)"
     url: https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Naples)
+  - id: finestre
+    ten: "Finestre sull'Arte: Adele Bloch-Bauer, Gustav Klimt's Woman in Gold"
+    url: https://www.finestresullarte.info/en/works-and-artists/adele-bloch-bauer-gustav-klimt-s-woman-in-gold
+  - id: klimt-home
+    ten: "Gustav Klimt Home: Judith I, Meaning, Model & History"
+    url: https://iklimt.com/gustav-klimt-judith-and-the-head-of-holofernes/
+  - id: uffizi
+    ten: "Bảo tàng Uffizi: Judith Beheading Holofernes (Artemisia Gentileschi)"
+    url: https://www.uffizi.it/en/artworks/judith-beheading-holofernes

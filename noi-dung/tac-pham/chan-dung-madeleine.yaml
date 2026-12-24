@@ -100,10 +100,12 @@ yNghia:
       - wiki
       - louvre
   - loai: dien-giai
-    chu: Người khác lại thấy khó xử. Cô không có tên, và bên ngực trần là điều không ai vẽ trong chân dung một quý bà. Bức
-      tranh tôn vinh cô, hay dùng cô để khoe tài? Tới nay vẫn còn tranh cãi.
+    chu: "Ở triển lãm năm 1800, tranh không ghi tên cô. Vì sao cô để trần một bên ngực? Louvre cho rằng chi tiết ấy,
+      cùng ba màu xanh, trắng, đỏ, gợi hình ảnh nước Cộng hòa Pháp. Vậy đây là chân dung một con người, hay cô chỉ
+      được mượn làm biểu tượng? Bạn thử tự trả lời."
     nguon:
-      - wiki
+      - louvre-ho-so
+      - artnews
 
 kyThuatTrongTranh:
   chiaroscuro: Sáng tối đi rất êm trên vai, cánh tay và gò má, nên thân hình tròn đầy như tượng. Nền sáng trơn làm đường viền
@@ -133,3 +135,9 @@ nguon:
   - id: frwiki
     ten: "Wikipedia (tiếng Pháp): Portrait de Madeleine"
     url: https://fr.wikipedia.org/wiki/Portrait_de_Madeleine
+  - id: louvre-ho-so
+    ten: "Bảo tàng Louvre, hồ sơ tác phẩm: Portrait d'une femme noire (tiếng Pháp)"
+    url: https://collections.louvre.fr/en/ark:/53355/cl010065532
+  - id: artnews
+    ten: "ARTnews: về triển lãm Người mẫu da đen ở Bảo tàng Orsay, 2019"
+    url: https://www.artnews.com/art-news/reviews/black-models-musee-orsay-denise-murrell-13115/

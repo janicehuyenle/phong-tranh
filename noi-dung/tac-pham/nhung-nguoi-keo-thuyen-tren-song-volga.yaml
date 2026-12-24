@@ -95,19 +95,22 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Nhà văn Dostoyevsky mừng vì trong tranh không ai kêu lên "hãy thương tôi". Họ chỉ là những người kéo thuyền. Chính
-      vì thế mà người xem thấy mình mắc nợ họ.
+    chu: "Nhà văn Dostoyevsky đã sợ sẽ gặp một bức tranh dạy đời. Xem xong, ông mừng vì không ai trong tranh kêu lên
+      rằng mình khổ và bạn mắc nợ họ. Họ chỉ là những người kéo thuyền thật, có hai người đi đầu gần như đang
+      cười."
     nguon:
-      - wiki
+      - dostoyevsky
   - loai: dien-giai
-    chu: Cậu trai áo hồng được xem là người duy nhất chưa chịu khuất phục.
+    chu: "Cậu trai áo hồng tên là Larka. Tạp chí lịch sử Diletant thấy cậu như đang muốn thoát khỏi dây kéo.
+      Dostoyevsky thì coi cậu gần như là nhân vật hay nhất trong tranh."
     nguon:
-      - wiki
+      - diletant
+      - dostoyevsky
   - loai: dien-giai
-    chu: Không phải ai cũng khen. Có họa sĩ cùng thời nói một chiếc thuyền phải cần tới hàng trăm người kéo, chứ không phải
-      mười một.
+    chu: "Tranh không tả hết nghề kéo thuyền. Theo tạp chí Diletant, thường thì họ đứng ngay trên thuyền, kéo dây neo
+      để thuyền nhích lên. Cảnh lội bờ như thế này chỉ có khi thuyền mắc cạn, và được trả tiền riêng."
     nguon:
-      - wiki
+      - diletant
 
 kyThuatTrongTranh:
   phoi-canh-tuyen-tinh: Người đi đầu cao gần nửa bức tranh, người cuối nhỏ hẳn. Đường nối các mái đầu dắt mắt bạn từ trái
@@ -137,3 +140,9 @@ nguon:
   - id: repin
     ten: "Wikipedia: Ilya Repin"
     url: https://en.wikipedia.org/wiki/Ilya_Repin
+  - id: dostoyevsky
+    ten: "Dostoyevsky, Nhật ký nhà văn 1873, chương IX: Nhân một cuộc triển lãm (tiếng Nga, Wikisource)"
+    url: https://ru.wikisource.org/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA_%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B5%D0%BB%D1%8F._1873_%D0%B3%D0%BE%D0%B4_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)/IX
+  - id: diletant
+    ten: "Tạp chí Diletant (tiếng Nga): Những người kéo thuyền trên sông Volga của Repin"
+    url: https://diletant.media/articles/31005796/

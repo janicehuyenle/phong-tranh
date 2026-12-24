@@ -95,14 +95,16 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Lửa ở đây không chỉ để sưởi. Với người Iran xưa, nó là quà của trời, thắng bóng tối và giá lạnh.
+    chu: "Lửa ở đây không chỉ để sưởi. Người theo Hỏa giáo, một tôn giáo lâu đời của Iran, vẫn đốt lửa lớn trong lễ
+      này để đuổi mùa đông và thách thức cái ác."
     nguon:
-      - sadeh
+      - avesta
   - loai: dien-giai
-    chu: Tranh không ký tên. Người ta cho là của Sultan Muhammad vì phong cách giống ông. Các nhà nghiên cứu hay nhắc tới
-      những tảng đá của ông, trông như có mặt người. Thử tìm xem.
+    chu: "Tranh được cho là của Sultan Muhammad. Theo một bài nghiên cứu của Viện Courtauld, ông còn đùa với người
+      xem: trong đám đá hồng và tím có những khuôn mặt giấu kín. Bạn thử tìm xem."
     nguon:
-      - hoa-si
+      - courtauld
+      - met
 
 kyThuatTrongTranh:
   mau-nuoc-duc: Mỗi mảng màu dày và kín, nên áo đỏ, thảm xanh, đá tím nằm sát nhau mà không lem. Người ở xa vẫn rõ như người
@@ -137,3 +139,9 @@ nguon:
   - id: hoa-si
     ten: "Wikipedia: Sultan Mohammed"
     url: https://en.wikipedia.org/wiki/Sultan_Mohammed
+  - id: avesta
+    ten: "Avesta.org (kho tư liệu Hỏa giáo): The Zoroastrian festival of Sadeh"
+    url: https://avesta.org/sadeh.htm
+  - id: courtauld
+    ten: "Viện Courtauld, tạp chí Immediations 2024: The Edge of Artifice"
+    url: https://courtauld.ac.uk/research/research-resources/publications/immeditations-postgraduate-journal/immediations-online/immediations-no-21-2024/the-edge-of-artifice-the-shahnameh-of-shah-tahmasp-and-interrogating-the-edge-in-early-safavid-manuscript-painting/

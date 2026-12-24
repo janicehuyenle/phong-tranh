@@ -99,10 +99,10 @@ yNghia:
     nguon:
       - pinakothek
   - loai: dien-giai
-    chu: Chữ A và D là tên ông, nhưng đứng dưới số 1500 thì còn đọc được là "Anno Domini", tức "năm của
-      Chúa".
+    chu: "Chữ A và D là tên ông. Nhưng số 1500 nằm ngay phía trên, nên còn đọc được là \"Anno Domini\", tức \"năm của
+      Chúa\". Nhà nghiên cứu Joseph Koerner còn thấy cả dáng người và bàn tay lặp lại hình hai chữ ấy."
     nguon:
-      - wiki
+      - open-culture
 
 kyThuatTrongTranh:
   men-son-dau: Nhìn mái tóc và cổ lông thú. Màu nâu sâu và trong, nét cọ gần như biến mất, chỉ còn những
@@ -131,3 +131,6 @@ nguon:
   - id: wiki
     ten: 'Wikipedia: Self-Portrait (Dürer, Munich)'
     url: https://en.wikipedia.org/wiki/Self-Portrait_(Dürer,_Munich)
+  - id: open-culture
+    ten: "Open Culture: The Genius of Albrecht Dürer Revealed in Four Self-Portraits"
+    url: https://www.openculture.com/2013/07/the_genius_of_albrecht_durer_revealed_in_four_self-portraits.html
