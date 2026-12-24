@@ -96,21 +96,24 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Từ phải sang trái là một đời người: sinh ra, lớn lên, già đi. Pho tượng đứng ngoài vòng đó."
+    chu: "Từ phải sang trái là một đời người, từ em bé tới bà cụ. Nhưng theo cây bút Greg Cook, tranh không
+      gọn gàng như vậy. Còn pho tượng, Gauguin viết rằng nó không để giải thích điều gì. Nó là niềm an ủi
+      tưởng tượng, khi ta không hiểu mình từ đâu đến và sẽ về đâu."
     nguon:
-      - wiki
-      - wiki-fr
+      - wbur
+      - thu-fontainas
   - loai: dien-giai
-    chu: Gauguin không thích giải thích tranh cho rành mạch. Ông muốn màu và hình tự gây cảm xúc, như âm
-      nhạc không lời. Vì vậy không có đáp án cuối cùng.
+    chu: "Năm 1899, Gauguin viết cho nhà phê bình André Fontainas rằng giấc mơ của ông không nắm bắt được và
+      không phải là ngụ ngôn. Ông gọi nó là một bài thơ bằng nhạc, không cần lời. Vì vậy không có đáp án
+      cuối cùng."
     nguon:
-      - wiki
+      - thu-fontainas
   - loai: dien-giai
-    chu: Đây là Tahiti trong trí tưởng tượng của ông, không phải ảnh chụp đời sống trên đảo. Hòn đảo lúc
-      ấy là thuộc địa của Pháp.
+    chu: "Đây là Tahiti trong trí tưởng tượng. George Shackelford, người đồng tổ chức triển lãm Gauguin ở
+      Boston, nói đó là hòn đảo ông mong gặp mà không gặp. Tahiti lúc ấy đã là thuộc địa của Pháp."
     nguon:
-      - wiki-fr
-      - gauguin
+      - csm
+      - childs
 
 kyThuatTrongTranh:
   but-phap-tu-do: Gauguin tự nhận tranh trông thô, như chưa xong, và ông vẽ thẳng, không sửa. Nhìn
@@ -141,3 +144,15 @@ nguon:
   - id: gauguin
     ten: "Wikipedia: Paul Gauguin"
     url: https://en.wikipedia.org/wiki/Paul_Gauguin
+  - id: wbur
+    ten: "WBUR, Boston: Greg Cook, Cézanne and Gauguin Side By Side, 2013"
+    url: https://www.wbur.org/2013/02/18/cezanne-gauguin-mfa
+  - id: thu-fontainas
+    ten: "Bibliorare: thư Gauguin gửi André Fontainas, tháng 3 năm 1899 (trích nguyên văn tiếng Pháp)"
+    url: https://www.bibliorare.com/lot/284750/
+  - id: csm
+    ten: "The Christian Science Monitor: To find paradise, Gauguin searched within, 2004"
+    url: https://www.csmonitor.com/2004/0227/p13s01-alar.html
+  - id: childs
+    ten: "Nhà xuất bản Đại học California: Elizabeth Childs, Vanishing Paradise (lời giới thiệu sách)"
+    url: https://www.ucpress.edu/books/vanishing-paradise/hardcover

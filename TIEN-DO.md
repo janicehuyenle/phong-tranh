@@ -112,10 +112,11 @@ Không còn trường phái nào có từ 2 bức trở xuống. Trường phái
 
 ### Đoạn còn gắn nhãn "cần kiểm tra"
 
-Còn 2 đoạn:
+Còn 1 đoạn:
 
 - Ngũ hổ: hai con dưới đáng ra là đỏ và xanh, nhưng ở bản này con bên phải ngả nâu vàng. Chưa thấy nguồn nào giải thích.
-- Lư Sơn cao: quê tổ của thầy Trần Khoan ở vùng Lư Sơn. Mới thấy ở một blog (Oak Lores), trang Cố cung Đài Bắc không mở được.
+
+Lư Sơn cao: ngày 24/12/2026 đã bỏ nhãn. Câu về quê thầy Trần Khoan nay chỉ ghi "gốc ở tỉnh Giang Tây", theo Shanghai Daily và Oak Lores. Trang Cố cung Đài Bắc vẫn chưa mở được.
 
 Đợt trước: ngày 23/12/2026 đã kiểm chứng cả 13 đoạn: sửa 5 đoạn, chỉnh nhẹ Judith I, thêm nguồn cho tất cả. Bản sửa đã đưa lên mạng cùng ngày.
 
@@ -146,13 +147,20 @@ Cùng ngày làm thêm 10 bài nữa (từ Judith I tới Đức Mẹ cổ dài)
 - Nguồn yếu hơn: "Anno Domini" (Tự họa năm 1500) dựa vào Open Culture; hoa bìm bìm chóng tàn dựa vào một chi hội cắm hoa Ohara; cây có chồi (Khóc thương Chúa) dựa vào hai trang mỹ thuật tiếng Ý; lời Gombrich (Đức Mẹ cổ dài) đọc qua đoạn trích trên Crooked Timber; ý của Judy Sund (Pierrot) đọc qua bài dẫn lại ở Macksey Journal; người mẫu Judith I dựa vào Finestre sull'Arte và một trang chuyên về Klimt.
 - Chân dung Madeleine: bài của James Smalls (19thc-artworldwide.org) không kết nối được, nếu sau này mở được thì nên đọc thêm.
 
-Còn 53 đoạn ở 27 bài cũ. Số ghi sau tên là số đoạn cần thêm nguồn trên tổng số đoạn diễn giải:
+Cùng ngày làm thêm 10 bài nữa (từ Lư Sơn cao tới Chúng ta từ đâu đến), 21 đoạn. Những chỗ cần nhớ:
 
-`lu-son-cao` 1/2, `quang-canh-toledo` 2/2, `phu-si-do` 2/2, `ba-ngoi` 3/3, `ophelia` 3/3, `madalena-sam-hoi` 2/2, `mua-hoi-nuoc-va-toc-do` 2/3, `sac-thu-nui-thuoc-nui-hoa` 2/2, `bo-vang` 1/2, `chung-ta-tu-dau-den` 3/3, `hoang-hau-theodora` 1/2, `inayat-khan-hap-hoi` 1/2, `rap-xiec` 3/3, `bat-ca-tre-bang-qua-bau` 1/2, `beata-beatrix` 1/3, `thap-do` 3/3, `rustam-ngu` 3/3, `bua-tiec-ly-tintoretto` 2/3, `dao-nguoi-chet` 2/3, `song-du` 2/2, `nguoi-dan-ba-doi-mu` 2/2, `thang-hai` 3/3, `napoleon-vuot-day-alps` 2/2, `co-gai-du-muc-ngu` 1/2, `chien-thien-chua` 1/2, `ly-ruou-ap-xanh` 1/3, `con-quy-ngoi` 3/3.
+- Đã bỏ vì chưa thấy nguồn hơn Wikipedia: ở Nhật bức Phú Sĩ đỏ được quý hơn Sóng lừng (thay bằng "ba vai chính" của bộ tranh); màu xanh lam là màu của trời (Ba Ngôi); dáng Ophelia giống thánh tử đạo (thay bằng giống Chúa Jesus) và "ngôn ngữ của hoa"; con thỏ là lời cảnh báo máy móc đuổi theo thiên nhiên (Turner); dấu vết con người nhỏ dần trong tranh Thẩm Chu nói chung.
+- Đã sửa: người áo trắng (Lư Sơn cao) có hai cách hiểu, là họa sĩ hoặc là thầy. Ai là ai trong Ba Ngôi thì các học giả chưa thống nhất. Tranh cổ mà Triệu Mạnh Phủ gợi lại là thời Tấn và Đường, không ghi thế kỷ 10 nữa.
+- Nguồn yếu hơn: dáng Ophelia và cây cỏ dựa vào bài của một sinh viên Đại học Brown trên Victorian Web; cây nến của Madalena dựa vào một bài báo Công giáo; Lư Sơn cao dựa vào báo Shanghai Daily; bức tranh cưới (Bò vàng) dựa vào trang bán tranh in của Guggenheim; thư của Gauguin đọc qua trích đoạn ở trang đấu giá Bibliorare; ý của Davies và Elliott (Toledo) đọc qua bài điểm sách.
+- Nên đọc thêm nếu mở được: bài của Dario Gamboni về Gauguin (19thc-artworldwide), bài của Werner Busch về Turner (Đại học Heidelberg), bài của Walter Liedtke về Toledo (Met).
 
-Đọc tự động được: JHNA (mỹ thuật Hà Lan), sách PDF của MoMA và Getty, National Gallery London (từ điển thuật ngữ), Bảo tàng Leopold, NGV (Art Journal), Phillips Collection, SFMOMA, Artforum, Kunstsammlung NRW, eb-j.org (Burne-Jones), viewingjapaneseprints.net, Stanford, Đại học Washington, tạp chí khoa học Việt Nam trên vjol.info.vn, Bảo tàng Nezu, Kunst Museum Winterthur, GHDI (Viện Lịch sử Đức), Harvard Gazette, PMC, Victorian Web (Pater), Internet Archive (Berenson), publications.ias.edu (Lavin), Quang Minh nhật báo (tiếng Trung), Louvre (louvre.fr phần triển lãm, presse.louvre.fr, hồ sơ dạy học PDF, collections.louvre.fr), Wallace Collection, Getty CONA, OUPblog, NYRB trên Substack, Artscape và Cultural Heritage Online (Nhật), World History Commons, Đại học Paris Nanterre, World Epics của Columbia, Courtauld, Getty (phần triển lãm), Guggenheim Bilbao, Guggenheim (PDF), Centre Pompidou, The Art Newspaper, Apollo, London Review of Books, New York Review of Books, Finestre sull'Arte, Thư viện Anh (searcharchives), Đại học Bắc Kinh (PDF), Essential Vermeer, Uffizi, Klimt-Database, ARTnews, Nikkei, Diletant và Wikisource (tiếng Nga), Geometrie Fluide, Open Culture.
+Còn 32 đoạn ở 17 bài cũ. Số ghi sau tên là số đoạn cần thêm nguồn trên tổng số đoạn diễn giải:
 
-Không đọc được: Tate, SMK, Frick, Art UK, British Museum, MFA Boston, NGA, sách mạng của Viện Nghệ thuật Chicago, trang web của Met, ColBase và e-Museum (Nhật), Smarthistory, trang tác phẩm của MoMA (sách PDF thì được), Prado, Orsay, Smithsonian, British Academy, Cairn, Encyclopaedia Iranica, Belvedere, Cố cung Đài Bắc, Gutenberg, Brooklyn Museum, FAMSF, Britannica, National Galleries Scotland, tandfonline, ResearchGate, Thyssen, 19thc-artworldwide, eScholarship, Paris Review, Artnet.
+`hoang-hau-theodora` 1/2, `inayat-khan-hap-hoi` 1/2, `rap-xiec` 3/3, `bat-ca-tre-bang-qua-bau` 1/2, `beata-beatrix` 1/3, `thap-do` 3/3, `rustam-ngu` 3/3, `bua-tiec-ly-tintoretto` 2/3, `dao-nguoi-chet` 2/3, `song-du` 2/2, `nguoi-dan-ba-doi-mu` 2/2, `thang-hai` 3/3, `napoleon-vuot-day-alps` 2/2, `co-gai-du-muc-ngu` 1/2, `chien-thien-chua` 1/2, `ly-ruou-ap-xanh` 1/3, `con-quy-ngoi` 3/3.
+
+Đọc tự động được: JHNA (mỹ thuật Hà Lan), sách PDF của MoMA và Getty, National Gallery London (từ điển thuật ngữ), Bảo tàng Leopold, NGV (Art Journal), Phillips Collection, SFMOMA, Artforum, Kunstsammlung NRW, eb-j.org (Burne-Jones), viewingjapaneseprints.net, Stanford, Đại học Washington, tạp chí khoa học Việt Nam trên vjol.info.vn, Bảo tàng Nezu, Kunst Museum Winterthur, GHDI (Viện Lịch sử Đức), Harvard Gazette, PMC, Victorian Web (Pater), Internet Archive (Berenson), publications.ias.edu (Lavin), Quang Minh nhật báo (tiếng Trung), Louvre (louvre.fr phần triển lãm, presse.louvre.fr, hồ sơ dạy học PDF, collections.louvre.fr), Wallace Collection, Getty CONA, OUPblog, NYRB trên Substack, Artscape và Cultural Heritage Online (Nhật), World History Commons, Đại học Paris Nanterre, World Epics của Columbia, Courtauld, Getty (phần triển lãm), Guggenheim Bilbao, Guggenheim (PDF), Centre Pompidou, The Art Newspaper, Apollo, London Review of Books, New York Review of Books, Finestre sull'Arte, Thư viện Anh (searcharchives), Đại học Bắc Kinh (PDF), Essential Vermeer, Uffizi, Klimt-Database, ARTnews, Nikkei, Diletant và Wikisource (tiếng Nga), Geometrie Fluide, Open Culture, caa.reviews, Franz Marc Museum, tài liệu dạy học PDF và trang bán tranh in của Guggenheim, LACMA Unframed, Bảo tàng Jacquemart-André (PDF), Royal College of Art (PDF), Mogi Honke, Tokyo Fuji Art Museum, Allen (Oberlin), The Medieval Review, Nhân dân Nhật báo, WBUR, Christian Science Monitor.
+
+Không đọc được: Tate, SMK, Frick, Art UK, British Museum, MFA Boston, NGA, sách mạng của Viện Nghệ thuật Chicago, trang web của Met, ColBase và e-Museum (Nhật), Smarthistory, trang tác phẩm của MoMA (sách PDF thì được), Prado, Orsay, Smithsonian, British Academy, Cairn, Encyclopaedia Iranica, Belvedere, Cố cung Đài Bắc, Gutenberg, Brooklyn Museum, FAMSF, Britannica, National Galleries Scotland, tandfonline, ResearchGate, Thyssen, 19thc-artworldwide, eScholarship, Paris Review, Artnet, trang tác phẩm của Guggenheim, Đại học Heidelberg, HAL, Internet Archive Wayback, KHM Vienna, Pressbooks.
 
 ### Ảnh gốc nhỏ
 
@@ -261,7 +269,7 @@ Không đổi bức nào. Chỉ sửa ảnh, năm và tên theo nguồn đã đ�
 - Lộ trình xếp xen kẽ thời kỳ và vùng đất, không theo thứ tự trong danh sách duyệt.
 - Phục Hưng Bắc Âu: mở rộng vùng thành "Bỉ, Hà Lan và Đức ngày nay", vì có thêm Dürer.
 - `truongPhaiGanDung` của tranh cũ: thêm Kiểu cách cho Bacchus và Ariadne, Đại cung nữ; thêm Gothic cho Hạ xác Chúa, Lễ rửa tội của Chúa.
-- Nguồn của Lư Sơn cao còn yếu: trang thư viện đại học ở Hồng Kông, blog Oak Lores và Wikipedia.
+- Nguồn của Lư Sơn cao còn yếu: báo Shanghai Daily, trang thư viện đại học ở Hồng Kông, blog Oak Lores và Wikipedia.
 
 Ảnh đã cắt viền trước khi chạy `npm run anh` (trái, trên, phải, dưới):
 

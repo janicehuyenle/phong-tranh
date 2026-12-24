@@ -95,19 +95,23 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Hai tay mở, mắt ngước lên: dáng này giống các vị thánh tử đạo trong tranh thờ."
+    chu: "Hai tay mở, mắt ngước lên: một bài viết trên Victorian Web thấy dáng này giống Chúa Jesus trong
+      tranh thờ. Nhà nghiên cứu Paolo Giudici thì gọi đây là một bức tranh tôn giáo không có đề tài tôn
+      giáo."
     nguon:
-      - wiki
+      - johnson
+      - giudici
   - loai: dien-giai
-    chu: Người Anh thời đó thích "ngôn ngữ của hoa", mỗi loài hoa mang một ý. Vì vậy vòng hoa trôi quanh
-      cô có thể đọc như một lá thư.
+    chu: "Hoa ở đây không chỉ để đẹp. Theo nhà nghiên cứu Rocio Moyano Rejano, phần lớn lấy từ lời kịch. Vài
+      loài được thêm vào vì ý nghĩa: hoa păng-xê nói về tình yêu không được đáp lại, hoa anh túc nói về giấc
+      ngủ và cái chết."
     nguon:
-      - wiki
+      - rejano
   - loai: dien-giai
-    chu: Cây cỏ vừa mọc vừa tàn, chen nhau sống ngay cạnh một người sắp chết. Thiên nhiên đẹp, và không
-      dừng lại vì ai.
+    chu: "Cây cỏ tươi tốt vây lấy một người sắp chết. Bài viết trên Victorian Web nhận xét: lá và bụi rậm
+      như đang nuốt lấy cô, không kém gì dòng nước."
     nguon:
-      - wiki
+      - johnson
 
 kyThuatTrongTranh:
   men-son-dau: Millais và bạn ông phết những lớp màu mỏng, trong, lên nền trắng còn ướt. Ánh sáng
@@ -137,3 +141,12 @@ nguon:
   - id: nhom
     ten: "Wikipedia: Pre-Raphaelite Brotherhood"
     url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood
+  - id: johnson
+    ten: "Victorian Web: Adrienne Johnson, Momentary Detail in Millais's Ophelia (bài của sinh viên Đại học Brown, 2004)"
+    url: https://www.victorianweb.org/victorian/painting/millais/paintings/johnson3.html
+  - id: rejano
+    ten: "Victorian Web: Rocio Moyano Rejano (Đại học Málaga), bài về Ophelia trong tranh Tiền Raphael, 2025"
+    url: https://victorianweb.org/victorian/painting/ophelia/rejano.html
+  - id: giudici
+    ten: "Paolo Giudici: luận án tiến sĩ về bức Ophelia, Royal College of Art, London (PDF)"
+    url: https://researchonline.rca.ac.uk/5363/1/Paolo_Giudici_PhD_Thesis_DEPOSIT.pdf

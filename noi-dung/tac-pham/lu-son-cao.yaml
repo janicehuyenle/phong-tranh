@@ -81,10 +81,10 @@ cauChuyen:
     nguon:
       - nui
   - loai: du-kien
-    chu: Quê tổ của thầy Trần Khoan ở vùng Lư Sơn. Có lẽ vì vậy họa sĩ chọn ngọn núi này.
+    chu: Thầy Trần Khoan có gốc ở tỉnh Giang Tây, nơi có Lư Sơn. Có lẽ vì vậy họa sĩ chọn ngọn núi này.
     nguon:
       - oak
-    canKiemTra: true
+      - shine
   - loai: du-kien
     chu: Cụ của Thẩm Chu là bạn của Vương Mông, một trong bốn họa sĩ lớn của thời Nguyên. Thẩm Chu học
       lối vẽ núi của các họa sĩ ấy.
@@ -93,15 +93,17 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: 'Ngọn núi có thể hiểu là chính người thầy: cao, vững, đáng ngước nhìn. Người áo trắng nhỏ bé
-      được xem là thầy Trần Khoan.'
+    chu: "Ngọn núi có thể hiểu là lời kính trọng dành cho thầy. Báo Shanghai Daily nhắc câu thành ngữ \"cao
+      sơn ngưỡng chỉ\", nghĩa là ngước nhìn núi cao, thường dùng để nói về lòng ngưỡng mộ một người đức độ."
     nguon:
-      - oak
+      - shine
   - loai: dien-giai
-    chu: Trong tranh Thẩm Chu, dấu vết con người hay thu lại thành chấm nhỏ giữa núi cao cây lớn, để thiên
-      nhiên giữ phần mạnh.
+    chu: "Người áo trắng là ai? Theo Shanghai Daily, nhiều nhà phê bình cho đó là chính họa sĩ, đang ngước
+      nhìn ngọn núi. Trang Oak Lores thì cho đó là thầy Trần Khoan. Cả hai cách hiểu đều nói về tình thầy
+      trò."
     nguon:
-      - wiki
+      - shine
+      - oak
 
 kyThuatTrongTranh:
   muc-mau-nhat: 'Núi được dựng bằng rất nhiều nét mực chồng lên nhau, nên trông dày và nặng. Màu chỉ thoáng
@@ -141,3 +143,6 @@ nguon:
   - id: commons
     ten: 'Wikimedia Commons: thông tin tranh'
     url: https://commons.wikimedia.org/wiki/File:Lofty_Mt.Lu_by_Shen_Zhou.jpg
+  - id: shine
+    ten: "Shanghai Daily (đăng lại trên China Story): Lofty Mount Lu, A Special Birthday Gift"
+    url: https://www.chinastory.cn/ywdbk/chinastory/wap/en/detail/20190628/1012700000042741561685802673173441_1.html

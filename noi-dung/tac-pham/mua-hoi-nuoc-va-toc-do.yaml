@@ -87,19 +87,23 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Turner sợ hay mê máy móc? National Gallery nghĩ ông thích thú với thời mới, vì ông hay vẽ tàu
-      thuyền chạy hơi nước.
+    chu: "Turner sợ hay mê máy móc? National Gallery nghĩ ông thích thú với thời mới, vì ông hay vẽ tàu
+      thuyền chạy hơi nước."
     nguon:
       - ng
   - loai: dien-giai
-    chu: "Có nhà nghiên cứu lại đọc con thỏ là lời cảnh báo: máy móc đang đuổi theo thiên nhiên."
+    chu: "Con thỏ để làm gì? National Gallery cho rằng nó là tốc độ của thiên nhiên, đặt cạnh tốc độ của
+      máy. Cây bút Inigo Thomas nhìn thấy một cuộc săn: đường ray có tường hai bên, con thỏ không còn lối
+      thoát."
     nguon:
-      - wiki
+      - ng
+      - lrb
   - loai: dien-giai
-    chu: Phái Lãng mạn thường cho ta choáng ngợp trước núi cao, biển động. Ở đây Turner tìm được cảm
-      giác ấy ở một cỗ máy.
+    chu: "Phái Lãng mạn thường cho ta choáng ngợp trước núi cao, biển động. Ở đây, cảm giác ấy đến từ một cỗ
+      máy. John Lienhard, Đại học Houston, thấy bức tranh vừa hân hoan vừa đáng sợ, như đầu tàu sắp lao
+      xuyên tường phòng ngủ."
     nguon:
-      - wiki
+      - lienhard
 
 kyThuatTrongTranh:
   impasto: "Phóng to bầu trời: sơn sáng màu đắp dày, có chỗ gạt bằng dao. Bên dưới là những lớp màu
@@ -131,3 +135,9 @@ nguon:
   - id: wiki
     ten: "Wikipedia: Rain, Steam and Speed – The Great Western Railway"
     url: https://en.wikipedia.org/wiki/Rain,_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway
+  - id: lrb
+    ten: "London Review of Books: Inigo Thomas, The Chase, 2016"
+    url: https://www.lrb.co.uk/v38/n20/inigo-thomas/the-chase
+  - id: lienhard
+    ten: "Đại học Houston: John H. Lienhard, Rain, Steam, and Speed"
+    url: https://engines.egr.uh.edu/episode/1366

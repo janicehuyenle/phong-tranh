@@ -83,16 +83,18 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Nến cháy sẽ tàn, đầu lâu là cái chết, ngọc trai là của cải. Ba thứ cùng nói: những gì ta giữ
-      đều không ở lại."
+    chu: "Đầu lâu nhắc rằng ai rồi cũng chết. Nữ trang bị bỏ lại là của cải cô không cần nữa. Còn cây nến,
+      theo cây bút Nora Hamerman, có thể là một đời người tự cháy hết mình vì yêu thương."
     nguon:
-      - wiki
+      - curationist
+      - hamerman
   - loai: dien-giai
-    chu: Caravaggio dùng bóng tối cho cảnh dữ dội. La Tour dùng bóng tối cho sự im lặng. Cùng một cách
-      chiếu sáng, hai tâm trạng khác hẳn.
+    chu: "La Tour học lối chiếu sáng của Caravaggio, nhưng không bắt chước. Bảo tàng Jacquemart-André ở
+      Paris cho rằng nét riêng của ông nằm ở chiều sâu tâm linh. Bóng tối ở đây không để làm cảnh dữ dội
+      hơn. Nó để ta ngồi yên cùng cô."
     nguon:
-      - la-tour
-      - khoi-lua
+      - jacquemart
+      - lacma
 
 kyThuatTrongTranh:
   tenebrism: Quá nửa bức tranh là bóng tối. Ngọn nến chỉ đủ soi cổ, ngực áo, bàn tay và mép váy đỏ.
@@ -125,3 +127,15 @@ nguon:
   - id: la-tour
     ten: "Wikipedia: Georges de La Tour"
     url: https://en.wikipedia.org/wiki/Georges_de_La_Tour
+  - id: curationist
+    ten: "Curationist: The Penitent Magdalen, Georges de La Tour"
+    url: https://curationist.org/works/work-met-436839
+  - id: hamerman
+    ten: "Nora Hamerman: Conversion by Candlelight, LaTour's Four Magdalenes (Arlington Catholic Herald, lưu ở Maryland State Archives)"
+    url: https://mdhistory.msa.maryland.gov/whatishistory/latour.htm
+  - id: jacquemart
+    ten: "Bảo tàng Jacquemart-André, Paris: hồ sơ triển lãm Georges de La Tour, 2025–2026 (PDF, tiếng Pháp)"
+    url: https://www.musee-jacquemart-andre.com/sites/default/files/2025-05/MJA_GEORGES%20DE%20LA%20TOUR_Dossier%20groupes.pdf
+  - id: lacma
+    ten: "Bảo tàng LACMA, Los Angeles: The Magdalen with the Smoking Flame"
+    url: https://unframed.lacma.org/node/3863

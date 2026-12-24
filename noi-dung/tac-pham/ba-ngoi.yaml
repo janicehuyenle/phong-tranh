@@ -96,19 +96,24 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Ba thiên thần chỉ Ba Ngôi: Chúa Cha, Chúa Con và Chúa Thánh Thần, ba mà là một. Rublev không
-      viết điều đó ra. Ông xếp ba thân người thành một vòng tròn."
+    chu: "Ba thiên thần chỉ Ba Ngôi: Chúa Cha, Chúa Con và Chúa Thánh Thần, ba mà là một. Rublev không viết
+      điều đó ra. Nhà nghiên cứu Priscilla Hunt thấy ba thân người làm thành một vòng tròn, lặp lại vành
+      tròn của chiếc chén."
     nguon:
-      - wiki
+      - hunt
+      - boguslawski
   - loai: dien-giai
-    chu: Theo cách đọc quen nhất, từ trái sang phải là Cha, Con và Thánh Thần. Cả ba đều có màu xanh lam
-      trên áo, màu của trời.
+    chu: "Ai là ai? Theo Alexander Boguslawski, các ý kiến rất khác nhau. Có người cho người ở giữa là Chúa
+      Con, người bên trái là Chúa Cha. Có người nói ngược lại. Áo của người ở giữa là kiểu áo thường vẽ cho
+      Chúa Con, nhưng bức tranh không cho ta câu trả lời chắc chắn."
     nguon:
-      - wiki
+      - boguslawski
   - loai: dien-giai
-    chu: Vào thời Rublev, hình ảnh Ba Ngôi cũng nói về hòa thuận và yêu thương.
+    chu: "Boguslawski còn đọc ở đây một lời mong về tình thương và đoàn kết. Thời Rublev, các lãnh chúa Nga
+      đánh lẫn nhau và đất nước còn chịu ách Mông Cổ. Ba Ngôi là hình ảnh của sự hòa hợp mà người ta mơ
+      tới."
     nguon:
-      - wiki
+      - boguslawski
 
 kyThuatTrongTranh:
   tempera: Bột màu từ khoáng vật, trộn lòng đỏ trứng. Áo xanh ở giữa tươi như vậy một phần nhờ bột đá
@@ -143,3 +148,9 @@ nguon:
   - id: icon
     ten: "Wikipedia: Icon"
     url: https://en.wikipedia.org/wiki/Icon
+  - id: hunt
+    ten: "The Medieval Review (Đại học Indiana): Priscilla Hunt điểm sách Andrey Rublev của Robin Milner-Gulland"
+    url: https://scholarworks.iu.edu/journals/index.php/tmr/article/view/39336
+  - id: boguslawski
+    ten: "Alexander Boguslawski (Rollins College): The Holy Trinity"
+    url: https://myweb.rollins.edu/aboguslawski/Ruspaint/trinity.html

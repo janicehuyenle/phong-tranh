@@ -91,16 +91,17 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Thành phố đứng trên cao nhất, sát với trời. Có người hiểu đây là một Toledo của tinh thần, không
-      phải tấm bản đồ.
+    chu: "Thành phố đứng trên cao, sát với trời. Đây có phải một Toledo của tinh thần? Các học giả chưa đồng
+      ý với nhau. David Davies tin El Greco chịu ảnh hưởng sâu của các nhà thần bí, coi đời người là chuyến
+      đi tìm \"thành phố của Chúa\". John Elliott thì nói chưa có bằng chứng nào cho thấy điều đó."
     nguon:
-      - wiki
+      - caa
   - loai: dien-giai
-    chu: Vì sao phong cảnh này lại là Kiểu cách? Vì màu gắt, ánh sáng lạ, và thành phố bị kéo lên, xếp
-      lại theo cảm xúc. Nhưng El Greco rất riêng, nhiều học giả không muốn xếp ông vào trường phái nào.
+    chu: "Vì sao phong cảnh này lại xếp vào Kiểu cách? Vì màu gắt, ánh sáng lạ, và thành phố bị xếp lại theo
+      ý họa sĩ. Nhưng cái nhãn này còn được bàn cãi. Có học giả thấy Kiểu cách rất quan trọng với tranh ông
+      lúc chín muồi. Davies lại cho rằng ông đã bỏ nó để quay về với tranh Byzantine của quê nhà."
     nguon:
-      - wiki
-      - greco
+      - caa
       - kieu-cach
 
 kyThuatTrongTranh:
@@ -137,3 +138,6 @@ nguon:
   - id: kieu-cach
     ten: 'Wikipedia: Mannerism'
     url: https://en.wikipedia.org/wiki/Mannerism
+  - id: caa
+    ten: "caa.reviews (Hội Nghệ thuật Đại học Mỹ): bài điểm sách và triển lãm El Greco, 2003–2004"
+    url: https://caareviews.org/reviews/720

@@ -86,14 +86,16 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Ở nước ngoài, con sóng nổi tiếng hơn. Ở Nhật, bức núi đỏ này lại được quý hơn.
+    chu: "Bộ tranh có 46 bức, nhưng ba bức được đánh giá cao nhất về nghệ thuật. Theo Bảo tàng Mogi Honke ở
+      Nhật, đó là Sóng lừng, Phú Sĩ đỏ và \"Phú Sĩ đen\", tức bức vẽ núi trong cơn mưa rào. Người Nhật gọi
+      chung là \"tam dịch\", ba vai chính."
     nguon:
-      - wiki
+      - mogi
   - loai: dien-giai
-    chu: Cả bức chỉ có vài hình lớn và ba sắc xanh, ba sắc đỏ nâu soi nhau. Có người gọi đây là một
-      trong những bức tranh in Nhật đơn giản nhất mà xuất sắc nhất.
+    chu: "Cả bức chỉ có vài hình lớn, vậy mà không hề nhạt. Theo Bảo tàng Allen ở Mỹ, sườn núi dốc dựng lên
+      trời tạo ra sức căng. Nhờ vậy, bức này được coi là một kiệt tác của Hokusai và của cả tranh in Nhật."
     nguon:
-      - wiki
+      - allen
 
 kyThuatTrongTranh:
   khac-go-mau: "Mỗi màu in bằng một ván riêng. Phóng to sườn núi, bạn sẽ thấy những vân mảnh: đó là
@@ -123,3 +125,9 @@ nguon:
   - id: wiki
     ten: "Wikipedia: Fine Wind, Clear Morning"
     url: https://en.wikipedia.org/wiki/Fine_Wind,_Clear_Morning
+  - id: mogi
+    ten: "Bảo tàng Mỹ thuật Mogi Honke, Nhật: triển lãm Ba mươi sáu cảnh núi Phú Sĩ, đỏ và xanh, 2023 (tiếng Nhật)"
+    url: https://www.momoa.jp/exhibition/524/
+  - id: allen
+    ten: "Allen Memorial Art Museum, Đại học Oberlin: Fuji in Clear Weather (Red Fuji)"
+    url: https://allenartcollection.oberlin.edu/objects/15017

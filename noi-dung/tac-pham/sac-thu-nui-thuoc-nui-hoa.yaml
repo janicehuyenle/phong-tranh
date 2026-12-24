@@ -97,16 +97,17 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Tranh sơn thủy thời trước hay có núi cao ngất, đè lên con người. Ở đây mọi thứ thấp, thoáng và
-      yên, có người đánh cá, có mái nhà.
+    chu: "Tranh sơn thủy thời trước hay dựng núi cao ngất, lớp này chồng lên lớp kia. Ở đây cảnh trải ngang,
+      thấp và thoáng: núi, bến nước, rồi lại núi. Theo giáo sư Doãn Đan (Yin Dan), mặt nước rộng và lá đỏ
+      làm lòng người thư thái."
     nguon:
-      - wiki
+      - yin-dan
   - loai: dien-giai
-    chu: "Ông cố tình vẽ theo lối cổ của các bậc thầy thế kỷ 10. Vì vậy cây, nhà và núi to nhỏ không
-      thật cân nhau. Ông không vụng: ông muốn tranh có vẻ xưa."
+    chu: "Thử so người chèo thuyền ở giữa tranh với đàn dê ở xa: người lại nhỏ hơn dê. Theo Doãn Đan, có lẽ
+      Triệu Mạnh Phủ cố ý. Ông muốn gợi lại vẻ vụng về, mộc mạc của tranh thời Tấn và Đường, xưa hơn ông
+      nhiều thế kỷ."
     nguon:
-      - wiki
-      - wiki-zh
+      - yin-dan
 
 kyThuatTrongTranh:
   muc-mau-nhat: "Nét mực khô, mảnh, chồng lên nhau thành đất, cỏ và sườn núi. Màu phủ rất ít: xanh lam
@@ -136,3 +137,6 @@ nguon:
   - id: chinese-moment
     ten: "Chinese Moment: Autumn Colors on the Que and Hua Mountains"
     url: https://chinesemoment.com/?p=6117
+  - id: yin-dan
+    ten: "Nhân dân Nhật báo: bài của Doãn Đan (Yin Dan), giáo sư Học viện Mỹ thuật Tứ Xuyên, 2026 (tiếng Trung)"
+    url: https://www.peopleapp.com/column/30053134259-500007696100

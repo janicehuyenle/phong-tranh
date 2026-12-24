@@ -91,16 +91,15 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: "Nhà nghiên cứu Mark Rosenthal coi đây là bức tranh cưới kín đáo: con bò vàng là Maria, núi
-      xanh là Marc. Đây là một cách đọc, Marc không nói vậy."
+    chu: "Nhà nghiên cứu Mark Rosenthal coi đây là bức tranh cưới kín đáo: con bò vàng là Maria, núi xanh là
+      Marc. Bảo tàng Guggenheim, nơi giữ tranh, có nhắc cách đọc này. Nhưng đây chỉ là một cách đọc."
     nguon:
-      - wiki
-      - mental-floss
+      - guggenheim
   - loai: dien-giai
-    chu: Màu ở đây không tả con bò trông thế nào, mà tả con bò cảm thấy thế nào. Đó là cốt lõi của tranh
-      Biểu hiện.
+    chu: "Màu ở đây không tả con bò trông thế nào. Theo Guggenheim, Marc gán cho mỗi màu một cảm xúc, và màu
+      vàng tràn khắp mình bò làm ta thấy niềm vui. Để màu nói thay cảm xúc là cốt lõi của tranh Biểu hiện."
     nguon:
-      - wiki-de
+      - guggenheim-day-hoc
 
 kyThuatTrongTranh:
   hinh-hoc: "Tranh vẫn có bò có núi, nhưng được dựng bằng hình đơn giản: núi là tam giác, đá và đồi là
@@ -138,3 +137,9 @@ nguon:
   - id: mental-floss
     ten: "Mental Floss: Franz Marc's Yellow Cow"
     url: https://www.mentalfloss.com/article/501956/15-facts-about-franz-marcs-yellow-cow
+  - id: guggenheim
+    ten: "Bảo tàng Guggenheim (trang bán tranh in): Yellow Cow (Gelbe Kuh), 1911"
+    url: https://prints.guggenheimstore.org/detail/393855/marc-yellow-cow-gelbe-kuh-1911
+  - id: guggenheim-day-hoc
+    ten: "Bảo tàng Guggenheim: tài liệu dạy học The Great Upheaval (PDF)"
+    url: https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-great-upheaval.pdf
