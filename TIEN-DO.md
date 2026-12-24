@@ -106,6 +106,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
+4. Đợt 12: hạn chế tranh Ấn Độ, thêm tranh Thái Lan. Đã soạn phần Thái Lan (4 bài, 4 luyện mắt), chờ duyệt. Còn phải soạn 6 bài và khoảng 4 tranh luyện mắt khác.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -198,6 +199,38 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 - Ngày 14 tháng 7: 1024 × 1272 (luyện mắt)
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt. Phú Xuân sơn cư (3000 × 880, thấp) và Cầu thang vàng (quét từ sách in, phóng to thấy hạt mực) cũng vậy.
+
+## Danh sách tranh Thái Lan cho đợt 12, CHỜ DUYỆT
+
+Soạn ngày 24/12/2026, chưa viết bài nào. Chủ dự án không mê nghệ thuật Ấn Độ lắm: **từ đợt 12 hạn chế tranh Ấn Độ (cả bài học lẫn luyện mắt), thêm tranh Thái Lan; bài Ấn Độ đã có thì giữ nguyên.** Đã xem từng ảnh, đọc giấy phép, đối chiếu với `noi-dung/`: không trùng.
+
+Đề nghị thêm trường phái "Tranh Thái cổ" (thế kỷ 19 tới đầu thế kỷ 20), kèm một cặp so sánh, đề nghị so với tiểu họa Ba Tư, và xem lại `truongPhaiGanDung` của Rajput, Mughal, Ba Tư. Cả 8 bức không rõ người vẽ (`voDanh: true`). Đợt 12 còn 6 bài học và khoảng 4 tranh luyện mắt chưa chọn.
+
+### Bài học (4 bức)
+
+| # | Tranh | Năm | Nguồn ảnh | Cỡ ảnh | Giấy phép |
+|---|---|---|---|---|---|
+| 1 | Đức Phật từ cõi trời đi xuống | thế kỷ 19 | [The Met](https://www.metmuseum.org/art/collection/search/38070) | 2364 × 4000, phải cắt viền | CC0 |
+| 2 | Hoàng tử Vessantara tặng con voi trắng | khoảng 1850–1870 | [Commons, tranh của Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_2_%28Himavanta_Forest%29_-_Walters_35265_-_A_T_Front.jpg) | 1329 × 1800 | Public domain |
+| 3 | Hoàng tử Mahajanaka giữa biển quái ngư | đầu thế kỷ 20 | [Commons, tranh của Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Mahajanaka_Jataka_-_Walters_2010127.jpg) | 1288 × 1800 | Public domain |
+| 4 | Rắn thần Bhuridatta và người múa rắn (trang sách gấp) | khoảng 1860–1880 | [Commons, sách của LACMA](https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%289_of_21%29.jpg) | 1399 × 2100, phải cắt viền | Public domain |
+
+### Tranh luyện mắt (4 bức)
+
+| # | Tranh | Năm | Nguồn ảnh | Cỡ ảnh | Giấy phép |
+|---|---|---|---|---|---|
+| A | Vessantara tặng cỗ xe | khoảng 1850–1870 | [Commons, Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_3_%28The_Gift%29_-_Walters_35266_-_A_T_Front.jpg) | 1357 × 1800 | Public domain |
+| B | Dân làng đánh ông lão Jujaka | khoảng 1875–1925 | [Commons, Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_11_-_Jujaka_Beset_by_Villagers_-_Walters_20101226_-_Front_A_T.jpg) | 1437 × 1799 | Public domain |
+| C | Ba con thú chặn đường nàng Maddi | khoảng 1920–1940 | [Commons, Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_9_%28Maddi%29_-_Walters_35247_-_A_T_Front.jpg) | 1800 × 1263 | Public domain |
+| D | Cỗ xe bay của vua Nemi (trang sách gấp) | khoảng 1860–1880 | [Commons, sách của LACMA](https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%285_of_21%29.jpg) | 1400 × 2100, phải cắt viền | Public domain |
+
+### Ghi chú khi viết
+
+- Tranh 2 tới D đều vẽ Jataka, chuyện các kiếp trước của Đức Phật. Chuyện gốc từ Ấn Độ, nhưng người Thái kể và vẽ theo cách riêng.
+- Tên cảnh ở 4 và D nhận theo tích truyện, trang LACMA không ghi tên từng trang. Khi viết phải kiểm chứng lại. Nguồn cho cách vẽ của tranh Thái (mảng phẳng, không phối cảnh, vàng lá) chưa chốt.
+- Đã đọc được: Jana Igunma, giám tuyển Thư viện Anh, đăng lại trên Scroll.in ([Mahajanaka](https://scroll.in/article/960776/scroll_in), [Vessantara và Maddi](https://scroll.in/magazine/811616/scroll_in)); [trang LACMA](https://collections.lacma.org/node/227797) của cuốn sách gấp; [Tim's Thailand](https://www.timsthailand.com/?p=8012) kể đủ mười kiếp (trang cá nhân, chỉ dùng phụ); [Princeton](https://graphicarts.princeton.edu/2016/11/23/the-ten-birth-tales-and-the-legend-of-phra-malai) về sách gấp Thái; lời tả của Walters trên Commons.
+- Không đọc tự động được: trang Walters, blog Thư viện Anh (typepad), Thailand Foundation, kho SOAS.
+- Đã loại: tranh tường của Khrua In Khong (ảnh chụp là CC BY-SA); các tranh Thái khác của The Met (ảnh đen trắng, nhỏ); sách Wellcome (CC BY); Hoàng hậu Suriyothai đánh trận trên voi (chưa rõ người vẽ, năm vẽ và bản quyền); cảnh chợ ở nhà Jim Thompson (ảnh từ trang bán tranh in); trang Candakumara trong sách LACMA (có máu).
 
 ## Thay đổi so với danh sách đợt 11 đã duyệt
 
