@@ -60,3 +60,11 @@ Xong mỗi giai đoạn thì dừng để chủ dự án thử trên điện tho
 5. Thêm nội dung, mỗi đợt 10 bức, tới ~50, có nghệ thuật châu Á
 
 Trước khi báo xong: test, chạy app ở khổ điện thoại, xem ảnh chụp màn hình, commit.
+
+## Mục lục session (`MUC-LUC.md`)
+Mỗi session một dòng: ngày bắt đầu, tên session, đã làm gì, mã commit.
+- Tự cập nhật, không đợi nhắc. Không biết trước lúc nào session kết thúc, nên cập nhật mỗi khi xong một việc, trước khi báo xong.
+- Session chưa có dòng thì thêm vào cuối bảng; có rồi thì sửa chính dòng đó. Không sửa dòng của session khác, vì có thể đang chạy song song.
+- Thứ tự: commit phần việc trước, ghi mã commit vào bảng, rồi commit riêng `MUC-LUC.md`. Commit cập nhật mục lục không cần ghi vào bảng.
+- Session chỉ hỏi đáp, không đổi gì thì không cần ghi. Có đổi mà chưa commit thì ghi "chưa commit".
+- File này chỉ để tra cứu. Đầu chat mới vẫn đọc `TIEN-DO.md`, không cần đọc mục lục.
