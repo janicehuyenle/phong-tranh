@@ -6,16 +6,18 @@ sinhTai: Greifswald, Đức ngày nay
 
 tieuSu:
   - loai: du-kien
-    chu: Ông vẽ sương mù, núi, biển và những người đứng quay lưng. Năm 13 tuổi, ông chứng kiến em trai
-      chết đuối dưới lớp băng.
+    chu: "Ông vẽ những vùng đất rộng, vắng, thường chỉ có vài bóng người nhỏ. Năm ông 13 tuổi, hai anh em đi trượt băng thì người anh em mà ông thương nhất qua đời. Ông mang nỗi ân hận ấy suốt đời."
     nguon:
-      - wiki
+      - encyclopedia
   - loai: du-kien
-    chu: Ông cho rằng họa sĩ không chỉ vẽ điều thấy trước mắt, mà cả điều thấy trong lòng mình.
+    chu: "Ông cho rằng họa sĩ không chỉ vẽ điều thấy trước mắt, mà cả điều thấy trong lòng mình."
     nguon:
-      - wiki
+      - szczecin
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Caspar David Friedrich"
-    url: https://en.wikipedia.org/wiki/Caspar_David_Friedrich
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Caspar David Friedrich"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/caspar-david-friedrich
+  - id: szczecin
+    ten: "Bảo tàng Quốc gia Szczecin, Ba Lan: Figure Reversed, In the Footsteps of Caspar David Friedrich"
+    url: https://muzeum.szczecin.pl/en/exhibitions/temporary/figure-rversed-in-the-footsteps-of-caspar-david-friedrich.html

@@ -64,21 +64,19 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: "Quách Hy không vẽ núi từ một chỗ đứng. Ông gộp ba cách nhìn: ngước lên cao, nhìn sâu vào
-      trong, và nhìn ra xa. Mắt bạn vì thế được đi dạo trong tranh."
+    chu: "Quách Hy không vẽ núi từ một chỗ đứng. Ông gộp ba cách nhìn: ngước lên cao, nhìn sâu vào trong, và nhìn ra xa. Mắt bạn vì thế được đi dạo trong tranh."
     nguon:
-      - wiki-zh
-      - quach-hy
+      - quang-minh
+      - illinois
   - loai: du-kien
-    chu: Đá cuộn như mây, cành cây quắp như càng cua. Đó là hai nét riêng của ông mà người đời sau học
-      theo.
+    chu: "Đá cuộn như mây, cành cây quắp như càng cua. Cành càng cua về sau thành dấu hiệu quen thuộc của những người vẽ theo lối ông."
     nguon:
-      - wiki-zh
+      - quang-minh
   - loai: du-kien
-    chu: Bài thơ ở góc trên bên phải không phải của họa sĩ. Vua Càn Long viết thêm vào năm 1759, gần 700
-      năm sau.
+    chu: "Bài thơ ở góc trên bên phải không phải của họa sĩ. Vua Càn Long viết thêm vào năm 1759, gần 700 năm sau."
     nguon:
-      - wiki
+      - pavilion
+      - quang-minh
 
 yNghia:
   - loai: dien-giai
@@ -109,18 +107,15 @@ cauHoiNhanh:
   giaiThich: "Ngước lên, nhìn sâu, nhìn xa: ba cách nhìn cùng có mặt."
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Early Spring (painting)"
-    url: https://en.wikipedia.org/wiki/Early_Spring_(painting)
-  - id: quach-hy
-    ten: "Wikipedia: Guo Xi"
-    url: https://en.wikipedia.org/wiki/Guo_Xi
-  - id: wiki-zh
-    ten: "Wikipedia tiếng Trung: 郭熙"
-    url: https://zh.wikipedia.org/wiki/郭熙
-  - id: uw
-    ten: "Đại học Washington: Hội họa Trung Quốc"
-    url: https://depts.washington.edu/chinaciv/painting/4pmtguox.htm
   - id: quang-minh
     ten: "Quang Minh nhật báo (tiếng Trung), 16/3/2017: 春山澹冶而如笑, về Đầu xuân của Quách Hy"
     url: https://epaper.gmw.cn/gmrb/html/2017-03/16/nw.D110000gmrb_20170316_2-12.htm
+  - id: illinois
+    ten: "Mengchen Huang: Comparing Bifa ji and Linquan gaozhi (luận văn, Đại học Illinois, 2013)"
+    url: https://www.ideals.illinois.edu/items/44788/bitstreams/133099/data.pdf
+  - id: pavilion
+    ten: "Alexander Whittaker: On Immateriality in Guo Xi's Early Spring (Pavilion Gallery)"
+    url: https://paviliongallery.com/issue-one-immaterial/guo-xi-alexander-whittaker
+  - id: uw
+    ten: "Đại học Washington: Hội họa Trung Quốc"
+    url: https://depts.washington.edu/chinaciv/painting/4pmtguox.htm

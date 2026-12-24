@@ -6,13 +6,11 @@ sinhTai: Milan, Ý
 
 tieuSu:
   - loai: du-kien
-    chu: Tên thật là Michelangelo Merisi. Ông nổi tiếng khắp Rome vì tranh, và cũng vì tính nóng nảy,
-      hay gây gổ. Năm 1606 ông giết một người trong lúc xô xát, bị kết án tử và phải bỏ trốn. Ông
-      mất năm 38 tuổi, trên đường quay về Rome.
+    chu: "Tên thật là Michelangelo Merisi. Ông nổi tiếng gần như sau một đêm ở Rome nhờ tranh, và cũng nhiều lần bị bắt vì hay gây gổ. Năm 1606 ông đâm chết một người trong lúc đánh nhau rồi bỏ trốn khỏi Rome. Ông mất năm 38 tuổi, trên đường quay về, sau khi bạn bè đã xin được lệnh ân xá."
     nguon:
-      - wiki
+      - ng
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Caravaggio"
-    url: https://en.wikipedia.org/wiki/Caravaggio
+  - id: ng
+    ten: "National Gallery, London: Caravaggio"
+    url: https://www.nationalgallery.org.uk/artists/michelangelo-merisi-da-caravaggio

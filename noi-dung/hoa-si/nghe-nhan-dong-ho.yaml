@@ -4,16 +4,28 @@ voDanh: true
 
 tieuSu:
   - loai: du-kien
-    chu: "Tranh Đông Hồ không ghi tên người vẽ. Cả làng cùng làm: người khắc ván, người quét giấy điệp,
-      người in từng màu. Làng nằm bên sông Đuống, thuộc Bắc Ninh."
+    chu: "Làng nằm bên sông Đuống, thuộc Bắc Ninh. Có thời cả 17 dòng họ trong làng đều làm tranh. Mọi việc làm bằng tay: vẽ mẫu, khắc ván, pha màu, in lên giấy quét bột vỏ sò điệp."
     nguon:
-      - wiki
+      - bao-dau-tu
+      - ddk
+      - unesco
   - loai: du-kien
-    chu: Dân làng kể nghề có từ thời Lý, thế kỷ 11. Các nhà nghiên cứu thì cho là từ đầu thế kỷ 17.
+    chu: "Nghề có từ bao giờ thì chưa rõ, nhiều nơi nói khoảng 500 năm. Nay chỉ còn ít gia đình theo nghề. Năm 2025, UNESCO đưa nghề này vào danh sách di sản cần bảo vệ khẩn cấp."
     nguon:
-      - wiki
+      - dai-su-quan
+      - bao-dau-tu
+      - unesco
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Đông Hồ painting"
-    url: https://en.wikipedia.org/wiki/Đông_Hồ_painting
+  - id: unesco
+    ten: "UNESCO: Craft of making Đông Hồ folk woodblock printings (ghi danh năm 2025)"
+    url: https://ich.unesco.org/en/USL/craft-of-making-dong-ho-folk-woodblock-printings-01737
+  - id: ddk
+    ten: "Báo Đại Đoàn Kết: Chuột trong tranh Tết Đông Hồ"
+    url: https://daidoanket.vn/chuot-trong-tranh-tet-dong-ho-10146406.html
+  - id: bao-dau-tu
+    ten: "Báo Đầu tư: Tranh dân gian Đông Hồ và ước vọng hồi sinh một làng nghề"
+    url: https://baodautu.vn/tranh-dan-gian-dong-ho-va-uoc-vong-hoi-sinh-mot-lang-nghe-d114789.html
+  - id: dai-su-quan
+    ten: "Đại sứ quán Việt Nam tại Ấn Độ: nghề làm tranh Đông Hồ được UNESCO ghi danh"
+    url: https://vietnamembassydelhi.in/the-craft-of-making-dong-ho-folk-paintings-becomes-vietnams-17th-heritage-element-inscribed-by-unesco/

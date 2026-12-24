@@ -59,20 +59,20 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Tranh lấy ý từ Truyện Ise, một cuốn sách cổ của Nhật. Một chàng trai rời kinh đô, dừng chân bên
-      cây cầu tám nhịp, thấy diên vĩ nở và nhớ vợ.
+    chu: "Tranh lấy ý từ Truyện Ise, một cuốn sách cổ của Nhật. Một chàng trai phải rời kinh đô, dừng chân bên cây cầu tám nhịp, thấy diên vĩ nở và nhớ vợ."
     nguon:
       - met
-      - wiki
+      - nezu
   - loai: du-kien
-    chu: Chàng làm một bài thơ. Ghép âm đầu của từng dòng lại thì thành "kakitsubata", tên loài hoa ấy.
+    chu: "Chàng làm một bài thơ. Ghép âm đầu của từng dòng lại thì thành \"kakitsubata\", tên loài hoa ấy."
     nguon:
-      - wiki
+      - met
+      - nezu
   - loai: du-kien
-    chu: Khoảng 5 đến 12 năm trước đó, Kōrin đã vẽ một đôi bình phong diên vĩ không có cầu, nay ở bảo
-      tàng Nezu, Tokyo. Ảnh bạn đang xem là một trong hai bức của đôi có cầu.
+    chu: "Vài năm trước đó, Kōrin đã vẽ một đôi bình phong diên vĩ không có cầu, nay ở bảo tàng Nezu, Tokyo. Ảnh bạn đang xem là một trong hai bức của đôi có cầu."
     nguon:
-      - wiki
+      - waraku
+      - nippon
       - met
 
 yNghia:
@@ -81,10 +81,9 @@ yNghia:
     nguon:
       - nezu
   - loai: dien-giai
-    chu: "Van Gogh cũng vẽ hoa diên vĩ, và bảo tàng Getty cho biết ông mê hoa này trong tranh in Nhật. Có người tin ông chịu ảnh hưởng của chính Kōrin, qua sách in lại tranh. Điều đó có thể, nhưng chưa có bằng chứng chắc chắn."
+    chu: "Van Gogh cũng vẽ hoa diên vĩ. Với ông, hoa này gợi tới miền nam nước Pháp và tới nước Nhật. Ông chưa từng sang Nhật, nhưng rất mê hoa diên vĩ trong tranh in của xứ này."
     nguon:
       - getty
-      - wiki
 
 kyThuatTrongTranh:
   vang-la: Vàng lá phủ kín nền. Không có nước, không có trời, chỉ có hoa và cây cầu nổi trên một
@@ -108,15 +107,15 @@ nguon:
   - id: met
     ten: "Bảo tàng Met, New York: Hoa diên vĩ ở Yatsuhashi"
     url: https://www.metmuseum.org/art/collection/search/39664
-  - id: wiki
-    ten: "Wikipedia: Irises screen"
-    url: https://en.wikipedia.org/wiki/Irises_screen
-  - id: rinpa
-    ten: "Wikipedia: Rinpa school"
-    url: https://en.wikipedia.org/wiki/Rinpa_school
   - id: nezu
     ten: "Bảo tàng Nezu, Tokyo: National Treasure Irises Screens, A Legacy of Poetic Allusion"
     url: https://www.nezu-muse.or.jp/en/exhibitions/view-49.html
+  - id: nippon
+    ten: "Nippon.com: Ogata Kōrin, the Artistic Innovator Famed for His Folding Screens"
+    url: https://www.nippon.com/en/japan-topics/b11605/ogata-korin-the-artistic-innovator-famed-for-his-folding-screens.html
+  - id: waraku
+    ten: "Tạp chí Waraku: Korin Ogata, a Man Who Loved Decoration"
+    url: https://intojapanwaraku.com/culture/226746/
   - id: getty
     ten: "Getty: Irises at the Getty"
     url: https://www.getty.edu/news/irises-at-the-getty/

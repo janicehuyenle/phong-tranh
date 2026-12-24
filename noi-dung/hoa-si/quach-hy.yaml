@@ -4,17 +4,19 @@ sinhTai: Ôn huyện, Hà Nam, Trung Quốc
 
 tieuSu:
   - loai: du-kien
-    chu: 'Tên phiên âm là Guo Xi. Ông là họa sĩ cung đình thời Tống Thần Tông. Cách nghĩ của ông về vẽ núi nước còn lại trong cuốn "Lâm
-      tuyền cao trí". Con trai ông kể: trước khi vẽ, cha rửa tay, đốt hương, đợi lòng thật yên rồi
-      mới đặt bút.'
+    chu: "Tên phiên âm là Guo Xi. Ông là họa sĩ cung đình thời Tống Thần Tông, nổi tiếng nhất khi đã cao tuổi. Cách nghĩ của ông về vẽ núi nước còn lại trong cuốn \"Lâm tuyền cao trí\". Con trai ông, Quách Tư, ghi lại lời cha từ nhỏ rồi soạn thành sách."
     nguon:
-      - wiki
-      - wiki-zh
+      - quang-minh
+      - illinois
+      - pavilion
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Guo Xi"
-    url: https://en.wikipedia.org/wiki/Guo_Xi
-  - id: wiki-zh
-    ten: "Wikipedia tiếng Trung: 郭熙"
-    url: https://zh.wikipedia.org/wiki/郭熙
+  - id: quang-minh
+    ten: "Quang Minh nhật báo (tiếng Trung), 16/3/2017: 春山澹冶而如笑, về Đầu xuân của Quách Hy"
+    url: https://epaper.gmw.cn/gmrb/html/2017-03/16/nw.D110000gmrb_20170316_2-12.htm
+  - id: illinois
+    ten: "Mengchen Huang: Comparing Bifa ji and Linquan gaozhi (luận văn, Đại học Illinois, 2013)"
+    url: https://www.ideals.illinois.edu/items/44788/bitstreams/133099/data.pdf
+  - id: pavilion
+    ten: "Alexander Whittaker: On Immateriality in Guo Xi's Early Spring (Pavilion Gallery)"
+    url: https://paviliongallery.com/issue-one-immaterial/guo-xi-alexander-whittaker

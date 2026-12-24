@@ -65,20 +65,20 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Tranh minh họa một tập thơ của Attar, nhà thơ Ba Tư. Chim muông khắp nơi họp lại để chọn vua.
-      Chim đầu rìu khuyên cả bầy đi tìm Simorgh, loài chim huyền thoại.
+    chu: "Tranh minh họa một tập thơ của Attar, nhà thơ Ba Tư. Chim đầu rìu dẫn cả bầy đi tìm Simorgh, loài chim huyền thoại mà chúng muốn tôn làm vua."
     nguon:
-      - wiki
       - met
+      - met-chim
   - loai: du-kien
-    chu: Đường đi qua bảy thung lũng. Con thì sợ, con thì kiệt sức. Cuối cùng chỉ còn 30 con tới nơi.
+    chu: "Đường đi qua bảy thung lũng. Nhiều con viện cớ không đi, nhiều con gục giữa đường. Cuối cùng chỉ còn 30 con tới nơi."
     nguon:
-      - wiki
+      - columbia
+      - met-chim
   - loai: du-kien
-    chu: 'Ở đó chúng nhận ra Simorgh chính là mình. Đây là một lối chơi chữ: trong tiếng Ba Tư, "si
-      morgh" nghĩa là "ba mươi con chim".'
+    chu: "Ở đó chúng nhận ra Simorgh chính là mình. Đây là một lối chơi chữ: trong tiếng Ba Tư, \"si morgh\" nghĩa là \"ba mươi con chim\"."
     nguon:
-      - wiki
+      - columbia
+      - met-chim
 
 yNghia:
   - loai: dien-giai
@@ -107,12 +107,9 @@ nguon:
   - id: met
     ten: "Bảo tàng Met, New York: Hội đồng chim"
     url: https://www.metmuseum.org/art/collection/search/451725
-  - id: wiki
-    ten: "Wikipedia: The Conference of the Birds"
-    url: https://en.wikipedia.org/wiki/The_Conference_of_the_Birds
-  - id: tieu-hoa
-    ten: "Wikipedia: Persian miniature"
-    url: https://en.wikipedia.org/wiki/Persian_miniature
+  - id: met-chim
+    ten: "Bảo tàng Met, New York: On Birds and Beauty (Alexandra Gimbel, 2016)"
+    url: https://www.metmuseum.org/perspectives/concourse-of-the-birds
   - id: columbia
     ten: "Đại học Columbia, World Epics: Attar, The Conference of the Birds"
     url: https://edblogs.columbia.edu/worldepics/project/attar-the-conference-of-the-birds

@@ -6,12 +6,15 @@ sinhTai: Charenton, gần Paris, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: Người dẫn đầu phái Lãng mạn ở Pháp. Ông coi trọng màu sắc và chuyển động hơn đường viền rõ
-      ràng. Năm 1832 ông đi Bắc Phi, và từ chuyến ấy có hơn 100 tranh và ký họa.
+    chu: "Người dẫn đầu phái Lãng mạn ở Pháp. Ông mê màu sắc rực rỡ và nét cọ sống động. Năm 1832 ông đi Bắc Phi, vẽ kín bảy cuốn sổ, và cả đời còn lại vẫn lấy ý từ chuyến ấy."
     nguon:
-      - wiki
+      - ng
+      - encyclopedia
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Eugène Delacroix"
-    url: https://en.wikipedia.org/wiki/Eugène_Delacroix
+  - id: ng
+    ten: "National Gallery, London: Eugène Delacroix"
+    url: https://www.nationalgallery.org.uk/artists/eugene-delacroix
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Eugène Delacroix"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/eugene-delacroix

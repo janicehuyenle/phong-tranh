@@ -55,7 +55,7 @@ chiTiet:
     x: 24.5
     y: 57
     phong: 3.8
-    loi: Ông tự vẽ mình đang làm việc. Chữ thập đỏ trên ngực được thêm vào sau, vì ba năm sau khi vẽ ông
+    loi: Ông tự vẽ mình đang làm việc. Chữ thập đỏ trên ngực được thêm vào sau, vì vài năm sau khi vẽ ông
       mới được phong hiệp sĩ.
   - id: khung-cua
     ten: Người ở khung cửa
@@ -66,20 +66,19 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Cảnh diễn ra trong xưởng vẽ của Velázquez ở cung vua. "Meninas" là các cô gái quý tộc hầu cận
-      công chúa.
+    chu: "Cảnh diễn ra trong một căn phòng lớn, tranh tối tranh sáng ở cung vua. \"Meninas\" là các cô hầu cận công chúa. Hai cô đang dỗ công chúa đứng ngoan."
     nguon:
-      - wiki
+      - nyrb
+      - met-velazquez
   - loai: du-kien
-    chu: Thời đó ở Tây Ban Nha, vẽ bị coi là nghề tay chân, không sang như thơ hay nhạc. Velázquez vẽ
-      mình đứng ngang hàng với hoàng gia là một điều táo bạo.
+    chu: "Thời đó ở Tây Ban Nha, vẽ bị coi là nghề tay chân. Ai từng vẽ để lấy tiền thì không được vào hàng quý tộc. Vậy mà Velázquez vẽ mình đứng ngay cạnh công chúa, và về sau được nhà vua cho phong hiệp sĩ."
     nguon:
-      - wiki
+      - first-things
+      - ng
   - loai: du-kien
-    chu: Năm 1734, cung điện cháy. Tranh được cứu nhưng bị hỏng một phần, má trái của công chúa phải vẽ
-      lại.
+    chu: "Đêm Giáng sinh năm 1734, cung điện ở Madrid cháy. Nhiều tranh được cắt khỏi khung rồi ném qua cửa sổ để cứu. Bức này thoát được, còn nhiều tranh khác của Velázquez thì mất."
     nguon:
-      - wiki
+      - daily-beast
 
 yNghia:
   - loai: dien-giai
@@ -88,10 +87,10 @@ yNghia:
       - stork
       - altmann
   - loai: dien-giai
-    chu: "Nhiều người coi đây là bức tranh nói về chính việc vẽ. Theo nhà sử học Jonathan Brown, Velázquez đã phải vất vả để được triều đình nhìn nhận là quý tộc, là người sáng tạo chứ không chỉ là thợ. Trong tranh, ông đứng đầy tự tin trước giá vẽ. Về sau, họa sĩ Luca Giordano gọi bức này là \"thần học của hội họa\"."
+    chu: "Nhiều người coi đây là bức tranh nói về chính việc vẽ. Theo nhà sử học Jonathan Brown, Velázquez đã phải vất vả để được triều đình nhìn nhận là quý tộc, là người sáng tạo chứ không chỉ là thợ. Trong tranh, ông đứng đầy tự tin trước giá vẽ. Nhà sử học Carl Justi thì gọi đây là bức tranh về việc làm ra một bức tranh mà ta không nhìn thấy."
     nguon:
       - brown
-      - wiki
+      - nyrb
 
 kyThuatTrongTranh:
   phoi-canh-tuyen-tinh: Kéo dài mép trần và các khung tranh bên phải, chúng gặp nhau ở khung cửa sáng
@@ -115,12 +114,21 @@ cauHoiNhanh:
   giaiThich: Họ có mặt trong tranh chỉ nhờ tấm gương.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Las Meninas"
-    url: https://en.wikipedia.org/wiki/Las_Meninas
-  - id: velazquez
-    ten: "Wikipedia: Diego Velázquez"
-    url: https://en.wikipedia.org/wiki/Diego_Velázquez
+  - id: met-velazquez
+    ten: "Bảo tàng Met, New York: Velázquez (Everett Fahy, 2009)"
+    url: https://www.metmuseum.org/essays/velazquez-1599-1660
+  - id: ng
+    ten: "National Gallery, London: Diego Velázquez"
+    url: https://www.nationalgallery.org.uk/artists/diego-velazquez
+  - id: nyrb
+    ten: "The New York Review of Books: The Painter's Painter, Velázquez After 350 Years (Willibald Sauerländer, 2010)"
+    url: https://www.nybooks.com/articles/2010/09/30/painters-painter-velazquez-after-350-years/
+  - id: first-things
+    ten: "Tạp chí First Things: Velázquez' Two Maids"
+    url: https://firstthings.com/velaacutezquez-two-maids/
+  - id: daily-beast
+    ten: "The Daily Beast: vụ cháy cung điện Alcázar đêm Giáng sinh 1734"
+    url: https://www.thedailybeast.com/the-art-filled-spanish-palace-that-went-up-in-flames-on-christmas-eve
   - id: stork
     ten: "David Stork: Diego Velázquez, Las Meninas, dựng lại xưởng vẽ bằng máy tính"
     url: https://diatrope.com/stork/VelazquezMeninas.html

@@ -6,16 +6,15 @@ sinhTai: Seville, Tây Ban Nha
 
 tieuSu:
   - loai: du-kien
-    chu: Ông vào cung vua Philip IV khi còn trẻ, vừa vẽ vừa trông coi bộ sưu tập tranh của vua. Manet
-      gọi ông là "họa sĩ của các họa sĩ".
+    chu: "Năm 1623 ông vẽ vua Philip IV, vua thích tới mức nhận ông làm họa sĩ cung đình ngay. Ông vừa vẽ vừa trông coi các bộ sưu tập và mua tranh cho vua. Hơn hai trăm năm sau, Manet xem tranh ông ở Madrid và gọi ông là \"họa sĩ của các họa sĩ\"."
     nguon:
-      - wiki
-      - meninas
+      - ng
+      - nyrb
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Diego Velázquez"
-    url: https://en.wikipedia.org/wiki/Diego_Velázquez
-  - id: meninas
-    ten: "Wikipedia: Las Meninas"
-    url: https://en.wikipedia.org/wiki/Las_Meninas
+  - id: ng
+    ten: "National Gallery, London: Diego Velázquez"
+    url: https://www.nationalgallery.org.uk/artists/diego-velazquez
+  - id: nyrb
+    ten: "The New York Review of Books: The Painter's Painter, Velázquez After 350 Years (Willibald Sauerländer, 2010)"
+    url: https://www.nybooks.com/articles/2010/09/30/painters-painter-velazquez-after-350-years/

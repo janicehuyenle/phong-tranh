@@ -64,37 +64,32 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Người đàn ông có lẽ là Giovanni di Nicolao Arnolfini, thương nhân Ý sống ở Bruges, nay thuộc
-      Bỉ. Bên cạnh là vợ ông. Đây là phòng tiếp khách. Thời đó người ta kê giường đẹp ngay trong
-      phòng khách.
+    chu: "Người đàn ông có lẽ là Giovanni di Nicolao Arnolfini, thương nhân Ý sống ở Bruges, nay thuộc Bỉ. Bên cạnh là vợ ông. Đây là phòng tiếp khách. Thời đó người ta kê giường đẹp ngay trong phòng khách."
     nguon:
       - ng
-      - wiki
   - loai: du-kien
-    chu: Người vợ trông như đang mang thai, nhưng không phải. Cô chỉ nâng chiếc váy dày lên trước bụng,
-      đúng mốt thời ấy.
+    chu: "Người vợ trông như đang mang thai, nhưng không phải. Cô chỉ nâng chiếc váy dày lên trước bụng, như các quý bà thời ấy hay làm."
     nguon:
       - ng
-      - wiki
   - loai: du-kien
-    chu: Khi soi tranh bằng tia hồng ngoại và nghiên cứu lớp sơn, người ta thấy con chó, chiếc đèn, đôi
-      guốc không có trong bản phác đầu. Họa sĩ thêm chúng vào sau.
+    chu: "Khi soi tranh bằng tia hồng ngoại và nghiên cứu lớp sơn, người ta thấy con chó, chiếc đèn, đôi guốc không có trong bản phác đầu. Họa sĩ thêm chúng vào sau."
     nguon:
       - ng
 
 yNghia:
   - loai: dien-giai
-    chu: Trong một thời gian dài, tranh được hiểu là cảnh cưới, và chữ ký trên tường như lời làm chứng.
-      National Gallery cho biết ngày nay không còn hiểu như vậy nữa.
+    chu: "Trong một thời gian dài, tranh được hiểu là cảnh cưới. National Gallery cho biết ngày nay không còn hiểu như vậy nữa."
     nguon:
       - ng
-      - wiki
   - loai: dien-giai
-    chu: Con chó thường được xem là dấu hiệu của lòng chung thủy. Nhưng cũng có thể nó chỉ là con chó
-      cưng của nhà.
+    chu: "Một trong hai người trong gương có lẽ là chính van Eyck. Họ đứng đúng chỗ người xem, nên chiếc gương nối căn phòng trong tranh với thế giới của bạn."
+    nguon:
+      - met-eyck
+      - ng
+  - loai: dien-giai
+    chu: "Con chó thường được xem là dấu hiệu của lòng chung thủy trong hôn nhân."
     nguon:
       - ng
-      - wiki
 
 kyThuatTrongTranh:
   men-son-dau: Nhìn chiếc váy xanh và khung gương. Màu được phủ nhiều lớp mỏng, nên nếp vải sâu thẳm
@@ -116,8 +111,8 @@ cauHoiNhanh:
 
 nguon:
   - id: ng
-    ten: National Gallery, London
+    ten: "National Gallery, London"
     url: https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait
-  - id: wiki
-    ten: "Wikipedia: Arnolfini Portrait"
-    url: https://en.wikipedia.org/wiki/Arnolfini_Portrait
+  - id: met-eyck
+    ten: "Bảo tàng Met, New York: Jan van Eyck (Susan Jones, 2002)"
+    url: https://www.metmuseum.org/essays/jan-van-eyck-ca-1390-1441

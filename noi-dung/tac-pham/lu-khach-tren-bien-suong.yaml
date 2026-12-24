@@ -65,22 +65,19 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Cảnh này có thật mà cũng không có thật. Friedrich đi ký họa nhiều chỗ ở vùng núi đá gần sông
-      Elbe, rồi về xưởng ghép chúng lại thành một.
+    chu: "Cảnh này có thật mà cũng không có thật. Friedrich ký họa nhiều chỗ ở vùng núi đá gần sông Elbe, rồi ghép lại thành một. Mỏm đá dưới chân lữ khách lấy từ một bức ký họa năm 1813, tức là vẽ trước tranh này chừng năm năm."
     nguon:
-      - wiki
+      - sachsen
+      - obelisk
   - loai: du-kien
-    chu: Không ai biết chắc người trong tranh là ai. Ngay cái tên "Lữ khách trên biển sương" cũng do đời
-      sau đặt.
+    chu: "Ta không biết người trong tranh là ai. Friedrich không cho thấy mặt, nên người ấy không phải một cá nhân cụ thể: ông nhìn đúng cái ta đang nhìn."
     nguon:
-      - wiki
-      - wiki-de
+      - winterthur
   - loai: du-kien
-    chu: Bức tranh vào bảo tàng ở Hamburg năm 1970. Ngày nay nó gần như là hình ảnh tiêu biểu cho cả
-      phái Lãng mạn.
+    chu: "Bức tranh vào bảo tàng ở Hamburg năm 1970. Ngày nay nó gần như là hình ảnh tiêu biểu cho cả phái Lãng mạn."
     nguon:
-      - wiki
-      - wiki-de
+      - hamburg
+      - winterthur
 
 yNghia:
   - loai: dien-giai
@@ -112,15 +109,15 @@ cauHoiNhanh:
   giaiThich: Quay lưng lại, nhân vật cùng nhìn một hướng với ta.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Wanderer above the Sea of Fog"
-    url: https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog
-  - id: wiki-de
-    ten: "Wikipedia tiếng Đức: Der Wanderer über dem Nebelmeer"
-    url: https://de.wikipedia.org/wiki/Der_Wanderer_über_dem_Nebelmeer
-  - id: friedrich
-    ten: "Wikipedia: Caspar David Friedrich"
-    url: https://en.wikipedia.org/wiki/Caspar_David_Friedrich
+  - id: sachsen
+    ten: "Du lịch vùng Sächsische Schweiz: Der Wanderer über dem Nebelmeer (tiếng Đức)"
+    url: https://www.saechsische-schweiz.de/nebelmeer
+  - id: hamburg
+    ten: "Hamburger Kunsthalle: Nineteenth Century"
+    url: https://www.hamburger-kunsthalle.de/en/nineteenth-century
+  - id: obelisk
+    ten: "Obelisk Art History (Reed Enger): The wanderer above the sea of fog"
+    url: https://arthistoryproject.com/artists/caspar-david-friedrich/the-wanderer-above-the-sea-of-fog
   - id: winterthur
     ten: "Kunst Museum Winterthur: Der Wanderer über dem Nebelmeer (tiếng Đức)"
     url: https://www.kmw.ch/ausstellungen/friedrich/digital/wanderer/

@@ -66,10 +66,10 @@ cauChuyen:
       - ddk
   - loai: du-kien
     chu: "Giấy in là giấy dó quét bột vỏ sò điệp, nên lấp lánh nhẹ. Màu lấy từ thiên nhiên: đen từ than
-      lá tre, đỏ từ sỏi son, vàng từ hoa hòe, xanh từ lá chàm hoặc gỉ đồng."
+      lá tre, đỏ từ son, vàng từ hoa hòe, xanh từ lá chàm hoặc gỉ đồng."
     nguon:
       - ddk
-      - wiki-vi
+      - unesco
   - loai: giai-thoai
     chu: Ta không biết ván đầu tiên được khắc năm nào. Gia đình nghệ nhân Nguyễn Hữu Sam kể rằng họ giữ
       được ván cổ của bức này, và có ván trong nhà đã hơn 400 năm.
@@ -111,6 +111,6 @@ nguon:
   - id: ddk
     ten: "Báo Đại Đoàn Kết: Chuột trong tranh Tết Đông Hồ"
     url: https://daidoanket.vn/chuot-trong-tranh-tet-dong-ho-10146406.html
-  - id: wiki-vi
-    ten: "Wikipedia tiếng Việt: Tranh Đông Hồ"
-    url: https://vi.wikipedia.org/wiki/Tranh_Đông_Hồ
+  - id: unesco
+    ten: "UNESCO: Craft of making Đông Hồ folk woodblock printings (ghi danh năm 2025)"
+    url: https://ich.unesco.org/en/USL/craft-of-making-dong-ho-folk-woodblock-printings-01737

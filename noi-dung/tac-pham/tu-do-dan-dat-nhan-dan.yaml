@@ -66,21 +66,21 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Đây không phải Cách mạng 1789 như nhiều người tưởng. Tranh kể về tháng 7 năm 1830, khi dân
-      Paris dựng chiến lũy và lật đổ vua Charles X.
+    chu: "Đây không phải Cách mạng 1789 như nhiều người tưởng. Tranh kể về tháng 7 năm 1830, khi dân Paris dựng chiến lũy và lật đổ vua Charles X."
     nguon:
-      - wiki
+      - louvre-hoc
       - louvre
   - loai: du-kien
-    chu: "Delacroix không cầm súng. Ông viết cho anh trai: nếu không chiến đấu cho đất nước, thì ít ra
-      ông sẽ vẽ cho đất nước."
+    chu: "Delacroix không ra chiến lũy. Trong những ngày ấy ông góp sức giữ các bộ sưu tập ở Louvre. Ông viết cho anh trai: nếu không chiến thắng cho đất nước, thì ít ra ông sẽ vẽ cho đất nước."
     nguon:
-      - wiki
+      - louvre-hoc
+      - ebsco
   - loai: du-kien
-    chu: Nhà nước mua tranh năm 1831 nhưng rồi cất đi, sợ nó xúi dân nổi dậy. Năm 2024, sau khi gỡ nhiều
-      lớp dầu bóng ố vàng, màu sắc mới tươi trở lại.
+    chu: "Nhà nước mua tranh năm 1831 nhưng rồi cất đi, sợ nó xúi dân nổi dậy. Năm 2024, sau khi các lớp dầu bóng ố vàng được làm mỏng bớt, màu sắc mới tươi trở lại."
     nguon:
-      - wiki
+      - louvre
+      - louvre-hoc
+      - louvre-bao-chi
 
 yNghia:
   - loai: dien-giai
@@ -88,12 +88,11 @@ yNghia:
     nguon:
       - louvre-hoc
   - loai: dien-giai
-    chu: "Cô vừa là ý tưởng, vừa là người thật. Gương mặt nghiêng kiểu Hy Lạp và vầng sáng vàng sau đầu làm cô gần như một nữ thần. Nhưng cô đi chân trần, áo lấm bẩn, như một phụ nữ bình dân. Về sau cô được xem như Marianne, hình ảnh của nước Pháp."
+    chu: "Cô vừa là ý tưởng, vừa là người thật. Gương mặt nghiêng kiểu Hy Lạp và vầng sáng vàng sau đầu làm cô gần như một nữ thần. Nhưng cô đi chân trần, áo lấm bẩn, như một phụ nữ bình dân. Về sau bức tranh thành một biểu tượng của nền Cộng hòa Pháp."
     nguon:
       - louvre-hoc
       - louvre-bao-chi
       - ebsco
-      - wiki
 
 kyThuatTrongTranh:
   but-phap-tu-do: Khói, lá cờ và mây được quét bằng nét cọ rộng, viền mềm. Màu dẫn mắt ta đi, chứ
@@ -118,12 +117,6 @@ nguon:
   - id: louvre
     ten: Bảo tàng Louvre
     url: https://collections.louvre.fr/en/ark:/53355/cl010065872
-  - id: wiki
-    ten: "Wikipedia: Liberty Leading the People"
-    url: https://en.wikipedia.org/wiki/Liberty_Leading_the_People
-  - id: delacroix
-    ten: "Wikipedia: Eugène Delacroix"
-    url: https://en.wikipedia.org/wiki/Eugène_Delacroix
   - id: louvre-hoc
     ten: "Bảo tàng Louvre: hồ sơ dạy học về La Liberté guidant le peuple (PDF)"
     url: https://api-www.louvre.fr/sites/default/files/2024-09/Dossier%20p%C3%A9dagogique%20Libert%C3%A9%20FR.pdf

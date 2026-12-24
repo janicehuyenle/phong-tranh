@@ -1,16 +1,23 @@
 ten: Jan van Eyck
-namChu: khoảng 1380/1390–1441
+namChu: khoảng 1390–1441
 sinhTai: Maaseik, Bỉ ngày nay (chưa chắc chắn)
 
 tieuSu:
   - loai: du-kien
-    chu: 'Ông là họa sĩ cung đình của công tước xứ Burgundy, Philip Tốt Bụng, và được trả lương hậu.
-      Người đời sau từng gọi ông là "người phát minh ra sơn dầu". Điều đó không đúng: sơn dầu có từ
-      trước, nhưng ông đã đưa nó lên một tầm mới.'
+    chu: "Từ năm 1425 ông là họa sĩ của công tước xứ Burgundy, Philip Tốt Bụng. Công tước còn cử ông đi xa, có lẽ cả những chuyến ngoại giao. Ông hay ký tên và ghi năm lên tranh, điều hiếm thấy thời đó."
     nguon:
-      - wiki
+      - ng
+      - met-eyck
+  - loai: du-kien
+    chu: "Ông phủ sơn dầu thành nhiều lớp mỏng và trong. Nhờ vậy, ánh sáng trên kim loại, thủy tinh, vải vóc trông như thật."
+    nguon:
+      - ng
+      - met-eyck
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Jan van Eyck"
-    url: https://en.wikipedia.org/wiki/Jan_van_Eyck
+  - id: ng
+    ten: "National Gallery, London: Jan van Eyck"
+    url: https://www.nationalgallery.org.uk/artists/jan-van-eyck
+  - id: met-eyck
+    ten: "Bảo tàng Met, New York: Jan van Eyck (Susan Jones, 2002)"
+    url: https://www.metmuseum.org/essays/jan-van-eyck-ca-1390-1441

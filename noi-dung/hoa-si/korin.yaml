@@ -6,12 +6,15 @@ sinhTai: Kyoto, Nhật Bản
 
 tieuSu:
   - loai: du-kien
-    chu: Con nhà buôn vải giàu có, chuyên bán cho phụ nữ quý tộc. Được thừa kế gia tài, ông tiêu rộng
-      tay và cho vay đến mức phải đem đồ quý đi cầm. Phái Rinpa mang tên ông.
+    chu: "Con nhà buôn vải may kimono giàu có ở Kyoto, khách có cả các bà trong hoàng gia. Ông tiêu hết gia tài cha để lại, tới gần 40 tuổi mới quyết làm họa sĩ để kiếm sống. Phái Rinpa mang tên ông: \"Rin\" là từ chữ Kōrin."
     nguon:
-      - wiki
+      - nippon
+      - met-rinpa
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Ogata Kōrin"
-    url: https://en.wikipedia.org/wiki/Ogata_Kōrin
+  - id: nippon
+    ten: "Nippon.com: Ogata Kōrin, the Artistic Innovator Famed for His Folding Screens"
+    url: https://www.nippon.com/en/japan-topics/b11605/ogata-korin-the-artistic-innovator-famed-for-his-folding-screens.html
+  - id: met-rinpa
+    ten: "Bảo tàng Met, New York: Rinpa Painting Style (2003)"
+    url: https://www.metmuseum.org/essays/rinpa-painting-style

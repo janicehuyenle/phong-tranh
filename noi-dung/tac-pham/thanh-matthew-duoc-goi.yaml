@@ -64,28 +64,23 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Matthew làm nghề thu thuế, nghề bị nhiều người ghét. Kinh Thánh kể Chúa đi ngang, nói "Hãy theo
-      ta", và ông đứng dậy đi theo.
+    chu: "Matthew làm nghề thu thuế, nghề bị nhiều người ghét. Kinh Thánh kể Chúa đi ngang, bảo ông đi theo mình, và ông đứng dậy đi theo."
     nguon:
-      - wiki
+      - suny
   - loai: du-kien
-    chu: Đây là đơn đặt hàng lớn đầu tiên của Caravaggio cho một nhà thờ. Vừa ra mắt, tranh gây xôn xao
-      cả Rome, và từ đó ông không thiếu khách.
+    chu: "Đây là lần đầu Caravaggio được một nhà thờ đặt tranh. Bức này và bức Matthew tử đạo ra mắt năm 1600, và làm nên tên tuổi của ông."
     nguon:
-      - wiki
-      - caravaggio
+      - met-caravaggio
   - loai: du-kien
-    chu: Ngày nay tranh vẫn treo đúng chỗ cũ, trong nhà nguyện Contarelli, cạnh hai bức khác Caravaggio
-      vẽ về Matthew.
+    chu: "Tranh được vẽ cho bức tường bên của nhà nguyện Contarelli, và nay vẫn ở đó, cạnh hai bức khác Caravaggio vẽ về Matthew."
     nguon:
-      - wiki
+      - uw
 
 yNghia:
   - loai: dien-giai
-    chu: "Ánh sáng ở đây giống như lời gọi: nó tới cùng lúc với bàn tay, và soi vào những người đang
-      ngồi trong tối."
+    chu: "Vệt sáng dẫn mắt ta đi từ Chúa tới Matthew. Một bài viết ở Đại học Washington còn thấy ở đây hai lối đi: ai ngẩng lên nhìn về phía ánh sáng thì còn cơ hội được cứu, ai mải cúi xuống đống tiền thì bỏ lỡ."
     nguon:
-      - wiki
+      - uw
   - loai: dien-giai
     chu: "Ai là Matthew? Giới nghiên cứu vẫn còn cãi nhau. Irving Lavin chọn người có râu. Theo ông, trước đó chưa ai vẽ Matthew là một chàng trai không râu, hay không hay biết mình được gọi. Phe kia chọn chàng trai cúi xuống đống tiền. Có người còn nghĩ Caravaggio cố tình đánh lừa ta."
     nguon:
@@ -114,15 +109,15 @@ cauHoiNhanh:
   giaiThich: Ngón tay ấy có thể nói "Tôi ư?", mà cũng có thể nói "Cậu này ư?".
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Calling of Saint Matthew"
-    url: https://en.wikipedia.org/wiki/The_Calling_of_Saint_Matthew
-  - id: caravaggio
-    ten: "Wikipedia: Caravaggio"
-    url: https://en.wikipedia.org/wiki/Caravaggio
-  - id: tenebrism
-    ten: "Wikipedia: Tenebrism"
-    url: https://en.wikipedia.org/wiki/Tenebrism
+  - id: met-caravaggio
+    ten: "Bảo tàng Met, New York: Caravaggio and His Followers (Keith Christiansen, 2003)"
+    url: https://www.metmuseum.org/essays/caravaggio-michelangelo-merisi-1571-1610-and-his-followers
+  - id: suny
+    ten: "SUNY, giáo trình Lịch sử nghệ thuật (Beth Harris, Steven Zucker): Caravaggio's Calling of St. Matthew"
+    url: https://courses.lumenlearning.com/suny-arthistory2/chapter/caravaggios-calling-of-st-matthew/
+  - id: uw
+    ten: "Đại học Washington, chương trình học ở Rome: Shedding Light on Caravaggio"
+    url: https://depts.washington.edu/hrome/Authors/kelih/Caravaggio/pub_zbarticle_view_printable.html
   - id: lavin
     ten: "Irving Lavin: Caravaggio Revolutionary (Viện Nghiên cứu Cao cấp Princeton, 2001)"
     url: https://publications.ias.edu/sites/default/files/Lavin_CaravaggioRevolutionary_2001.pdf

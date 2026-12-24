@@ -65,28 +65,24 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Mót lúa là nhặt những bông còn sót sau khi gặt. Chỉ những người nghèo nhất ở nông thôn mới làm
-      việc này.
+    chu: "Mót lúa là nhặt những bông còn sót sau khi gặt. Ba người trong tranh là phụ nữ nghèo. Phía xa, ông chủ ruộng ngồi trên ngựa giữa đám thợ gặt."
     nguon:
-      - wiki
+      - cartwright
   - loai: du-kien
-    chu: Tranh bày ở Paris năm 1857 và bị giới giàu có chê. Cỡ tranh này thường dành cho chuyện Kinh
-      Thánh hay thần thoại. Chỉ 9 năm sau cuộc cách mạng 1848, hình ảnh dân nghèo to lớn như vậy làm
-      họ lo.
+    chu: "Tranh bày ở Paris năm 1857. Nhiều họa sĩ khen, nhưng một nhóm nhà phê bình chê dữ dội. Có người còn tả ba phụ nữ nghèo này như mối nguy cho cả xã hội. Hồi đó, không ít người thấy trong tranh nông dân của Millet lời kêu gọi chính trị."
     nguon:
-      - wiki
+      - cartwright
+      - cong-giao
   - loai: du-kien
-    chu: Bức tranh lúc đầu bán chỉ vài nghìn franc. Tới năm 1890, bà Pommery mua với giá 300.000 franc
-      để tặng cho nhà nước Pháp.
+    chu: "Bức tranh lúc đầu bán được 2.000 franc. Năm 1889, bà Pommery mua lại với giá 300.000 franc, rồi tặng cho bảo tàng Louvre."
     nguon:
-      - wiki-fr
+      - cartwright
 
 yNghia:
   - loai: dien-giai
     chu: "Cùng một bức tranh, hai cách nhìn. Nhà phê bình Saint-Victor chê ba người phụ nữ xấu xí mà làm ra vẻ to tát, và gọi họ là \"ba nữ thần số mệnh của cảnh nghèo\". Còn nhà văn Edmond About thấy tranh lớn lao, tĩnh lặng, và xúc động như trước một bức tranh tôn giáo xưa."
     nguon:
       - cartwright
-      - wiki
 
 kyThuatTrongTranh:
   phoi-canh-khong-khi: Ba người phụ nữ sẫm và rõ nét. Đống lúa, xe và đám thợ gặt phía sau thì nhạt,
@@ -97,24 +93,18 @@ kyThuatGanDung:
   - but-phap-tu-do
 
 cauHoiNhanh:
-  hoi: Vì sao giới giàu có thời đó khó chịu với bức tranh?
-  dung: Người nghèo được vẽ to và trang trọng
+  hoi: Vì sao có nhà phê bình thời đó chê bức tranh?
+  dung: Người nghèo được vẽ quá to tát
   sai:
     - Tranh vẽ quá nhiều màu đỏ
     - Họa sĩ chép tranh người khác
     - Tranh vẽ một ông vua đi mót lúa
-  giaiThich: Cỡ tranh ấy vốn để dành cho thánh và thần.
+  giaiThich: Saint-Victor chê ba người phụ nữ xấu xí mà làm ra vẻ to tát.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Gleaners"
-    url: https://en.wikipedia.org/wiki/The_Gleaners
-  - id: wiki-fr
-    ten: "Wikipedia tiếng Pháp: Des glaneuses"
-    url: https://fr.wikipedia.org/wiki/Des_glaneuses
-  - id: millet
-    ten: "Wikipedia: Jean-François Millet"
-    url: https://en.wikipedia.org/wiki/Jean-François_Millet
   - id: cartwright
-    ten: "Julia Cartwright: Jean François Millet, His Life and Letters, trang 177 (Internet Archive)"
+    ten: "Julia Cartwright: Jean François Millet, His Life and Letters, trang 176–178 (Internet Archive)"
     url: https://archive.org/stream/gri_33125007586635/gri_33125007586635_djvu.txt
+  - id: cong-giao
+    ten: "Bách khoa toàn thư Công giáo (New Advent): Jean-François Millet"
+    url: https://www.newadvent.org/cathen/10310b.htm

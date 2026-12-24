@@ -6,12 +6,15 @@ sinhTai: Gruchy, Normandy, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: Con cả trong một gia đình nông dân, từ nhỏ đã phụ cha làm đồng. Sau này ông sống ở làng
-      Barbizon gần Paris và vẽ những người làm ruộng quanh mình.
+    chu: "Con trai cả trong một gia đình nông dân, từ nhỏ đã phụ cha mẹ làm đồng. Năm 1849 ông tới làng Barbizon gần Paris, định ở vài tuần rồi ở luôn, và vẽ những người làm ruộng quanh mình."
     nguon:
-      - wiki
+      - cartwright
+      - cong-giao
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Jean-François Millet"
-    url: https://en.wikipedia.org/wiki/Jean-François_Millet
+  - id: cartwright
+    ten: "Julia Cartwright: Jean François Millet, His Life and Letters (Internet Archive)"
+    url: https://archive.org/stream/gri_33125007586635/gri_33125007586635_djvu.txt
+  - id: cong-giao
+    ten: "Bách khoa toàn thư Công giáo (New Advent): Jean-François Millet"
+    url: https://www.newadvent.org/cathen/10310b.htm

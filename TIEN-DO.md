@@ -106,10 +106,10 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 ## Việc còn lại
 
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
-2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
+2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 1 đoạn, là lan can ở Bữa trưa của hội chèo thuyền (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
 4. Đợt 13: đã viết xong ngày 24/12/2026. Việc tiếp theo: chủ dự án thử, đồng ý thì đưa lên mạng; sau đó soạn danh sách đợt 14 cho duyệt. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
-5. Thay Wikipedia ở nội dung cũ (chủ dự án muốn giảm mọi phần, 24/12/2026). Đợt 13 đã xong. 10 bài đầu lộ trình (Mona Lisa tới Sự tạo dựng Adam) và 10 họa sĩ của các bài đó cũng đã xong ngày 24/12/2026, xem mục "Thay hết Wikipedia ở bài cũ". Lượt sau bắt đầu từ Vợ chồng Arnolfini. Đếm ngày 24/12/2026, ở đợt 1–12, trước khi làm lượt này:
+5. Thay Wikipedia ở nội dung cũ (chủ dự án muốn giảm mọi phần, 24/12/2026). Đợt 13 đã xong. 10 bài đầu lộ trình (Mona Lisa tới Sự tạo dựng Adam) và 10 họa sĩ của các bài đó cũng đã xong ngày 24/12/2026, xem mục "Thay hết Wikipedia ở bài cũ". Lượt 2 (Vợ chồng Arnolfini tới Tự do dẫn dắt nhân dân) xong ngày 25/12/2026. Lượt sau bắt đầu từ Vườn lạc thú trần tục. Đếm ngày 24/12/2026, ở đợt 1–12, trước khi làm lượt 1:
    - Bài học: 102 trong 130 bài còn dùng Wikipedia, 227 đoạn chỉ có Wikipedia hoặc nguồn yếu tương đương.
    - Họa sĩ: 90 trong 114 mục còn dùng, 76 mục chỉ có nguồn loại này.
    - Tranh luyện mắt: 143 trong 164 bức còn dùng, 64 bức chỉ có nguồn loại này.
@@ -138,12 +138,12 @@ Còn yếu: câu nhật ký năm 1900 (Tự họa với cành hoa trà) mới th
 
 Ngày 23/12/2026 chủ dự án muốn các đoạn "cách diễn giải" có nguồn uy tín hơn Wikipedia, làm chậm cũng được. Đã làm xong 10 bài đợt 9, theo bảo tàng, tạp chí nghiên cứu và sách. Trong đợt 9 còn một đoạn chỉ có Wikipedia: lan can chia đôi bức Bữa trưa của hội chèo thuyền.
 
-Ngày 24/12/2026 làm tiếp 10 bài cũ đầu tiên (từ Mona Lisa tới Hoa diên vĩ ở Yatsuhashi). Còn sót một đoạn: ánh sáng như lời gọi trong Thánh Matthew được gọi. Câu về đường chân trời ngang mắt Mona Lisa nay ghi là dữ kiện, vẫn dựa vào Wikipedia vì trang Louvre không kết nối được.
+Ngày 24/12/2026 làm tiếp 10 bài cũ đầu tiên (từ Mona Lisa tới Hoa diên vĩ ở Yatsuhashi). Đoạn ánh sáng như lời gọi trong Thánh Matthew được gọi còn sót, tới ngày 25/12/2026 đã viết lại theo Đại học Washington. Câu về đường chân trời ngang mắt Mona Lisa nay ghi là dữ kiện, vẫn dựa vào Wikipedia vì trang Louvre không kết nối được.
 
 Cùng ngày làm thêm 10 bài nữa (từ Las Meninas tới Ngày 3 tháng 5 năm 1808), 18 đoạn. Những chỗ cần nhớ:
 
 - Đã bỏ vì chưa thấy nguồn hơn Wikipedia: mỗi con chim là một thói xấu (Hội đồng chim); không có người già trong vườn (Bosch); năm thứ một nghìn của lịch Hồi giáo (Jahangir); Tōhaku quý tranh "yên tĩnh" (Rừng thông).
-- Vẫn chỉ có Wikipedia: câu "thần học của hội họa" (Las Meninas), cô gái được xem như Marianne (Tự do dẫn dắt nhân dân).
+- Câu "thần học của hội họa" (Las Meninas) và cô gái được xem như Marianne (Tự do dẫn dắt nhân dân) chỉ có Wikipedia, đã bỏ ngày 25/12/2026.
 - Nguồn yếu hơn: ý của Belting lấy từ lời giới thiệu sách của nhà xuất bản, bài của Altmann chỉ đọc bản tóm tắt. Tân cổ điển đi theo hướng Diderot muốn (Chiếc xích đu) dựa vào trang của Jeanne Willette.
 
 Cùng ngày làm thêm 10 bài nữa (từ Vườn mận ở Kameido tới Mười bức lớn nhất, số 7), 15 đoạn. Những chỗ cần nhớ:
@@ -183,7 +183,7 @@ Cùng ngày làm nốt 7 bài cuối (từ Người đàn bà đội mũ tới C
 - Nguồn yếu hơn: khung tranh Con quỷ ngồi dựa vào một bài trên tạp chí Vestnik, chưa rõ tên tác giả trên trang; cảnh cô đơn (Ly rượu áp-xanh) dựa vào bài giới thiệu bìa của một tạp chí y khoa.
 - Bài của Jonathan Alexander (Tháng Hai) đọc ở employees.oneonta.edu, trang này chỉ có http nên app ghi link JSTOR.
 
-Danh sách bài cũ đã làm hết. Rà cả 100 bài ngày 24/12/2026, còn đúng 2 đoạn diễn giải chỉ có Wikipedia: lan can chia đôi tranh (Bữa trưa của hội chèo thuyền) và ánh sáng như lời gọi (Thánh Matthew được gọi). Ngoài ra đoạn "cần kiểm tra" của Ngũ hổ chưa có nguồn nào.
+Danh sách bài cũ đã làm hết. Rà cả 100 bài ngày 24/12/2026, còn đúng 2 đoạn diễn giải chỉ có Wikipedia: lan can chia đôi tranh (Bữa trưa của hội chèo thuyền) và ánh sáng như lời gọi (Thánh Matthew được gọi, đã sửa ngày 25/12/2026). Ngoài ra đoạn "cần kiểm tra" của Ngũ hổ chưa có nguồn nào.
 
 Đọc tự động được: JHNA (mỹ thuật Hà Lan), sách PDF của MoMA và Getty, National Gallery London (từ điển thuật ngữ), Bảo tàng Leopold, NGV (Art Journal), Phillips Collection, SFMOMA, Artforum, Kunstsammlung NRW, eb-j.org (Burne-Jones), viewingjapaneseprints.net, Stanford, Đại học Washington, tạp chí khoa học Việt Nam trên vjol.info.vn, Bảo tàng Nezu, Kunst Museum Winterthur, GHDI (Viện Lịch sử Đức), Harvard Gazette, PMC, Victorian Web (Pater), Internet Archive (Berenson), publications.ias.edu (Lavin), Quang Minh nhật báo (tiếng Trung), Louvre (louvre.fr phần triển lãm, presse.louvre.fr, hồ sơ dạy học PDF, collections.louvre.fr), Wallace Collection, Getty CONA, OUPblog, NYRB trên Substack, Artscape và Cultural Heritage Online (Nhật), World History Commons, Đại học Paris Nanterre, World Epics của Columbia, Courtauld, Getty (phần triển lãm), Guggenheim Bilbao, Guggenheim (PDF), Centre Pompidou, The Art Newspaper, Apollo, London Review of Books, New York Review of Books, Finestre sull'Arte, Thư viện Anh (searcharchives), Đại học Bắc Kinh (PDF), Essential Vermeer, Uffizi, Klimt-Database, ARTnews, Nikkei, Diletant và Wikisource (tiếng Nga), Geometrie Fluide, Open Culture, caa.reviews, Franz Marc Museum, tài liệu dạy học PDF và trang bán tranh in của Guggenheim, LACMA Unframed, Bảo tàng Jacquemart-André (PDF), Royal College of Art (PDF), Mogi Honke, Tokyo Fuji Art Museum, Allen (Oberlin), The Medieval Review, Nhân dân Nhật báo, WBUR, Christian Science Monitor, Bảo tàng Anh phần phòng Hồi giáo (islamicworld.britishmuseum.org), Đại học Leiden (PDF), William Morris Gallery, FIT Fashion History Timeline, Viện Nghiên cứu Getty, Nippon.com, The Spectator, Mirviss (đăng lại New York Times), sách cũ trên Internet Archive (bản chữ), SFMOMA (phần bài đọc), blog Bảo tàng Quốc gia Thụy Sĩ, Louvre (tranh chọn lọc của từng triển lãm), Open Book Publishers (PDF), Tretyakov Gallery Magazine, Encyclopedia.com, wga.hu.
 
@@ -197,6 +197,14 @@ Lượt 1, ngày 24/12/2026: 10 bài đầu lộ trình, từ Mona Lisa tới S�
 - Đã bỏ vì chưa thấy nguồn hơn Wikipedia: Peruggia trộm tranh vì lòng yêu nước và chân trời ngang mắt (Mona Lisa); vẽ "ban ngày" (Đêm đầy sao, sửa cả câu hỏi nhanh); in chồng màu chàm (Sóng lừng; bài của Met có nói nhưng trang chặn đọc tự động); người đánh trống được thuê, tên hội gần giống chữ "móng vuốt" (Tuần đêm); khỏa thân lớn đầu tiên từ thời cổ đại (Vệ Nữ); Michelangelo nhận lời miễn cưỡng; Van Gogh làm khoảng 2.100 tác phẩm; tranh Klimt bị chê khiêu dâm; mái vòm Thánh Phêrô.
 - Nguồn yếu hơn: con gà của cô bé và lớp dầu bóng (Tuần đêm) dựa vào DailyArt Magazine và tạp chí Time; giá tranh cỡ tô mì (Sóng lừng) dựa vào Art History News dẫn lời Timothy Clark; thư gửi Bernard đọc qua trích đoạn trên blog của Jean-Pierre Luminet; dáng đứng khó giữ thăng bằng (Vệ Nữ) là điều tự quan sát trong tranh.
 - Đọc tự động được thêm: trang họa sĩ của National Gallery London, Klimt-Database, Bảo tàng Munch, Bảo tàng Van Gogh (phần hỏi đáp), RISD, Harvard Magazine, Scientific American, bản ghi lời bài giảng Oxford, Accademia Florence, Rijksmuseum. Trang vangoghletters.org nay không đọc tự động được.
+
+Lượt 2, ngày 25/12/2026: 10 bài từ Vợ chồng Arnolfini tới Tự do dẫn dắt nhân dân, và 9 họa sĩ. Habiballah vốn chỉ dùng Bảo tàng Met nên giữ nguyên. Những chỗ cần nhớ:
+
+- Đã sửa: em của Friedrich mất khi hai anh em trượt băng, bài nay gọi là "người anh em ông thương nhất". Câu Delacroix viết cho anh trai theo hồ sơ của Louvre; ông có bảy cuốn sổ ký họa, không ghi "hơn 100 tranh" nữa. Van Eyck sinh khoảng 1390. Chữ thập trên áo Velázquez được thêm "vài năm sau", không ghi "ba năm". Những người mót lúa bán lần đầu 2.000 franc, bà Pommery mua năm 1889 với giá 300.000 franc; câu hỏi nhanh của bài này cũng viết lại.
+- Đã bỏ vì chưa thấy nguồn hơn Wikipedia: "thần học của hội họa" và má công chúa phải vẽ lại (Las Meninas, thay bằng lời Carl Justi và vụ cháy năm 1734); Marianne (Tự do); cỡ tranh vốn dành cho thánh thần và nỗi lo sau năm 1848 (Mót lúa); người đời sau đặt tên tranh (Lữ khách); Van Gogh chịu ảnh hưởng của Kōrin; Kōrin cầm đồ, cho vay; Quách Hy rửa tay, đốt hương trước khi vẽ; nghề Đông Hồ có từ thời Lý; van Eyck không phát minh ra sơn dầu; con chó có thể chỉ là chó cưng (Arnolfini); Caravaggio bị kết án tử.
+- Nguồn yếu hơn: ánh sáng trong Thánh Matthew dựa vào bài của sinh viên Đại học Washington; năm 1759 của bài thơ Càn Long (Đầu xuân) dựa vào Pavilion Gallery; Lữ khách dùng thêm Obelisk và trang du lịch Sächsische Schweiz; vụ cháy cung điện dựa vào The Daily Beast; Millet dựa vào sách của Julia Cartwright, cuối thế kỷ 19.
+- Nơi sinh của Caravaggio: Đại học Washington ghi Milan, National Gallery gọi thị trấn Caravaggio là quê ông. Bài giữ Milan.
+- Trang của Met và Internet Archive chặn tải tự động nhưng mở được trong trình duyệt của app Claude. Vẫn không đọc được: Prado, Orsay, Smarthistory, Britannica, openmuseum.tw, trang tác phẩm của Hamburger Kunsthalle.
 
 ### Ảnh gốc nhỏ
 
