@@ -1,0 +1,17 @@
+ten: Họa sĩ Thái (Xiêm)
+namChu: thế kỷ 19 – đầu thế kỷ 20, không ghi tên
+voDanh: true
+tieuSu:
+  - loai: du-kien
+    chu: "Xiêm là tên cũ của Thái Lan. Tranh chùa, tranh vải và sách gấp thường không ghi ai vẽ. Lớp họa sĩ thời Bangkok nối nghề của thợ cung đình ở kinh đô cũ Ayutthaya."
+    nguon: [naresuan]
+  - loai: du-kien
+    chu: "Trong một cuốn sách gấp, người chép chữ và người vẽ thường là hai người khác nhau."
+    nguon: [princeton]
+nguon:
+  - id: naresuan
+    ten: "P. Charoenkijkajorn và Y. Nakano: Oblique structure in Thai traditional mural painting (tạp chí của Đại học Naresuan, 2025)"
+    url: "https://so01.tci-thaijo.org/index.php/ajnu/article/view/270312"
+  - id: princeton
+    ten: "Thư viện Đại học Princeton: The Ten Birth Tales and the Legend of Phra Malai"
+    url: "https://graphicarts.princeton.edu/2016/11/23/the-ten-birth-tales-and-the-legend-of-phra-malai"

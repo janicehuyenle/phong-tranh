@@ -1,0 +1,28 @@
+haiBen:
+  - tieu-hoa-ba-tu
+  - thai
+tranh:
+  - le-hoi-sada
+  - tang-voi-trang
+viSaoNham: "Cả hai đều tươi màu, nhiều vàng, không có bóng đổ, và hay nằm trong sách để kể chuyện."
+
+tieuChi:
+  - ten: Truyện hay gặp
+    trai: Thơ và chuyện vua Ba Tư
+    phai: Đời Đức Phật và các kiếp trước
+  - ten: Vật đội đầu
+    trai: Khăn quấn, mũ miện thấp
+    phai: Mũ vàng rất nhọn, quanh đầu có quầng đỏ
+  - ten: Kiến trúc
+    trai: Tường phẳng ốp gạch hoa văn
+    phai: Mái ngói nhiều tầng, đầu mái cong vút
+
+meo: "Nhìn lên đầu nhân vật và mái nhà. Mũ nhọn như ngọn tháp, mái cong vút thì nghĩ tới Thái Lan."
+
+nguon:
+  - id: naresuan
+    ten: "P. Charoenkijkajorn và Y. Nakano: Oblique structure in Thai traditional mural painting (tạp chí của Đại học Naresuan, 2025)"
+    url: "https://so01.tci-thaijo.org/index.php/ajnu/article/view/270312"
+  - id: igunma
+    ten: "Jana Igunma, giám tuyển Thư viện Anh: các kiếp trước của Đức Phật trong sách tranh Thái (đăng trên Scroll.in)"
+    url: "https://scroll.in/article/960776/scroll_in"

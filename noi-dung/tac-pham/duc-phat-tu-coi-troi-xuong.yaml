@@ -1,0 +1,106 @@
+ten: "Đức Phật từ cõi trời đi xuống"
+tenGoc: "The Buddha Descending from Trayastrimsa Heaven at Sankissa"
+ngonNguGoc: en
+hoaSi: hoa-si-xiem
+nam:
+  hienThi: thế kỷ 19
+  tu: 1800
+  den: 1899
+kichThuoc:
+  cao: 142.2
+  rong: 74.3
+chatLieu: Màu trên lụa
+noiTrungBay: Bảo tàng Metropolitan, New York, Mỹ
+truongPhai: thai
+kyThuat:
+  - mau-nuoc-duc
+mauTuong: "#22384a"
+anh:
+  nguon: "https://www.metmuseum.org/art/collection/search/38070"
+  tai: "https://images.metmuseum.org/CRDImages/as/original/DP-15615-001.jpg"
+  giayPhep: CC0
+  ghiCong: "Bảo tàng Met"
+  moTa: "Tranh dọc. Trên cao là cung điện mái ngói màu, thần tiên ngồi trên nền hồng. Từ cổng, ba chiếc thang song song thả xuống giữa trời xanh. Đức Phật áo đỏ đứng trên thang giữa, thần tiên bay hai bên."
+cauMoDau: "Trời và đất nối với nhau bằng ba chiếc thang. Ai đang đi xuống?"
+quanSat:
+  - hoi: "Có mấy chiếc thang? Thang nào có người đi?"
+    goiY: "Nhìn màu các bậc: hai bên hồng, ở giữa trắng."
+  - hoi: "Ai đang nhìn lên từ mặt đất?"
+    goiY: "Tìm ở sát mép dưới, bên phải."
+chiTiet:
+  - id: duc-phat
+    ten: "Đức Phật"
+    x: 45
+    y: 71
+    phong: 4
+    loi: "Áo đỏ giữa nền xanh nên mắt ta tới đây trước tiên. Mặt bình thản, dưới chân là đài sen."
+  - id: than-indra
+    ten: "Thần Indra da xanh"
+    x: 29
+    y: 74
+    phong: 5
+    loi: "Vua cõi trời, trong tranh Thái thường có da xanh lục. Ở đây ông ôm một chiếc bát có dây đeo, trông như bát khất thực của nhà sư."
+  - id: than-brahma
+    ten: "Thần Brahma che lọng"
+    x: 61
+    y: 71
+    phong: 5
+    loi: "Nhìn sát hai bên má: ông có thêm những gương mặt khác. Ông giơ chiếc lọng nhiều tầng cho Đức Phật, việc của một người theo hầu."
+  - id: nguoi-bay-cam-co
+    ten: "Người bay cầm cờ"
+    x: 83
+    y: 81
+    phong: 5
+    loi: "Trán hói, mũi to, vừa bay vừa giơ lá cờ đỏ. Giữa bao gương mặt nghiêm trang có một gương mặt ngộ nghĩnh."
+  - id: ba-nguoi-nhin-len
+    ten: "Ba người ngước nhìn"
+    x: 82
+    y: 97
+    phong: 5
+    loi: "Chỉ có ba cái đầu ló lên ở mép tranh. Họ đứng dưới đất chờ, giống như chỗ đứng của người xem."
+cauChuyen:
+  - loai: giai-thoai
+    chu: "Mẹ Đức Phật mất sớm và sinh lên cõi trời của thần Indra. Sau khi giác ngộ, Đức Phật lên đó giảng đạo cho mẹ suốt ba tháng."
+    nguon: [huntington]
+  - loai: giai-thoai
+    chu: "Đến lúc về, Indra làm ba chiếc thang nối cõi trời với mặt đất. Thang ngọc ở giữa cho Đức Phật, thang vàng và thang bạc hai bên cho các vị thần."
+    nguon: [huntington]
+  - loai: du-kien
+    chu: "Tranh vẽ ở Thái Lan vào thế kỷ 19, trên một tấm lụa cao hơn 1,4 mét. Tên họa sĩ không còn."
+    nguon: [met]
+yNghia:
+  - loai: dien-giai
+    chu: "Các vị thần lớn chỉ đi bên cạnh, người che lọng, người ôm bát. Theo Huntington Archive, cảnh này cho thấy Đức Phật đứng cao hơn cả thần linh."
+    nguon: [huntington]
+  - loai: dien-giai
+    chu: "Hai mái cung điện chạy chéo ra hai bên. Các nhà nghiên cứu thấy họa sĩ Thái thời này hay dùng đường chéo để gợi chiều sâu và dẫn mắt theo câu chuyện, thay cho phối cảnh kiểu châu Âu."
+    nguon: [naresuan, silpakorn]
+kyThuatTrongTranh:
+  mau-nuoc-duc: "Nhìn khoảng trời xanh. Màu phủ thành mảng đều, không có bóng đổ. Hoa văn trên mái và quần áo được vẽ chồng lên bằng nét rất nhỏ."
+kyThuatGanDung:
+  - tempera
+  - vang-la
+cauHoiNhanh:
+  hoi: "Vì sao Đức Phật lên cõi trời, rồi mới đi xuống?"
+  dung: "Để giảng đạo cho mẹ"
+  sai:
+    - "Để xin thần linh ban phép lạ"
+    - "Để trốn quân giặc"
+    - "Để tìm một báu vật"
+  giaiThich: "Mẹ ngài mất sớm và sinh lên cõi trời. Ngài lên đó giảng đạo ba tháng rồi mới trở về."
+nguon:
+  - id: met
+    ten: "Bảo tàng Met: The Buddha Descending from Trayastrimsa Heaven at Sankissa"
+    url: "https://www.metmuseum.org/art/collection/search/38070"
+  - id: huntington
+    ten: "Wei Lin, Huntington Archive (Đại học Bang Ohio): Descent from the Trayastrimsha Heaven (một bản in Tây Tạng cùng tích)"
+    url: "https://huntingtonarchive.org/Exhibitions/sama/Essays/WL91.001.017DsctTrst.html"
+  - id: naresuan
+    ten: "P. Charoenkijkajorn và Y. Nakano: Oblique structure in Thai traditional mural painting (tạp chí của Đại học Naresuan, 2025)"
+    url: "https://so01.tci-thaijo.org/index.php/ajnu/article/view/270312"
+  - id: silpakorn
+    ten: "C. Promjan và C. Isavorapant: Time and Space in Thai Mural Paintings (tạp chí của Đại học Silpakorn, 2023)"
+    url: "https://so02.tci-thaijo.org/index.php/jfa/article/download/262633/176305"
+  - id: walters
+    ten: "Bảo tàng Walters: thần Indra da xanh trong tranh Thái, lời giới thiệu một bức khác, đăng trên Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_10_%28Indra%27s_Realm%29_-_Walters_35269_-_A_T_Front.jpg"

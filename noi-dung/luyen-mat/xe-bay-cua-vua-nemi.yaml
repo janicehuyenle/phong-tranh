@@ -1,0 +1,26 @@
+ten: "Cỗ xe bay của vua Nemi"
+tacGia: "Không rõ tác giả, Thái Lan"
+nam: "khoảng 1860–1880"
+truongPhai: thai
+truongPhaiGanDung: [rajput]
+
+viSao:
+  - "Vua và người đánh xe đội mũ rất nhọn."
+  - "Khung xe có mái nhọn kiểu cung điện Thái."
+  - "Dân làng cởi trần, quần xanh và đỏ, chỉ trỏ như người ngoài đời."
+luuY: "Vua Nemi sống rất tốt nên thần Indra cho xe xuống đón lên chơi cõi trời. Dọc đường, nhà vua xin đi thăm cả địa ngục."
+
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%285_of_21%29.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/e/e1/Phra_Malai_Manuscript_LACMA_M.76.93.2_%285_of_21%29.jpg"
+  giayPhep: Public domain
+  ghiCong: "LACMA, qua Wikimedia Commons"
+  moTa: "Trang sách. Trên trời, cỗ xe vàng do ngựa kéo chở một vị vua áo trắng. Dưới đất, mấy người dân cạnh cổng nhà ngước lên và chỉ tay."
+
+nguon:
+  - id: lacma
+    ten: "Bảo tàng LACMA: sách gấp vẽ mười kiếp cuối của Đức Phật và chuyện Phra Malai"
+    url: "https://collections.lacma.org/node/227797"
+  - id: tims
+    ten: "Tim's Thailand: Mahanipata Jataka Murals in Thai Temples"
+    url: "https://www.timsthailand.com/?p=8012"

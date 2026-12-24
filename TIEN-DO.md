@@ -13,7 +13,8 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, chủ dự án đồng ý, đã đưa lên mạng ngày 24/12/2026.
 - Đợt 10: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày, kèm phần nguồn mới của bài cũ.
 - Đợt 11: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày.
-- App có 120 bài học, 156 tranh luyện mắt, 30 trường phái, 23 kỹ thuật và 29 cặp so sánh (tính cả đợt 11).
+- Đợt 12, phần Thái Lan: đã viết xong 4 bài học và 4 tranh luyện mắt ngày 24/12/2026, đã commit trên máy, chưa lên mạng, chờ chủ dự án thử.
+- App có 124 bài học, 160 tranh luyện mắt, 31 trường phái, 23 kỹ thuật và 30 cặp so sánh (tính cả phần Thái Lan của đợt 12).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -106,13 +107,13 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
-4. Đợt 12: hạn chế tranh Ấn Độ, thêm tranh Thái Lan. Đã soạn phần Thái Lan (4 bài, 4 luyện mắt), chờ duyệt. Còn phải soạn 6 bài và khoảng 4 tranh luyện mắt khác.
+4. Đợt 12: phần Thái Lan đã viết xong, chủ dự án thử, đồng ý thì đưa lên mạng. Còn phải soạn danh sách 6 bài học và khoảng 4 tranh luyện mắt khác, không lấy tranh Ấn Độ, gửi chủ dự án duyệt.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
 ### Trường phái còn ít tranh luyện mắt
 
-Không còn trường phái nào có từ 2 bức trở xuống. Rajput (mới ở đợt 11) có 3 bức, các trường phái khác ít nhất 4 bức.
+Không còn trường phái nào có từ 2 bức trở xuống. Rajput (mới ở đợt 11) có 3 bức, Tranh Thái cổ (mới ở đợt 12) và các trường phái khác ít nhất 4 bức.
 
 ### Đoạn còn gắn nhãn "cần kiểm tra"
 
@@ -200,37 +201,23 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt. Phú Xuân sơn cư (3000 × 880, thấp) và Cầu thang vàng (quét từ sách in, phóng to thấy hạt mực) cũng vậy.
 
-## Danh sách tranh Thái Lan cho đợt 12, CHỜ DUYỆT
+## Thay đổi so với danh sách tranh Thái Lan đợt 12 đã duyệt
 
-Soạn ngày 24/12/2026, chưa viết bài nào. Chủ dự án không mê nghệ thuật Ấn Độ lắm: **từ đợt 12 hạn chế tranh Ấn Độ (cả bài học lẫn luyện mắt), thêm tranh Thái Lan; bài Ấn Độ đã có thì giữ nguyên.** Đã xem từng ảnh, đọc giấy phép, đối chiếu với `noi-dung/`: không trùng.
+Chủ dự án duyệt cả 8 bức ngày 24/12/2026, viết xong cùng ngày, không đổi bức nào. Thêm trường phái Tranh Thái cổ (`thai`), họa sĩ vô danh `hoa-si-xiem`, cặp so sánh Ba Tư – Thái. Những điều cần nhớ:
 
-Đề nghị thêm trường phái "Tranh Thái cổ" (thế kỷ 19 tới đầu thế kỷ 20), kèm một cặp so sánh, đề nghị so với tiểu họa Ba Tư, và xem lại `truongPhaiGanDung` của Rajput, Mughal, Ba Tư. Cả 8 bức không rõ người vẽ (`voDanh: true`). Đợt 12 còn 6 bài học và khoảng 4 tranh luyện mắt chưa chọn.
-
-### Bài học (4 bức)
-
-| # | Tranh | Năm | Nguồn ảnh | Cỡ ảnh | Giấy phép |
-|---|---|---|---|---|---|
-| 1 | Đức Phật từ cõi trời đi xuống | thế kỷ 19 | [The Met](https://www.metmuseum.org/art/collection/search/38070) | 2364 × 4000, phải cắt viền | CC0 |
-| 2 | Hoàng tử Vessantara tặng con voi trắng | khoảng 1850–1870 | [Commons, tranh của Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_2_%28Himavanta_Forest%29_-_Walters_35265_-_A_T_Front.jpg) | 1329 × 1800 | Public domain |
-| 3 | Hoàng tử Mahajanaka giữa biển quái ngư | đầu thế kỷ 20 | [Commons, tranh của Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Mahajanaka_Jataka_-_Walters_2010127.jpg) | 1288 × 1800 | Public domain |
-| 4 | Rắn thần Bhuridatta và người múa rắn (trang sách gấp) | khoảng 1860–1880 | [Commons, sách của LACMA](https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%289_of_21%29.jpg) | 1399 × 2100, phải cắt viền | Public domain |
-
-### Tranh luyện mắt (4 bức)
-
-| # | Tranh | Năm | Nguồn ảnh | Cỡ ảnh | Giấy phép |
-|---|---|---|---|---|---|
-| A | Vessantara tặng cỗ xe | khoảng 1850–1870 | [Commons, Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_3_%28The_Gift%29_-_Walters_35266_-_A_T_Front.jpg) | 1357 × 1800 | Public domain |
-| B | Dân làng đánh ông lão Jujaka | khoảng 1875–1925 | [Commons, Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_11_-_Jujaka_Beset_by_Villagers_-_Walters_20101226_-_Front_A_T.jpg) | 1437 × 1799 | Public domain |
-| C | Ba con thú chặn đường nàng Maddi | khoảng 1920–1940 | [Commons, Walters](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_9_%28Maddi%29_-_Walters_35247_-_A_T_Front.jpg) | 1800 × 1263 | Public domain |
-| D | Cỗ xe bay của vua Nemi (trang sách gấp) | khoảng 1860–1880 | [Commons, sách của LACMA](https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%285_of_21%29.jpg) | 1400 × 2100, phải cắt viền | Public domain |
-
-### Ghi chú khi viết
-
-- Tranh 2 tới D đều vẽ Jataka, chuyện các kiếp trước của Đức Phật. Chuyện gốc từ Ấn Độ, nhưng người Thái kể và vẽ theo cách riêng.
-- Tên cảnh ở 4 và D nhận theo tích truyện, trang LACMA không ghi tên từng trang. Khi viết phải kiểm chứng lại. Nguồn cho cách vẽ của tranh Thái (mảng phẳng, không phối cảnh, vàng lá) chưa chốt.
-- Đã đọc được: Jana Igunma, giám tuyển Thư viện Anh, đăng lại trên Scroll.in ([Mahajanaka](https://scroll.in/article/960776/scroll_in), [Vessantara và Maddi](https://scroll.in/magazine/811616/scroll_in)); [trang LACMA](https://collections.lacma.org/node/227797) của cuốn sách gấp; [Tim's Thailand](https://www.timsthailand.com/?p=8012) kể đủ mười kiếp (trang cá nhân, chỉ dùng phụ); [Princeton](https://graphicarts.princeton.edu/2016/11/23/the-ten-birth-tales-and-the-legend-of-phra-malai) về sách gấp Thái; lời tả của Walters trên Commons.
-- Không đọc tự động được: trang Walters, blog Thư viện Anh (typepad), Thailand Foundation, kho SOAS.
-- Đã loại: tranh tường của Khrua In Khong (ảnh chụp là CC BY-SA); các tranh Thái khác của The Met (ảnh đen trắng, nhỏ); sách Wellcome (CC BY); Hoàng hậu Suriyothai đánh trận trên voi (chưa rõ người vẽ, năm vẽ và bản quyền); cảnh chợ ở nhà Jim Thompson (ảnh từ trang bán tranh in); trang Candakumara trong sách LACMA (có máu).
+- **Sở thích của chủ dự án:** không mê nghệ thuật Ấn Độ lắm. Từ đợt 12 hạn chế tranh Ấn Độ, cả bài học lẫn luyện mắt; bài đã có thì giữ nguyên.
+- `truongPhaiGanDung`: tranh Thái có `rajput`, ba tranh Rajput cũ thêm `thai`. Tranh Mughal và Ba Tư giữ nguyên.
+- Tên cảnh Rắn thần và Vua Nemi nhận theo tích truyện (người múa rắn, chiếc giỏ, rắn có mào; cỗ xe bay). Trang LACMA không ghi tên từng trang.
+- Đức Phật từ cõi trời đi xuống: Indra (da xanh) và Brahma (nhiều mặt) nhận theo hình vẽ, chưa có trang nào nói thẳng về đúng bức này. Ý nghĩa dựa vào bài của Huntington Archive về một bản in Tây Tạng cùng tích.
+- Chuyện cỗ xe ngựa tìm vua (Mahajanaka) và chuyện vua Nemi dựa vào Tim's Thailand, trang cá nhân, nguồn yếu. Bảo tàng Met và Walters không đọc tự động được: dùng dữ liệu mở của Met và lời Walters đăng trên Commons.
+- Bài của Lefferts nói về tranh cuộn đông bắc Thái Lan và có nhắc tranh rời miền trung, không nói về đúng bức Voi trắng.
+- Bài của Đại học Silpakorn viết tiếng Thái, mới đọc phần tóm tắt tiếng Anh.
+- Các chi tiết còn lại tả theo mắt nhìn: người bay cầm cờ, ba người ngước nhìn, quạt vàng, người mẹ, người chỉ tay.
+- Rắn thần có phụ nữ cởi trần và người mẹ cho con bú, theo nếp ăn mặc thời ấy.
+- Ảnh bốn bức Walters và hai trang LACMA rộng khoảng 1200–1800 điểm, phóng to hơi mềm.
+- Ảnh đã cắt viền, tải lại từ đầu thì phải cắt lại (% ảnh gốc: trái, trên, phải, dưới): `duc-phat-tu-coi-troi-xuong` 3,8 – 2,4 – 94,2 – 96,7; `tang-voi-trang` 0,8 – 0,8 – 98,6 – 99,2; `mahajanaka-giua-bien` 0,4 – 0,4 – 99,6 – 99,6; `ran-than-va-nguoi-mua-ran` 5,4 – 3,9 – 96,8 – 94,8; `xe-bay-cua-vua-nemi` 9,4 – 5 – 95,2 – 93,2; `vessantara-tang-co-xe` 1 – 1 – 97 – 98,8; `dan-lang-danh-jujaka` 0,6 – 0,6 – 99,4 – 99,4; `ba-con-thu-chan-duong` 0,5 – 0,5 – 99,5 – 99,5.
+- Đã loại: tranh tường của Khrua In Khong (ảnh chụp CC BY-SA); tranh Thái khác của The Met (ảnh đen trắng, nhỏ); sách Wellcome (CC BY); Hoàng hậu Suriyothai đánh trận trên voi (chưa rõ người vẽ, năm vẽ, bản quyền); cảnh chợ ở nhà Jim Thompson (ảnh từ trang bán tranh in); trang Candakumara trong sách LACMA (có máu).
+- Không đọc tự động được: trang Walters, blog Thư viện Anh, Thailand Foundation, kho SOAS, Bảo tàng Hopp, Asian Art Museum (San Francisco).
 
 ## Thay đổi so với danh sách đợt 11 đã duyệt
 
@@ -445,9 +432,9 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 276 bức: 236 ảnh Public domain, 40 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 284 bức: 243 ảnh Public domain, 41 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
-## Bài học (120 bức, xếp theo lộ trình)
+## Bài học (124 bức, xếp theo lộ trình)
 
 ### Bức mẫu, giai đoạn 1 (10 bức)
 
@@ -629,7 +616,18 @@ Tổng cộng 276 bức: 236 ảnh Public domain, 40 ảnh CC0. Giấy phép ghi
 | 9 | Perseus và Andromeda<br>`perseus-va-andromeda` | Họa sĩ ở Boscotrecase | cuối thế kỷ 1 trước Công nguyên | La Mã cổ đại | [The Met](https://www.metmuseum.org/art/collection/search/250945) | CC0 |
 | 10 | Giấc ngủ bị quấy<br>`giac-ngu-bi-quay` | François Boucher | 1750 | Rococo | [The Met](https://www.metmuseum.org/art/collection/search/435738) | CC0 |
 
-## Tranh luyện mắt (156 bức)
+### Giai đoạn 5, đợt 12 (4 bức, phần Thái Lan)
+
+Xếp xen vào giữa các bài đợt 11 trong lộ trình, để không học bốn bức Thái liền nhau.
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Hoàng tử Vessantara tặng voi trắng<br>`tang-voi-trang` | Không rõ tác giả | khoảng 1850–1870 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_2_%28Himavanta_Forest%29_-_Walters_35265_-_A_T_Front.jpg) | Public domain |
+| 2 | Hoàng tử Mahajanaka giữa biển<br>`mahajanaka-giua-bien` | Không rõ tác giả | đầu thế kỷ 20 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Thai_-_Mahajanaka_Jataka_-_Walters_2010127.jpg) | Public domain |
+| 3 | Đức Phật từ cõi trời đi xuống<br>`duc-phat-tu-coi-troi-xuong` | Không rõ tác giả | thế kỷ 19 | Tranh Thái cổ | [The Met](https://www.metmuseum.org/art/collection/search/38070) | CC0 |
+| 4 | Rắn thần và người múa rắn<br>`ran-than-va-nguoi-mua-ran` | Không rõ tác giả | khoảng 1860–1880 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%289_of_21%29.jpg) | Public domain |
+
+## Tranh luyện mắt (160 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -848,3 +846,12 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 6 | Điệu nhảy ở miền quê<br>`dieu-nhay-o-mien-que` | Giovanni Domenico Tiepolo | khoảng 1755 | Rococo | [The Met](https://www.metmuseum.org/art/collection/search/437812) | CC0 |
 | 7 | Người đánh cá nghèo<br>`nguoi-danh-ca-ngheo` | Pierre Puvis de Chavannes | 1881 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Pierre_Puvis_de_Chavannes_-_The_Poor_Fisherman_-_Google_Art_Project.jpg) | Public domain |
 | 8 | Giấc ngủ trưa<br>`giac-ngu-trua` | Henri Manguin | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Henri_Manguin,_1905,_La_Sieste_%28Le_repos,_Jeanne%29,_oil_on_canvas,_88.9_x_116.84_cm,_Villa_Flora,_Winterthur.jpg) | Public domain |
+
+### Giai đoạn 5, đợt 12 (4 bức, phần Thái Lan)
+
+| # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
+|---|---|---|---|---|---|---|
+| 1 | Vessantara tặng cỗ xe<br>`vessantara-tang-co-xe` | Không rõ tác giả | khoảng 1850–1870 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_3_%28The_Gift%29_-_Walters_35266_-_A_T_Front.jpg) | Public domain |
+| 2 | Dân làng đánh ông lão Jujaka<br>`dan-lang-danh-jujaka` | Không rõ tác giả | khoảng 1875–1925 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_11_-_Jujaka_Beset_by_Villagers_-_Walters_20101226_-_Front_A_T.jpg) | Public domain |
+| 3 | Ba con thú chặn đường nàng Maddi<br>`ba-con-thu-chan-duong` | Không rõ tác giả | khoảng 1920–1940 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_9_%28Maddi%29_-_Walters_35247_-_A_T_Front.jpg) | Public domain |
+| 4 | Cỗ xe bay của vua Nemi<br>`xe-bay-cua-vua-nemi` | Không rõ tác giả | khoảng 1860–1880 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%285_of_21%29.jpg) | Public domain |

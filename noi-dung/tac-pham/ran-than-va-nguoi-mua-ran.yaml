@@ -1,0 +1,98 @@
+ten: "Rắn thần và người múa rắn"
+tenGoc: "Bhuridatta Jataka"
+ngonNguGoc: en
+hoaSi: hoa-si-xiem
+nam:
+  hienThi: khoảng 1860–1880
+  tu: 1860
+  den: 1880
+chatLieu: Màu nước đục và mực trên giấy, sách gấp
+noiTrungBay: Bảo tàng Nghệ thuật hạt Los Angeles (LACMA), Mỹ
+truongPhai: thai
+kyThuat:
+  - mau-nuoc-duc
+mauTuong: "#40221f"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%289_of_21%29.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Phra_Malai_Manuscript_LACMA_M.76.93.2_%289_of_21%29.jpg"
+  giayPhep: Public domain
+  ghiCong: "LACMA, qua Wikimedia Commons"
+  moTa: "Một trang sách. Giữa sân đất nâu đỏ, người đàn ông quấn khăn đầu giữ con rắn vàng có mào. Cạnh đó là chiếc giỏ đan. Đàn ông ngồi vòng quanh, trên hiên nhà có phụ nữ, trẻ nhỏ và người chỉ tay."
+cauMoDau: "Cả làng ngồi xem rắn múa. Không ai biết con rắn ấy là một hoàng tử."
+quanSat:
+  - hoi: "Con rắn này khác rắn thường ở chỗ nào?"
+    goiY: "Nhìn đầu nó."
+  - hoi: "Mỗi người xem một kiểu. Bạn giống ai nhất?"
+    goiY: "Có người chỉ tay, người chống cằm, người bế con."
+chiTiet:
+  - id: ran-than
+    ten: "Rắn thần"
+    x: 43
+    y: 73
+    phong: 4.5
+    loi: "Thân vàng, đầu có mào như ngọn lửa. Đây là naga, loài rắn thần trong chuyện Phật giáo."
+  - id: nguoi-mua-ran
+    ten: "Người múa rắn"
+    x: 55
+    y: 75
+    phong: 4
+    loi: "Tên ông ta là Alambayana. Một tay giữ thân rắn, tay kia ra lệnh cho nó múa."
+  - id: chiec-gio
+    ten: "Chiếc giỏ"
+    x: 71
+    y: 77
+    phong: 4
+    loi: "Rắn thần bị nhốt trong giỏ này, đem đi hết làng này tới làng khác."
+  - id: me-bong-con
+    ten: "Người mẹ bế con"
+    x: 28
+    y: 34
+    phong: 4
+    loi: "Chị ngồi trên hiên, vừa cho con bú vừa xem. Chuyện xưa mà trông như một buổi chiều thường ngày."
+  - id: nguoi-chi-tay
+    ten: "Người chỉ tay"
+    x: 76
+    y: 42
+    phong: 4
+    loi: "Anh ngồi buông chân, chỉ xuống sân. Theo ngón tay anh, mắt ta quay lại chỗ con rắn."
+chiTietTrangChinh: ran-than
+cauChuyen:
+  - loai: giai-thoai
+    chu: "Bhuridatta là hoàng tử của loài rắn thần, cũng là một kiếp trước của Đức Phật. Chàng thường lên mặt đất, cuộn mình quanh một gò mối để ngồi thiền."
+    nguon: [igunma]
+  - loai: giai-thoai
+    chu: "Một người thợ săn từng được chàng đãi ngộ lại chỉ chỗ cho người múa rắn tới bắt. Chàng bị ép múa giữa chợ để người kia kiếm tiền. Cuối cùng anh em chàng tới cứu."
+    nguon: [igunma]
+  - loai: du-kien
+    chu: "Đây là một trang trong cuốn sách giấy dài, gấp lại như đàn xếp. Sách vẽ mười kiếp cuối của Đức Phật và chuyện nhà sư Phra Malai đi thăm địa ngục và thiên đường."
+    nguon: [lacma, princeton]
+yNghia:
+  - loai: dien-giai
+    chu: "Rắn thần đủ sức chống lại, nhưng chàng nén cả tủi hổ lẫn tức giận để giữ lời nguyện. Theo bà Jana Igunma, chuyện này cho thấy loài vật cũng có thể sống có đạo đức."
+    nguon: [igunma]
+  - loai: dien-giai
+    chu: "Những cuốn sách như thế thường được gia đình đặt làm khi có người thân qua đời. Làm sách là làm việc thiện, để người đã khuất được sinh về nơi tốt lành."
+    nguon: [princeton]
+kyThuatTrongTranh:
+  mau-nuoc-duc: "Nhìn nền sân nâu đỏ và những chiếc quần xanh, đỏ. Màu dày, phủ kín giấy. Nét mực đen được vẽ sau cùng để tách từng người ra."
+kyThuatGanDung:
+  - muc-mau-nhat
+  - tempera
+cauHoiNhanh:
+  hoi: "Vì sao rắn thần không chống lại người múa rắn?"
+  dung: "Chàng nén giận để giữ lời nguyện"
+  sai:
+    - "Chàng không biết mình bị bắt"
+    - "Chàng thích được múa"
+    - "Chàng sợ đám đông"
+  giaiThich: "Bhuridatta đã nguyện sống theo điều răn của đạo Phật, nên dù tủi hổ và tức giận, chàng vẫn nhịn."
+nguon:
+  - id: igunma
+    ten: "Jana Igunma, giám tuyển Thư viện Anh: các kiếp trước của Đức Phật trong sách tranh Thái (đăng trên Scroll.in)"
+    url: "https://scroll.in/article/960776/scroll_in"
+  - id: lacma
+    ten: "Bảo tàng LACMA: sách gấp vẽ mười kiếp cuối của Đức Phật và chuyện Phra Malai"
+    url: "https://collections.lacma.org/node/227797"
+  - id: princeton
+    ten: "Thư viện Đại học Princeton: The Ten Birth Tales and the Legend of Phra Malai"
+    url: "https://graphicarts.princeton.edu/2016/11/23/the-ten-birth-tales-and-the-legend-of-phra-malai"

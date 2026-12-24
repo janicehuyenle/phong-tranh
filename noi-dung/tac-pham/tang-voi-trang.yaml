@@ -1,0 +1,105 @@
+ten: "Hoàng tử Vessantara tặng voi trắng"
+tenGoc: "Vessantara Jataka, Chapter 2"
+ngonNguGoc: en
+hoaSi: hoa-si-xiem
+nam:
+  hienThi: khoảng 1850–1870
+  tu: 1850
+  den: 1870
+kichThuoc:
+  cao: 45.7
+  rong: 35.6
+chatLieu: Màu và vàng trên vải
+noiTrungBay: Bảo tàng Walters, Baltimore, Mỹ
+truongPhai: thai
+kyThuat:
+  - vang-la
+  - mau-nuoc-duc
+mauTuong: "#24352f"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_2_%28Himavanta_Forest%29_-_Walters_35265_-_A_T_Front.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/5/5d/Thai_-_Vessantara_Jataka%2C_Chapter_2_%28Himavanta_Forest%29_-_Walters_35265_-_A_T_Front.jpg"
+  giayPhep: Public domain
+  ghiCong: "Walters Art Museum, qua Wikimedia Commons"
+  moTa: "Trời vàng, cây xanh sẫm. Hoàng tử đội mũ nhọn ngồi trên voi trắng, nghiêng bình rót nước vào tay một người mặc đồ trắng. Phía trước có bốn người hầu áo hoa đỏ và xanh đứng chắp tay."
+cauMoDau: "Vài giọt nước vừa rơi xuống, và hoàng tử mất tất cả. Hãy tìm chiếc bình."
+quanSat:
+  - hoi: "Hoàng tử đang rót nước vào đâu?"
+    goiY: "Nhìn góc trái, ngay phía trên đầu voi."
+  - hoi: "Bốn người hầu trông vui hay lo?"
+    goiY: "So nét mặt họ với nét mặt hoàng tử."
+chiTiet:
+  - id: rot-nuoc
+    ten: "Dòng nước"
+    x: 26
+    y: 45
+    phong: 5
+    loi: "Hoàng tử rót nước vào tay người xin. Đó là dấu hiệu món quà đã trao xong, không lấy lại được."
+  - id: hoang-tu
+    ten: "Hoàng tử Vessantara"
+    x: 35
+    y: 34
+    phong: 4.5
+    loi: "Mặt nhìn nghiêng, cằm hơi cúi, miệng như cười. Mũ vàng nhọn và quầng đỏ cho biết đây là người hoàng tộc."
+  - id: voi-trang
+    ten: "Con voi trắng"
+    x: 30
+    y: 55
+    phong: 3.5
+    loi: "Người xưa tin voi trắng mang mưa và sự no ấm tới. Da voi được chấm những đốm hồng nhỏ."
+  - id: quat-vang
+    ten: "Quạt vàng"
+    x: 61
+    y: 25
+    phong: 3.5
+    loi: "Hai chiếc quạt cán dài là đồ dùng của vua chúa. Chúng nổi lên trên nền trời vàng rực."
+  - id: bon-nguoi-hau
+    ten: "Bốn người hầu"
+    x: 60
+    y: 70
+    phong: 3
+    loi: "Áo hoa đỏ xen áo hoa xanh, tóc cạo cao kiểu Thái. Họ chắp tay đứng yên trong lúc báu vật bị đem cho."
+chiTietTrangChinh: hoang-tu
+cauChuyen:
+  - loai: giai-thoai
+    chu: "Vessantara là kiếp cuối cùng của Đức Phật trước khi ngài sinh ra làm thái tử Tất Đạt Đa. Từ nhỏ, chàng ai xin gì cũng cho."
+    nguon: [igunma, igunma-nu]
+  - loai: giai-thoai
+    chu: "Một xứ bên cạnh bị hạn hán, cử người tới xin con voi trắng gọi mưa. Chàng cho ngay. Dân chúng hoảng sợ, đòi vua cha đày chàng vào rừng."
+    nguon: [lefferts, igunma]
+  - loai: du-kien
+    chu: "Ở miền trung Thái Lan, người ta treo những bộ tranh như thế này khi đọc chuyện Vessantara trong chùa. Dòng chữ ở mép dưới ghi tên chương truyện."
+    nguon: [lefferts, walters]
+yNghia:
+  - loai: dien-giai
+    chu: "Vessantara là tấm gương về lòng rộng lượng và thương người. Nhưng câu chuyện không giấu cái giá phải trả: món quà cứu xứ này lại làm xứ kia lo sợ."
+    nguon: [igunma, igunma-nu]
+  - loai: dien-giai
+    chu: "Với dân làng ở đông bắc Thái Lan, đây không chỉ là chuyện xưa. Trong lễ hội, họ rước cuộn tranh vào chùa, coi như đón chính hoàng tử trở về nhà."
+    nguon: [lefferts]
+kyThuatTrongTranh:
+  vang-la: "Nhìn mũ, tay áo và hai chiếc quạt. Vàng được điểm lên những thứ của hoàng tộc, nên mắt ta tự tìm tới hoàng tử."
+  mau-nuoc-duc: "Áo của bốn người hầu là mảng đỏ và xanh phẳng, rồi mới điểm từng bông hoa nhỏ lên trên."
+kyThuatGanDung:
+  - tempera
+cauHoiNhanh:
+  hoi: "Vì sao dân chúng nổi giận khi hoàng tử cho voi trắng?"
+  dung: "Họ tin con voi mang mưa tới"
+  sai:
+    - "Con voi là quà cưới của hoàng hậu"
+    - "Con voi đang bị ốm"
+    - "Hoàng tử bán voi lấy tiền"
+  giaiThich: "Voi trắng được tin là gọi được mưa. Mất voi, dân sợ hạn hán và nghèo đói."
+nguon:
+  - id: walters
+    ten: "Bảo tàng Walters: lời giới thiệu tranh, đăng trên Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_2_%28Himavanta_Forest%29_-_Walters_35265_-_A_T_Front.jpg"
+  - id: igunma
+    ten: "Jana Igunma, giám tuyển Thư viện Anh: các kiếp trước của Đức Phật trong sách tranh Thái (đăng trên Scroll.in)"
+    url: "https://scroll.in/article/960776/scroll_in"
+  - id: igunma-nu
+    ten: "Jana Igunma, giám tuyển Thư viện Anh: hình ảnh phụ nữ trong sách tranh Thái (đăng trên Scroll.in)"
+    url: "https://scroll.in/magazine/811616/scroll_in"
+  - id: lefferts
+    ten: "Leedom Lefferts: The Bun Phra Wet Painted Scrolls of Northeastern Thailand (Tạp chí Bảo tàng Walters, 2006–2007)"
+    url: "https://www.buddha-images.com/bunphrawet.pdf"

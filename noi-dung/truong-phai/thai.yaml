@@ -1,0 +1,25 @@
+ten: Tranh Thái cổ
+thoiGian: Thế kỷ 18 – đầu thế kỷ 20, Thái Lan
+nam:
+  tu: 1782
+  den: 1940
+giaiThich: "Tranh vẽ trên tường chùa, trên vải và trong sách gấp. Phần lớn kể đời Đức Phật và các kiếp trước của ngài, gọi là Jataka. Chuyện có gốc từ Ấn Độ, còn quần áo, mái nhà và nếp sống là của người Thái. Từ giữa thế kỷ 19, họa sĩ bắt đầu học thêm phối cảnh và đổ bóng của châu Âu."
+
+dauHieu:
+  - "Vua chúa và thần tiên đội mũ vàng rất nhọn, đầu có quầng đỏ như ngọn lửa"
+  - "Mái nhà nhiều tầng, đầu mái cong vút, các mái chạy chéo"
+  - "Nhiều cảnh trong một tranh, cách nhau bằng cây, núi hoặc mái nhà"
+  - "Người thường cởi trần, tóc ngắn chỏm cao, dáng điệu rất đời"
+
+minhHoa: { tranh: tang-voi-trang, chiTiet: hoang-tu }
+
+nguon:
+  - id: naresuan
+    ten: "P. Charoenkijkajorn và Y. Nakano: Oblique structure in Thai traditional mural painting (tạp chí của Đại học Naresuan, 2025)"
+    url: "https://so01.tci-thaijo.org/index.php/ajnu/article/view/270312"
+  - id: silpakorn
+    ten: "C. Promjan và C. Isavorapant: Time and Space in Thai Mural Paintings (tạp chí của Đại học Silpakorn, 2023)"
+    url: "https://so02.tci-thaijo.org/index.php/jfa/article/download/262633/176305"
+  - id: igunma
+    ten: "Jana Igunma, giám tuyển Thư viện Anh: các kiếp trước của Đức Phật trong sách tranh Thái (đăng trên Scroll.in)"
+    url: "https://scroll.in/article/960776/scroll_in"

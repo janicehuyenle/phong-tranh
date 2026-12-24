@@ -1,0 +1,29 @@
+ten: "Ba con thú chặn đường nàng Maddi"
+tacGia: "Không rõ tác giả, Thái Lan"
+nam: "khoảng 1920–1940"
+truongPhai: thai
+truongPhaiGanDung: [rajput]
+
+viSao:
+  - "Mũ vàng nhọn và váy hoa văn kiểu Thái."
+  - "Hổ và báo gần giống thật, còn sư tử là con vật thần thoại nhiều màu."
+  - "Hai cảnh trong một tranh: nàng Maddi có mặt hai lần."
+luuY: "Các vị thần hóa thành sư tử, hổ và báo để giữ Maddi lại trong rừng. Lúc ấy chồng nàng đang cho đi hai đứa con, và họ không muốn nàng nghe tiếng con khóc."
+
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_9_%28Maddi%29_-_Walters_35247_-_A_T_Front.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/6/62/Thai_-_Vessantara_Jataka%2C_Chapter_9_%28Maddi%29_-_Walters_35247_-_A_T_Front.jpg"
+  giayPhep: Public domain
+  ghiCong: "Walters Art Museum, qua Wikimedia Commons"
+  moTa: "Rừng núi màu hồng xám. Một cô gái đội mũ vàng gánh giỏ, xuất hiện hai lần: đứng dưới cây và quỳ trước một con hổ. Bên trái có con thú đỏ nhiều hoa văn và một con báo."
+
+nguon:
+  - id: walters
+    ten: "Bảo tàng Walters: lời giới thiệu tranh, đăng trên Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_9_%28Maddi%29_-_Walters_35247_-_A_T_Front.jpg"
+  - id: igunma-nu
+    ten: "Jana Igunma, giám tuyển Thư viện Anh: hình ảnh phụ nữ trong sách tranh Thái (đăng trên Scroll.in)"
+    url: "https://scroll.in/magazine/811616/scroll_in"
+  - id: lefferts
+    ten: "Leedom Lefferts: The Bun Phra Wet Painted Scrolls of Northeastern Thailand (Tạp chí Bảo tàng Walters, 2006–2007)"
+    url: "https://www.buddha-images.com/bunphrawet.pdf"

@@ -1,0 +1,107 @@
+ten: "Hoàng tử Mahajanaka giữa biển"
+tenGoc: "Mahajanaka Jataka"
+ngonNguGoc: en
+hoaSi: hoa-si-xiem
+nam:
+  hienThi: đầu thế kỷ 20
+  tu: 1901
+  den: 1925
+kichThuoc:
+  cao: 81
+  rong: 58.4
+chatLieu: Màu trên vải
+noiTrungBay: Bảo tàng Walters, Baltimore, Mỹ
+truongPhai: thai
+kyThuat:
+  - mau-nuoc-duc
+mauTuong: "#2b3540"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Thai_-_Mahajanaka_Jataka_-_Walters_2010127.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/8/87/Thai_-_Mahajanaka_Jataka_-_Walters_2010127.jpg"
+  giayPhep: Public domain
+  ghiCong: "Walters Art Museum, qua Wikimedia Commons"
+  moTa: "Nửa dưới là biển xám đầy vảy sóng, có thuyền đắm, cá đầu voi và người chới với. Một hoàng tử đội mũ vàng đang bơi, nữ thần bay tới trong quầng đỏ. Nửa trên là cung điện, đám người quỳ và chàng trai nằm trên bệ vàng."
+cauMoDau: "Biển này có voi. Bạn tìm thấy chúng chưa?"
+quanSat:
+  - hoi: "Trong biển có những con vật nào? Con nào không có thật?"
+    goiY: "Bắt đầu từ hai con to nhất, góc dưới bên phải."
+  - hoi: "Hoàng tử có mặt mấy lần trong tranh?"
+    goiY: "Tìm chiếc mũ vàng nhọn: dưới biển, rồi ở góc trên bên trái."
+chiTiet:
+  - id: hoang-tu-boi
+    ten: "Hoàng tử bơi"
+    x: 52
+    y: 63
+    phong: 5
+    loi: "Mọi người chìm cả, chỉ mình chàng còn bơi. Mặt vẫn bình thản, mũ vàng vẫn ngay ngắn trên đầu."
+  - id: nu-than-bien
+    ten: "Nữ thần biển"
+    x: 20
+    y: 54
+    phong: 4
+    loi: "Manimekhala, vị thần canh giữ biển. Quầng đỏ viền lửa cho biết đây là thần, không phải người."
+  - id: ca-dau-voi
+    ten: "Cá đầu voi"
+    x: 60
+    y: 81
+    phong: 3
+    loi: "Đầu voi, có vòi có ngà, thân lại là cá. Họa sĩ vẽ vây và vảy kỹ như thể đã gặp chúng thật."
+  - id: thuyen-dam
+    ten: "Con thuyền đắm"
+    x: 28
+    y: 73
+    phong: 4
+    loi: "Buồm rách, khoang thuyền nghiêng hẳn. Ngay bên dưới, một con cá khổng lồ đã ngậm lấy một người."
+  - id: nam-tren-be
+    ten: "Nằm trên bệ vàng"
+    x: 38
+    y: 20
+    phong: 3.5
+    loi: "Cũng là chàng, nhưng ở đoạn sau. Chàng ngủ trên phiến đá thì con ngựa của triều đình tìm tới, và chàng được tôn làm vua."
+chiTietTrangChinh: nu-than-bien
+cauChuyen:
+  - loai: giai-thoai
+    chu: "Cha của Mahajanaka bị chính em trai giết và cướp ngôi. Lớn lên, chàng đi thuyền ra xứ xa buôn bán, mong đủ tiền lập đội quân giành lại nước."
+    nguon: [igunma]
+  - loai: giai-thoai
+    chu: "Thuyền đắm giữa đường. Chàng trôi trên biển bảy ngày mà không bỏ cuộc. Nữ thần Manimekhala cảm phục, bế chàng về tận xứ sở của cha."
+    nguon: [igunma, tims]
+  - loai: giai-thoai
+    chu: "Đúng lúc ấy người chú qua đời. Triều đình thả cỗ xe ngựa đi tìm vua mới, và ngựa dừng lại trước chàng trai đang ngủ."
+    nguon: [tims]
+yNghia:
+  - loai: dien-giai
+    chu: "Chuyện này nói về lòng kiên trì. Giữa biển không thấy bờ, chàng vẫn bơi. Theo bà Jana Igunma ở Thư viện Anh, chàng sống sót nhờ sức mạnh của ý chí ấy."
+    nguon: [igunma]
+  - loai: dien-giai
+    chu: "Một bức tranh mà có nhiều lúc khác nhau. Họa sĩ Thái hay xếp các cảnh vào chung một khung, để núi, cây và mái nhà ngăn chúng ra. Mắt ta đi tới đâu, truyện kể tới đó."
+    nguon: [silpakorn, naresuan]
+kyThuatTrongTranh:
+  mau-nuoc-duc: "Nhìn mặt biển. Từng lớp sóng được vẽ lại như vảy cá, nét trắng mảnh chồng lên màu xám đục."
+kyThuatGanDung:
+  - tempera
+  - vang-la
+cauHoiNhanh:
+  hoi: "Nhờ đâu Mahajanaka thoát chết giữa biển?"
+  dung: "Chàng kiên trì bơi, rồi được nữ thần biển cứu"
+  sai:
+    - "Chàng cưỡi cá đầu voi vào bờ"
+    - "Thuyền khác tới vớt chàng"
+    - "Chàng bám được vào một hòn đảo"
+  giaiThich: "Chàng trôi bảy ngày mà không bỏ cuộc. Nữ thần Manimekhala thấy vậy nên bế chàng vào bờ."
+nguon:
+  - id: walters
+    ten: "Bảo tàng Walters: lời giới thiệu tranh, đăng trên Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:Thai_-_Mahajanaka_Jataka_-_Walters_2010127.jpg"
+  - id: igunma
+    ten: "Jana Igunma, giám tuyển Thư viện Anh: các kiếp trước của Đức Phật trong sách tranh Thái (đăng trên Scroll.in)"
+    url: "https://scroll.in/article/960776/scroll_in"
+  - id: tims
+    ten: "Tim's Thailand: Mahanipata Jataka Murals in Thai Temples"
+    url: "https://www.timsthailand.com/?p=8012"
+  - id: silpakorn
+    ten: "C. Promjan và C. Isavorapant: Time and Space in Thai Mural Paintings (tạp chí của Đại học Silpakorn, 2023)"
+    url: "https://so02.tci-thaijo.org/index.php/jfa/article/download/262633/176305"
+  - id: naresuan
+    ten: "P. Charoenkijkajorn và Y. Nakano: Oblique structure in Thai traditional mural painting (tạp chí của Đại học Naresuan, 2025)"
+    url: "https://so01.tci-thaijo.org/index.php/ajnu/article/view/270312"

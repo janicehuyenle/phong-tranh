@@ -1,0 +1,26 @@
+ten: "Vessantara tặng cỗ xe"
+tacGia: "Không rõ tác giả, Thái Lan"
+nam: "khoảng 1850–1870"
+truongPhai: thai
+truongPhaiGanDung: [rajput]
+
+viSao:
+  - "Mũ vàng rất nhọn, quanh đầu có quầng đỏ như ngọn lửa."
+  - "Cỗ xe có mái nhiều tầng, đầu mái cong vút."
+  - "Mảng màu phẳng, vàng điểm lên đồ của hoàng tộc."
+luuY: "Hoàng tử Vessantara bị đày vào rừng cùng vợ con. Có người xin cả cỗ xe, chàng cũng cho, rồi rót nước vào tay người ấy để làm chứng."
+
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_3_%28The_Gift%29_-_Walters_35266_-_A_T_Front.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/5/53/Thai_-_Vessantara_Jataka%2C_Chapter_3_%28The_Gift%29_-_Walters_35266_-_A_T_Front.jpg"
+  giayPhep: Public domain
+  ghiCong: "Walters Art Museum, qua Wikimedia Commons"
+  moTa: "Đêm xanh thẫm giữa rừng. Một cỗ xe vàng mái nhọn chở hoàng tử và vợ con. Một ông già da sáng, quấn khố trắng, vươn hai tay xin."
+
+nguon:
+  - id: walters
+    ten: "Bảo tàng Walters: lời giới thiệu tranh, đăng trên Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_3_%28The_Gift%29_-_Walters_35266_-_A_T_Front.jpg"
+  - id: lefferts
+    ten: "Leedom Lefferts: The Bun Phra Wet Painted Scrolls of Northeastern Thailand (Tạp chí Bảo tàng Walters, 2006–2007)"
+    url: "https://www.buddha-images.com/bunphrawet.pdf"
