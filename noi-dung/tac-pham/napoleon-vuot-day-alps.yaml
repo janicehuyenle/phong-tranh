@@ -79,13 +79,16 @@ cauChuyen:
       - wiki-fr
 yNghia:
   - loai: dien-giai
-    chu: Đây là tranh tuyên truyền. Nó không kể chuyện đã xảy ra mà vẽ hình ảnh Napoléon muốn người ta nhớ.
+    chu: "Đây là tranh tuyên truyền. Bảo tàng Louvre viết rằng bức tranh đưa Bonaparte vào huyền
+      thoại, và in hình ảnh ông vào trí nhớ mọi người. Nó phục vụ một chiến lược chính trị rất
+      khéo."
     nguon:
-      - wiki
+      - louvre
   - loai: dien-giai
-    chu: Đặt tên mình cạnh Hannibal và Charlemagne, ông tự xếp vào hàng những người chinh phục lớn.
+    chu: "Ngoài đời không ai khắc những cái tên ấy lên đá, David tự nghĩ ra. Đặt Bonaparte cạnh
+      Hannibal và Charlemagne, ông xếp Napoléon vào hàng những người chinh phục lớn."
     nguon:
-      - wiki
+      - thuy-si
       - wiki-fr
 kyThuatTrongTranh:
   men-son-dau: David phủ hai, ba lớp sơn mỏng trên nền trắng, lớp cuối thì vuốt cho nhẵn. Nhìn mông ngựa và áo
@@ -108,3 +111,9 @@ nguon:
   - id: wiki-fr
     ten: "Wikipedia tiếng Pháp: Bonaparte franchissant le Grand-Saint-Bernard"
     url: https://fr.wikipedia.org/wiki/Bonaparte_franchissant_le_Grand-Saint-Bernard
+  - id: louvre
+    ten: "Bảo tàng Louvre: Un chef charismatique (triển lãm Jacques-Louis David, 2025–2026)"
+    url: https://www.louvre.fr/expositions-et-evenements/expositions/jacques-louis-david/oeuvres-en-lumiere/un-chef-charismatique
+  - id: thuy-si
+    ten: "Bảo tàng Quốc gia Thụy Sĩ: Barbara Basting, Napoleon and his memorable alpine crossing"
+    url: https://blog.nationalmuseum.ch/en/2026/09/napoleon-and-his-memorable-alpine-crossing/

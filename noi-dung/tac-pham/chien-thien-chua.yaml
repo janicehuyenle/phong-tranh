@@ -79,10 +79,11 @@ yNghia:
     nguon:
       - da-minh
   - loai: dien-giai
-    chu: Các chuyên gia chưa đồng ý với nhau. Có người bảo đây chỉ là bài vẽ một con cừu thật. Người của bảo tàng
-      Prado thì cho rằng một người Tây Ban Nha thời ấy khó mà nhìn nó không nghĩ tới Chúa.
+    chu: "Tranh không có vầng hào quang hay dòng chữ nào, nên các chuyên gia còn bàn cãi. Nay tên
+      “Con cừu nhỏ” (Borreguillo) được chuộng hơn, vì không gắn với tôn giáo. Nhưng theo bảo tàng
+      Louvre, người thế kỷ 17 thấy con cừu bị trói là hiểu ngay đó là Chúa."
     nguon:
-      - wiki-es
+      - louvre
 kyThuatTrongTranh:
   tenebrism: Nền đen đặc, một luồng sáng gắt rọi vào con cừu. Mọi thứ thừa bị bóng tối nuốt mất, nên bạn không
     còn chỗ nào khác để nhìn.
@@ -108,3 +109,6 @@ nguon:
   - id: da-minh
     ten: "Dòng Đa Minh ở Scotland: Zurbarán’s Agnus Dei at the Prado"
     url: https://scotland.op.org/zurbarans-agnus-dei-at-the-prado/
+  - id: louvre
+    ten: "Bảo tàng Louvre: Little Sheep (triển lãm Zurbarán, 2026–2027)"
+    url: https://www.louvre.fr/en/what-s-on/exhibitions/zurbaran/selected-artworks/little-sheep

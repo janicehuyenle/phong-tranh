@@ -85,20 +85,23 @@ cauChuyen:
       - wiki-fr
 yNghia:
   - loai: dien-giai
-    chu: Trang tháng Giêng trước đó vẽ công tước mở tiệc linh đình. Lật sang tháng Hai là nông dân trong tuyết.
-      Hai trang đứng cạnh nhau thành hai thế giới.
+    chu: "Trang tháng Giêng trước đó vẽ công tước mở tiệc bên lò sưởi. Lật sang tháng Hai là nông
+      dân trong tuyết. Nhà nghiên cứu Jonathan Alexander viết rằng phải xem hai trang cạnh nhau mới
+      hiểu: người làm ra của cải thì chịu rét, người hưởng thì ấm."
     nguon:
+      - alexander
+  - loai: dien-giai
+    chu: "Đây thường được gọi là phong cảnh tuyết đầu tiên trong hội họa châu Âu. Người ta hay dẫn ý
+      này theo nhà sử học nghệ thuật Panofsky."
+    nguon:
+      - bach-khoa
       - wiki-fr
   - loai: dien-giai
-    chu: Nhà sử học nghệ thuật Panofsky gọi đây là phong cảnh tuyết đầu tiên trong lịch sử hội họa. Vài cuốn sách
-      cùng thời cũng có cảnh mùa đông, nhưng không bức nào công phu bằng.
+    chu: "Nông dân ở đây trông thật, nhưng là qua mắt nhà quý tộc. Alexander cho rằng họa sĩ cố ý vẽ
+      họ hở hang để họ trông quê kệch, thô lỗ. Ông thấy trong đó cái nhìn coi thường, pha chút sợ
+      hãi."
     nguon:
-      - wiki-fr
-  - loai: dien-giai
-    chu: Nông dân ở đây trông thật, nhưng là qua mắt nhà quý tộc. Có nhà nghiên cứu cho rằng họ bị vẽ thô kệch một
-      cách cố ý.
-    nguon:
-      - wiki-fr
+      - alexander
 kyThuatTrongTranh:
   mau-nuoc-duc: Màu dày, kín, vẽ trên da bê mỏng. Màu xanh ở vòm làm từ đá lapis lazuli rất đắt. Trang giấy chỉ
     cao 29 cm mà đếm được từng tổ ong.
@@ -125,3 +128,9 @@ nguon:
   - id: limbourg
     ten: "Wikipedia: Limbourg brothers"
     url: https://en.wikipedia.org/wiki/Limbourg_brothers
+  - id: alexander
+    ten: "Jonathan Alexander: Labeur and Paresse, tạp chí The Art Bulletin, 1990 (đọc qua bản đăng của Đại học Oneonta)"
+    url: https://www.jstor.org/stable/3045750
+  - id: bach-khoa
+    ten: "Encyclopedia.com: The Limbourg Brothers"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/limbourg-brothers

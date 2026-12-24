@@ -76,19 +76,19 @@ cauChuyen:
       - vrubel
 yNghia:
   - loai: dien-giai
-    chu: Vrubel nói con quỷ của ông không hẳn là ác. Đó là một linh hồn đau khổ và buồn bã, nhưng vẫn mạnh và uy
-      nghi.
+    chu: "Vrubel nói con quỷ của ông không hẳn là ác. Cha ông kể lại trong một lá thư: đó là một
+      linh hồn đau khổ, bị tổn thương, nhưng vẫn mạnh mẽ và cao quý."
     nguon:
-      - wiki
-      - wiki-ru
+      - taroutina
   - loai: dien-giai
-    chu: Khung tranh như ép xuống đầu con quỷ. Nó to lớn mà không có chỗ để đứng lên.
+    chu: "Thân hình con quỷ to tới mức như muốn tràn ra khỏi khung tranh. Vậy mà nó ngồi bó gối như
+      một đứa trẻ, mắt nhìn đi nơi khác, khép mình lại."
     nguon:
-      - wiki
+      - vestnik
   - loai: dien-giai
-    chu: "Cũng có người coi đây là tâm hồn con người: nhiều khát khao, nhiều nghi ngờ, và bị nhốt lại."
+    chu: "Nhiều người viết về Vrubel sau này coi con quỷ là hình bóng của chính ông."
     nguon:
-      - wiki-ru
+      - taroutina
 kyThuatTrongTranh:
   impasto: Vrubel dùng dao vẽ đặt từng mảng sơn phẳng cạnh nhau. Các mảng có cạnh sắc như pha lê, nên nhiều
     người thấy tranh giống kính màu nhà thờ.
@@ -115,3 +115,9 @@ nguon:
   - id: wiki-ru
     ten: "Wikipedia tiếng Nga: Демон сидящий"
     url: https://ru.wikipedia.org/wiki/Демон_сидящий
+  - id: taroutina
+    ten: "Maria Taroutina: From Angels to Demons, trong sách Modernism and the Spiritual in Russian Art, Open Book Publishers, 2017 (PDF)"
+    url: https://books.openbookpublishers.com/10.11647/obp.0115.pdf
+  - id: vestnik
+    ten: "Tạp chí Vestnik: Dueling Demons, Mikhail Vrubel’s Demon Seated and Demon Downcast, 2012"
+    url: https://museumstudiesabroad.org/dueling-demons-mikhail-vrubels-demon-seated-and-demon-downcast/

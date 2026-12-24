@@ -80,15 +80,16 @@ cauChuyen:
       - wiki
 yNghia:
   - loai: dien-giai
-    chu: Kiểu ngồi, chiếc mũ, cây quạt đều là của một bức chân dung sang trọng. Matisse giữ cái khung quen ấy, rồi
-      thay hết màu bên trong.
+    chu: "Nhà sử học nghệ thuật T.J. Clark đặt bức này cạnh Người đàn bà áo xanh của Cézanne. Người
+      phụ nữ của Cézanne ngồi cứng đờ, mắt nhìn xuống. Ở đây như thể bà ấy bỗng cựa mình, quay ra
+      nhìn bạn, và màu xanh bùng lên thành lửa."
     nguon:
-      - wiki
+      - clark
   - loai: dien-giai
-    chu: Màu ở đây không tả da, tả vải. Matisse và bạn ông là Derain muốn coi màu như một thứ vật liệu, giống gỗ
-      hay đá.
+    chu: "Màu ở đây không tả da, tả vải. Theo Maria Castro, giám tuyển từng làm việc ở bảo tàng
+      SFMOMA, Matisse tách hẳn màu khỏi cái mắt nhìn thấy. Ông dùng màu để giữ lại một cảm giác."
     nguon:
-      - wiki
+      - castro
 kyThuatTrongTranh:
   but-phap-tu-do: Nét cọ to, nhanh, mỗi chỗ một kiểu. Nhiều người thời ấy tưởng tranh chưa vẽ xong.
 kyThuatGanDung:
@@ -113,3 +114,9 @@ nguon:
   - id: fauvism
     ten: "Wikipedia: Fauvism"
     url: https://en.wikipedia.org/wiki/Fauvism
+  - id: clark
+    ten: "London Review of Books: T.J. Clark, Madame Matisse’s Hat, 2008"
+    url: https://www.lrb.co.uk/the-paper/v30/n16/t.j.-clark/madame-matisse-s-hat
+  - id: castro
+    ten: "SFMOMA: Matisse’s Femme au chapeau: From Scandal to Icon"
+    url: https://www.sfmoma.org/read/matisses-femme-au-chapeau-from-scandal-to-icon/

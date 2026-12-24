@@ -80,10 +80,11 @@ cauChuyen:
       - wiki
 yNghia:
   - loai: dien-giai
-    chu: Thành phố đông người mà vẫn cô đơn. Hai người chung một băng ghế, không ai nhìn ai.
+    chu: "Quán đông vui mà người vẫn cô đơn. Hai người chung một băng ghế, không ai nhìn ai.
+      Polyxeni Potter, viết cho một tạp chí y khoa Mỹ, thấy khuỷu tay người đàn ông như bức tường
+      chắn giữa hai người."
     nguon:
-      - wiki
-      - ellen
+      - potter
   - loai: dien-giai
     chu: Mấy chiếc bàn trống chắn giữa bạn và họ. Bạn ngồi đủ gần để thấy, nhưng không đủ gần để hỏi thăm.
     nguon:
@@ -113,9 +114,9 @@ nguon:
   - id: bai-viet
     ten: "TheHistoryOfArt.org: Absinthe (dẫn theo Bảo tàng Orsay)"
     url: https://www.thehistoryofart.org/edgar-degas/absinthe/
-  - id: ellen
-    ten: "Wikipedia: Ellen Andrée"
-    url: https://en.wikipedia.org/wiki/Ellen_Andrée
   - id: desboutin
     ten: "Wikipedia: Marcellin Desboutin"
     url: https://en.wikipedia.org/wiki/Marcellin_Desboutin
+  - id: potter
+    ten: "Tạp chí Emerging Infectious Diseases (CDC Mỹ): Polyxeni Potter, Alone Together Then and Now"
+    url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2866421/

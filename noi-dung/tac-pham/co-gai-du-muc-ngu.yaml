@@ -76,15 +76,18 @@ cauChuyen:
       - artstory
 yNghia:
   - loai: dien-giai
-    chu: Nguy hiểm và bình yên nằm chung một chỗ. Bức tranh không nói đây là chuyện thật hay là giấc mơ của cô.
+    chu: "Nguy hiểm và bình yên nằm chung một chỗ. Bức tranh không nói đây là chuyện thật hay là
+      giấc mơ. Nhà thơ Jean Cocteau từng đoán: biết đâu con sư tử và dòng sông chính là giấc mơ của
+      cô gái."
     nguon:
       - artstory
+      - moma
   - loai: dien-giai
-    chu: Rousseau thường được gọi là họa sĩ “ngây thơ” (Naïve), nghĩa là tự học, vẽ theo cách riêng. Ông được xếp
-      vào Hậu Ấn tượng vì sống cùng thời và cũng bỏ lối vẽ giống thật, chứ không vẽ giống Van Gogh hay
-      Cézanne.
+    chu: "Rousseau tự học, nên hay bị gọi là họa sĩ “ngây thơ” (Naïve). Sách của bảo tàng MoMA thì
+      nói ông biết rõ mình đang vẽ gì. Ông được xếp gần Hậu Ấn tượng vì có những cách giải quyết
+      giống Gauguin và Seurat, dù người ông ngưỡng mộ lại là các họa sĩ hàn lâm."
     nguon:
-      - rousseau
+      - moma
 kyThuatTrongTranh:
   men-son-dau: Mặt tranh nhẵn, màu chuyển êm từ trời xanh sáng sang xanh sẫm, gần như không thấy nét cọ. Vì vậy
     cảnh lạ mà lại rõ như thật.
@@ -110,3 +113,6 @@ nguon:
   - id: artstory
     ten: "The Art Story: Henri Rousseau"
     url: https://www.theartstory.org/artist/rousseau-henri/
+  - id: moma
+    ten: "MoMA: Henri Rousseau, sách triển lãm, 1985 (PDF)"
+    url: https://www.moma.org/documents/moma_catalogue_1706_300296456.pdf
