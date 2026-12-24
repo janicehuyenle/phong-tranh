@@ -107,7 +107,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
-4. Đợt 13: đã soạn danh sách 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, đang chờ chủ dự án duyệt (xem mục bên dưới). Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
+4. Đợt 13: đã soạn danh sách 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, chủ dự án đã duyệt cả 18 bức cùng ngày (xem mục bên dưới). Việc tiếp theo: viết bài. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -201,9 +201,9 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt. Phú Xuân sơn cư (3000 × 880, thấp) và Cầu thang vàng (quét từ sách in, phóng to thấy hạt mực) cũng vậy.
 
-## Danh sách đợt 13, CHỜ DUYỆT
+## Danh sách đợt 13, ĐÃ DUYỆT
 
-Soạn ngày 24/12/2026. Chủ dự án muốn thêm tranh Úc, tranh nổi tiếng, nguồn vững; không có tranh Ấn Độ. Không trùng bức nào đã có, đều thuộc trường phái đã có. Chưa viết bài nào.
+Soạn ngày 24/12/2026. Chủ dự án muốn thêm tranh Úc, tranh nổi tiếng, nguồn vững; không có tranh Ấn Độ. Không trùng bức nào đã có, đều thuộc trường phái đã có. Chủ dự án duyệt cả 18 bức cùng ngày. Chưa viết bài nào.
 
 ### 10 bài học
 
