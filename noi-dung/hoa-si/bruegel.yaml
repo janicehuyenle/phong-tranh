@@ -3,14 +3,16 @@ namChu: "khoảng 1525 – 1569"
 tieuSu:
   - loai: du-kien
     chu: "Họa sĩ vùng Nam Hà Lan, nay là Bỉ. Ông nổi tiếng với phong cảnh và cảnh nông dân, đầy chi tiết nhỏ có chuyện để kể."
-    nguon: [wiki, national-gallery]
+    nguon:
+      - national-gallery
   - loai: du-kien
-    chu: "Ông từng đi Ý, rồi về Antwerp vẽ mẫu cho tranh in. Hầu hết tranh nổi tiếng của ông ra đời trong khoảng mười năm cuối đời."
-    nguon: [wiki]
+    chu: "Ông từng đi Ý, rồi về Antwerp vẽ mẫu cho tranh in. Năm 1563 ông dọn tới Brussels. Hầu hết tranh nổi tiếng của ông ra đời trong sáu năm cuối đời ở đó."
+    nguon:
+      - encyclopedia
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Pieter Bruegel the Elder"
-    url: "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
   - id: national-gallery
     ten: "National Gallery, London: Pieter Bruegel the Elder"
     url: "https://www.nationalgallery.org.uk/artists/pieter-bruegel-the-elder"
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Pieter Bruegel the Elder"
+    url: "https://www.encyclopedia.com/people/history/historians-miscellaneous-biographies/pieter-elder-bruegel"

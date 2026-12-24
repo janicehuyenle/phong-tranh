@@ -68,23 +68,33 @@ chiTietTrangChinh: me-be-con
 cauChuyen:
   - loai: du-kien
     chu: "Tranh đọc từ trái sang phải như truyện. Đôi vợ chồng tới rừng, rồi có con và dựng được nhà. Ở tấm cuối, một người tìm thấy nấm mộ, còn phía xa một thành phố đang mọc lên."
-    nguon: [ngv-trang]
+    nguon:
+      - ngv-trang
   - loai: du-kien
-    chu: "McCubbin vẽ ngoài trời gần nhà ở Mount Macedon. Tranh cao hơn hai mét, nên ông đào rãnh để hạ tấm vải xuống. Vợ ông, bà Annie, ngồi làm mẫu."
-    nguon: [wiki]
+    chu: "McCubbin vẽ ngoài trời, ngay khu rừng gần nhà ở Mount Macedon. Tranh cao hơn hai mét, nên ông đào rãnh hạ tấm vải xuống để với tới phần trên. Vợ ông, bà Annie, ngồi làm mẫu."
+    nguon:
+      - butler
+      - vhd
   - loai: du-kien
-    chu: "Lần đầu trưng bày, tranh không ai mua. Một người bạn khuyên thêm thành phố vào tấm bên phải. Ông làm theo, và năm sau bảo tàng NGV mua."
-    nguon: [wiki]
+    chu: "Năm 1904, tranh trưng bày mà không bán được. Bạn ông, họa sĩ Walter Withers, khuyên nên tôn vinh thành phố Melbourne hơn. Ông vẽ lại tấm bên phải, và năm 1906 bảo tàng NGV mua."
+    nguon:
+      - butler
+      - vhd
 yNghia:
   - loai: dien-giai
     chu: "Ba tấm ghép là kiểu tranh thờ trong nhà thờ. Theo bảo tàng NGV, McCubbin mượn kiểu ấy để người khai hoang bình thường cũng được kính trọng như thánh."
-    nguon: [ngv-trang, ngv]
+    nguon:
+      - ngv-trang
+      - ngv
   - loai: dien-giai
     chu: "Tranh ra đời vài năm sau khi các vùng của Úc hợp thành một nước, năm 1901. Thành phố phía xa cho thấy công sức của người đi trước đã thành hình."
-    nguon: [ngv, ngv-trang]
+    nguon:
+      - ngv
+      - ngv-trang
   - loai: dien-giai
     chu: "Không ai chắc người dưới mộ là ai, cũng không chắc người quỳ là chồng, là con, hay một người lạ. Chính chỗ bỏ ngỏ này làm người ta nhớ tranh."
-    nguon: [ngv-trang]
+    nguon:
+      - ngv-trang
 kyThuatTrongTranh:
   phoi-canh-khong-khi: "Ở tấm bên phải, cây gần thì nâu sẫm, còn thành phố chỉ là những vệt hồng và xanh nhạt. Độ nhạt ấy đẩy nó ra rất xa."
 kyThuatGanDung:
@@ -106,6 +116,9 @@ nguon:
   - id: ngv
     ten: "NGV, Melbourne: The pioneer (trang bộ sưu tập)"
     url: "https://www.ngv.vic.gov.au/explore/collection/work/5990"
-  - id: wiki
-    ten: "Wikipedia: The Pioneer (painting)"
-    url: "https://en.wikipedia.org/wiki/The_Pioneer_(painting)"
+  - id: butler
+    ten: "Rex Butler, Memo Review: Spray Painting The Pioneer (2023)"
+    url: "https://www.memoreview.net/reviews/spraypainting-the-pioneer-by-rex-butler"
+  - id: vhd
+    ten: "Hội đồng Di sản bang Victoria: Fontainebleau, nhà của McCubbin ở Mount Macedon"
+    url: "https://vhd.heritagecouncil.vic.gov.au/places/5621"

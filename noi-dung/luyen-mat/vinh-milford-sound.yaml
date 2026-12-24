@@ -2,12 +2,13 @@ ten: "Vịnh Milford Sound"
 tacGia: "Eugene von Guérard"
 nam: "1877–1879"
 truongPhai: lang-man
-truongPhaiGanDung: [hien-thuc]
+truongPhaiGanDung:
+  - hien-thuc
 viSao:
   - "Núi dựng đứng, choán hết khung hình. Con người gần như không có chỗ."
   - "Trời hoàng hôn tím hồng và mặt nước lặng tạo không khí trang nghiêm."
   - "Từng viên sỏi, từng khóm cây đều vẽ tỉ mỉ, kiểu trường Düsseldorf ở Đức."
-luuY: "Đây là cảnh ở New Zealand. Cũng tả thiên nhiên rất kỹ, nhưng tranh Hiện thực thì không dựng cảnh cho hùng vĩ đến choáng ngợp như thế."
+luuY: "Đây là cảnh ở New Zealand. Ông ký họa tại chỗ tháng 1 năm 1876, rồi về Úc vẽ lại thành tranh lớn. Cũng tả thiên nhiên rất kỹ, nhưng tranh Hiện thực thì không dựng cảnh cho hùng vĩ đến choáng ngợp như thế."
 anh:
   nguon: "https://commons.wikimedia.org/wiki/File:Eugene_von_Guerard_-_Milford_Sound.jpg"
   tai: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Eugene_von_Guerard_-_Milford_Sound.jpg/3840px-Eugene_von_Guerard_-_Milford_Sound.jpg"
@@ -18,6 +19,9 @@ nguon:
   - id: ngv
     ten: "Bảo tàng Quốc gia Victoria (NGV): bài nghiên cứu về ba tác phẩm của von Guérard"
     url: "https://www.ngv.vic.gov.au/essay/a-brush-with-fidelity-three-works-by-eugene-von-guerard/"
-  - id: wiki
-    ten: "Wikipedia: Eugene von Guerard"
-    url: "https://en.wikipedia.org/wiki/Eugene_von_Guerard"
+  - id: ngv-nen
+    ten: "NGV, Melbourne: The Artist Eugene von Guérard (tài liệu cho trường học)"
+    url: "https://www.ngv.vic.gov.au/school_resource/eugene-von-guerard/background/"
+  - id: artists-footsteps
+    ten: "Artist's Footsteps: Eugene von Guérard, Milford Sound"
+    url: "https://www.artistsfootsteps.com/html/vonGuerard_MilfordSound.htm"

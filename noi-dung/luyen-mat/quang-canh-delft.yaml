@@ -2,12 +2,14 @@ ten: "Quang cảnh Delft"
 tacGia: "Johannes Vermeer"
 nam: "khoảng 1660–1661"
 truongPhai: ha-lan
-truongPhaiGanDung: [hien-thuc, baroque]
+truongPhaiGanDung:
+  - hien-thuc
+  - baroque
 viSao:
   - "Trời chiếm hơn nửa tranh, đường chân trời thấp: rất Hà Lan."
   - "Một thành phố bình thường, không thần thoại, không Kinh Thánh."
   - "Ánh sáng tả tinh tế: phía trước nằm trong bóng mây, phía sau rực nắng."
-luuY: "Đây là quê của Vermeer. Tháp nhà thờ được nắng rọi là Nhà thờ Mới. Vermeer dời nó về gần giữa tranh cho nổi bật hơn ngoài đời."
+luuY: "Đây là quê của Vermeer. Tháp được nắng rọi là Nhà thờ Mới. So với tòa nhà thật, ông vẽ tháp hơi rộng và thấp hơn."
 anh:
   nguon: "https://commons.wikimedia.org/wiki/File:Vermeer-view-of-delft.jpg"
   tai: "https://upload.wikimedia.org/wikipedia/commons/a/a2/Vermeer-view-of-delft.jpg"
@@ -18,6 +20,6 @@ nguon:
   - id: essential-vermeer
     ten: "Essential Vermeer: View of Delft"
     url: "https://www.essentialvermeer.com/catalogue/view_of_delft.html"
-  - id: wiki
-    ten: "Wikipedia: View of Delft"
-    url: "https://en.wikipedia.org/wiki/View_of_Delft"
+  - id: wheelock-kaldenbach
+    ten: "Arthur Wheelock và Kees Kaldenbach, Artibus et Historiae (1982): Vermeer’s View of Delft"
+    url: "https://kalden.home.xs4all.nl/verm/artibus-hist1982.htm"

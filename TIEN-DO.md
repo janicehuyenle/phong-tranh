@@ -109,6 +109,12 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
 4. Đợt 13: đã viết xong ngày 24/12/2026. Việc tiếp theo: chủ dự án thử, đồng ý thì đưa lên mạng; sau đó soạn danh sách đợt 14 cho duyệt. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
+5. Thay Wikipedia ở nội dung cũ (chủ dự án muốn giảm mọi phần, 24/12/2026). Đợt 13 đã xong. Đếm ngày 24/12/2026, ở đợt 1–12:
+   - Bài học: 102 trong 130 bài còn dùng Wikipedia, 227 đoạn chỉ có Wikipedia hoặc nguồn yếu tương đương.
+   - Họa sĩ: 90 trong 114 mục còn dùng, 76 mục chỉ có nguồn loại này.
+   - Tranh luyện mắt: 143 trong 164 bức còn dùng, 64 bức chỉ có nguồn loại này.
+   - Trường phái 29/31, kỹ thuật 23/23, so sánh 28/30 còn dùng.
+   - Cách làm: mỗi lượt khoảng 10 bài cùng họa sĩ của các bài đó, theo thứ tự lộ trình. Chỉ ghi nguồn đã mở đọc; nguồn mới không xác nhận thì viết lại hoặc bỏ câu.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -286,18 +292,22 @@ Ghi chú sau khi viết:
 
 Viết xong ngày 24/12/2026, không đổi bức nào. Thêm họa sĩ Tom Roberts, Arthur Streeton, Frederick McCubbin, Eugene von Guérard, Bruegel Cha, Paul Klee và họa sĩ vô danh `hoa-si-cung-dinh-joseon`. Bốn bài của Úc xếp xen với các bài khác trong lộ trình. Những điều cần nhớ:
 
-- **Nguồn diễn giải còn yếu**, nếu tìm được nguồn tốt hơn thì thay:
-  - Cỗ máy hót líu lo: dựa vào trang The History of Art của Tom Gurney (tóm lại MoMA và các nhà nghiên cứu) và Wikipedia. Đoạn về Arthur Danto chỉ có Wikipedia. Trang MoMA và Smarthistory không đọc tự động được. Wikipedia ghi tranh bị gọi là "suy đồi" năm 1933; bài theo mốc 1937 của Tom Gurney.
-  - Bão trên biển Galilee: ý hai nửa sáng tối và ý lòng tin dựa vào The Art Inspector, không phải bảo tàng.
-  - Mùa hè vàng: đoạn diễn giải dựa vào bài của David Hansen trên Times Literary Supplement.
+- **Đã thay hết Wikipedia** ở đợt 13 (24/12/2026, theo ý chủ dự án), cùng The History of Art và The Art Inspector. Ý nào nguồn mới không xác nhận thì đã bỏ hoặc viết lại:
+  - Cỗ máy hót líu lo, Paul Klee: ba cuốn sách của MoMA (1941, 1979, 1999), bản PDF ở moma.org đọc được. Đã bỏ Arthur Danto và chuyện tranh bị gọi là "suy đồi" (trang hồ sơ tranh của MoMA không đọc được).
+  - Bão trên biển Galilee: Michael Zell, trên trang in tranh của Bảo tàng Gardner. Zell chỉ nói gương mặt "quen", giống tranh tự họa, nên bài không còn khẳng định đó chính là Rembrandt.
+  - Mùa hè vàng: hồi ký của chính Streeton trên báo Argus năm 1934, thay chuyện con dao. Streeton nhớ là vẽ hè 1887–1888; bài giữ 1889 theo chữ ký trên tranh.
+  - Người khai hoang: Rex Butler (Memo Review) và Hội đồng Di sản bang Victoria. Không ghi giá mua vì các nguồn lệch nhau.
+  - Căn phòng ngủ: thư của Van Gogh (bản WebExhibits) và Martin Bailey trên The Art Newspaper.
+  - Von Guérard: bỏ ý "trồng lại rừng theo tranh", chưa thấy nguồn hơn Wikipedia.
+- Nguồn đợt 13 còn yếu hơn bảo tàng: câu chuyện Kinh Thánh (Đại học Biola), tiểu sử Bruegel (Encyclopedia.com), Milford Sound (Artist's Footsteps), Người đàn bà che ô (Web Gallery of Art).
 - Mùa hè vàng: trong một kết quả tìm kiếm có nói về sau Streeton ghi "vẽ ở Box Hill, 1888", nhưng trang đó không mở được. Trên tranh ký Eaglemont 1889 nên giữ 1889.
 - Kosciusko: hai trang của NGV lệch nhau về ngày lên núi (11 hay 19/11/1862) và số ngày người đi lạc, nên bài chỉ ghi tháng. Không ghi kích thước.
 - Bình phong năm ngọn núi: trang ảnh không ghi năm, nơi giữ, kích thước. Bài nói rõ điều này. Nguồn là Viện Nghiên cứu Hàn Quốc học và Yonhap, tiếng Hàn.
 - Căn phòng ngủ: các ý về màu phai và tường xiên là của Bảo tàng Van Gogh, nói về bản đầu ở Amsterdam. Trang của Chicago không đọc được.
 - Mùa gặt: đoạn "cảm giác chung" lấy từ lời bảo tàng Vienna nói về Thợ săn trong tuyết, cùng bộ; bài ghi rõ như vậy.
-- Ông bà Andrews: chưa có trang bảo tàng nào gọi thẳng là Rococo. Wikipedia nói ông học Rococo từ Gravelot. `truongPhaiGanDung` có Hà Lan, Lãng mạn, Tân cổ điển và Hiện thực để không ra làm đáp án sai.
-- Vịnh Milford Sound: trang Art Gallery of NSW lần này không đọc lại được; dùng bài nghiên cứu của NGV và Wikipedia, cả hai nói về họa sĩ nhiều hơn về bức này.
-- Người đàn bà che ô, Quang cảnh Delft: trang NGA Washington và Mauritshuis không đọc được; dùng National Gallery London, Essential Vermeer và Wikipedia.
+- Ông bà Andrews: Judy Egerton (National Gallery) gọi chiếc ghế là kiểu Rococo, có lẽ phỏng theo Gravelot, thầy của Gainsborough. `truongPhaiGanDung` có Hà Lan, Lãng mạn, Tân cổ điển và Hiện thực để không ra làm đáp án sai.
+- Vịnh Milford Sound: trang Art Gallery of NSW không đọc được; dùng NGV và Artist's Footsteps.
+- Người đàn bà che ô, Quang cảnh Delft: trang NGA Washington và Mauritshuis không đọc được; dùng National Gallery London, Web Gallery of Art, Essential Vermeer và bài của Wheelock và Kaldenbach (1982).
 - Ảnh đã cắt viền, tải lại từ đầu thì phải cắt lại (% ảnh gốc: trái, trên, phải, dưới): `nhin-tu-dinh-kosciusko` 0,7 – 2,6 – 99,1 – 98,3; `vinh-milford-sound` 0,3 – 1 – 99,8 – 99,3; `co-may-hot-liu-lo` 0 – 0 – 100 – 98,4 (bỏ dòng chữ của một trang web dính ở mép dưới); `bao-duoi-nui-phu-si` 1,9 – 3,1 – 96 – 97,2.
 
 ## Thay đổi so với danh sách tranh Thái Lan đợt 12 đã duyệt

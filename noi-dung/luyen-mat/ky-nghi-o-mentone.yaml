@@ -2,7 +2,9 @@ ten: "Kỳ nghỉ ở Mentone"
 tacGia: "Charles Conder"
 nam: "1888"
 truongPhai: an-tuong
-truongPhaiGanDung: [hien-thuc, hau-an-tuong]
+truongPhaiGanDung:
+  - hien-thuc
+  - hau-an-tuong
 viSao:
   - "Cát trắng lóa, bóng đổ ngắn và gọn: nắng gắt giữa trưa là nhân vật chính."
   - "Cảnh đi chơi biển thường ngày, không có câu chuyện lớn nào."
@@ -18,6 +20,6 @@ nguon:
   - id: agsa
     ten: "Bảo tàng Nghệ thuật Nam Úc: A holiday at Mentone"
     url: "https://www.agsa.sa.gov.au/collection-publications/collection/works/a-holiday-at-mentone/23882/"
-  - id: wiki
-    ten: "Wikipedia: A holiday at Mentone"
-    url: "https://en.wikipedia.org/wiki/A_holiday_at_Mentone"
+  - id: ngv-she-oak
+    ten: "NGV, Melbourne: She-Oak and Sunlight, Australian Impressionism"
+    url: "https://www.ngv.vic.gov.au/exhibition/she-oak-and-sunlight/"

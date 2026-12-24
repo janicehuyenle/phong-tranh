@@ -2,12 +2,16 @@ ten: "Ông bà Andrews"
 tacGia: "Thomas Gainsborough"
 nam: "khoảng 1750"
 truongPhai: rococo
-truongPhaiGanDung: [ha-lan, lang-man, tan-co-dien, hien-thuc]
+truongPhaiGanDung:
+  - ha-lan
+  - lang-man
+  - tan-co-dien
+  - hien-thuc
 viSao:
   - "Váy lụa xanh nhạt óng ánh, xòe rộng như một đóa hoa."
   - "Dáng ngồi, dáng đứng điệu đà, thảnh thơi giữa vườn."
   - "Ghế sắt uốn cong kiểu cách, đúng gu trang trí thế kỷ 18."
-luuY: "Gainsborough học phong cách Rococo từ một họa sĩ Pháp ở London, nhưng cũng mê phong cảnh Hà Lan. Vì thế nửa phải tranh trông rất Hà Lan. Cánh đồng ấy phần lớn là đất của ông Andrews."
+luuY: "Chiếc ghế uốn lượn là dấu Rococo rõ nhất. Có lẽ Gainsborough tự nghĩ ra nó, theo các mẫu Rococo của thầy ông là Gravelot. Nửa phải lại là phong cảnh đồng quê tả khá thật, nên dễ nhầm."
 anh:
   nguon: "https://commons.wikimedia.org/wiki/File:Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg"
   tai: "https://upload.wikimedia.org/wikipedia/commons/5/52/Thomas_Gainsborough_-_Mr_and_Mrs_Andrews.jpg"
@@ -21,6 +25,9 @@ nguon:
   - id: ng-rococo
     ten: "National Gallery, London: từ điển thuật ngữ, Rococo"
     url: "https://www.nationalgallery.org.uk/paintings/glossary/rococo"
-  - id: wiki
-    ten: "Wikipedia: Mr and Mrs Andrews"
-    url: "https://en.wikipedia.org/wiki/Mr_and_Mrs_Andrews"
+  - id: ng-day-hoc
+    ten: "National Gallery, London: tài liệu dạy học về Mr and Mrs Andrews (PDF)"
+    url: "https://www.nationalgallery.org.uk/upload/pdf/notes_gainsborough-mr-and-mrs-andrews.pdf"
+  - id: ng-egerton
+    ten: "National Gallery, London: Judy Egerton, mục Mr and Mrs Andrews (2000)"
+    url: "https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/mr-and-mrs-andrews"

@@ -33,7 +33,7 @@ chiTiet:
     x: 49.3
     y: 73.5
     phong: 7
-    loi: "Đây là chính Rembrandt. Ông tự vẽ mình vào thuyền, một tay giữ mũ."
+    loi: "Một tay giữ mũ, một tay nắm dây. Khuôn mặt này rất giống các bức tự họa của Rembrandt."
   - id: chua-jesus
     ten: "Chúa Jesus"
     x: 65
@@ -61,24 +61,32 @@ chiTiet:
 chiTietTrangChinh: cot-buom
 cauChuyen:
   - loai: du-kien
-    chu: "Kinh Thánh kể: Chúa Jesus đang ngủ trên thuyền thì bão nổi. Các môn đồ sợ quá, đánh thức ngài. Ngài bảo gió và biển hãy lặng, thế là lặng."
-    nguon: [art-inspector, wiki]
-  - loai: du-kien
-    chu: "Theo chuyện thì thuyền có 13 người. Trong tranh có 14. Người dư ra là Rembrandt, và chỉ mình ông nhìn về phía ta."
-    nguon: [art-inspector]
+    chu: "Kinh Thánh kể: Chúa Jesus đang ngủ ở đuôi thuyền thì bão nổi. Các môn đồ sợ quá, đánh thức ngài. Ngài bảo gió và biển hãy lặng, thế là lặng."
+    nguon:
+      - biola
+  - loai: dien-giai
+    chu: "Giữa đám người hoảng loạn, chỉ một người nhìn thẳng ra ngoài tranh. Nhà nghiên cứu Michael Zell nhận xét: mặt anh quen lắm, giống Rembrandt trong các bức tự họa."
+    nguon:
+      - zell
+      - biola
   - loai: du-kien
     chu: "Rạng sáng 18 tháng 3 năm 1990, hai kẻ mặc đồ cảnh sát lừa bảo vệ mở cửa bảo tàng Gardner. Chúng lấy 13 món, trong đó bức này bị cắt khỏi khung. Vụ án tới nay chưa phá được."
-    nguon: [gardner]
+    nguon:
+      - gardner
   - loai: du-kien
     chu: "Đây là bức tranh biển duy nhất của Rembrandt mà người ta biết."
-    nguon: [vanderbilt, wiki]
+    nguon:
+      - vanderbilt
+      - biola
 yNghia:
   - loai: dien-giai
-    chu: "Tranh chia làm hai nửa: bên sáng thì người ta vật lộn với buồm, bên tối thì người ta tìm tới Chúa. Có người đọc đây là lời nhắc về lòng tin khi mọi thứ quanh mình sụp đổ."
-    nguon: [art-inspector]
+    chu: "Theo Zell, tranh kéo ta vào từng bước: trước hết là sáng tối dữ dội của trời biển, rồi tới nét sợ hãi riêng của từng môn đồ. Khi gặp ánh mắt người giữ mũ, ta thấy mình như cũng ở trên thuyền."
+    nguon:
+      - zell
   - loai: dien-giai
     chu: "National Gallery cho biết Rembrandt thời kỳ này chịu ảnh hưởng từ lối chiếu sáng kịch tính của Caravaggio, họa sĩ Ý. Ở đây ông dùng nó cho cả trời và biển."
-    nguon: [national-gallery]
+    nguon:
+      - national-gallery
 kyThuatTrongTranh:
   chiaroscuro: "Ánh sáng chỉ rọi vào mũi thuyền và ngọn sóng. Phần còn lại chìm dần vào tối. Chính chỗ sáng gắt cạnh chỗ tối làm cơn bão đáng sợ."
 kyThuatGanDung:
@@ -86,13 +94,13 @@ kyThuatGanDung:
   - impasto
   - but-phap-tu-do
 cauHoiNhanh:
-  hoi: "Rembrandt tự vẽ mình ở đâu trong tranh?"
-  dung: "Trong thuyền, tay giữ mũ, nhìn ra ngoài"
+  hoi: "Người có khuôn mặt giống Rembrandt đang làm gì?"
+  dung: "Giữ mũ, nắm dây và nhìn thẳng ra ngoài"
   sai:
-    - "Đứng trên bờ"
-    - "Đang giương buồm ở mũi thuyền"
-    - "Ông không có trong tranh"
-  giaiThich: "Ông là người thứ 14 trên thuyền, và là người duy nhất nhìn thẳng về phía ta."
+    - "Ngủ ở đuôi thuyền"
+    - "Kéo cánh buồm rách"
+    - "Gục đầu ra mạn thuyền"
+  giaiThich: "Anh là người duy nhất nhìn về phía ta. Khuôn mặt ấy rất giống các bức tự họa của Rembrandt."
 nguon:
   - id: gardner
     ten: "Bảo tàng Isabella Stewart Gardner, Boston: vụ trộm năm 1990"
@@ -103,9 +111,9 @@ nguon:
   - id: vanderbilt
     ten: "Thư viện Đại học Vanderbilt: Storm on the Sea of Galilee"
     url: "https://diglib.library.vanderbilt.edu/act-imagelink.pl?RC=57953"
-  - id: art-inspector
-    ten: "The Art Inspector: Christ in the storm on the Sea of Galilee"
-    url: "https://the-artinspector.com/post/rembrandt-christ-in-the-storm-on-the-sea-of-galilee"
-  - id: wiki
-    ten: "Wikipedia: The Storm on the Sea of Galilee"
-    url: "https://en.wikipedia.org/wiki/The_Storm_on_the_Sea_of_Galilee"
+  - id: zell
+    ten: "Bảo tàng Gardner, trích Michael Zell, Eye of the Beholder (2003), tr. 145"
+    url: "https://customprints.gardnermuseum.org/detail/461496/rembrandt-christ-in-the-storm-on-the-sea-of-galilee-1633-stolen"
+  - id: biola
+    ten: "Đại học Biola, Trung tâm Cơ đốc giáo, Văn hóa và Nghệ thuật: Be Still (2021)"
+    url: "https://ccca.biola.edu/lent/2021/lent-2021-mar-16"

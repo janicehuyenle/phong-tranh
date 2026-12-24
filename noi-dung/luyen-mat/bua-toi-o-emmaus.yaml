@@ -2,7 +2,8 @@ ten: "Bữa tối ở Emmaus"
 tacGia: "Caravaggio"
 nam: "1601"
 truongPhai: baroque
-truongPhaiGanDung: [ha-lan]
+truongPhaiGanDung:
+  - ha-lan
 viSao:
   - "Đèn như chiếu từ một phía, nền gần như đen."
   - "Đúng giây kịch tính nhất: người chồm dậy, người dang tay."
@@ -18,6 +19,9 @@ nguon:
   - id: national-gallery
     ten: "National Gallery, London: The Supper at Emmaus"
     url: "https://www.nationalgallery.org.uk/paintings/michelangelo-merisi-da-caravaggio-the-supper-at-emmaus"
-  - id: wiki
-    ten: "Wikipedia: Supper at Emmaus (Caravaggio, London)"
-    url: "https://en.wikipedia.org/wiki/Supper_at_Emmaus_(Caravaggio,_London)"
+  - id: ng-caravaggio
+    ten: "National Gallery, London: Caravaggio"
+    url: "https://www.nationalgallery.org.uk/artists/michelangelo-merisi-da-caravaggio"
+  - id: ng-vermeer
+    ten: "National Gallery, London: Johannes Vermeer (nhắc các họa sĩ Hà Lan theo Caravaggio)"
+    url: "https://www.nationalgallery.org.uk/artists/johannes-vermeer"

@@ -68,20 +68,25 @@ chiTietTrangChinh: flora
 cauChuyen:
   - loai: du-kien
     chu: "Bên phải, thần gió Zephyr ôm nàng tiên Chloris. Nàng hóa thành Flora, nữ thần mùa xuân, đứng ngay bên cạnh. Botticelli vẽ một người hai lần để kể trước và sau."
-    nguon: [uffizi]
+    nguon:
+      - uffizi
   - loai: du-kien
     chu: "Cuối thế kỷ 15, tranh treo trong nhà một người em họ của Lorenzo de' Medici ở Florence, phía trên một chiếc ghế dài kiêm rương. Gia tộc Medici giàu và có quyền nhất thành phố."
-    nguon: [uffizi]
+    nguon:
+      - uffizi
   - loai: du-kien
     chu: "Người ta đếm được ít nhất 42 loài cây và hoa nhận ra được tên. Có lẽ Botticelli đã xem các tập cây ép khô để vẽ cho đúng."
-    nguon: [uffizi]
+    nguon:
+      - uffizi
 yNghia:
   - loai: dien-giai
     chu: "Ý nghĩa đầy đủ của tranh vẫn là bí ẩn. Bảo tàng Uffizi chỉ nói chắc một điều: đây là bức tranh mừng tình yêu, hòa bình và sung túc."
-    nguon: [uffizi]
+    nguon:
+      - uffizi
   - loai: dien-giai
     chu: "National Gallery nhận xét: tranh thần thoại của Botticelli kết hợp nét vẽ trang trí, có lẽ học từ nghề kim hoàn, với sự hài hòa của nghệ thuật cổ. Hãy để ý các đường viền uốn mềm quanh tay và vải."
-    nguon: [national-gallery]
+    nguon:
+      - national-gallery
 kyThuatTrongTranh:
   tempera: "Tempera khô rất nhanh nên phải vẽ bằng nhiều nét mảnh. Phóng to mái tóc và vải mỏng của ba nàng, bạn sẽ thấy từng sợi, từng nếp rõ nét."
 kyThuatGanDung:
@@ -102,6 +107,3 @@ nguon:
   - id: national-gallery
     ten: "National Gallery, London: Sandro Botticelli"
     url: "https://www.nationalgallery.org.uk/artists/sandro-botticelli"
-  - id: wiki
-    ten: "Wikipedia: Primavera (Botticelli)"
-    url: "https://en.wikipedia.org/wiki/Primavera_(Botticelli)"

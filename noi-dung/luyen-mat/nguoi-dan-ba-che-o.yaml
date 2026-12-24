@@ -2,12 +2,13 @@ ten: "Người đàn bà che ô"
 tacGia: "Claude Monet"
 nam: "1875"
 truongPhai: an-tuong
-truongPhaiGanDung: [hau-an-tuong]
+truongPhaiGanDung:
+  - hau-an-tuong
 viSao:
   - "Vệt cọ nhanh và rời: mây, cỏ, váy đều như đang bay."
   - "Bóng trên váy trắng có màu xanh và tím, không phải xám đen."
   - "Gương mặt chỉ phác qua. Gió và nắng mới là điều đáng vẽ."
-luuY: "Người che ô là Camille, vợ Monet. Cậu bé là con trai Jean. Ta nhìn từ dưới dốc lên, nên họ in hẳn lên nền trời."
+luuY: "Người che ô là Camille, vợ Monet, đi cùng con trai. Ta nhìn từ dưới dốc lên, nên họ in hẳn lên nền trời. Tranh có mặt trong triển lãm Ấn tượng lần thứ hai, năm 1876."
 anh:
   nguon: "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg"
   tai: "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/3840px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg"
@@ -18,6 +19,9 @@ nguon:
   - id: national-gallery
     ten: "National Gallery, London: Claude Monet"
     url: "https://www.nationalgallery.org.uk/artists/claude-monet"
-  - id: wiki
-    ten: "Wikipedia: Woman with a Parasol – Madame Monet and Her Son"
-    url: "https://en.wikipedia.org/wiki/Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son"
+  - id: wga
+    ten: "Web Gallery of Art: Woman with a Parasol"
+    url: "https://www.wga.hu/html_m/m/monet/04/1argen7.html"
+  - id: ng-an-tuong
+    ten: "National Gallery, London: từ điển thuật ngữ, Impressionism"
+    url: "https://www.nationalgallery.org.uk/paintings/glossary/impressionism"

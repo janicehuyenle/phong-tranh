@@ -5,12 +5,21 @@ nam:
 sinhTai: "Münchenbuchsee, Thụy Sĩ"
 tieuSu:
   - loai: du-kien
-    chu: "Sinh ở Thụy Sĩ, sống nhiều năm ở Đức. Bố mẹ đều làm nhạc, và chính ông chơi vĩ cầm giỏi từ nhỏ."
-    nguon: [wiki]
+    chu: "Sinh gần Bern, Thụy Sĩ, sống nhiều năm ở Đức. Cha ông là thầy dạy nhạc và nhạc trưởng, còn ông chơi vĩ cầm rất giỏi."
+    nguon:
+      - "moma-1941"
+      - stadel
   - loai: du-kien
-    chu: "Ông dạy ở trường Bauhaus cùng Kandinsky. Tranh ông thường nhỏ, hóm hỉnh, đôi khi như trẻ con vẽ."
-    nguon: [wiki]
+    chu: "Ông dạy ở trường Bauhaus cùng Kandinsky. Ông mê tranh trẻ con, và tranh ông cũng thường hồn nhiên, hóm hỉnh."
+    nguon:
+      - "moma-1979"
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Paul Klee"
-    url: "https://en.wikipedia.org/wiki/Paul_Klee"
+  - id: "moma-1941"
+    ten: "MoMA: Paul Klee (sách triển lãm 1941, bài của Alfred Barr và gia đình Feininger, PDF)"
+    url: "https://www.moma.org/documents/moma_catalogue_2816_300190182.pdf"
+  - id: "moma-1979"
+    ten: "MoMA: Paul Klee Centennial, Prints and Transfer Drawings (sách triển lãm 1979, PDF)"
+    url: "https://assets.moma.org/documents/moma_catalogue_1825_300062579.pdf"
+  - id: stadel
+    ten: "Bảo tàng Städel, Frankfurt: Paul Klee"
+    url: "https://sammlung.staedelmuseum.de/en/person/klee-paul"

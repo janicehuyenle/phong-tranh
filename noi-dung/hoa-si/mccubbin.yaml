@@ -5,15 +5,17 @@ nam:
 sinhTai: "Melbourne, Úc"
 tieuSu:
   - loai: du-kien
-    chu: "Sinh ra và lớn lên ở Melbourne. Ông vẽ người đi khai phá rừng, thường mang nét buồn. Ông cũng là thầy dạy vẽ nhiều năm."
-    nguon: [wiki]
+    chu: "Con trai một người làm bánh mì ở Melbourne. Ông vẽ những người đi khai phá rừng, lặng lẽ mà can đảm. Ông cũng dạy vẽ nhiều năm ở trường của bảo tàng NGV."
+    nguon:
+      - vhd
   - loai: du-kien
     chu: "Tranh ông trông tự nhiên nhưng làm rất công phu: ông lót thêm lớp trắng cho sáng, và có chỗ dùng dao thay cọ."
-    nguon: [ngv-essay]
+    nguon:
+      - ngv-essay
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Frederick McCubbin"
-    url: "https://en.wikipedia.org/wiki/Frederick_McCubbin"
   - id: ngv-essay
     ten: "NGV: The art of Frederick McCubbin, a view of his materials and technique"
     url: "https://www.ngv.vic.gov.au/essay/the-art-of-frederick-mccubbin-a-view-of-his-materials-and-technique/"
+  - id: vhd
+    ten: "Hội đồng Di sản bang Victoria: Fontainebleau, nhà của McCubbin ở Mount Macedon"
+    url: "https://vhd.heritagecouncil.vic.gov.au/places/5621"

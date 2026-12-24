@@ -7,9 +7,9 @@ nam:
   tu: 1922
   den: 1922
 kichThuoc:
-  cao: 64.1
-  rong: 48.3
-chatLieu: "Vẽ chuyển màu dầu, màu nước và mực trên giấy"
+  cao: 63.8
+  rong: 48.1
+chatLieu: "Màu nước, bút và mực trên nét in chuyển, giấy"
 noiTrungBay: "Bảo tàng Nghệ thuật Hiện đại (MoMA), New York, Mỹ"
 truongPhai: bieu-hien
 kyThuat:
@@ -18,7 +18,7 @@ mauTuong: "#3d4a56"
 anh:
   nguon: "https://commons.wikimedia.org/wiki/File:Paul-klee-twittering-machine-1.jpg"
   tai: "https://upload.wikimedia.org/wikipedia/commons/7/7f/Paul-klee-twittering-machine-1.jpg"
-  giayPhep: CC0
+  giayPhep: "CC0"
   ghiCong: "Wikimedia Commons"
   moTa: "Bốn con chim gầy như que diêm đứng trên một sợi dây cong. Con nào cũng há mỏ, lưỡi thò ra thành hình thù lạ. Sợi dây nối với một tay quay bên phải. Nền loang màu xanh lam, viền hồng và tím. Bên dưới có một khung chữ nhật màu hồng."
 cauMoDau: "Quay tay cầm thì chim hót. Hay là chim kêu cứu?"
@@ -61,24 +61,32 @@ chiTiet:
 chiTietTrangChinh: chim-cham-than
 cauChuyen:
   - loai: du-kien
-    chu: "Klee vẽ bức này năm 1922, khi đang dạy ở Bauhaus, một trường nghệ thuật và thiết kế rất mới của Đức."
-    nguon: [wiki]
+    chu: "Klee vẽ bức này năm 1922. Khi ấy ông đang dạy ở Bauhaus, một trường nghệ thuật và thiết kế của Đức."
+    nguon:
+      - "moma-1979"
+  - loai: giai-thoai
+    chu: "Klee thích chế đồ chơi. Bạn ông kể rằng ông làm cho con trai những món nhúc nhích được, có món chạy bằng tay quay nhỏ xíu. Nghe nói ông còn làm một món máy và gọi nó là \"cỗ máy hót líu lo\"."
+    nguon:
+      - "moma-1941"
+      - "moma-1979"
   - loai: du-kien
-    chu: "Một bảo tàng ở Berlin mua tranh năm 1923. Năm 1937, chính quyền Đức Quốc xã tịch thu nó và đem bêu trong triển lãm \"nghệ thuật suy đồi\", tên họ dùng để chê nghệ thuật hiện đại."
-    nguon: [historyofart]
+    chu: "Nhà Klee tối nào cũng có nhạc. Ông chơi vĩ cầm rất giỏi, vợ ông đệm đàn piano."
+    nguon:
+      - "moma-1941"
   - loai: du-kien
-    chu: "Năm 1939, tranh được bán qua tay người buôn. Bảo tàng MoMA ở New York mua lại."
-    nguon: [historyofart, wiki]
-  - loai: du-kien
-    chu: "Klee rất giỏi vĩ cầm. Bức tranh về âm thanh này lại gợi hứng cho nhiều nhà soạn nhạc sau ông."
-    nguon: [wiki]
+    chu: "Năm 1933, Đức Quốc xã lên cầm quyền, ép nghệ thuật theo ý mình. Klee rời Đức về Thụy Sĩ. Bảo tàng MoMA ở New York mua bức này năm 1939."
+    nguon:
+      - "moma-1941"
+      - "moma-1999"
 yNghia:
   - loai: dien-giai
-    chu: "MoMA cho rằng tranh ghép thiên nhiên với máy móc một cách thô bạo: chim bị buộc vào dây, bên dưới như có cái bẫy. Vì thế tranh vừa ngộ nghĩnh vừa bất an."
-    nguon: [historyofart, wiki]
+    chu: "MoMA nhận xét tranh Klee vừa bay bổng vừa hóm hỉnh, nhưng pha chút rùng rợn mà ông vốn thích. Vì thế bốn con chim này trông ngộ nghĩnh mà cũng hơi đáng sợ."
+    nguon:
+      - "moma-1999"
   - loai: dien-giai
-    chu: "Triết gia Arthur Danto lại thấy hài hước: chế ra cả cỗ máy chỉ để có tiếng chim, thứ mà thiên nhiên cho không. Klee không để lại lời giải thích, nên bạn được chọn."
-    nguon: [wiki]
+    chu: "Theo MoMA, bức này cho thấy Klee tìm tới vô thức, phần trong ta mà lý trí không điều khiển, để vẽ hồn nhiên như trẻ con. Nhóm Siêu thực mê những hình như vậy và coi ông là người đi trước."
+    nguon:
+      - "moma-1999"
 kyThuatTrongTranh:
   muc-mau-nhat: "Nét đen mảnh lo phần hình, màu nước loãng lo phần không khí. Nét được in chuyển: Klee lót một tờ giấy phết màu dầu giữa bản vẽ và giấy tranh, rồi đồ lại hình bằng kim. Tay tì vào đâu, chỗ đó lem thành vết đen."
 kyThuatGanDung:
@@ -93,9 +101,12 @@ cauHoiNhanh:
     - "Mốc bám lâu năm"
   giaiThich: "Klee đồ hình qua một tờ giấy phết màu dầu. Chỗ nào bị tì tay, màu cũng dính xuống theo."
 nguon:
-  - id: historyofart
-    ten: "Tom Gurney, The History of Art: Twittering Machine (tóm lại tư liệu của MoMA và các nhà nghiên cứu)"
-    url: "https://www.thehistoryofart.org/paul-klee/twittering-machine"
-  - id: wiki
-    ten: "Wikipedia: Twittering Machine"
-    url: "https://en.wikipedia.org/wiki/Twittering_Machine"
+  - id: "moma-1979"
+    ten: "MoMA: Paul Klee Centennial, Prints and Transfer Drawings (sách triển lãm 1979, PDF)"
+    url: "https://assets.moma.org/documents/moma_catalogue_1825_300062579.pdf"
+  - id: "moma-1999"
+    ten: "MoMA: Collecting in Depth, tranh vẽ của Grosz, Schwitters, Ernst và Klee (1999, PDF)"
+    url: "https://assets.moma.org/documents/moma_catalogue_190_300203717.pdf"
+  - id: "moma-1941"
+    ten: "MoMA: Paul Klee (sách triển lãm 1941, bài của Alfred Barr và gia đình Feininger, PDF)"
+    url: "https://www.moma.org/documents/moma_catalogue_2816_300190182.pdf"

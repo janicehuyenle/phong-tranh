@@ -58,25 +58,31 @@ chiTiet:
     x: 61
     y: 36.5
     phong: 5
-    loi: "Dãy Dandenong ở phía xa. Màu xanh lam lạnh làm cỏ trông càng nóng."
+    loi: "Màu xanh lam lạnh đẩy dãy núi ra thật xa. Đặt cạnh nó, cỏ trông càng nóng."
 chiTietTrangChinh: nguoi-chan-cuu
 cauChuyen:
   - loai: du-kien
-    chu: "Streeton ở nhờ một căn nhà gỗ cũ trên đồi Eaglemont, ngoại ô Melbourne. Bạn bè như Tom Roberts và Charles Conder tới ở và vẽ cùng. Ông vẽ bức này ngay ngoài trời, giữa mùa hạn."
-    nguon: [wiki]
+    chu: "Streeton được cho ở nhờ một căn nhà gỗ cũ trên đỉnh đồi Eaglemont, ngoại ô Melbourne. Ông kể mình vẽ bức này trong những buổi chiều hè dài và nóng. Sau đó Tom Roberts và Charles Conder tới ở cùng."
+    nguon:
+      - "streeton-1934"
   - loai: giai-thoai
-    chu: "Một tối, ông thấy sơn dày quá nên cầm dao định cạo bớt. Roberts can: cứ để yên. Về sau ông rất biết ơn lời khuyên ấy."
-    nguon: [wiki]
+    chu: "Đêm đầu tiên, căn nhà trống trơn và kẽo kẹt. Ông ngủ dưới sàn, lấy áo khoác và đôi giày làm gối. Về sau ba người đóng giường bằng bao tải đựng ngô."
+    nguon:
+      - "streeton-1934"
   - loai: du-kien
     chu: "Tranh được treo ở Học viện Hoàng gia London năm 1891. Streeton là họa sĩ sinh ở Úc đầu tiên có tranh ở đó."
-    nguon: [national-gallery, wiki]
+    nguon:
+      - national-gallery
+      - "streeton-1934"
 yNghia:
   - loai: dien-giai
     chu: "Nhà nghiên cứu David Hansen viết rằng Streeton phết những mảng lớn cho đất và trời bằng cọ đầu vuông, đẫm sơn. Rồi ông chấm phẩy cỏ cây ở phía trước để mắt ta có chỗ bám."
-    nguon: [hansen]
+    nguon:
+      - hansen
   - loai: dien-giai
     chu: "Màu xanh và vàng này dần thành hình ảnh quen thuộc của nước Úc. Hansen nhắc thêm một điều tranh không kể: vùng đất ấy vốn của người Wurundjeri, thổ dân sống ở đây từ trước."
-    nguon: [hansen]
+    nguon:
+      - hansen
 kyThuatTrongTranh:
   net-co-roi: "Phóng to bãi cỏ. Bạn sẽ thấy vệt vàng, kem, tím nhạt nằm cạnh nhau, không vuốt mịn. Lùi ra xa, chúng thành cỏ khô lấp lóa."
   phoi-canh-khong-khi: "Cỏ gần thì ấm và rõ từng nét. Rừng xa sẫm lại, núi cuối cùng chỉ còn một dải xanh lam nhạt."
@@ -98,6 +104,6 @@ nguon:
   - id: hansen
     ten: "David Hansen, Times Literary Supplement: Naturalism and nationalism (2021, bản lưu ở Đại học Quốc gia Úc)"
     url: "https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/4f4e2f85-9b77-4d93-a78f-9d9591859139/content"
-  - id: wiki
-    ten: "Wikipedia: Golden Summer, Eaglemont"
-    url: "https://en.wikipedia.org/wiki/Golden_Summer,_Eaglemont"
+  - id: "streeton-1934"
+    ten: "Arthur Streeton, báo Argus 16/10/1934: Eaglemont in the ’Eighties (đăng lại ở Australian Culture)"
+    url: "https://www.australianculture.org/eaglemont-in-the-eighties-1934/"

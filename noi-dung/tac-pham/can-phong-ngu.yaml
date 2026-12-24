@@ -62,24 +62,35 @@ chiTiet:
 chiTietTrangChinh: chan-do
 cauChuyen:
   - loai: du-kien
-    chu: "Đây là phòng ngủ của Van Gogh ở Arles, miền Nam nước Pháp. Ông vẽ bản đầu tháng 10 năm 1888, sau mấy ngày ốm nằm liệt giường."
-    nguon: [wiki, van-gogh-museum]
+    chu: "Đây là phòng ngủ của Van Gogh trong Nhà Vàng ở Arles, miền Nam nước Pháp. Ông vẽ bản đầu tháng 10 năm 1888. Trong thư gửi em trai, ông kể mắt còn mỏi nhưng vừa nảy ra ý mới."
+    nguon:
+      - thu-theo
+      - van-gogh-museum
   - loai: du-kien
-    chu: "Bản đầu bị hỏng vì nước lụt lúc ông nằm viện. Tháng 9 năm 1889, ông vẽ lại một bản cùng cỡ. Đó chính là bức bạn đang xem."
-    nguon: [wiki]
+    chu: "Khi ông nằm viện, sông Rhône dâng nước, Nhà Vàng ẩm tới mức tường rỉ nước. Tháng 9 năm 1889, ông viết rằng lớp sơn bản đầu không còn bám chắc vào vải, và ông đã vẽ lại căn phòng một lần nữa."
+    nguon:
+      - art-newspaper
+      - "thu-9-1889"
   - loai: du-kien
-    chu: "Sau đó ông vẽ thêm một bản nhỏ tặng mẹ và em gái. Ba bản nay ở ba nơi: Amsterdam, Chicago và Paris."
-    nguon: [wiki]
+    chu: "Bản vẽ lại cùng cỡ chính là bức bạn đang xem. Ông còn vẽ một bản nhỏ tặng mẹ và em gái. Ba bản nay ở ba nơi: Amsterdam, Chicago và Paris."
+    nguon:
+      - art-newspaper
+      - "thu-cuoi-9-1889"
 yNghia:
   - loai: dien-giai
     chu: "Van Gogh viết cho em trai Theo rằng ở đây màu sắc phải làm hết mọi việc: gợi ra sự nghỉ ngơi, giấc ngủ. Nhìn tranh thì đầu óc phải được nghỉ."
-    nguon: [thu-theo]
+    nguon:
+      - thu-theo
   - loai: dien-giai
     chu: "Ông cố ý bỏ bóng đổ và tô màu phẳng, giống tranh in Nhật mà ông rất mê. Thư của ông nói rõ điều này."
-    nguon: [thu-theo, van-gogh-museum]
+    nguon:
+      - thu-theo
+      - van-gogh-museum
   - loai: dien-giai
-    chu: "Phòng trông méo một phần vì ngoài đời nó méo thật: bức tường trong cùng xây xiên. Bảo tàng Van Gogh cũng cho biết trong bản đầu, màu đã phai. Tường vốn tím, không phải xanh."
-    nguon: [van-gogh-museum]
+    chu: "Phòng trông méo một phần vì ngoài đời nó méo thật: bức tường trong cùng xây xiên. Màu cũng đã đổi. Các nhà khoa học tìm ra sắc đỏ trong sơn bị phai, nên tường vốn tím nay thành xanh."
+    nguon:
+      - van-gogh-museum
+      - medill
 kyThuatTrongTranh:
   impasto: "Phóng to chiếc gối và sàn nhà. Sơn dày đến mức thấy rõ từng đường lông cọ, có chỗ nổi gờ lên như bơ phết trên bánh mì."
 kyThuatGanDung:
@@ -101,6 +112,15 @@ nguon:
   - id: thu-theo
     ten: "Thư Van Gogh gửi Theo, 16/10/1888 (bản tiếng Anh, WebExhibits)"
     url: "https://webexhibits.org/vangogh/letter/18/554.htm"
-  - id: wiki
-    ten: "Wikipedia: Bedroom in Arles"
-    url: "https://en.wikipedia.org/wiki/Bedroom_in_Arles"
+  - id: art-newspaper
+    ten: "Martin Bailey, The Art Newspaper: The most famous bedroom in art history (2020)"
+    url: "https://www.theartnewspaper.com/2020/10/09/the-most-famous-bedroom-in-art-history-secrets-of-van-goghs-nocturnal-life"
+  - id: "thu-9-1889"
+    ten: "Thư Van Gogh gửi Theo, đầu tháng 9/1889 (bản tiếng Anh, WebExhibits)"
+    url: "https://www.webexhibits.org/vangogh/letter/20/604.htm"
+  - id: "thu-cuoi-9-1889"
+    ten: "Thư Van Gogh gửi Theo, cuối tháng 9/1889 (bản tiếng Anh, WebExhibits)"
+    url: "https://www.webexhibits.org/vangogh/letter/20/608.htm"
+  - id: medill
+    ten: "Medill Reports, Đại học Northwestern: tìm lại màu đã phai trong tranh Van Gogh"
+    url: "https://news.medill.northwestern.edu/chicago/art-detectives-find-the-faded-colors-in-van-goghs-masterpiece/"
