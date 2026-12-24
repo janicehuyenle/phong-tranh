@@ -1,0 +1,101 @@
+ten: "Bên hồ"
+tenGoc: "湖畔"
+ngonNguGoc: ja
+hoaSi: kuroda-seiki
+nam:
+  hienThi: "1897"
+  tu: 1897
+  den: 1897
+kichThuoc:
+  cao: 69
+  rong: 84.7
+chatLieu: Sơn dầu trên vải
+noiTrungBay: "Bảo tàng Quốc gia Tokyo (Nhà tưởng niệm Kuroda), Nhật Bản"
+truongPhai: an-tuong
+kyThuat:
+  - phoi-canh-khong-khi
+mauTuong: "#33454d"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Kuroda-seiki-kohan00-6-1b.jpeg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/1/18/Kuroda-seiki-kohan00-6-1b.jpeg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một phụ nữ Nhật mặc áo yukata xanh nhạt ngồi bên hồ, tay phải cầm quạt tròn, mắt nhìn sang bên phải. Sau lưng là mặt nước xanh xám, bờ cây và đồi cỏ xanh nhạt."
+cauMoDau: "Người Nhật, hồ Nhật, áo Nhật. Nhưng cách vẽ thì học từ Paris."
+quanSat:
+  - hoi: "Trong tranh có màu nào thật chói không?"
+    goiY: "Tìm hai chấm hồng đỏ nhỏ: ở tóc và ở môi."
+  - hoi: "Áo và mặt hồ có gì giống nhau?"
+    goiY: "So màu, rồi so những vệt sọc với gợn nước."
+chiTiet:
+  - id: guong-mat
+    ten: "Gương mặt"
+    x: 40
+    y: 25
+    phong: 4
+    loi: "Cô nhìn ra xa, môi khép. Má và mũi được chuyển màu nhẹ, không có bóng tối gắt."
+  - id: chiec-quat
+    ten: "Chiếc quạt tròn"
+    x: 31
+    y: 69
+    phong: 3
+    loi: "Quạt giấy vẽ hoa mờ. Trời nóng, cô ra hồ ngồi cho mát."
+  - id: ao-yukata
+    ten: "Áo yukata"
+    x: 50
+    y: 55
+    phong: 4
+    loi: "Yukata là áo mặc mùa hè. Những vệt trắng trên vải lượn như sóng nước."
+    timDuoc: false
+  - id: ban-tay
+    ten: "Bàn tay chống lên đá"
+    x: 75
+    y: 93
+    phong: 5
+    loi: "Tay thả lỏng, sát mép nước. Chỉ nhìn bàn tay cũng biết cô chưa định đứng dậy."
+  - id: tram-do
+    ten: "Cây trâm đỏ"
+    x: 25
+    y: 13
+    phong: 6
+    loi: "Chấm đỏ nhỏ này cùng với đôi môi làm ấm cả bức tranh toàn xanh."
+chiTietTrangChinh: guong-mat
+cauChuyen:
+  - loai: du-kien
+    chu: "Kuroda sang Pháp học luật từ năm 18 tuổi, rồi bỏ luật theo hội họa. Về nước, ông mang theo lối vẽ sáng màu, đầy ánh sáng ngoài trời."
+    nguon: [museum-jp, bunka]
+  - loai: du-kien
+    chu: "Tháng 8 năm 1897, ông nghỉ hè bên hồ Ashi ở Hakone. Người ngồi làm mẫu là Teruko, người sau này là vợ ông. Cô tầm 23, 24 tuổi."
+    nguon: [bunka, artscape]
+  - loai: du-kien
+    chu: "Lúc đầu tranh tên là Tránh nóng. Năm 1900, ông gửi nó sang Paris dự Triển lãm Thế giới với cái tên Bên hồ."
+    nguon: [bunka, artscape]
+yNghia:
+  - loai: dien-giai
+    chu: "Theo Cục Văn hóa Nhật Bản, Kuroda thử ghép một đề tài rất Nhật với kỹ thuật phương Tây. Ông giữ màu xanh lạnh, nhạt, và tránh độ bóng dày thường thấy của sơn dầu."
+    nguon: [bunka]
+  - loai: dien-giai
+    chu: "Lối vẽ của ông là một sự pha trộn: hình vẽ chính xác theo kiểu trường lớp, còn ánh sáng ngoài trời thì học từ Ấn tượng. Vì vậy tranh sáng nhưng không có nhiều nét cọ vụn như Monet."
+    nguon: [artscape]
+kyThuatTrongTranh:
+  phoi-canh-khong-khi: "Nhìn từ bờ cây tới những ngọn đồi. Càng xa càng nhạt, dãy cuối gần như tan vào trời."
+kyThuatGanDung:
+  - but-phap-tu-do
+cauHoiNhanh:
+  hoi: "Điều gì trong bức Bên hồ được học từ phương Tây?"
+  dung: "Sơn dầu và ánh sáng ngoài trời"
+  sai:
+    - "Chiếc áo yukata"
+    - "Chiếc quạt tròn"
+    - "Cảnh hồ Ashi"
+  giaiThich: "Đề tài hoàn toàn Nhật Bản, còn chất liệu và cách vẽ ánh sáng thì Kuroda học ở Pháp."
+nguon:
+  - id: bunka
+    ten: "Cục Văn hóa Nhật Bản, Di sản văn hóa trực tuyến: Bên hồ (tiếng Nhật)"
+    url: "https://online.bunka.go.jp/heritages/detail/198786"
+  - id: artscape
+    ten: "Artscape: nhà nghiên cứu Tanaka Atsushi nói về bức Bên hồ (tiếng Nhật, 2010)"
+    url: "https://artscape.jp/study/art-achive/1216212_1983.html"
+  - id: museum-jp
+    ten: "Museum.or.jp: triển lãm 150 năm Kuroda Seiki ở Bảo tàng Quốc gia Tokyo (tiếng Nhật, 2016)"
+    url: "https://www.museum.or.jp/report/795"

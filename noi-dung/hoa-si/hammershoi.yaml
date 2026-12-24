@@ -1,0 +1,19 @@
+ten: "Vilhelm Hammershøi"
+nam:
+  sinh: 1864
+  mat: 1916
+sinhTai: "Copenhagen, Đan Mạch"
+tieuSu:
+  - loai: du-kien
+    chu: "Họa sĩ Đan Mạch, nổi tiếng với những căn phòng vắng, màu xám. Vợ ông, Ida, hay xuất hiện trong tranh, thường quay lưng lại."
+    nguon: [cleveland, irish-times]
+  - loai: du-kien
+    chu: "Ông rất ít nói. Nhà thơ Rilke từng tới Copenhagen định viết sách về ông rồi phải bỏ, vì ông chẳng kể gì."
+    nguon: [irish-times]
+nguon:
+  - id: cleveland
+    ten: "Bảo tàng Cleveland: Strandgade, Sunshine (một bức khác của Hammershøi)"
+    url: "https://www.clevelandart.org/art/2023.38"
+  - id: irish-times
+    ten: "Lara Marlowe, The Irish Times: The strange, silent beauty of Vilhelm Hammershøi's paintings (2019)"
+    url: "https://www.irishtimes.com/culture/art-and-design/visual-art/portrait-of-an-artist-not-of-his-time-1.3933194"

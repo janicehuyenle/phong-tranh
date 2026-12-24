@@ -1,0 +1,26 @@
+ten: "U sầu"
+tacGia: "Jacek Malczewski"
+nam: "1890–1894"
+truongPhai: tuong-trung
+truongPhaiGanDung: [hien-thuc]
+
+viSao:
+  - "Người trong tranh tuôn ra từ khung vải của họa sĩ, chuyện không thể có thật."
+  - "Bóng áo đen ngoài cửa sổ là hình ảnh của nỗi u sầu."
+  - "Vẽ kỹ như thật, nhưng để nói về một ý nghĩ."
+luuY: "Ba Lan khi ấy mất nước. Theo Bảo tàng Poznań, đám đông là nhiều thế hệ người Ba Lan lao về phía ô cửa mở, như lao về phía tự do."
+
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Malczewski_Jacek_Melancholia.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/9/9f/Malczewski_Jacek_Melancholia.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Xưởng vẽ rộng, sàn đỏ. Một đám đông hỗn loạn gồm lính, nông dân và người già cuộn từ giá vẽ bên trái sang ô cửa sổ bên phải. Ngoài cửa có một người mặc đồ đen."
+
+nguon:
+  - id: poznan
+    ten: "Bảo tàng Quốc gia Poznań: Melancholia"
+    url: "https://mnp.art.pl/en/project/melancholia-2"
+  - id: utpictura
+    ten: "Utpictura18 (Đại học Aix-Marseille): Melancholia, Jacek Malczewski"
+    url: "https://utpictura18.univ-amu.fr/en/notice/15449-melancholia-jacek-malczewski"

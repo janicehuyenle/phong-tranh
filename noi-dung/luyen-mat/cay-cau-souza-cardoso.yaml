@@ -1,0 +1,26 @@
+ten: "Cây cầu"
+tacGia: "Amadeo de Souza-Cardoso"
+nam: "khoảng 1914"
+truongPhai: lap-the
+truongPhaiGanDung: [truu-tuong, bieu-hien]
+
+viSao:
+  - "Cây cầu và nhà cửa bị chia thành những mảng hình học."
+  - "Sáng tối đặt theo từng mảng, không theo nắng thật."
+  - "Không có chiều sâu, mọi thứ dồn lên mặt tranh."
+luuY: "Dễ nhầm với Trừu tượng, nhưng vẫn nhận ra nhịp cầu cong ở giữa. Họa sĩ người Bồ Đào Nha, sống nhiều năm ở Paris, mất khi mới 30 tuổi."
+
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Amadeo_de_Souza_Cardoso_-_Untitled_(Ponte)_-_Google_Art_Project.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/7/70/Amadeo_de_Souza_Cardoso_-_Untitled_%28Ponte%29_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một nhịp cầu cong màu vàng đất vắt ngang tranh. Quanh nó là các mảng vuông và tam giác màu đỏ gạch, xanh đậm và nâu."
+
+nguon:
+  - id: pompidou
+    ten: "Trung tâm Pompidou: Cavaleiros (một bức khác của Souza-Cardoso)"
+    url: "https://www.centrepompidou.fr/en/ressources/oeuvre/cRRLbzG"
+  - id: wiki-amadeo
+    ten: "Wikipedia: Amadeo de Souza Cardoso"
+    url: "https://en.wikipedia.org/wiki/Amadeo_de_Souza_Cardoso"

@@ -1,0 +1,99 @@
+ten: "Điệu nhảy đêm hạ chí"
+tenGoc: "Midsommardans"
+ngonNguGoc: sv
+hoaSi: anders-zorn
+nam:
+  hienThi: "1897"
+  tu: 1897
+  den: 1897
+kichThuoc:
+  cao: 140
+  rong: 98
+chatLieu: Sơn dầu trên vải
+noiTrungBay: "Bảo tàng Quốc gia (Nationalmuseum), Stockholm, Thụy Điển"
+truongPhai: an-tuong
+kyThuat:
+  - but-phap-tu-do
+mauTuong: "#33301f"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Midsommardans.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/b/b4/Midsommardans.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Sân cỏ giữa những ngôi nhà gỗ, trời sáng nhạt. Nhiều cặp trai gái ôm nhau nhảy. Phía trước, một cô gái quay lưng, khăn trắng, áo trắng, váy đen xoay tung. Xa xa có ngôi nhà đỏ và cây cột trang trí."
+cauMoDau: "Nửa đêm rồi mà trời vẫn sáng. Cả làng còn đang nhảy."
+quanSat:
+  - hoi: "Ai đang nhảy nhanh nhất?"
+    goiY: "Nhìn gấu váy và bàn chân."
+  - hoi: "Ánh sáng này là buổi chiều, ban đêm hay sáng sớm?"
+    goiY: "Xem màu trời và cửa sổ ngôi nhà đỏ."
+chiTiet:
+  - id: cap-nhay
+    ten: "Cặp nhảy phía trước"
+    x: 68
+    y: 42
+    phong: 2.5
+    loi: "Ta chỉ thấy lưng cô gái và nửa khuôn mặt chàng trai. Như thể họ vừa xoay ngang qua trước mặt mình."
+  - id: gau-vay
+    ten: "Gấu váy tung lên"
+    x: 75
+    y: 86
+    phong: 3.5
+    loi: "Vài nhát cọ trắng xám, nhìn gần chẳng ra hình gì. Lùi lại thì thành váy đang bay."
+  - id: cot-ha-chi
+    ten: "Cây cột hạ chí"
+    x: 90
+    y: 15
+    phong: 4
+    loi: "Cột treo vòng lá, dựng lên đúng đêm lễ. Zorn tặng làng cây cột này nhưng chỉ vẽ nó ở một góc."
+  - id: ngoi-nha-do
+    ten: "Ngôi nhà đỏ"
+    x: 72
+    y: 20
+    phong: 3.5
+    loi: "Ô cửa sổ ánh lên màu vàng nhạt của trời. Màu đỏ nâu này rất hay gặp ở nhà gỗ Thụy Điển."
+  - id: co-gai-tua-vai
+    ten: "Cô gái tựa vai"
+    x: 17
+    y: 36
+    phong: 4
+    loi: "Giữa đám đông đang xoay, cô áp má vào vai bạn nhảy, mắt lim dim."
+cauChuyen:
+  - loai: du-kien
+    chu: "Ở Bắc Âu, đêm hạ chí gần như không tối. Zorn kể rằng cây cột được dựng lúc nửa đêm, rồi cả làng nắm tay nhau thành một hàng dài, nhảy tới khi mặt trời mọc."
+    nguon: [nationalmuseum]
+  - loai: du-kien
+    chu: "Ông vẽ bức này suốt tháng sáu và một phần tháng bảy, chỉ vẽ sau khi mặt trời lặn để bắt đúng thứ ánh sáng ấy."
+    nguon: [nationalmuseum]
+  - loai: du-kien
+    chu: "Zorn từng sống nhiều năm ở nước ngoài và vẽ chân dung cho ba tổng thống Mỹ. Năm 1896 ông về quê ở vùng Dalarna và lo giữ gìn nhạc, lễ hội trong làng."
+    nguon: [eclectic-zorn, wiki-zorn]
+yNghia:
+  - loai: dien-giai
+    chu: "Bảo tàng Quốc gia Thụy Điển để ý rằng cây cột không nằm giữa tranh. Điều Zorn muốn ta cảm nhận là điệu nhảy, mùi đêm hè và ánh sáng."
+    nguon: [nationalmuseum]
+  - loai: dien-giai
+    chu: "Lễ hạ chí lúc ấy đang mai một ở quê ông. Zorn coi việc có mặt và lo trang trí cây cột là bổn phận thiêng liêng. Bức tranh vì thế cũng là một cách gìn giữ."
+    nguon: [nationalmuseum, wiki-zorn]
+kyThuatTrongTranh:
+  but-phap-tu-do: "Nhìn bãi cỏ và gấu váy. Nét cọ nhanh, lộ rõ, kéo theo chiều xoay của người nhảy."
+kyThuatGanDung:
+  - phoi-canh-khong-khi
+cauHoiNhanh:
+  hoi: "Zorn vẽ bức này vào lúc nào trong ngày?"
+  dung: "Sau khi mặt trời lặn"
+  sai:
+    - "Giữa trưa"
+    - "Sáng sớm mùa đông"
+    - "Lúc trời mưa"
+  giaiThich: "Đêm hè ở Thụy Điển vẫn còn sáng. Ông muốn bắt đúng thứ ánh sáng dịu, gần như không có bóng đổ ấy."
+nguon:
+  - id: nationalmuseum
+    ten: "Bảo tàng Quốc gia Thụy Điển (Nationalmuseum): lời giới thiệu tranh, đăng trên Wikimedia Commons"
+    url: "https://commons.wikimedia.org/wiki/File:Midsummer_Dance_(Anders_Zorn)_-_Nationalmuseum_-_18607.tif"
+  - id: eclectic-zorn
+    ten: "The Eclectic Light Company: In Memoriam Anders Zorn (2020)"
+    url: "https://eclecticlight.co/2020/08/22/in-swedish-country-in-memoriam-anders-zorn-1860-1920/"
+  - id: wiki-zorn
+    ten: "Wikipedia: Midsummer Dance"
+    url: "https://en.wikipedia.org/wiki/Midsummer_Dance"

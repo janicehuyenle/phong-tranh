@@ -1,0 +1,18 @@
+ten: "Raden Saleh"
+nam:
+  sinh: 1811
+  mat: 1880
+tieuSu:
+  - loai: du-kien
+    chu: "Quý tộc Java, học vẽ ở Den Haag rồi sống nhiều năm ở Đức và Paris, vẽ cho các triều đình châu Âu."
+    nguon: [jakarta-post]
+  - loai: du-kien
+    chu: "Ông hay được gọi là họa sĩ hiện đại đầu tiên của Indonesia."
+    nguon: [kent]
+nguon:
+  - id: kent
+    ten: "Elly Kent, National Gallery Singapore: Stealing Raden Saleh, War and Art in Indonesia (2025)"
+    url: "https://www.nationalgallery.sg/sg/en/learn-about-art/magazine/stealing-raden-saleh--war-and-art-in-indonesia.html"
+  - id: jakarta-post
+    ten: "Arif Suryobuwono, The Jakarta Post: Revisiting Raden Saleh's Arrest of Prince Diponegoro (2016)"
+    url: "https://www.thejakartapost.com/news/2016/08/30/revisiting-raden-saleh-s-arrest-prince-diponegoro"

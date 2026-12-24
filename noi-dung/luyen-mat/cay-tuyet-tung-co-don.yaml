@@ -1,0 +1,26 @@
+ten: "Cây tuyết tùng cô đơn"
+tacGia: "Tivadar Csontváry Kosztka"
+nam: "1907"
+truongPhai: hau-an-tuong
+truongPhaiGanDung: [tuong-trung, bieu-hien]
+
+viSao:
+  - "Màu trời xanh ngọc và hồng, theo cảm xúc hơn là theo mắt thấy."
+  - "Thân cây uốn éo như đang cử động."
+  - "Hình được đơn giản và phóng đại để gây ấn tượng mạnh."
+luuY: "Csontváry tự tìm lối đi riêng nên khó xếp vào đâu. Bảo tàng Hungary cho rằng những cây tuyết tùng ông vẽ ở Li-băng cũng là chân dung giấu kín của chính ông."
+
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:The_Lonely_Cedar.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/2/29/The_Lonely_Cedar.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một cây tuyết tùng lớn, thân trắng hồng xoắn, tán xanh lệch hẳn sang trái. Phía sau là biển tím và trời xanh ngọc có mây hồng."
+
+nguon:
+  - id: mng
+    ten: "Bảo tàng Mỹ thuật Quốc gia Hungary: Pilgrimage to the Cedars in Lebanon (một bức tuyết tùng khác)"
+    url: "https://bu.hu.museum-digital.org/object/204845?navlang=en"
+  - id: wiki-csontvary
+    ten: "Wikipedia: Tivadar Csontváry Kosztka"
+    url: "https://en.wikipedia.org/wiki/Tivadar_Csontv%C3%A1ry_Kosztka"

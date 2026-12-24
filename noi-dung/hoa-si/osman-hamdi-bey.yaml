@@ -1,0 +1,15 @@
+ten: "Osman Hamdi Bey"
+nam:
+  sinh: 1842
+  mat: 1910
+tieuSu:
+  - loai: du-kien
+    chu: "Họa sĩ, nhà khảo cổ, giám đốc bảo tàng ở Istanbul thời đế quốc Ottoman. Ông học vẽ ở Paris với Gérôme và Boulanger."
+    nguon: [ernie]
+  - loai: du-kien
+    chu: "Ông góp phần đặt ra luật cấm mang cổ vật ra khỏi đất nước."
+    nguon: [ernie]
+nguon:
+  - id: ernie
+    ten: "Usman Ahmedani, Encyclopedia of Romantic Nationalism in Europe (Đại học Amsterdam): Osman Hamdi Bey"
+    url: "https://ernie.uva.nl/viewer.p/21/56/object/131-253604"

@@ -1,0 +1,99 @@
+ten: "Người huấn luyện rùa"
+tenGoc: "Kaplumbağa Terbiyecisi"
+ngonNguGoc: tr
+hoaSi: osman-hamdi-bey
+nam:
+  hienThi: "1906"
+  tu: 1906
+  den: 1906
+kichThuoc:
+  cao: 221.5
+  rong: 120
+chatLieu: Sơn dầu trên vải
+noiTrungBay: "Bảo tàng Pera, Istanbul, Thổ Nhĩ Kỳ"
+truongPhai: hien-thuc
+kyThuat:
+  - chiaroscuro
+mauTuong: "#16293a"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg"
+  tai: "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg/3840px-Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Tranh dọc rất cao. Một ông lão áo dài đỏ, khăn quấn vàng và tím, đứng khom lưng trong căn phòng ốp gạch xanh. Hai tay ông giữ cây sáo sau lưng. Dưới sàn, năm con rùa bò quanh, ba con đang ở gần những chiếc lá xanh."
+cauMoDau: "Ông có sáo, có trống. Học trò của ông là năm con rùa."
+quanSat:
+  - hoi: "Các con rùa có đang nghe lời ông không?"
+    goiY: "Xem chúng quay đầu về đâu và có gì trên sàn."
+  - hoi: "Ánh sáng vào phòng từ chỗ nào?"
+    goiY: "Tìm khung cửa sổ thấp ở bên trái."
+chiTiet:
+  - id: khuon-mat
+    ten: "Khuôn mặt cúi xuống"
+    x: 46
+    y: 35
+    phong: 3
+    loi: "Lưng khom, mắt dõi xuống sàn. Nhiều người cho rằng họa sĩ vẽ chính mình."
+  - id: rua-an-la
+    ten: "Ba con rùa và lá xanh"
+    x: 24
+    y: 90
+    phong: 2.2
+    loi: "Lá rơi đầy sàn. Có vẻ bữa ăn hấp dẫn hơn bài học."
+  - id: cay-sao
+    ten: "Cây sáo"
+    x: 82
+    y: 58
+    phong: 3
+    loi: "Đây là sáo ney, làm từ thân sậy. Ông cầm nó sau lưng, chưa thổi, chỉ chờ."
+  - id: trong-sau-lung
+    ten: "Chiếc trống trên lưng"
+    x: 71
+    y: 45
+    phong: 3.5
+    loi: "Loại trống nhỏ tên là nakkare, đeo bằng dây vắt qua vai."
+  - id: dui-trong
+    ten: "Dùi trống"
+    x: 48
+    y: 56
+    phong: 4
+    loi: "Treo lủng lẳng trước ngực. Nó nổi rõ trên mảng tường sáng, chỗ sáng nhất tranh."
+cauChuyen:
+  - loai: du-kien
+    chu: "Osman Hamdi Bey sang Paris học luật rồi mê vẽ. Về nước, ông làm giám đốc bảo tàng ở Istanbul, đi khai quật cổ vật và góp sức lập trường mỹ thuật."
+    nguon: [ernie]
+  - loai: du-kien
+    chu: "Tranh ra mắt ở Paris năm 1906. Ở quê nhà, phải tới sau khi ông mất, công chúng mới biết tới nó qua một bản in đen trắng."
+    nguon: [dailyart]
+  - loai: du-kien
+    chu: "Năm 2004, bức tranh được bán với giá 3,5 triệu đô la, cao nhất từ trước tới lúc ấy cho một bức tranh Thổ Nhĩ Kỳ."
+    nguon: [dailyart]
+yNghia:
+  - loai: dien-giai
+    chu: "Nhiều người xem ông lão là một nhà cải cách: kiên nhẫn dùng nghệ thuật để lay chuyển một xã hội chậm chạp. Bảo tàng Pera cũng nghiêng về cách hiểu này."
+    nguon: [dailyart]
+  - loai: dien-giai
+    chu: "Nhưng họa sĩ chưa bao giờ nói vậy. Nhà sử học Edhem Eldem nhắc rằng ý nghĩa ấy chỉ được gán sau khi ông mất. Tới nay các nhà nghiên cứu vẫn còn tranh luận."
+    nguon: [dailyart, ernie]
+kyThuatTrongTranh:
+  chiaroscuro: "Căn phòng tối, chỉ mảng tường sau ông lão được chiếu sáng. Nhờ vậy, dáng người cúi và chiếc dùi trống hiện lên thật rõ."
+kyThuatGanDung:
+  - men-son-dau
+cauHoiNhanh:
+  hoi: "Ông lão dạy rùa bằng gì?"
+  dung: "Sáo và trống"
+  sai:
+    - "Roi da"
+    - "Chuông và còi"
+    - "Một cuốn sách"
+  giaiThich: "Ông cầm cây sáo ney sau lưng và đeo chiếc trống nhỏ. Không có roi nào trong tranh."
+nguon:
+  - id: dailyart
+    ten: "Merlin Geller, DailyArt Magazine: The Tortoise Trainer by Osman Hamdi Bey (2025)"
+    url: "https://www.dailyartmagazine.com/the-tortoise-trainer-osman-hamdi-bey/"
+  - id: ernie
+    ten: "Usman Ahmedani, Encyclopedia of Romantic Nationalism in Europe (Đại học Amsterdam): Osman Hamdi Bey"
+    url: "https://ernie.uva.nl/viewer.p/21/56/object/131-253604"
+  - id: wiki-rua
+    ten: "Wikipedia: The Tortoise Trainer"
+    url: "https://en.wikipedia.org/wiki/The_Tortoise_Trainer"

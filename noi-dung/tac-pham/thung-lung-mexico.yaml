@@ -1,0 +1,100 @@
+ten: "Thung lũng Mexico nhìn từ dãy Santa Isabel"
+tenGoc: "Valle de México desde el cerro de Santa Isabel"
+ngonNguGoc: es
+hoaSi: velasco
+nam:
+  hienThi: "1875"
+  tu: 1875
+  den: 1875
+kichThuoc:
+  cao: 137.5
+  rong: 226
+chatLieu: Sơn dầu trên vải
+noiTrungBay: "Bảo tàng Nghệ thuật Quốc gia (MUNAL), Mexico City, Mexico"
+truongPhai: lang-man
+kyThuat:
+  - phoi-canh-khong-khi
+mauTuong: "#33303f"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
+  tai: "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg/3840px-Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Phong cảnh rất rộng nhìn từ trên đồi. Gần ta là đá đỏ nâu và bụi cây, có một phụ nữ váy đỏ bế con cùng một đứa trẻ và hai con chó, rất nhỏ. Xa hơn là hồ nước, đồng bằng, thành phố và hai ngọn núi tuyết dưới trời nhiều mây."
+cauMoDau: "Cả một thành phố nằm trong tranh, nhỏ hơn đầu ngón tay. Tìm thử xem."
+quanSat:
+  - hoi: "Bạn thấy bao nhiêu mặt nước?"
+    goiY: "Có một dải dài sát chân trời và một hồ nhỏ gần hơn."
+  - hoi: "Người trong tranh to hay nhỏ so với cảnh?"
+    goiY: "Tìm chiếc váy đỏ ở phía dưới."
+chiTiet:
+  - id: nui-lua
+    ten: "Hai ngọn núi tuyết"
+    x: 20
+    y: 37
+    phong: 5
+    loi: "Popocatépetl và Iztaccíhuatl, hai núi lửa của Mexico. Truyện xưa kể đó là một chiến binh và nàng công chúa yêu nhau mà không thành."
+  - id: me-va-con
+    ten: "Người mẹ và đứa trẻ"
+    x: 38
+    y: 85
+    phong: 7
+    loi: "Chị bế con, lưng đeo gùi. Đứa lớn chạy trước với hai con chó, tay chỉ đường."
+  - id: thanh-pho
+    ten: "Thành phố phía xa"
+    x: 64
+    y: 44
+    phong: 6
+    loi: "Những chấm sáng li ti là Mexico City. Mấy con đường thẳng tắp chạy về phía đó."
+  - id: may-mua
+    ten: "Đám mây mưa"
+    x: 62
+    y: 27
+    phong: 3.5
+    loi: "Đỉnh mây trắng sáng, dưới bụng xám tím. Nhìn kỹ sẽ thấy vệt mưa đang rơi ở xa."
+  - id: xuong-rong
+    ten: "Bụi xương rồng"
+    x: 75
+    y: 53
+    phong: 6
+    loi: "Những phiến tròn dẹt là xương rồng nopal. Loài cây này có mặt cả trên quốc huy Mexico."
+chiTietTrangChinh: me-va-con
+cauChuyen:
+  - loai: du-kien
+    chu: "Velasco học vẽ phong cảnh với thầy Eugenio Landesio, người Ý, ở học viện mỹ thuật Mexico City. Thầy từng vẽ thung lũng này, trò vẽ lại còn rộng và thoáng hơn."
+    nguon: [ortega]
+  - loai: du-kien
+    chu: "Ông còn mê cây cỏ, đất đá và viết cả bài khoa học. Ông hay cắm trại ngay tại chỗ, xem kỹ từng thứ rồi mới vẽ."
+    nguon: [national-gallery, mymodernmet]
+  - loai: du-kien
+    chu: "Ông vẽ đi vẽ lại cảnh này khoảng một chục lần. Hai năm sau, ông vẽ một bức khác từ cùng ngọn đồi, nay được coi là kiệt tác của ông."
+    nguon: [ortega, national-gallery]
+yNghia:
+  - loai: dien-giai
+    chu: "Mexico khi ấy độc lập mới hơn 50 năm và đang đi tìm hình ảnh của mình. Theo nhà nghiên cứu Emmanuel Ortega, Velasco gom vào một khung cả núi thiêng, hồ cổ của người Aztec lẫn thành phố mới."
+    nguon: [ortega]
+  - loai: dien-giai
+    chu: "Ortega so tranh này với phong cảnh Lãng mạn Đức. Người vẽ rất nhỏ, nhưng không phải để trang trí. Họ cho thấy con người sống gắn với đất trời ra sao."
+    nguon: [ortega]
+kyThuatTrongTranh:
+  phoi-canh-khong-khi: "So đá đỏ dưới chân với dãy núi cuối chân trời. Gần thì đậm và rõ, xa thì nhạt và ngả xanh tím. Nhờ vậy ta cảm được thung lũng rộng tới đâu."
+kyThuatGanDung:
+  - chiaroscuro
+cauHoiNhanh:
+  hoi: "Ngoài vẽ tranh, Velasco còn say mê điều gì?"
+  dung: "Cây cỏ và đất đá"
+  sai:
+    - "Đóng tàu"
+    - "Âm nhạc"
+    - "Buôn bán ngựa"
+  giaiThich: "Ông nghiên cứu thực vật và địa chất, nên núi đá và cây trong tranh rất chính xác."
+nguon:
+  - id: ortega
+    ten: "Emmanuel Ortega, Smarthistory: The Valley of Mexico from the Santa Isabel Mountain Range (bản đăng trên LibreTexts)"
+    url: "https://human.libretexts.org/Bookshelves/Art/SmartHistory_of_Art_2e/SmartHistory_of_Art_XIc_-_Latin_America_1500_to_1900/04%3A_Latin_America_c._18001900/4.02%3A_Mexico_in_the_19th_century/4.2.05%3A_Jose_Maria_Velasco/4.2.5.01%3A_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range"
+  - id: national-gallery
+    ten: "National Gallery, London: José María Velasco, A View of Mexico (2025)"
+    url: "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/jos%C3%A9-mar%C3%ADa-velasco-a-view-of-mexico-1"
+  - id: mymodernmet
+    ten: "Regina Sienra, My Modern Met: José María Velasco (2020)"
+    url: "https://mymodernmet.com/es/jose-maria-velasco/"

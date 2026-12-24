@@ -1,0 +1,18 @@
+ten: "Kuroda Seiki"
+nam:
+  sinh: 1866
+  mat: 1924
+tieuSu:
+  - loai: du-kien
+    chu: "Người mở đường cho tranh sơn dầu kiểu Pháp ở Nhật. Ông là giáo sư đầu tiên của khoa hội họa phương Tây ở trường mỹ thuật Tokyo."
+    nguon: [bunka]
+  - loai: du-kien
+    chu: "Ở Nhật, tranh vẽ theo lối phương Tây gọi là yōga, để phân biệt với tranh truyền thống."
+    nguon: [museum-jp]
+nguon:
+  - id: bunka
+    ten: "Cục Văn hóa Nhật Bản, Di sản văn hóa trực tuyến: Bên hồ (tiếng Nhật)"
+    url: "https://online.bunka.go.jp/heritages/detail/198786"
+  - id: museum-jp
+    ten: "Museum.or.jp: triển lãm 150 năm Kuroda Seiki ở Bảo tàng Quốc gia Tokyo (tiếng Nhật, 2016)"
+    url: "https://www.museum.or.jp/report/795"

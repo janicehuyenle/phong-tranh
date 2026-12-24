@@ -1,0 +1,19 @@
+ten: "Anders Zorn"
+nam:
+  sinh: 1860
+  mat: 1920
+sinhTai: "Mora, Thụy Điển"
+tieuSu:
+  - loai: du-kien
+    chu: "Họa sĩ Thụy Điển, nổi tiếng khắp thế giới nhờ tranh chân dung. Ông từng vẽ ba tổng thống Mỹ."
+    nguon: [eclectic-zorn]
+  - loai: du-kien
+    chu: "Sau nhiều năm ở nước ngoài, ông về sống ở quê và giữ gìn nhạc, lễ hội của vùng Dalarna."
+    nguon: [wiki-zorn]
+nguon:
+  - id: eclectic-zorn
+    ten: "The Eclectic Light Company: In Memoriam Anders Zorn (2020)"
+    url: "https://eclecticlight.co/2020/08/22/in-swedish-country-in-memoriam-anders-zorn-1860-1920/"
+  - id: wiki-zorn
+    ten: "Wikipedia: Midsummer Dance"
+    url: "https://en.wikipedia.org/wiki/Midsummer_Dance"

@@ -1,0 +1,26 @@
+ten: "Người chơi đàn"
+tacGia: "José Ferraz de Almeida Júnior"
+nam: "1899"
+truongPhai: hien-thuc
+truongPhaiGanDung: [tan-co-dien]
+
+viSao:
+  - "Hai người dân quê bình thường, không phải thần thánh hay vua chúa."
+  - "Tường bong vữa, gỗ cũ, áo vải được tả đúng như thật."
+  - "Không tô đẹp, không có cử chỉ kịch tính."
+luuY: "Đây là người quê ở vùng São Paulo, Brazil, gọi là caipira. Họa sĩ từng học ở Paris và ngưỡng mộ Courbet, người mở đầu lối Hiện thực."
+
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_The_Guitar_Player_-_Google_Art_Project.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/0/02/Almeida_J%C3%BAnior_-_The_Guitar_Player_-_Google_Art_Project.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một người đàn ông đội mũ ngồi trên bệ cửa sổ gảy đàn. Cạnh đó, một phụ nữ áo đỏ nghiêng mặt về phía anh, tay giữ chiếc khăn quàng cổ. Tường nhà bong tróc lộ gạch."
+
+nguon:
+  - id: naves
+    ten: "Rodrigo Naves: Almeida Júnior, o sol no meio do caminho (tạp chí Novos Estudos, tiếng Bồ Đào Nha)"
+    url: "https://www.scielo.br/j/nec/a/nmFMTcB7RTCFwWzfvKNxN9d/"
+  - id: carta
+    ten: "Ana Paula Sousa, CartaCapital: về triển lãm Caipiras ở Pinacoteca de São Paulo (tiếng Bồ Đào Nha, 2024)"
+    url: "https://www.cartacapital.com.br/?p=476771"

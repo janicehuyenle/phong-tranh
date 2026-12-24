@@ -1,0 +1,15 @@
+ten: "José María Velasco"
+nam:
+  sinh: 1840
+  mat: 1912
+tieuSu:
+  - loai: du-kien
+    chu: "Họa sĩ nổi tiếng nhất của Mexico thế kỷ 19, gắn liền với những bức tranh lớn về thung lũng Mexico."
+    nguon: [national-gallery]
+  - loai: du-kien
+    chu: "Ông còn là nhà thực vật học và mê địa chất."
+    nguon: [national-gallery]
+nguon:
+  - id: national-gallery
+    ten: "National Gallery, London: José María Velasco, A View of Mexico (2025)"
+    url: "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/jos%C3%A9-mar%C3%ADa-velasco-a-view-of-mexico-1"

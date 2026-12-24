@@ -13,8 +13,8 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, chủ dự án đồng ý, đã đưa lên mạng ngày 24/12/2026.
 - Đợt 10: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày, kèm phần nguồn mới của bài cũ.
 - Đợt 11: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày.
-- Đợt 12, phần Thái Lan: đã viết xong 4 bài học và 4 tranh luyện mắt ngày 24/12/2026, đã commit trên máy; chờ đủ cả đợt mới lên mạng.
-- App có 124 bài học, 160 tranh luyện mắt, 31 trường phái, 23 kỹ thuật và 30 cặp so sánh (tính cả phần Thái Lan của đợt 12).
+- Đợt 12 đã viết xong cả 10 bài học và 8 tranh luyện mắt (4 + 4 của Thái Lan, 6 + 4 của các nước khác) ngày 24/12/2026. Đã commit trên máy, chưa lên mạng, chờ chủ dự án đồng ý.
+- App có 130 bài học, 164 tranh luyện mắt, 31 trường phái, 23 kỹ thuật và 30 cặp so sánh (tính cả đợt 12).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -107,7 +107,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
-4. Đợt 12: phần Thái Lan đã viết xong. Danh sách 6 bài học và 4 tranh luyện mắt của các nước khác đang chờ duyệt; duyệt xong thì viết, rồi đưa cả đợt lên mạng một lần khi chủ dự án đồng ý.
+4. Đợt 12 đã viết đủ; chủ dự án đồng ý thì đưa cả đợt lên mạng một lần. Đợt 13 cần danh sách mới, hạn chế tranh Ấn Độ.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -201,9 +201,9 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 
 Đức Mẹ cổ dài (1490 × 2336) và Bà Triệu cưỡi voi (chụp lại từ sách, hơi ngả màu) dùng được nhưng chưa thật tốt. Phú Xuân sơn cư (3000 × 880, thấp) và Cầu thang vàng (quét từ sách in, phóng to thấy hạt mực) cũng vậy.
 
-## Danh sách đợt 12, phần các nước khác, CHỜ DUYỆT
+## Danh sách đợt 12, phần các nước khác, ĐÃ DUYỆT
 
-Soạn ngày 24/12/2026. Chủ dự án muốn chờ đủ cả đợt 12 rồi mới đưa lên mạng một lần, nên phần Thái Lan cũng chưa lên. Không có tranh Ấn Độ. Đều thuộc trường phái đã có trong app. Chưa viết bài nào.
+Soạn ngày 24/12/2026. Chủ dự án muốn chờ đủ cả đợt 12 rồi mới đưa lên mạng một lần, nên phần Thái Lan cũng chưa lên. Không có tranh Ấn Độ. Đều thuộc trường phái đã có trong app. Chủ dự án duyệt cả 10 bức cùng ngày; đã viết xong, không đổi bức nào.
 
 ### 6 bài học
 
@@ -225,6 +225,16 @@ Soạn ngày 24/12/2026. Chủ dự án muốn chờ đủ cả đợt 12 rồi 
 | C | Cây cầu (Ponte) | Amadeo de Souza-Cardoso, Bồ Đào Nha | khoảng 1914 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Amadeo_de_Souza_Cardoso_-_Untitled_%28Ponte%29_-_Google_Art_Project.jpg), 4173 × 3404 | Bảo tàng Gulbenkian: chưa tìm ra trang của đúng bức này |
 | D | Cây tuyết tùng cô đơn | Tivadar Csontváry Kosztka, Hungary | 1907 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:The_Lonely_Cedar.jpg), 3162 × 2519, phải cắt khung | MaNDA (kho số hóa Hungary); trường phái mới thấy ghi ở Wikipedia, cần nguồn tốt hơn |
 
+Ghi chú sau khi viết:
+
+- Thung lũng Mexico: danh sách đề nghị Hiện thực, lúc viết đổi sang **Lãng mạn**, vì bài của Emmanuel Ortega (Smarthistory) đặt tranh này cạnh phong cảnh Lãng mạn Đức. Đọc qua bản đăng trên LibreTexts.
+- Bụi nhảy múa trong nắng: nhãn Tượng trưng mới thấy ở Wikipedia. Đoạn diễn giải dựa vào Bảo tàng Cleveland, viết về một bức khác cùng căn hộ. Kích thước lấy theo khung căng vải của SMK.
+- Điệu nhảy đêm hạ chí: lời của Nationalmuseum đọc trên Commons, trang bảo tàng chỉ hiện tên tranh.
+- Bên hồ: Ấn tượng ở đây là lối pha trộn, trong bài có nói rõ. Nguồn lệch nhau về tuổi Teruko (23 hay 24) và chuyện lúc ấy hai người đã cưới chưa.
+- Người huấn luyện rùa: tên nhạc cụ (ney, nakkare) lấy từ Wikipedia. Xếp Hiện thực vì lối vẽ hàn lâm tả thật.
+- Bắt giữ Diponegoro: bài của Werner Kraus trên Persée chỉ đọc được phần mở đầu, nên không ghi làm nguồn.
+- Cây cầu (Souza-Cardoso): chưa thấy trang bảo tàng về đúng bức này; năm lấy theo Commons, lối Lập thể lấy theo Pompidou nói về bức khác. Cây tuyết tùng cô đơn: nhãn Hậu Ấn tượng mới thấy ở Wikipedia.
+- Ảnh đã cắt viền (% ảnh gốc: trái, trên, phải, dưới): `bui-nhay-mua-trong-nang` 1,7 – 2,6 – 98 – 98; `ben-ho` 0,8 – 1 – 99,2 – 98,8; `cay-cau-souza-cardoso` 1,2 – 1,2 – 98,8 – 98,8; `cay-tuyet-tung-co-don` 3,1 – 3,1 – 97,3 – 95,8. Hai ảnh rất lớn (`nguoi-huan-luyen-rua`, `thung-lung-mexico`) dùng bản rộng 3840 điểm của Commons.
 - Dự phòng: Tơ trời mùa thu (Józef Chełmoński, Ba Lan, 1875), Đêm trăng trên sông Dnieper (Arkhip Kuindzhi, 1880, ảnh rất tối).
 - Đã loại: Những kỵ sĩ (Souza-Cardoso), vì ảnh trên Commons là hình chữ nhật còn tranh ở Pompidou là 100 × 100 cm, tức ảnh bị cắt; Đời sống Paris (Juan Luna, Philippines), vì ảnh chỉ 1002 × 706; Spoliarium (Juan Luna), vì cảnh xác đấu sĩ và ảnh tối.
 - Không đọc tự động được: Smarthistory, culture.pl, Bảo tàng Thyssen, Evrensel.
@@ -460,9 +470,9 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 284 bức: 243 ảnh Public domain, 41 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 294 bức: 253 ảnh Public domain, 41 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
-## Bài học (124 bức, xếp theo lộ trình)
+## Bài học (130 bức, xếp theo lộ trình)
 
 ### Bức mẫu, giai đoạn 1 (10 bức)
 
@@ -644,7 +654,7 @@ Tổng cộng 284 bức: 243 ảnh Public domain, 41 ảnh CC0. Giấy phép ghi
 | 9 | Perseus và Andromeda<br>`perseus-va-andromeda` | Họa sĩ ở Boscotrecase | cuối thế kỷ 1 trước Công nguyên | La Mã cổ đại | [The Met](https://www.metmuseum.org/art/collection/search/250945) | CC0 |
 | 10 | Giấc ngủ bị quấy<br>`giac-ngu-bi-quay` | François Boucher | 1750 | Rococo | [The Met](https://www.metmuseum.org/art/collection/search/435738) | CC0 |
 
-### Giai đoạn 5, đợt 12 (4 bức, phần Thái Lan)
+### Giai đoạn 5, đợt 12
 
 Xếp xen vào giữa các bài đợt 11 trong lộ trình, để không học bốn bức Thái liền nhau.
 
@@ -654,8 +664,14 @@ Xếp xen vào giữa các bài đợt 11 trong lộ trình, để không học 
 | 2 | Hoàng tử Mahajanaka giữa biển<br>`mahajanaka-giua-bien` | Không rõ tác giả | đầu thế kỷ 20 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Thai_-_Mahajanaka_Jataka_-_Walters_2010127.jpg) | Public domain |
 | 3 | Đức Phật từ cõi trời đi xuống<br>`duc-phat-tu-coi-troi-xuong` | Không rõ tác giả | thế kỷ 19 | Tranh Thái cổ | [The Met](https://www.metmuseum.org/art/collection/search/38070) | CC0 |
 | 4 | Rắn thần và người múa rắn<br>`ran-than-va-nguoi-mua-ran` | Không rõ tác giả | khoảng 1860–1880 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%289_of_21%29.jpg) | Public domain |
+| 5 | Thung lũng Mexico nhìn từ dãy Santa Isabel<br>`thung-lung-mexico` | José María Velasco | 1875 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mar%C3%ADa_Velasco_-_The_Valley_of_Mexico_from_the_Santa_Isabel_Mountain_Range_-_Google_Art_Project.jpg) | Public domain |
+| 6 | Người huấn luyện rùa<br>`nguoi-huan-luyen-rua` | Osman Hamdi Bey | 1906 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_The_Tortoise_Trainer_-_Google_Art_Project.jpg) | Public domain |
+| 7 | Điệu nhảy đêm hạ chí<br>`dieu-nhay-dem-ha-chi` | Anders Zorn | 1897 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Midsommardans.jpg) | Public domain |
+| 8 | Bắt giữ hoàng thân Diponegoro<br>`bat-giu-diponegoro` | Raden Saleh | 1857 | Lãng mạn | [Commons](https://commons.wikimedia.org/wiki/File:Raden_Saleh_-_Diponegoro_arrest.jpg) | Public domain |
+| 9 | Bên hồ<br>`ben-ho` | Kuroda Seiki | 1897 | Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Kuroda-seiki-kohan00-6-1b.jpeg) | Public domain |
+| 10 | Bụi nhảy múa trong nắng<br>`bui-nhay-mua-trong-nang` | Vilhelm Hammershøi | 1900 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Hammersh%C3%B8i_Dust_motes_dancing.jpg) | Public domain |
 
-## Tranh luyện mắt (160 bức)
+## Tranh luyện mắt (164 bức)
 
 Chỉ dùng để đoán trường phái, không có bài học.
 
@@ -875,7 +891,7 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 7 | Người đánh cá nghèo<br>`nguoi-danh-ca-ngheo` | Pierre Puvis de Chavannes | 1881 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Pierre_Puvis_de_Chavannes_-_The_Poor_Fisherman_-_Google_Art_Project.jpg) | Public domain |
 | 8 | Giấc ngủ trưa<br>`giac-ngu-trua` | Henri Manguin | 1905 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Henri_Manguin,_1905,_La_Sieste_%28Le_repos,_Jeanne%29,_oil_on_canvas,_88.9_x_116.84_cm,_Villa_Flora,_Winterthur.jpg) | Public domain |
 
-### Giai đoạn 5, đợt 12 (4 bức, phần Thái Lan)
+### Giai đoạn 5, đợt 12
 
 | # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
 |---|---|---|---|---|---|---|
@@ -883,3 +899,7 @@ Chỉ dùng để đoán trường phái, không có bài học.
 | 2 | Dân làng đánh ông lão Jujaka<br>`dan-lang-danh-jujaka` | Không rõ tác giả | khoảng 1875–1925 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_11_-_Jujaka_Beset_by_Villagers_-_Walters_20101226_-_Front_A_T.jpg) | Public domain |
 | 3 | Ba con thú chặn đường nàng Maddi<br>`ba-con-thu-chan-duong` | Không rõ tác giả | khoảng 1920–1940 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Thai_-_Vessantara_Jataka,_Chapter_9_%28Maddi%29_-_Walters_35247_-_A_T_Front.jpg) | Public domain |
 | 4 | Cỗ xe bay của vua Nemi<br>`xe-bay-cua-vua-nemi` | Không rõ tác giả | khoảng 1860–1880 | Tranh Thái cổ | [Commons](https://commons.wikimedia.org/wiki/File:Phra_Malai_Manuscript_LACMA_M.76.93.2_%285_of_21%29.jpg) | Public domain |
+| 5 | Người chơi đàn<br>`nguoi-choi-dan-violeiro` | José Ferraz de Almeida Júnior | 1899 | Hiện thực | [Commons](https://commons.wikimedia.org/wiki/File:Almeida_J%C3%BAnior_-_The_Guitar_Player_-_Google_Art_Project.jpg) | Public domain |
+| 6 | U sầu<br>`u-sau-malczewski` | Jacek Malczewski | 1890–1894 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Malczewski_Jacek_Melancholia.jpg) | Public domain |
+| 7 | Cây cầu<br>`cay-cau-souza-cardoso` | Amadeo de Souza-Cardoso | khoảng 1914 | Lập thể | [Commons](https://commons.wikimedia.org/wiki/File:Amadeo_de_Souza_Cardoso_-_Untitled_(Ponte)_-_Google_Art_Project.jpg) | Public domain |
+| 8 | Cây tuyết tùng cô đơn<br>`cay-tuyet-tung-co-don` | Tivadar Csontváry Kosztka | 1907 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:The_Lonely_Cedar.jpg) | Public domain |

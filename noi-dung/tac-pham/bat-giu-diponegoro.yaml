@@ -1,0 +1,96 @@
+ten: "Bắt giữ hoàng thân Diponegoro"
+tenGoc: "Penangkapan Pangeran Diponegoro"
+ngonNguGoc: id
+hoaSi: raden-saleh
+nam:
+  hienThi: "1857"
+  tu: 1857
+  den: 1857
+kichThuoc:
+  cao: 112
+  rong: 178
+chatLieu: Sơn dầu trên vải
+noiTrungBay: "Dinh Tổng thống (Istana Negara), Jakarta, Indonesia"
+truongPhai: lang-man
+kyThuat:
+  - phoi-canh-khong-khi
+mauTuong: "#3a2620"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Raden_Saleh_-_Diponegoro_arrest.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/4/4f/Raden_Saleh_-_Diponegoro_arrest.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Bậc thềm một ngôi nhà cột trắng mái đỏ. Người đàn ông áo trắng, khăn xanh đứng ngẩng đầu giữa các sĩ quan Hà Lan. Một phụ nữ ôm chân ông. Dưới sân, nhiều người Java ngồi quanh. Bên phải có cỗ xe đen, xa hơn là núi xanh."
+cauMoDau: "Ông bị bắt, nhưng đầu vẫn ngẩng cao. Người vẽ đứng về phía nào?"
+quanSat:
+  - hoi: "Hoàng thân áo trắng và viên tướng cạnh ông nhìn đi đâu?"
+    goiY: "Hai người đứng sát nhau mà mắt không gặp nhau."
+  - hoi: "Những người ngồi dưới sân đang cảm thấy gì?"
+    goiY: "Tìm người cúi gằm và người lấy tay che mặt."
+chiTiet:
+  - id: hoang-than
+    ten: "Hoàng thân Diponegoro"
+    x: 32
+    y: 45
+    phong: 5
+    loi: "Khăn xanh, áo trắng, cằm hất lên. Bàn tay trái nắm chặt lại vì giận."
+  - id: tuong-de-kock
+    ten: "Tướng De Kock"
+    x: 37
+    y: 39
+    phong: 7
+    loi: "Ông nhìn ra xa, không nhìn người mình vừa bắt. Đầu ông được vẽ hơi to so với thân."
+  - id: nguoi-phu-nu
+    ten: "Người phụ nữ ôm chân"
+    x: 29
+    y: 62
+    phong: 5
+    loi: "Sử sách không ghi có phụ nữ nào đi cùng hôm ấy. Họa sĩ tự thêm vào để cảnh chia tay đau hơn."
+  - id: co-xe
+    ten: "Cỗ xe chờ sẵn"
+    x: 69
+    y: 38
+    phong: 4
+    loi: "Bàn tay mở của viên tướng chỉ về phía này. Cỗ xe sẽ đưa hoàng thân đi đày."
+  - id: nguoi-cui-dau
+    ten: "Người áo đỏ cúi đầu"
+    x: 57
+    y: 61
+    phong: 5
+    loi: "Giữa đám đông ồn ào, anh đứng im, cằm chạm ngực. Nỗi buồn của cả sân dồn vào dáng đứng ấy."
+cauChuyen:
+  - loai: du-kien
+    chu: "Diponegoro là hoàng tử xứ Yogyakarta trên đảo Java. Từ năm 1825 tới 1830, ông dẫn dắt cuộc chiến chống quân Hà Lan."
+    nguon: [jakarta-post, kent]
+  - loai: du-kien
+    chu: "Năm 1830, tướng De Kock mời ông tới đàm phán. Cuộc nói chuyện không thành và ông bị bắt ngay tại đó. Nhiều người coi đây là một cái bẫy."
+    nguon: [kent, jakarta-post]
+  - loai: du-kien
+    chu: "Trước đó, họa sĩ Hà Lan Pieneman đã vẽ cảnh này theo đơn đặt của chính De Kock. Raden Saleh, một quý tộc Java từng học vẽ ở châu Âu, vẽ lại theo cách của mình."
+    nguon: [kent, jakarta-post]
+yNghia:
+  - loai: dien-giai
+    chu: "Tranh của Pieneman tên là Sự quy phục. Tranh của Saleh tên là Bắt giữ. Các nhà nghiên cứu cho rằng ông mượn bố cục cũ rồi đảo ngược ý: không vẽ cờ Hà Lan, và vẽ người Hà Lan với cái đầu quá khổ."
+    nguon: [kent, jakarta-post]
+  - loai: dien-giai
+    chu: "Người Indonesia vẫn chưa thôi bàn về bức tranh này. Có người chê vì vẽ anh hùng lúc thua trận. Có người lại thấy ở đó tinh thần chống thực dân rất sớm."
+    nguon: [kent]
+kyThuatTrongTranh:
+  phoi-canh-khong-khi: "Nhìn dãy núi bên phải. Càng xa càng nhạt và ngả xanh, còn người ở gần thì đậm màu, rõ từng nếp áo."
+kyThuatGanDung:
+  - chiaroscuro
+cauHoiNhanh:
+  hoi: "Raden Saleh vẽ hoàng thân Diponegoro trong tư thế nào?"
+  dung: "Đứng ngẩng cao đầu"
+  sai:
+    - "Quỳ gối xin tha"
+    - "Nằm bị thương"
+    - "Cưỡi ngựa bỏ chạy"
+  giaiThich: "Ông thua, nhưng không khuất phục. Đó là điểm khác với bức tranh trước đó của họa sĩ Hà Lan."
+nguon:
+  - id: kent
+    ten: "Elly Kent, National Gallery Singapore: Stealing Raden Saleh, War and Art in Indonesia (2025)"
+    url: "https://www.nationalgallery.sg/sg/en/learn-about-art/magazine/stealing-raden-saleh--war-and-art-in-indonesia.html"
+  - id: jakarta-post
+    ten: "Arif Suryobuwono, The Jakarta Post: Revisiting Raden Saleh's Arrest of Prince Diponegoro (2016)"
+    url: "https://www.thejakartapost.com/news/2016/08/30/revisiting-raden-saleh-s-arrest-prince-diponegoro"

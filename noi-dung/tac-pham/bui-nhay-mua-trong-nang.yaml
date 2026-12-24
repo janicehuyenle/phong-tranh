@@ -1,0 +1,97 @@
+ten: "Bụi nhảy múa trong nắng"
+tenGoc: "Støvkornenes dans i solstrålerne"
+ngonNguGoc: da
+hoaSi: hammershoi
+nam:
+  hienThi: "1900"
+  tu: 1900
+  den: 1900
+kichThuoc:
+  cao: 70.8
+  rong: 60.9
+chatLieu: Sơn dầu trên vải
+noiTrungBay: "Bảo tàng Ordrupgaard, gần Copenhagen, Đan Mạch"
+truongPhai: tuong-trung
+kyThuat:
+  - chiaroscuro
+mauTuong: "#30353c"
+anh:
+  nguon: "https://commons.wikimedia.org/wiki/File:Hammersh%C3%B8i_Dust_motes_dancing.jpg"
+  tai: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Hammersh%C3%B8i_Dust_motes_dancing.jpg"
+  giayPhep: Public domain
+  ghiCong: Wikimedia Commons
+  moTa: "Một căn phòng trống màu xám. Nắng chiếu xiên qua cửa sổ nhiều ô, thành những vệt sáng mờ giữa không khí và in hình khung cửa lên sàn. Bên phải là một cánh cửa đóng."
+cauMoDau: "Không người, không đồ đạc. Vậy họa sĩ vẽ cái gì?"
+quanSat:
+  - hoi: "Nắng đi đường nào trong phòng?"
+    goiY: "Bắt đầu từ cửa sổ, đi xiên xuống góc phải."
+  - hoi: "Căn phòng này làm bạn thấy yên hay thấy buồn?"
+    goiY: "Không có đáp án đúng. Thử che vệt nắng lại rồi nhìn lần nữa."
+chiTiet:
+  - id: vet-nang
+    ten: "Vệt nắng trên sàn"
+    x: 82
+    y: 87
+    phong: 2.5
+    loi: "Chỗ sáng nhất tranh. Hình khung cửa sổ bị kéo dài và nằm nghiêng ra."
+  - id: tia-nang
+    ten: "Tia nắng trong không khí"
+    x: 75
+    y: 60
+    phong: 3.5
+    loi: "Nắng vốn không có hình. Ta thấy được nó là nhờ những hạt bụi li ti bay trong phòng."
+  - id: o-cua-so
+    ten: "Mái ngói ngoài cửa sổ"
+    x: 37
+    y: 17
+    phong: 3.5
+    loi: "Ba ô kính trên cùng lộ ra mái ngói nhà đối diện. Đó là tất cả những gì ta biết về thế giới bên ngoài."
+  - id: tay-nam-cua
+    ten: "Tay nắm gần như biến mất"
+    x: 65
+    y: 44
+    phong: 5
+    loi: "Cửa đóng, tay nắm chỉ là một nét mờ. Khó tưởng tượng có ai sắp bước vào."
+cauChuyen:
+  - loai: du-kien
+    chu: "Căn phòng này có thật. Hammershøi và vợ, Ida, sống ở số 30 phố Strandgade, Copenhagen. Ông vẽ căn hộ ấy hết lần này tới lần khác."
+    nguon: [cleveland, irish-times]
+  - loai: du-kien
+    chu: "Lúc trưng bày, ông chỉ gọi tranh là Nắng, hoặc Tia nắng. Cái tên Bụi nhảy múa trong nắng về sau mới có."
+    nguon: [wiki-bui, smk]
+  - loai: du-kien
+    chu: "Bảo tàng Đan Mạch soi kỹ bức tranh và thấy ông kẻ khung và độ nghiêng của tia nắng trước, rồi mới tô màu vào giữa. Lớp sơn mỏng tới mức còn lộ nét chì."
+    nguon: [smk]
+yNghia:
+  - loai: dien-giai
+    chu: "Bảo tàng Cleveland gọi Hammershøi là họa sĩ của những căn phòng yên ắng và bí ẩn. Phòng gần như trống, cửa đóng, màu trầm: chừng ấy đủ gợi một nỗi niềm mà ông không nói ra."
+    nguon: [cleveland]
+  - loai: dien-giai
+    chu: "Ông gần như không bao giờ giải thích tranh mình. Người ta hay xếp ông vào lối Tượng trưng, vì tranh gợi tâm trạng nhiều hơn là kể chuyện."
+    nguon: [irish-times, wiki-bui]
+kyThuatTrongTranh:
+  chiaroscuro: "Cả phòng chìm trong xám. Chỉ khung cửa và vệt nắng dưới sàn là sáng, nên mắt ta cứ đi theo tia nắng."
+kyThuatGanDung:
+  - phoi-canh-tuyen-tinh
+  - men-son-dau
+cauHoiNhanh:
+  hoi: "Lúc trưng bày, họa sĩ gọi bức tranh này là gì?"
+  dung: "Nắng"
+  sai:
+    - "Căn phòng cô đơn"
+    - "Cánh cửa đóng"
+    - "Buổi sáng của Ida"
+  giaiThich: "Tên gốc rất đơn giản. Cái tên thơ mộng về bụi nhảy múa về sau mới có."
+nguon:
+  - id: cleveland
+    ten: "Bảo tàng Cleveland: Strandgade, Sunshine (một bức khác của Hammershøi)"
+    url: "https://www.clevelandart.org/art/2023.38"
+  - id: irish-times
+    ten: "Lara Marlowe, The Irish Times: The strange, silent beauty of Vilhelm Hammershøi's paintings (2019)"
+    url: "https://www.irishtimes.com/culture/art-and-design/visual-art/portrait-of-an-artist-not-of-his-time-1.3933194"
+  - id: smk
+    ten: "Bảo tàng SMK, Copenhagen: The Vilhelm Hammershøi Digital Archive, Sunbeams or Sunshine"
+    url: "https://hammershoi.smk.dk/?p=1629"
+  - id: wiki-bui
+    ten: "Wikipedia: Dust Motes Dancing in Sunbeams"
+    url: "https://en.wikipedia.org/wiki/Dust_Motes_Dancing_in_Sunbeams"
