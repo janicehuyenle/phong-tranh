@@ -13,7 +13,7 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, chủ dự án đồng ý, đã đưa lên mạng ngày 24/12/2026.
 - Đợt 10: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày, kèm phần nguồn mới của bài cũ.
 - Đợt 11: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày.
-- Đợt 12 đã viết xong cả 10 bài học và 8 tranh luyện mắt (4 + 4 của Thái Lan, 6 + 4 của các nước khác) ngày 24/12/2026. Đã commit trên máy, chưa lên mạng, chờ chủ dự án đồng ý.
+- Đợt 12 đã viết xong cả 10 bài học và 8 tranh luyện mắt (4 + 4 của Thái Lan, 6 + 4 của các nước khác) ngày 24/12/2026. Đã lên mạng 24/12/2026.
 - App có 130 bài học, 164 tranh luyện mắt, 31 trường phái, 23 kỹ thuật và 30 cặp so sánh (tính cả đợt 12).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -107,7 +107,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
-4. Đợt 12 đã viết đủ; chủ dự án đồng ý thì đưa cả đợt lên mạng một lần. Đợt 13 cần danh sách mới, hạn chế tranh Ấn Độ.
+4. Đợt 13: soạn danh sách 10 bài cho chủ dự án duyệt. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
