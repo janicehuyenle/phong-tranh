@@ -236,8 +236,9 @@ Soạn ngày 24/12/2026, chưa viết bài nào. Đã đối chiếu với `noi-
 
 - Đã mở đọc được, có phần diễn giải: Krishna nâng núi (trang Cleveland; Philadelphia có bài về [một bức khác cùng tích](https://www.philamuseum.org/objects/96052)); Ivy Lane (trang Cleveland); Khu vườn của Thần Chết ([bài nghiên cứu của Grigorash](https://www.atlantis-press.com/article/125923465.pdf)); Mäda Primavesi ([Getty](https://www.getty.edu/art/exhibitions/klimt/late_work.html)); Lần cuối nhìn nước Anh ([Christian Science Monitor](https://www.csmonitor.com/1981/0616/061608.html), là báo, chưa phải nguồn bảo tàng).
 - Mondrian: [hồ sơ của Kunsthaus Zürich](https://collection.kunsthaus.ch/multimedia/5/2455-en.pdf) đọc được, nhưng phần lớn là dữ kiện, cần tìm thêm nguồn diễn giải.
-- Còn khó: Perseus, Duccio, Bronzino, Boucher. The Met có trang viết về cả bốn bức nhưng chặn đọc tự động (lỗi 429); dữ liệu mở của họ chỉ có dữ kiện, không có lời bình. Manh mối chưa đọc: bài trên [tạp chí MDPI](https://mdpi.com/2076-0752/8/2/68) cho Perseus, [Commonweal](https://www.commonwealmagazine.org/what-child-0) cho Duccio, Web Gallery of Art và sách ở Internet Archive cho Bronzino, Boucher. Tìm không ra nguồn uy tín thì hỏi lại chủ dự án để đổi bức.
-- Chặn đọc tự động: Birmingham Museums, Art UK, Smarthistory, Orsay, NGA. Fitzwilliam báo lỗi 503 lúc thử.
+- Còn khó: Perseus, Duccio, Bronzino, Boucher. The Met có trang viết về cả bốn bức nhưng chặn đọc tự động (lỗi 429); dữ liệu mở của họ chỉ có dữ kiện, không có lời bình. Manh mối chưa đọc: bài trên [tạp chí MDPI](https://mdpi.com/2076-0752/8/2/68) cho Perseus, Web Gallery of Art và sách ở Internet Archive cho Bronzino, Boucher. Tìm không ra nguồn uy tín thì hỏi lại chủ dự án để đổi bức.
+- Duccio chưa có manh mối nào mở được, là bức khó nhất.
+- Chặn đọc tự động: Commonweal, Birmingham Museums, Art UK, Smarthistory, Orsay, NGA. Fitzwilliam báo lỗi 503 lúc thử.
 
 ### Cần nhớ
 
