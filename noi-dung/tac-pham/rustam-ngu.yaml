@@ -79,22 +79,24 @@ cauChuyen:
     nguon:
       - rakhsh
   - loai: dien-giai
-    chu: Tranh này còn dở dang. Có lẽ nó được vẽ cho cuốn Sách của các vua của vua Tahmasp, rồi bị để riêng,
-      không đóng vào sách. Một lời giải thích là nhà vua không thích lối vẽ quá sôi động này.
+    chu: "Theo Bảo tàng Anh, tranh được cho là vẽ cho một cuốn Sách của các vua của triều Safavid. Cuốn
+      sách ấy không bao giờ làm xong. Bức này nay là một tờ rời."
     nguon:
-      - tahmasp
+      - bao-tang-anh
 
 yNghia:
   - loai: dien-giai
-    chu: Người ta nhớ Rakhsh vì lòng trung thành. Ở đây con ngựa mới là nhân vật chính, vừa to vừa rực, còn
-      chủ thì nằm gọn một góc.
+    chu: "Con ngựa trung thành mới là nhân vật chính, còn chủ thì nằm gọn một góc. Hãy tìm thêm trong
+      đá. Theo Bảo tàng Anh, có những gương mặt lạ ẩn ở đó, trong đó có mặt sư tử và mặt ngựa, như lặp
+      lại cặp đang đánh nhau."
     nguon:
-      - rakhsh
+      - bao-tang-anh
   - loai: dien-giai
-    chu: Đây là lối vẽ của Tabriz, thành phố ở tây bắc Iran, trước khi triều đình chuộng một lối êm và cân đối
-      hơn. Cây, đá, mây đều cuộn lên, như thể cả khu rừng cùng đánh nhau.
+    chu: "Đây là lối vẽ của Tabriz, thành phố ở tây bắc Iran, trước khi Sultan Muhammad theo phong cách
+      mới của triều Safavid. Trong truyện, chỗ nghỉ là một đồng cỏ. Ông đổi thành khu rừng rậm, để nguy
+      hiểm có chỗ nấp."
     nguon:
-      - tahmasp
+      - bao-tang-anh
 
 kyThuatTrongTranh:
   mau-nuoc-duc: Màu dày, kín, nên con ngựa đỏ cam bật hẳn lên nền lá sẫm. Phóng to, bạn sẽ thấy từng sợi lông
@@ -122,3 +124,6 @@ nguon:
   - id: tahmasp
     ten: "Wikipedia: Shahnameh of Shah Tahmasp"
     url: https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp
+  - id: bao-tang-anh
+    ten: "Bảo tàng Anh, phòng Hồi giáo: Rostam sleeping while Rakhsh fights a lion"
+    url: https://islamicworld.britishmuseum.org/collection/RFM797

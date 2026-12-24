@@ -92,20 +92,24 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Leonardo chọn lúc Chúa báo có kẻ phản bội. Tintoretto chọn lúc Ngài trao bánh, tức là thánh lễ đầu
-      tiên. Người dự lễ ngẩng lên sẽ thấy chính việc vị linh mục đang làm trước mặt mình.
+    chu: "Leonardo chọn lúc Chúa báo có kẻ phản bội. Tintoretto chọn lúc Ngài trao bánh, tức là thánh lễ
+      đầu tiên. Nhà sử học nghệ thuật Benjamin Paul viết rằng những thiên thần bằng khói cũng nói về
+      điều đó: Chúa có mặt trong bánh và rượu, dù mắt ta không thấy."
     nguon:
+      - paul
       - lich-su
   - loai: dien-giai
-    chu: Căn phòng trông như quán ăn ở Venice, chính giữa là người hầu bưng đĩa. Điều thiêng liêng xảy ra ngay
-      giữa chuyện dọn bàn rửa bát.
+    chu: "Evelyn March Phillipps, tác giả một cuốn sách về Tintoretto, thấy căn phòng giống một dinh thự
+      sa sút đã thành quán trọ. Người hầu vẫn mải bưng dọn, không ai biết điều thiêng liêng đang diễn ra
+      quanh mình."
     nguon:
-      - wiki
+      - phillipps
   - loai: dien-giai
-    chu: Bố cục lệch, chiều sâu gắt là kiểu của phái Kiểu cách. Còn ánh sáng kịch tính và cảnh đời thường thì
-      đã báo trước Baroque.
+    chu: "Bố cục lệch, chiều sâu gắt là kiểu của phái Kiểu cách. Còn thứ ánh sáng huyền bí thì theo
+      Benjamin Paul, Tintoretto đã mở lối cho Baroque."
     nguon:
       - wiki
+      - paul
 
 kyThuatTrongTranh:
   chiaroscuro: Gần hết căn phòng chìm trong bóng tối. Ánh đèn và vầng sáng quanh Chúa nhặt ra từng gương mặt,
@@ -138,3 +142,9 @@ nguon:
   - id: tintoretto
     ten: "Wikipedia: Tintoretto"
     url: https://en.wikipedia.org/wiki/Tintoretto
+  - id: paul
+    ten: "Artforum: Benjamin Paul, bài về Tintoretto ở Venice Biennale 2011"
+    url: https://www.artforum.com/features/benjamin-paul-198230/
+  - id: phillipps
+    ten: "Evelyn March Phillipps: Tintoretto, 1911, trang 114–115 (Internet Archive)"
+    url: https://archive.org/details/cu31924016774113

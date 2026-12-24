@@ -80,17 +80,24 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Ngọn tháp đỏ vọt lên giữa những khối nhà xám. Thành phố cũ đứng yên, thời mới thì rung chuyển và rực lên.
+    chu: "Với Delaunay, tháp Eiffel là biểu tượng của thời hiện đại. Sách của Bảo tàng Guggenheim về
+      loạt tranh này so ngọn tháp với một người khổng lồ đứng trên phố phường. Nhà cửa hai bên là thế
+      giới quen thuộc, còn ngọn tháp thuộc về trí tưởng tượng."
     nguon:
-      - wiki
+      - guggenheim
+      - bilbao
   - loai: dien-giai
-    chu: Hai dãy nhà tối làm thành cái khung, như thể bạn đứng trong cửa sổ hay ban công nhìn ra.
+    chu: "Hai dãy nhà tối làm thành cái khung. Theo Bảo tàng Guggenheim Bilbao, trong loạt tranh tháp
+      Eiffel, nhà cửa uốn cong như rèm, như thể ta đang đứng trong cửa sổ nhìn ra."
     nguon:
-      - wiki
+      - bilbao
+      - guggenheim
   - loai: dien-giai
-    chu: Picasso và Braque hay dùng màu nâu, xám và vẽ đồ vật nhỏ trên bàn. Delaunay đem lối vẽ ấy ra ngoài phố và trả lại màu cho nó.
+    chu: "Lúc đầu, Picasso và Braque chủ yếu dùng màu đất và vẽ đồ vật tĩnh. Delaunay thì chọn những
+      công trình lớn, và mê màu sắc cùng nhịp sống của thành phố."
     nguon:
-      - loat-tranh
+      - tan
+      - guggenheim
 
 kyThuatTrongTranh:
   nhieu-goc-nhin: Tháp như được nhìn từ nhiều chỗ, nhiều lúc, rồi dán lại. Vì vậy các tầng không khớp nhau, và ngọn tháp như đang chuyển
@@ -120,3 +127,12 @@ nguon:
   - id: loat-tranh
     ten: "Wikipedia: Eiffel Tower (Delaunay series)"
     url: https://en.wikipedia.org/wiki/Eiffel_Tower_(Delaunay_series)
+  - id: bilbao
+    ten: "Bảo tàng Guggenheim Bilbao: Eiffel Tower, hướng dẫn cho giáo viên"
+    url: https://www.guggenheim-bilbao.eus/en/learn/schools/teachers-guides/eiffel-tower
+  - id: guggenheim
+    ten: "Bảo tàng Guggenheim: sách Visions of Paris, Robert Delaunay's Series, 1997 (Internet Archive)"
+    url: https://archive.org/details/parisro00dela
+  - id: tan
+    ten: "The Art Newspaper: The Guggenheim presents a new view of Orphism, 2024"
+    url: https://www.theartnewspaper.com/2024/10/31/the-guggenheim-presents-a-new-view-of-orphismthe-movement-that-time-forgot

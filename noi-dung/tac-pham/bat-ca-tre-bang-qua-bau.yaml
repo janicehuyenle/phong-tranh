@@ -89,10 +89,11 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Dĩ nhiên là không bắt được. Trong Thiền có những câu hỏi mà lý lẽ không giải nổi, gọi là công án.
-      Bức tranh giống một công án bằng hình, bắt bạn phải nghĩ theo lối khác.
+    chu: "Dĩ nhiên là không bắt được. Trong Thiền có những câu hỏi mà lý lẽ không giải nổi, gọi là công
+      án. Yukio Lippit, giáo sư Đại học Harvard, xem bức này là cách vẽ ra thành hình cái vô lý của công
+      án."
     nguon:
-      - wiki
+      - lippit
   - loai: dien-giai
     chu: Bảo tàng Kyoto thì nhắc rằng đừng nghiêm trang quá. Đây cũng là một trò đùa trí tuệ giữa tướng
       quân và các nhà sư. Có lẽ ai cũng vừa làm thơ vừa nhịn cười.
@@ -126,3 +127,6 @@ nguon:
   - id: wiki-ja
     ten: "Wikipedia tiếng Nhật: 瓢鮎図"
     url: https://ja.wikipedia.org/wiki/%E7%93%A2%E9%AE%8E%E5%9B%B3
+  - id: lippit
+    ten: "Viện Nghiên cứu Getty: Yukio Lippit, Japanese Zen Buddhism and the Impossible Painting (giới thiệu buổi nói chuyện, 2014)"
+    url: https://www.getty.edu/research/exhibitions_events/events/lippit_zen.html

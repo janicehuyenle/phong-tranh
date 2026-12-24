@@ -90,9 +90,11 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Rossetti viết rằng ông không vẽ cái chết. Ông vẽ một cơn xuất thần, lúc linh hồn bỗng được đưa sang nơi khác.
+    chu: "Năm 1871, Rossetti viết trong một lá thư rằng bức này không nhằm vẽ cái chết. Ông vẽ nó dưới
+      dạng một cơn xuất thần: Beatrice đang ngồi thì bỗng được đưa từ mặt đất lên trời. Mắt cô nhắm,
+      nhưng cô đang thấy một thế giới mới."
     nguon:
-      - wiki
+      - wmg
   - loai: dien-giai
     chu: Hai chuyện tình chồng lên nhau, Dante với Beatrice và Rossetti với Elizabeth. Cây cầu mờ phía sau có thể là cầu ở
       Florence của Dante, cũng có thể là cây cầu ở London gần nhà hai vợ chồng.
@@ -137,3 +139,6 @@ nguon:
   - id: rossetti
     ten: "Wikipedia: Dante Gabriel Rossetti"
     url: https://en.wikipedia.org/wiki/Dante_Gabriel_Rossetti
+  - id: wmg
+    ten: "William Morris Gallery, London: Study of Elizabeth Siddal for 'Beata Beatrix'"
+    url: https://wmgallery.org.uk/?p=11408

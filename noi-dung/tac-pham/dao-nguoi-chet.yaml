@@ -91,20 +91,24 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Böcklin không giải thích. Ông chỉ nói đây là một bức tranh mơ, và nó phải lặng tới mức người ta giật mình khi có
-      tiếng gõ cửa.
+    chu: "Böcklin không giải thích. Ông chỉ gọi đây là một bức tranh để mơ. Bảo tàng ở Berlin nói cảm
+      giác im lặng tới từ mặt nước đứng yên, những đường thẳng đứng và nằm ngang,
+      và ánh sáng huyền ảo."
     nguon:
-      - wiki
-  - loai: dien-giai
-    chu: Nhiều người nghĩ tới thần thoại Hy Lạp, trong đó Charon chèo thuyền đưa linh hồn sang cõi chết. Nhưng tranh không
-      nói rõ.
-    nguon:
-      - wiki
-  - loai: dien-giai
-    chu: Đó là cách của phái Tượng trưng. Không kể một câu chuyện, mà gợi một tâm trạng. Bạn tự điền phần còn lại.
-    nguon:
+      - spectator
       - berlin
-      - tuong-trung
+  - loai: dien-giai
+    chu: "Nhiều người nghĩ tới thần thoại Hy Lạp, trong đó Charon chèo thuyền đưa linh hồn qua sông Styx
+      sang cõi chết. Nhưng tranh không nói rõ."
+    nguon:
+      - art-story
+      - om
+  - loai: dien-giai
+    chu: "Theo Viện Lịch sử Đức, tranh vừa đủ mơ hồ, vừa đủ rờn rợn, để mỗi người đọc một cách. Đó cũng
+      là lối của phái Tượng trưng: không kể một câu chuyện, mà gợi một tâm trạng."
+    nguon:
+      - ghdi
+      - berlin
 
 kyThuatTrongTranh:
   chiaroscuro: Vách đá hứng ánh sáng, giữa đảo thì đen đặc. Bóng trắng trên thuyền sáng lên đúng lúc sắp đi vào chỗ tối nhất.
@@ -137,3 +141,15 @@ nguon:
   - id: tuong-trung
     ten: "Wikipedia: Symbolism (movement)"
     url: https://en.wikipedia.org/wiki/Symbolism_(movement)
+  - id: spectator
+    ten: "The Spectator: William Newton, Böcklin brings out the dead, 2024"
+    url: https://spectator.com/article/bocklin-brings-out-the-dead/
+  - id: art-story
+    ten: "The Art Story: Arnold Böcklin"
+    url: https://theartstory.org/amp/artist/bocklin-arnold/
+  - id: om
+    ten: "Dàn nhạc Orchestre Métropolitain, Montréal: The Isle of the Dead"
+    url: https://orchestremetropolitain.com/en/musical-work/the-isle-of-the-dead/
+  - id: ghdi
+    ten: "Viện Lịch sử Đức (GHDI): Arnold Böcklin, Island of the Dead (1883)"
+    url: https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/arnold-boecklin-island-of-the-dead-die-toteninsel-1883

@@ -84,15 +84,16 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Kiệt sức tới đâu, ông vẫn ngồi thẳng và nhìn về phía trước, đúng phép của người đứng trước vua.
+    chu: "Vì sao vua cho vẽ một người sắp chết? Theo nhà nghiên cứu Cheryl Ann Palyu, một phần vì tò mò.
+      Jahangir hay sai họa sĩ ghi lại những con vật và cây cỏ lạ. Ở đây, họa sĩ xoay người ông về phía
+      ta, mở áo ông ra, để ta thấy rõ cơ thể đang tàn đi."
     nguon:
-      - wiki
+      - palyu
   - loai: dien-giai
-    chu: Tranh cung đình thường khoe chiến thắng và giàu sang. Bức này chỉ có một người yếu ớt và sự thật. Nhiều
-      người thấy ở đó vừa óc tò mò của nhà vua, vừa lòng thương của họa sĩ.
+    chu: "Palyu còn thấy ở đây một lời cảnh báo. Chính nhà vua cũng nghiện rượu và thuốc phiện. Nhìn
+      người bề tôi, có lẽ ông nghĩ tới sức khỏe của mình và số phận của cả đế quốc."
     nguon:
-      - oak
-      - balchand
+      - palyu
 
 kyThuatTrongTranh:
   mau-nuoc-duc: Gối và quần là những mảng màu phẳng, kín. Còn da mặt, xương sườn, bàn tay thì vẽ bằng nét mảnh như
@@ -121,3 +122,6 @@ nguon:
   - id: oak
     ten: "Oak Lores: The Death of Inayat Khan"
     url: https://oaklores.com/artwork/painting/the-death-of-inayat-khan-the-dying-inayat-khan/interpretation/2763
+  - id: palyu
+    ten: "Journal of the Lucas Graduate Conference, Đại học Leiden: Cheryl Ann Palyu, Dying Inayat Khan, 2015"
+    url: https://hdl.handle.net/1887/31524

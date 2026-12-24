@@ -93,19 +93,22 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Seurat tin rằng đường nét và màu có cảm xúc riêng, gần như một môn khoa học. Ông dựa vào những nghiên cứu thời đó về
-      đường nét và màu sắc để dựng bức này.
+    chu: "Seurat đọc nhiều sách khoa học về màu và đường nét. Nhưng tranh ông có phải là khoa học không?
+      Nhà nghiên cứu Robert Herbert cho rằng người ta đã nói quá. Theo ông, Seurat thường dùng khoa học
+      để giải thích việc mình đã làm, hơn là làm theo từng bước."
     nguon:
-      - wiki
+      - flam
   - loai: dien-giai
-    chu: Khán giả ngồi theo thứ bậc, người ăn mặc sang ở hàng dưới, người nghèo ở tận trên cao. Cả xã hội Paris nằm gọn trên mấy
-      hàng ghế.
+    chu: "Khán giả ngồi theo thứ bậc. Theo một bài trên DailyArt Magazine, hàng gần sân khấu dành cho
+      người khá giả, còn được tựa đệm đỏ. Lên cao dần là những người thợ đội mũ vải."
     nguon:
-      - wiki
+      - dailyart
   - loai: dien-giai
-    chu: Người xem thời đó chê nhân vật cứng đờ như búp bê máy. Về sau, có người lại thấy ở đó dấu hiệu báo trước tranh Lập thể.
+    chu: "Nhà sử học nghệ thuật Jack Flam thấy tranh cuối đời của Seurat khô và cứng như máy, làm nhiều
+      người khó chịu. Nhưng các họa sĩ Lập thể lại rất quan tâm tới chúng, vì hình được tính toán kỹ và
+      gần với trừu tượng."
     nguon:
-      - wiki
+      - flam
 
 kyThuatTrongTranh:
   cham-mau: Seurat không trộn vàng với xanh trên bảng màu. Ông đặt chấm vàng cạnh chấm xanh, để mắt bạn tự trộn khi lùi ra xa.
@@ -131,3 +134,9 @@ nguon:
   - id: seurat
     ten: "Wikipedia: Georges Seurat"
     url: https://en.wikipedia.org/wiki/Georges_Seurat
+  - id: flam
+    ten: "The New York Review of Books: Jack Flam, The Enigma of Georges Seurat"
+    url: https://www.nybooks.com/?p=20939
+  - id: dailyart
+    ten: "DailyArt Magazine: George Seurat, The Circus"
+    url: https://www.dailyartmagazine.com/george-seurat-the-circus/

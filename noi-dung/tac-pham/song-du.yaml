@@ -68,19 +68,23 @@ cauChuyen:
     nguon:
       - wiki
   - loai: du-kien
-    chu: Đúng một trăm năm sau, năm 1805, họa sĩ Sakai Hōitsu mê bức này tới mức vẽ một bức sóng của riêng mình
+    chu: Khoảng một trăm năm sau, họa sĩ Sakai Hōitsu mê bức này tới mức vẽ một bức sóng của riêng mình
       trên nền bạc.
     nguon:
       - wiki
+      - cotter
 yNghia:
   - loai: dien-giai
-    chu: Kōrin hiếm khi vẽ dữ dội như thế này. Biển ở đây như một con vật sống.
+    chu: "Biển ở đây như một con vật sống. Nhà phê bình Holland Cotter của báo New York Times gọi nó là
+      một sức mạnh quái dị, chồm lên và vươn ra chộp lấy."
     nguon:
-      - wiki
+      - cotter
   - loai: dien-giai
-    chu: Trước Hokusai hơn một trăm năm, đây là hình ảnh mạnh nhất về biển dữ trong hội họa Nhật.
+    chu: "Theo Nakamachi Keiko, tác giả bài viết trên Nippon.com, hai nguồn gặp nhau trong bức này. Sóng
+      dữ gợi tới các nhà sư họa sĩ đời trước. Còn nhịp chuyển động của những nét mảnh thì học từ
+      Sōtatsu, họa sĩ Kyoto mà Kōrin rất mê."
     nguon:
-      - wiki
+      - nippon
 kyThuatTrongTranh:
   vang-la: Nền dán vàng lá, nay đã xỉn. Trên cái nền phẳng ấy, sóng không ở gần cũng không ở xa, chỉ còn đường nét.
 kyThuatGanDung:
@@ -106,3 +110,9 @@ nguon:
   - id: korin
     ten: "Wikipedia: Ogata Kōrin"
     url: https://en.wikipedia.org/wiki/Ogata_Kōrin
+  - id: cotter
+    ten: "The New York Times: Holland Cotter, bài về hai triển lãm Rinpa, 2012 (đăng lại ở Mirviss)"
+    url: https://www.mirviss.com/news/38-new-york-times-boldest-color-for-total-effect/
+  - id: nippon
+    ten: "Nippon.com: Ogata Kōrin, The Artistic Innovator Famed for His Folding Screens"
+    url: https://www.nippon.com/en/japan-topics/b11605/ogata-korin-the-artistic-innovator-famed-for-his-folding-screens.html

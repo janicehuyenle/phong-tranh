@@ -97,10 +97,11 @@ cauChuyen:
 
 yNghia:
   - loai: dien-giai
-    chu: Vua và hoàng hậu có hào quang như thánh. Ý của bức khảm rất rõ, dù họ ở xa, họ vẫn cai trị nơi
-      này, và Chúa đứng về phía họ.
+    chu: "Theo trang lịch sử thời trang của trường FIT, New York, hai bức khảm ca ngợi quyền lực của
+      hoàng đế, người vừa chiếm lại Ravenna. Theodora khoác áo choàng tím, kiểu áo gắn với quân đội và
+      nhà vua, phụ nữ ít khi mặc. Nhờ nó, bạn nhận ra bà ngay và thấy bà sánh đôi với chồng."
     nguon:
-      - san-vitale
+      - fit
   - loai: dien-giai
     chu: Hai vợ chồng dâng bánh và rượu, hai thứ cốt lõi của thánh lễ. Nhờ tranh, họ như có mặt trong mọi
       buổi lễ ở nhà thờ này.
@@ -134,3 +135,6 @@ nguon:
   - id: theodora
     ten: "Wikipedia: Theodora (wife of Justinian I)"
     url: https://en.wikipedia.org/wiki/Theodora_(wife_of_Justinian_I)
+  - id: fit
+    ten: "Fashion History Timeline, trường FIT, New York: 545–549, San Vitale"
+    url: https://fashionhistory.fitnyc.edu/545-549-san-vitale/
