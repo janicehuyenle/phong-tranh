@@ -64,7 +64,7 @@ cauChuyen:
     chu: "Cha của Mahajanaka bị chính em trai giết và cướp ngôi. Lớn lên, chàng đi thuyền ra xứ xa buôn bán, mong đủ tiền lập đội quân giành lại nước."
     nguon: [igunma]
   - loai: giai-thoai
-    chu: "Thuyền đắm giữa đường. Chàng trôi trên biển bảy ngày mà không bỏ cuộc. Nữ thần Manimekhala cảm phục, bế chàng về tận xứ sở của cha."
+    chu: "Thuyền đắm giữa đường. Chàng trôi trên biển bảy ngày mà không bỏ cuộc. Rồi nữ thần Manimekhala tới cứu, bế chàng về xứ sở của cha."
     nguon: [igunma, tims]
   - loai: giai-thoai
     chu: "Đúng lúc ấy người chú qua đời. Triều đình thả cỗ xe ngựa đi tìm vua mới, và ngựa dừng lại trước chàng trai đang ngủ."
@@ -88,7 +88,7 @@ cauHoiNhanh:
     - "Chàng cưỡi cá đầu voi vào bờ"
     - "Thuyền khác tới vớt chàng"
     - "Chàng bám được vào một hòn đảo"
-  giaiThich: "Chàng trôi bảy ngày mà không bỏ cuộc. Nữ thần Manimekhala thấy vậy nên bế chàng vào bờ."
+  giaiThich: "Chàng trôi bảy ngày mà không bỏ cuộc. Rồi nữ thần Manimekhala tới, bế chàng vào bờ."
 nguon:
   - id: walters
     ten: "Bảo tàng Walters: lời giới thiệu tranh, đăng trên Wikimedia Commons"
