@@ -12,8 +12,8 @@ App: https://janicehuyenle.github.io/phong-tranh/
 - Đợt 8: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 23/12/2026, đã commit trên máy. Chủ dự án đã thử, thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 9: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 23/12/2026, chủ dự án đồng ý, đã đưa lên mạng ngày 24/12/2026.
 - Đợt 10: chủ dự án duyệt danh sách, đã viết xong 10 bài học và 9 tranh luyện mắt ngày 24/12/2026, chủ dự án đồng ý, đã đưa lên mạng cùng ngày, kèm phần nguồn mới của bài cũ.
-- Đợt 11: đã viết xong 9 bài học và 8 tranh luyện mắt ngày 24/12/2026, đã commit trên máy, chưa lên mạng, chờ chủ dự án thử. Còn thiếu 1 bài vì bức Mondrian trong danh sách bị trùng.
-- App có 119 bài học, 156 tranh luyện mắt, 30 trường phái, 23 kỹ thuật và 29 cặp so sánh (tính cả đợt 11).
+- Đợt 11: đã viết xong 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, đã commit trên máy, chưa lên mạng, chờ chủ dự án thử.
+- App có 120 bài học, 156 tranh luyện mắt, 30 trường phái, 23 kỹ thuật và 29 cặp so sánh (tính cả đợt 11).
 - Đợt 3 đã đưa lên mạng ngày 22/12/2026.
 - Đợt 4 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
 - Đợt 5 chủ dự án đã thử và thấy ổn, đã đưa lên mạng ngày 23/12/2026.
@@ -105,7 +105,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 
 1. Chủ dự án dùng thử bản trên mạng (đợt 9, đợt 10, trò Dòng thời gian, trang Của tôi mới) trên iPhone, có gì chưa ổn thì sửa tiếp.
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 2 đoạn (xem mục bên dưới).
-3. Đợt 11: chủ dự án thử trên điện thoại và chọn bức thay cho bài còn thiếu (xem mục "Thay đổi so với danh sách đợt 11 đã duyệt"). Viết nốt bài đó, rồi đưa lên mạng khi chủ dự án đồng ý.
+3. Đợt 11: đã viết xong, chủ dự án thử trên điện thoại, đồng ý thì đưa lên mạng.
 
 Mẹo đưa lên mạng: ngày 24/12/2026 GitHub ngắt giữa chừng (lỗi 408) khi đẩy khoảng 50 MB ảnh một lần, vì đường tải lên chậm. Nên đẩy sau mỗi đợt, đừng dồn hai đợt. Nếu vẫn bị ngắt: gửi ảnh từng gói 4 MB qua một nhánh tạm, tạo một commit nối nhánh tạm với main rồi đẩy commit đó, sau đó đẩy main và xóa nhánh tạm.
 
@@ -201,9 +201,9 @@ Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu t�
 
 ## Thay đổi so với danh sách đợt 11 đã duyệt
 
-Viết xong 9 bài học và 8 tranh luyện mắt ngày 24/12/2026, thêm trường phái Rajput và cặp so sánh Mughal – Rajput. Những điều cần nhớ:
+Viết xong 10 bài học và 8 tranh luyện mắt ngày 24/12/2026, thêm trường phái Rajput và cặp so sánh Mughal – Rajput. Những điều cần nhớ:
 
-- **Còn thiếu một bài.** Bức số 10 trong danh sách, Bố cục đỏ, xanh và vàng (Mondrian), đã có sẵn trong tranh luyện mắt từ trước (`bo-cuc-do-xanh-va-vang`). Lúc soạn danh sách đã ghi nhầm là không trùng. Chờ chủ dự án chọn bức thay. Gợi ý: Nữ công tước de Broglie (Ingres, [The Met](https://www.metmuseum.org/art/collection/search/459106), 3019 × 4000, CC0). Dự phòng khác: Senecio (Klee, xem đợt 8), Cơn giông (Giorgione, xem đợt 9).
+- **Thay một bức.** Bức số 10 trong danh sách, Bố cục đỏ, xanh và vàng (Mondrian), đã có sẵn trong tranh luyện mắt từ trước (`bo-cuc-do-xanh-va-vang`), lúc soạn danh sách đã ghi nhầm là không trùng. Chủ dự án chọn Ingres thay. Danh sách ghi "Nữ công tước", nhưng lúc vẽ bà là "princesse", nên bài đặt tên là Công nương de Broglie. Nguồn chính là sách Portraits by Ingres của The Met, đọc toàn văn trên Internet Archive. Ảnh cắt 2,8 – 2,2 – 96,8 – 97,5. Lần sau đối chiếu trùng thì so cả tên file ảnh trong `noi-dung/luyen-mat/`. Dự phòng: Senecio (Klee, xem đợt 8), Cơn giông (Giorgione, xem đợt 9).
 - Rajput đã thêm vào `truongPhaiGanDung` của 5 tranh luyện mắt Mughal cũ. Tranh Ba Tư giữ nguyên.
 - Trang The Met chặn đọc tự động, nên bốn bức khó dùng nguồn khác: Perseus dựa vào sách của von Blanckenhagen và Alexander (1962, đọc qua bản chép ở noteaccess.com); Duccio dựa vào luận văn thạc sĩ của L. A. Herbert (Delaware, 2006); Bronzino dựa vào sách mục lục của chính The Met (1971); Boucher dựa vào National Gallery. Ý của John White trong bài Duccio được dẫn lại qua Herbert.
 - Lần cuối nhìn nước Anh: ý nghĩa lấy từ lời của chính họa sĩ (1865), in lại trong sách năm 1896.
@@ -412,9 +412,9 @@ Ghi chú khi tải ảnh: Commons bắt chờ 10 phút nếu tải nhiều ảnh
 
 ## Danh sách tranh đã duyệt
 
-Tổng cộng 275 bức: 236 ảnh Public domain, 39 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
+Tổng cộng 276 bức: 236 ảnh Public domain, 40 ảnh CC0. Giấy phép ghi theo trang nguồn của từng ảnh. Bảng này chép từ các file trong `noi-dung/`; nếu có chỗ lệch thì file trong `noi-dung/` là bản đúng.
 
-## Bài học (119 bức, xếp theo lộ trình)
+## Bài học (120 bức, xếp theo lộ trình)
 
 ### Bức mẫu, giai đoạn 1 (10 bức)
 
@@ -581,7 +581,7 @@ Tổng cộng 275 bức: 236 ảnh Public domain, 39 ảnh CC0. Giấy phép ghi
 | 9 | Big Ben<br>`big-ben` | André Derain | 1906 | Dã thú | [Commons](https://commons.wikimedia.org/wiki/File:Big_Ben,_par_Andr%C3%A9_Derain.webp) | 2956 × 2400 | Public domain |
 | 10 | Tự họa trong áo lính<br>`tu-hoa-trong-ao-linh` | Ernst Ludwig Kirchner | 1915 | Biểu hiện | [Commons](https://commons.wikimedia.org/wiki/File:Kirchner_-_Self_Portrait_as_a_Soldier_%281915%29.jpg) | 2400 × 2775 | Public domain |
 
-### Giai đoạn 5, đợt 11 (9 bức)
+### Giai đoạn 5, đợt 11 (10 bức)
 
 | # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
 |---|---|---|---|---|---|---|
@@ -592,8 +592,9 @@ Tổng cộng 275 bức: 236 ảnh Public domain, 39 ảnh CC0. Giấy phép ghi
 | 5 | Lối đi dây thường xuân<br>`loi-di-day-thuong-xuan` | Fukae Roshū | thế kỷ 18 | Rinpa | [Cleveland](https://clevelandart.org/art/1954.127) | CC0 |
 | 6 | Chân dung một chàng trai trẻ<br>`chang-trai-tre-bronzino` | Bronzino | thập niên 1530 | Kiểu cách (Mannerism) | [The Met](https://www.metmuseum.org/art/collection/search/435802) | CC0 |
 | 7 | Khu vườn của Thần Chết<br>`khu-vuon-cua-than-chet` | Hugo Simberg | 1896 | Tượng trưng | [Commons](https://commons.wikimedia.org/wiki/File:Hugo_Simberg_-_The_Garden_of_Death_-_Google_Art_Project.jpg) | Public domain |
-| 8 | Perseus và Andromeda<br>`perseus-va-andromeda` | Họa sĩ ở Boscotrecase | cuối thế kỷ 1 trước Công nguyên | La Mã cổ đại | [The Met](https://www.metmuseum.org/art/collection/search/250945) | CC0 |
-| 9 | Giấc ngủ bị quấy<br>`giac-ngu-bi-quay` | François Boucher | 1750 | Rococo | [The Met](https://www.metmuseum.org/art/collection/search/435738) | CC0 |
+| 8 | Công nương de Broglie<br>`cong-nuong-de-broglie` | Jean-Auguste-Dominique Ingres | 1851–1853 | Tân cổ điển | [The Met](https://www.metmuseum.org/art/collection/search/459106) | CC0 |
+| 9 | Perseus và Andromeda<br>`perseus-va-andromeda` | Họa sĩ ở Boscotrecase | cuối thế kỷ 1 trước Công nguyên | La Mã cổ đại | [The Met](https://www.metmuseum.org/art/collection/search/250945) | CC0 |
+| 10 | Giấc ngủ bị quấy<br>`giac-ngu-bi-quay` | François Boucher | 1750 | Rococo | [The Met](https://www.metmuseum.org/art/collection/search/435738) | CC0 |
 
 ## Tranh luyện mắt (156 bức)
 

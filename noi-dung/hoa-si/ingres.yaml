@@ -1,0 +1,19 @@
+ten: Jean-Auguste-Dominique Ingres
+nam:
+  sinh: 1780
+  mat: 1867
+sinhTai: Montauban, Pháp
+tieuSu:
+  - loai: du-kien
+    chu: Học trò của Jacques-Louis David. Ông bảo vệ lối vẽ cổ điển, coi đường nét là trên hết, và là đối thủ của Delacroix bên phái Lãng mạn.
+    nguon: [wga, national-gallery]
+  - loai: du-kien
+    chu: Ông tự coi mình là họa sĩ vẽ chuyện lịch sử, coi nhẹ chân dung. Nhưng nay người ta nhớ ông nhất vì chân dung. Ông còn chơi vĩ cầm rất giỏi.
+    nguon: [national-gallery]
+nguon:
+  - id: wga
+    ten: "Web Gallery of Art: tiểu sử Jean-Auguste-Dominique Ingres"
+    url: https://www.wga.hu/bio_m/i/ingres/biograph.html
+  - id: national-gallery
+    ten: "National Gallery, London: Jean-Auguste-Dominique Ingres"
+    url: https://www.nationalgallery.org.uk/artists/jean-auguste-dominique-ingres

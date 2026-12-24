@@ -1,0 +1,98 @@
+ten: Công nương de Broglie
+tenGoc: Princesse de Broglie
+ngonNguGoc: fr
+hoaSi: ingres
+nam:
+  hienThi: 1851–1853
+  tu: 1851
+  den: 1853
+kichThuoc:
+  cao: 121.3
+  rong: 90.8
+chatLieu: Sơn dầu trên vải
+noiTrungBay: Bảo tàng Metropolitan, New York, Mỹ
+truongPhai: tan-co-dien
+kyThuat:
+  - men-son-dau
+mauTuong: "#1f3448"
+anh:
+  nguon: https://www.metmuseum.org/art/collection/search/459106
+  tai: https://images.metmuseum.org/CRDImages/rl/original/DP-19264-001.jpg
+  giayPhep: CC0
+  ghiCong: Bảo tàng Met
+  moTa: Người phụ nữ tóc đen rẽ ngôi giữa, váy lụa xanh hở vai viền ren, khoanh tay tựa lên ghế bọc gấm vàng. Cổ đeo mặt vàng,
+    tay đeo chuỗi ngọc trai. Trên ghế có quạt, găng trắng và khăn thêu. Tường phía sau xám và trống.
+cauMoDau: Bạn gần như nghe được tiếng lụa sột soạt. Nhưng hãy nhìn đôi mắt trước.
+quanSat:
+  - hoi: Cô ấy có nhìn bạn không? Vẻ mặt ấy là kiêu kỳ hay ngại ngùng?
+    goiY: Nhìn đôi mắt thật lâu, rồi nhìn hai cánh tay khoanh lại.
+  - hoi: Tìm bàn tay bên kia. Nó ở đâu?
+    goiY: Lần theo chiếc vòng vàng đỏ.
+chiTiet:
+  - id: guong-mat
+    ten: Gương mặt
+    x: 52
+    y: 22
+    phong: 3.5
+    loi: Mặt trái xoan, mày cong, da mịn không một nét cọ. Đôi mắt như nhìn qua vai bạn, về một chỗ nào khác.
+  - id: hai-canh-tay
+    ten: Hai cánh tay
+    x: 54
+    y: 63
+    phong: 3
+    loi: Một bàn tay giấu trong ống tay áo, bàn tay kia buông mềm như không xương. Có nhà phê bình thời ấy bảo các ngón tay như bị gãy khớp.
+  - id: vay-lua
+    ten: Váy lụa xanh
+    x: 22
+    y: 72
+    phong: 3
+    loi: Từng nếp gấp bắt sáng như thật. Ingres than vãn suốt lúc vẽ chân dung, nhưng vẽ vải thì ông rất mê.
+  - id: do-tren-ghe
+    ten: Đồ để trên ghế
+    x: 82
+    y: 86
+    phong: 4
+    loi: Quạt khảm trai, găng trắng, khăn thêu chỉ vàng, áo choàng đen. Như thể cô sắp đi dự tiệc tối, hoặc vừa mới về.
+  - id: huy-hieu
+    ten: Huy hiệu gia đình
+    x: 87
+    y: 9
+    phong: 5
+    loi: Mảng tường gần như trống, chỉ có huy hiệu nhà Broglie mờ mờ. Đây là gia tộc lâu đời, có nhiều người làm quan lớn ở Pháp.
+cauChuyen:
+  - loai: du-kien
+    chu: Cô tên Pauline, có năm con trai, ngoan đạo và viết sách về lịch sử tôn giáo. Cô nhút nhát tới mức người khác thường lờ cô đi, để cô khỏi ngượng.
+    nguon: [met-sach]
+  - loai: du-kien
+    chu: Lúc này Ingres đã ngoài 70 và đau mắt. Ông viết cho bạn rằng những bức chân dung làm ông khổ quá, và thề đây sẽ là bức gần như cuối cùng.
+    nguon: [met-sach]
+  - loai: du-kien
+    chu: Pauline mất vì lao phổi năm 1860, mới 35 tuổi. Người ta kể rằng chồng cô che bức tranh sau một tấm màn.
+    nguon: [met-sach]
+yNghia:
+  - loai: dien-giai
+    chu: Người xem năm ấy không đồng ý với nhau. Kẻ chê cô ốm yếu, ánh mắt trống rỗng. Người khen đây là hình ảnh trọn vẹn của giới quý tộc. Cùng một gương mặt, mỗi người thấy một khác.
+    nguon: [met-sach]
+  - loai: dien-giai
+    chu: Ingres muốn một phụ nữ thời mình đẹp như tượng cổ. Ông vẽ váy áo đúng từng sợi ren, nhưng nắn lại cánh tay cho thành đường cong mềm. Ở đây, đẹp quan trọng hơn đúng.
+    nguon: [met-sach, wga]
+kyThuatTrongTranh:
+  men-son-dau: Nhìn da và lụa. Mặt sơn nhẵn như men sứ, không thấy đường cọ. Nhờ vậy lụa trông lạnh và bóng, còn da như tự sáng lên.
+kyThuatGanDung:
+  - chiaroscuro
+  - sfumato
+cauHoiNhanh:
+  hoi: Vì sao cánh tay trong tranh trông mềm như không xương?
+  dung: Ingres cố ý nắn cho đường cong đẹp hơn
+  sai:
+    - Ông chưa học vẽ cơ thể người
+    - Phần này do học trò vẽ
+    - Tranh bị hỏng và sửa lại sau này
+  giaiThich: Ông còn vẽ nháp cả người mẫu không mặc áo váy để hiểu cơ thể. Ông biết rõ cánh tay thật ra sao, nhưng chọn đường nét đẹp.
+nguon:
+  - id: met-sach
+    ten: "G. Tinterow và P. Conisbee (chủ biên): Portraits by Ingres, Image of an Epoch (sách của bảo tàng Met, 1999), mục 145"
+    url: https://archive.org/details/PortraitsbyIngresImageofanEpoch
+  - id: wga
+    ten: "Web Gallery of Art: tiểu sử Jean-Auguste-Dominique Ingres"
+    url: https://www.wga.hu/bio_m/i/ingres/biograph.html
