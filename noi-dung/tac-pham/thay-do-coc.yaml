@@ -116,6 +116,3 @@ nguon:
   - id: monpays
     ten: "Vietnam mon pays natal: Con cóc"
     url: https://www.vietnammonpaysnatal.fr/le-crapaud-con-coc/
-  - id: wiki-vi
-    ten: "Wikipedia tiếng Việt: Tranh Đông Hồ"
-    url: https://vi.wikipedia.org/wiki/Tranh_Đông_Hồ

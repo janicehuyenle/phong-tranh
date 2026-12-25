@@ -6,13 +6,19 @@ sinhTai: Paris, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: Cha muốn ông học luật. Ông thi vào hải quân, trượt hai lần, rồi mới được cho đi học vẽ. Ông là
-      một trong những người đầu tiên vẽ đời sống hiện đại, và là nhịp cầu từ Hiện thực sang Ấn
-      tượng.
+    chu: "Cha muốn ông học luật. Ông xin vào hải quân, thi trượt hai lần, rồi mới được đi học vẽ. Ông thích vẽ đời sống hiện đại ở Paris. Các họa sĩ Ấn tượng coi ông như đàn anh, nhưng ông không bao giờ bày tranh chung với họ."
     nguon:
-      - wiki
+      - met
+      - national-gallery
+      - encyclopedia
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Édouard Manet"
-    url: https://en.wikipedia.org/wiki/Édouard_Manet
+  - id: met
+    ten: "Bảo tàng Met, New York: Édouard Manet (Rebecca Rabinow, 2004)"
+    url: https://www.metmuseum.org/essays/edouard-manet-1832-1883
+  - id: national-gallery
+    ten: "National Gallery, London: Edouard Manet"
+    url: https://www.nationalgallery.org.uk/artists/edouard-manet
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Édouard Manet"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/edouard-manet

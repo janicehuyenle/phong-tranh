@@ -73,20 +73,17 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Jean-Paul Marat là nhà báo và thủ lĩnh cấp tiến thời Cách mạng Pháp. Ông bị bệnh ngoài da nên
-      hay ngâm mình trong bồn và làm việc luôn ở đó.
+    chu: "Jean-Paul Marat là nhà báo và là một tiếng nói cấp tiến thời Cách mạng Pháp. Ông bị bệnh ngoài da nặng, nên hay ngâm mình trong bồn cho dịu và ngồi viết luôn ở đó."
     nguon:
-      - wiki
+      - ebsco
   - loai: du-kien
-    chu: Ngày 13 tháng 7 năm 1793, Charlotte Corday, người thuộc phe đối lập, xin gặp ông rồi đâm chết
-      ông. Cô không bỏ chạy. Cô bị xét xử và xử tử.
+    chu: "Tháng 7 năm 1793, Charlotte Corday, người ủng hộ phe đối lập, tới nhà ông và nói có tin gấp. Được vào gặp, cô rút dao đâm chết ông. Bốn ngày sau, cô bị xử tử."
     nguon:
-      - wiki
+      - ebsco
   - loai: du-kien
-    chu: Khi thời cuộc đổi, bức tranh bị giấu đi nhiều năm. Gia đình David từng rao bán mà không ai mua.
-      Cuối thế kỷ 19, con cháu ông tặng nó cho Brussels.
+    chu: "Ngay hôm sau vụ ám sát, Quốc hội đặt David vẽ bức này. Tranh được treo bên bục diễn giả, cặp với một bức khác của ông, vẽ một đại biểu cũng bị ám sát năm đó. Bức kia nay không còn."
     nguon:
-      - wiki
+      - louvre
 
 yNghia:
   - loai: dien-giai
@@ -95,7 +92,7 @@ yNghia:
       - louvre
       - chnm
   - loai: dien-giai
-    chu: "Đây vừa là lời tiếc thương, vừa là tranh tuyên truyền. Dòng chữ đề tặng là của một người bạn. Nhưng David cũng là đại biểu Quốc hội, và tranh được treo ngay trong phòng họp, để nhắc các đại biểu phải giữ lòng với nền cộng hòa."
+    chu: "Đây vừa là lời tiếc thương, vừa là tranh tuyên truyền. Dòng chữ đề tặng là của một người bạn. Nhưng David cũng là đại biểu Quốc hội, và tranh treo trong phòng họp là để nhắc các đại biểu phải giữ lòng với nền cộng hòa."
     nguon:
       - louvre
 
@@ -118,15 +115,12 @@ cauHoiNhanh:
   giaiThich: Bồn tắm là chỗ làm việc của ông. Chuyện này có thật.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Death of Marat"
-    url: https://en.wikipedia.org/wiki/The_Death_of_Marat
-  - id: david
-    ten: "Wikipedia: Jacques-Louis David"
-    url: https://en.wikipedia.org/wiki/Jacques-Louis_David
   - id: louvre
     ten: "Bảo tàng Louvre: Une icône de la Révolution (triển lãm Jacques-Louis David)"
     url: https://www.louvre.fr/expositions-et-evenements/expositions/jacques-louis-david/oeuvres-en-lumiere/une-icone-de-la-revolution
   - id: chnm
     ten: "Đại học George Mason, Liberty, Equality, Fraternity: The Death of Marat"
     url: https://www.revolution.chnm.org/d/632
+  - id: ebsco
+    ten: "EBSCO Research Starters: The Death of Marat (painting)"
+    url: https://www.ebsco.com/research-starters/history/death-marat-painting

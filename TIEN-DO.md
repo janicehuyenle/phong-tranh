@@ -109,7 +109,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 1 đoạn, là lan can ở Bữa trưa của hội chèo thuyền (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
 4. Đợt 13: đã viết xong ngày 24/12/2026. Việc tiếp theo: chủ dự án thử, đồng ý thì đưa lên mạng; sau đó soạn danh sách đợt 14 cho duyệt. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
-5. Thay Wikipedia ở nội dung cũ (chủ dự án muốn giảm mọi phần, 24/12/2026). Đợt 13 đã xong. 10 bài đầu lộ trình (Mona Lisa tới Sự tạo dựng Adam) và 10 họa sĩ của các bài đó cũng đã xong ngày 24/12/2026, xem mục "Thay hết Wikipedia ở bài cũ". Lượt 2 (Vợ chồng Arnolfini tới Tự do dẫn dắt nhân dân) xong ngày 25/12/2026. Lượt sau bắt đầu từ Vườn lạc thú trần tục. Đếm ngày 24/12/2026, ở đợt 1–12, trước khi làm lượt 1:
+5. Thay Wikipedia ở nội dung cũ (chủ dự án muốn giảm mọi phần, 24/12/2026). Đợt 13 đã xong. 10 bài đầu lộ trình (Mona Lisa tới Sự tạo dựng Adam) và 10 họa sĩ của các bài đó cũng đã xong ngày 24/12/2026, xem mục "Thay hết Wikipedia ở bài cũ". Lượt 2 (Vợ chồng Arnolfini tới Tự do dẫn dắt nhân dân) xong ngày 25/12/2026. Lượt 3 (Vườn lạc thú trần tục tới Thầy đồ Cóc) xong cùng ngày. Lượt sau bắt đầu từ Bữa tiệc ly. Đếm ngày 24/12/2026, ở đợt 1–12, trước khi làm lượt 1:
    - Bài học: 102 trong 130 bài còn dùng Wikipedia, 227 đoạn chỉ có Wikipedia hoặc nguồn yếu tương đương.
    - Họa sĩ: 90 trong 114 mục còn dùng, 76 mục chỉ có nguồn loại này.
    - Tranh luyện mắt: 143 trong 164 bức còn dùng, 64 bức chỉ có nguồn loại này.
@@ -205,6 +205,14 @@ Lượt 2, ngày 25/12/2026: 10 bài từ Vợ chồng Arnolfini tới Tự do d
 - Nguồn yếu hơn: ánh sáng trong Thánh Matthew dựa vào bài của sinh viên Đại học Washington; năm 1759 của bài thơ Càn Long (Đầu xuân) dựa vào Pavilion Gallery; Lữ khách dùng thêm Obelisk và trang du lịch Sächsische Schweiz; vụ cháy cung điện dựa vào The Daily Beast; Millet dựa vào sách của Julia Cartwright, cuối thế kỷ 19.
 - Nơi sinh của Caravaggio: Đại học Washington ghi Milan, National Gallery gọi thị trấn Caravaggio là quê ông. Bài giữ Milan.
 - Trang của Met và Internet Archive chặn tải tự động nhưng mở được trong trình duyệt của app Claude. Vẫn không đọc được: Prado, Orsay, Smarthistory, Britannica, openmuseum.tw, trang tác phẩm của Hamburger Kunsthalle.
+
+Lượt 3, ngày 25/12/2026: 10 bài từ Vườn lạc thú trần tục tới Thầy đồ Cóc, và 9 họa sĩ (nghệ nhân Đông Hồ đã xong ở lượt 2). Thầy đồ Cóc chỉ thừa một dòng nguồn Wikipedia nên chỉ bỏ dòng đó. Những chỗ cần nhớ:
+
+- Đã sửa: Rừng thông từng kể là vẽ cho riêng mình trong nỗi buồn mất con; nay ghi là phỏng đoán của Kuroda Taizō. Quầy bar: theo nghiên cứu của Malcolm Park, chỗ đứng lệch sang phải và người đàn ông ở ngoài khung tranh. Ngày 3 tháng 5: tranh nằm kho hơn 30 năm, tới 1868 mới treo (Quỹ Goya ở Aragón).
+- Đã bỏ vì chưa thấy nguồn hơn Wikipedia: tranh Marat bị giấu nhiều năm, rao bán không ai mua rồi tặng cho Brussels (thay bằng chuyện Quốc hội đặt tranh và treo cạnh bục diễn giả); tên "Vườn lạc thú trần tục" do người đời sau đặt; Bosch không để lại thư hay nhật ký; Tōhaku kiện để được làm truyền nhân của Sesshū và thua; Fragonard vẽ hơn 550 bức mà chỉ ghi năm trên 5 bức; Bichitr theo đạo Hindu qua quần áo, và thói quen tự vẽ mình của họa sĩ Mughal; phần thơ trên tranh Jahangir được thêm vào sau; động đất năm 1855 và cành mận mọc thành thân mới (Vườn mận); Goya là "bậc thầy cổ điển cuối cùng".
+- Nguồn nói khác nhau: Guggenheim Bilbao có trang ghi mua Composition VIII năm 1929, có trang ghi 1930, nên bài không ghi năm. National Gallery ghi Goya điếc năm 1792, Met ghi khoảng 1793; bài ghi "khoảng năm 1793".
+- Nguồn yếu hơn: viền hoa thế kỷ 18 của tranh Jahangir dựa vào DailyArt Magazine; vụ ám sát Marat dựa vào EBSCO; ai làm nốt bộ tranh của Hiroshige dựa vào Sotheby's; tiểu sử David, Fragonard, Manet dùng thêm Encyclopedia.com.
+- Đọc được thêm: Quỹ Goya ở Aragón, sách PDF của MoMA về Kandinsky, V&A, LACMA, EBSCO Research Starters, Sotheby's, Serai và Waraku (tiếng Nhật), Literary Hub. Mở được trong trình duyệt của app: Bảo tàng Brooklyn, các trang triển lãm cũ của MoMA. Không đọc được: Smithsonian (bắt xác minh), British Academy, Burlington, TheCollector, Artnet, World History Encyclopedia.
 
 ### Ảnh gốc nhỏ
 

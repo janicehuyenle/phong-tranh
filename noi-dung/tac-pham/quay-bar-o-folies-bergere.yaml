@@ -72,21 +72,18 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Folies-Bergère là nơi xem ca nhạc, xiếc và uống rượu nổi tiếng ở Paris. Manet hay tới đó phác
-      thảo, nhưng bức tranh thì vẽ trong xưởng. Suzon tới đó đứng mẫu.
+    chu: "Folies-Bergère là nơi xem ca nhạc, xiếc và uống rượu nổi tiếng ở Paris. Manet hay tới đó phác thảo, nhưng bức tranh thì vẽ trong xưởng. Suzon tới đó đứng mẫu."
     nguon:
       - courtauld
-      - wiki
+      - courtauld-xem-ky
   - loai: du-kien
-    chu: Đây là bức lớn cuối cùng của ông. Ông mất một năm sau đó.
+    chu: "Đây là bức lớn cuối cùng của ông. Ông mất một năm sau đó."
     nguon:
       - courtauld
   - loai: du-kien
-    chu: Từ ngày đầu, người ta cãi nhau về tấm gương, có người chê Manet không biết phối cảnh. Năm 2000,
-      một nhà nghiên cứu dựng lại cảnh và cho thấy góc nhìn này có thể có thật, nếu bạn đứng lệch
-      sang bên.
+    chu: "Nhiều người cho rằng Manet vẽ sai tấm gương. Nhà nghiên cứu Malcolm Park dựng lại cảnh này bằng ảnh chụp và cho thấy góc nhìn ấy có thể có thật, nếu bạn đứng lệch sang phải. Khi đó người đàn ông không hề đứng trước mặt cô, mà ở ngoài khung tranh, phía bên trái."
     nguon:
-      - wiki
+      - getty-park
 
 yNghia:
   - loai: dien-giai
@@ -97,11 +94,10 @@ yNghia:
       - courtauld-xem-ky
       - getty
   - loai: dien-giai
-    chu: Cô đứng giữa rượu, hoa và cam, như thể cũng là một món được bày ra. Vài nhà nghiên cứu cho rằng
-      tranh nói về việc mọi thứ ở thành phố hiện đại đều có thể mua.
+    chu: "Cô đứng giữa rượu, hoa và cam. Theo phòng tranh Courtauld, trông cô như cũng là một món trong những thứ mời gọi bày trên quầy. Bảo tàng Getty nhắc thêm rằng thời ấy, nhiều người nghĩ các cô phục vụ ở đây cũng lén bán thân."
     nguon:
-      - wiki
       - courtauld
+      - getty
   - loai: dien-giai
     chu: "Manet rất ngưỡng mộ Velázquez, gọi ông là \"họa sĩ của các họa sĩ\". Nhà sử học nghệ thuật Carol Armstrong
       từng đặt bức này cạnh \"Những cung nữ\" của Velázquez khi giảng bài, vì cả hai đều có tấm gương ở phía sau.
@@ -133,9 +129,6 @@ nguon:
   - id: courtauld
     ten: "Courtauld Gallery, London: A Bar at the Folies-Bergère"
     url: https://courtauld.ac.uk/highlights/a-bar-at-the-folies-bergere/
-  - id: wiki
-    ten: "Wikipedia: A Bar at the Folies-Bergère"
-    url: https://en.wikipedia.org/wiki/A_Bar_at_the_Folies-Bergère
   - id: courtauld-xem-ky
     ten: "Courtauld Gallery: A closer look, A Bar at the Folies-Bergère (PDF)"
     url: https://courtauld.ac.uk/wp-content/uploads/2021/11/A-closer-look-ABATFB.pdf
@@ -148,3 +141,6 @@ nguon:
   - id: nyrb
     ten: "The New York Review of Books: The Painter's Painter (Velázquez)"
     url: https://www.nybooks.com/articles/2010/09/30/painters-painter-velazquez-after-350-years/
+  - id: getty-park
+    ten: "Getty Museum: One Scholar's Perspective, nghiên cứu của Malcolm Park"
+    url: https://www.getty.edu/art/exhibitions/manet_bar/looking_glass.html

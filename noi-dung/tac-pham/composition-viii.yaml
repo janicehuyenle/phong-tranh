@@ -65,20 +65,18 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Kandinsky vẽ bức này khi dạy ở Bauhaus, trường nghệ thuật và thiết kế nổi tiếng của Đức. Ông
-      coi đây là đỉnh cao của mình sau Thế chiến thứ nhất.
+    chu: "Kandinsky vẽ bức này khi dạy ở Bauhaus, trường nghệ thuật và thiết kế nổi tiếng của Đức. Ông coi đây là đỉnh cao của mình sau Thế chiến thứ nhất."
     nguon:
-      - wiki-fr
+      - moma
+      - guggenheim-day-hoc
   - loai: du-kien
-    chu: Ông chỉ đặt tên "Composition", nghĩa là "sáng tác" như trong âm nhạc, cho mười bức mà ông suy
-      nghĩ kỹ nhất.
+    chu: "Cả đời vẽ hàng trăm bức, ông chỉ đặt tên \"Composition\", nghĩa là \"sáng tác\" như trong âm nhạc, cho mười bức. Ông coi đó là những tác phẩm quan trọng nhất của mình."
     nguon:
-      - wiki-fr
+      - moma
   - loai: du-kien
-    chu: Đây là bức Kandinsky đầu tiên mà nhà sưu tập Solomon Guggenheim mua, năm 1929. Ngày nay bảo
-      tàng mang tên ông giữ bức tranh.
+    chu: "Nhà sưu tập Solomon Guggenheim mua bức này khi tới thăm xưởng của Kandinsky ở Đức. Đây là bức đầu tiên trong hơn 150 tác phẩm của ông mà bảo tàng Guggenheim có ngày nay."
     nguon:
-      - wiki-fr
+      - guggenheim-day-hoc
 
 yNghia:
   - loai: dien-giai
@@ -110,18 +108,15 @@ cauHoiNhanh:
   giaiThich: Ông gọi những bức quan trọng nhất của mình là "Composition", như người ta gọi một bản nhạc.
 
 nguon:
-  - id: wiki-fr
-    ten: "Wikipedia tiếng Pháp: Composition VIII"
-    url: https://fr.wikipedia.org/wiki/Composition_VIII
-  - id: wiki-it
-    ten: "Wikipedia tiếng Ý: Composizione VIII"
-    url: https://it.wikipedia.org/wiki/Composizione_VIII
-  - id: kandinsky
-    ten: "Wikipedia: Wassily Kandinsky"
-    url: https://en.wikipedia.org/wiki/Wassily_Kandinsky
   - id: sach-kandinsky
     ten: "Kandinsky, On the Spiritual in Art (bản tiếng Anh, Internet Archive)"
     url: https://archive.org/stream/onspiritualinart00kand/onspiritualinart00kand_djvu.txt
   - id: guggenheim
     ten: "Guggenheim Bilbao: Cosmic Realms, Russia to the Bauhaus"
     url: https://www.guggenheim-bilbao.eus/en/exhibition/cosmic-realms-russia-to-the-bauhaus-gallery-307
+  - id: moma
+    ten: "MoMA, New York: Kandinsky, Compositions (Magdalena Dabrowski, 1995, PDF)"
+    url: https://www.moma.org/documents/moma_catalogue_448_300063127.pdf
+  - id: guggenheim-day-hoc
+    ten: "Guggenheim Bilbao: Composition 8 (tài liệu dạy học)"
+    url: https://guggenheim-bilbao.eus/en/learn/schools/teachers-guides/composition-8

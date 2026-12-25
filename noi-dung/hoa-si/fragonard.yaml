@@ -6,13 +6,15 @@ sinhTai: Grasse, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: Ông là học trò của Boucher, và bắt chước thầy giỏi tới mức được giao chép lại tranh của thầy.
-      Ông vẽ hơn 550 bức nhưng chỉ ghi năm trên 5 bức. Khách của ông phần nhiều là giới quý tộc giàu
-      có.
+    chu: "Lần đầu ông xin học Boucher, thầy bảo về vì ông chưa biết vẽ. Ông học Chardin sáu tháng rồi quay lại, và được nhận. Khách của ông phần nhiều là người giàu, đặt tranh treo trong nhà. Có những bức chân dung người ta kể ông vẽ chưa tới một giờ."
     nguon:
-      - wiki
+      - encyclopedia
+      - national-gallery
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Jean-Honoré Fragonard"
-    url: https://en.wikipedia.org/wiki/Jean-Honoré_Fragonard
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Jean-Honoré Fragonard"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/jean-honore-fragonard
+  - id: national-gallery
+    ten: "National Gallery, London: Jean-Honoré Fragonard"
+    url: https://www.nationalgallery.org.uk/artists/jean-honore-fragonard

@@ -6,13 +6,19 @@ sinhTai: Nanao, Nhật Bản
 
 tieuSu:
   - loai: du-kien
-    chu: Ông lớn lên trong một gia đình làm nghề nhuộm vải ở vùng biển Noto, khởi đầu bằng tranh Phật.
-      Sau ông lên Kyoto, học tranh mực của Mục Khê và Sesshū. Ông mê Sesshū tới mức xin được công
-      nhận là truyền nhân đời thứ năm, và thua kiện.
+    chu: "Ông là con một võ sĩ ở Nanao, từ nhỏ làm con nuôi một nhà nhuộm vải. Nhà này cũng vẽ tranh Phật, nên ông học vẽ từ đó. Khoảng 33 tuổi ông lên Kyoto, rồi học lối tranh mực của Mục Khê. Về sau ông ký tên là \"Sesshū đời thứ năm\", tự nhận mình nối nghiệp bậc thầy tranh mực Sesshū."
     nguon:
-      - wiki
+      - serai
+      - nact
+      - waraku
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Hasegawa Tōhaku"
-    url: https://en.wikipedia.org/wiki/Hasegawa_Tōhaku
+  - id: serai
+    ten: "Tạp chí Serai: Fujita Tatsuo viết về Tōhaku ở Noto (tiếng Nhật)"
+    url: https://serai.jp/tour/15839
+  - id: nact
+    ten: "Art Commons, Trung tâm Nghệ thuật Quốc gia Tokyo: triển lãm Hasegawa Tōhaku ở Bảo tàng Nanao (tiếng Nhật)"
+    url: https://www.nact.jp/artcommons/user/detail/57606
+  - id: waraku
+    ten: "Tạp chí Waraku: cuộc đời Hasegawa Tōhaku và bí ẩn quanh Rừng thông (tiếng Nhật)"
+    url: https://intojapanwaraku.com/jpart/1874/

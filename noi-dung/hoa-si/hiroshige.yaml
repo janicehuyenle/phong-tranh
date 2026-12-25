@@ -6,12 +6,15 @@ sinhTai: Edo, nay là Tokyo, Nhật Bản
 
 tieuSu:
   - loai: du-kien
-    chu: "Năm 12 tuổi, ông mồ côi cả cha lẫn mẹ và nối nghề cha: trông lửa cho thành Edo. Việc nhàn, nên
-      ông có thì giờ học vẽ. Ông được coi là bậc thầy lớn cuối cùng của ukiyo-e."
+    chu: "Năm 12 tuổi, ông mồ côi cả cha lẫn mẹ và nối nghề cha: trông lửa cho thành Edo. Việc nhàn, nên ông có thì giờ học vẽ. Ông được coi là bậc thầy lớn cuối cùng của ukiyo-e."
     nguon:
-      - wiki
+      - sothebys
+      - nippon
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Hiroshige"
-    url: https://en.wikipedia.org/wiki/Hiroshige
+  - id: sothebys
+    ten: "Sotheby's: 21 Facts About Utagawa Hiroshige"
+    url: https://www.sothebys.com/en/articles/21-facts-about-utagawa-hiroshige
+  - id: nippon
+    ten: "Nippon.com: Utagawa Hiroshige"
+    url: https://www.nippon.com/en/japan-topics/b11606/

@@ -71,20 +71,21 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Ngày 2 tháng 5 năm 1808, dân Madrid nổi dậy chống quân của Napoleon. Trước bình minh hôm sau,
-      lính Pháp bắn hàng trăm người ở nhiều nơi trong thành phố.
+    chu: "Ngày 2 tháng 5 năm 1808, dân Madrid nổi dậy chống quân của Napoleon. Rạng sáng hôm sau, lính Pháp xử bắn hàng trăm người."
     nguon:
-      - wiki
+      - oup
+      - fundacion
   - loai: du-kien
-    chu: Sáu năm sau, khi quân Pháp đã rút, Goya xin chính phủ cho vẽ lại chuyện này. Không ai biết ông
-      có tận mắt chứng kiến hay không.
+    chu: "Đầu năm 1814, Goya viết thư cho chính phủ, xin được vẽ lại những cảnh nổi dậy ấy. Ông được trả lương hằng tháng để vẽ. Có thể ông đã thấy trận đánh trên phố ngày 2 tháng 5, nhưng không có gì chắc chắn."
     nguon:
-      - wiki
+      - fundacion
+      - oup
   - loai: du-kien
-    chu: Bức tranh ít được nhắc tới trong nhiều chục năm. Về sau, Manet và Picasso đều mượn bố cục của
-      nó để vẽ những cuộc hành quyết khác.
+    chu: "Bức tranh từng nằm trong kho của bảo tàng Prado hơn 30 năm, tới 1868 mới được treo. Manet mượn bố cục của nó để vẽ cảnh xử bắn vua Maximilian của Mexico. Về sau Picasso cũng vẽ tiếp đề tài này."
     nguon:
-      - wiki
+      - fundacion
+      - moma
+      - oup
 
 yNghia:
   - loai: dien-giai
@@ -116,15 +117,15 @@ cauHoiNhanh:
   giaiThich: Một bên là những con người, một bên là cỗ máy. Sự đối lập ấy làm nên sức nặng của tranh.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Third of May 1808"
-    url: https://en.wikipedia.org/wiki/The_Third_of_May_1808
-  - id: goya
-    ten: "Wikipedia: Francisco Goya"
-    url: https://en.wikipedia.org/wiki/Francisco_Goya
   - id: hughes
     ten: "Robert Hughes: The Liberal Goya (The New York Review of Books, 1989)"
     url: https://substack.nybooks.com/p/the-liberal-goya-1989
   - id: oup
     ten: "Kandice Rawlings: Goya's Third of May, 1808 (Nhà xuất bản Đại học Oxford, 2012)"
     url: https://blog.oup.com/2012/05/goyas-third-of-may-1808/
+  - id: fundacion
+    ten: "Quỹ Goya ở Aragón: The Second of May 1808 (lịch sử của cả hai bức)"
+    url: https://fundaciongoyaenaragon.es/eng/obra/el-dos-de-mayo-de-1808-en-madrid-o-la-lucha-con-los-mamelucos/178
+  - id: moma
+    ten: "MoMA, New York: Manet and the Execution of Maximilian, The Third of May"
+    url: https://www.moma.org/interactives/exhibitions/2006/Manet/detail_the_third_of_may.htm

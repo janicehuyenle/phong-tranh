@@ -4,13 +4,15 @@ sinhTai: "'s-Hertogenbosch, Hà Lan ngày nay"
 
 tieuSu:
   - loai: du-kien
-    chu: Tên thật là Jheronimus van Aken. Ông lấy họ Bosch theo tên thành phố quê mình, và sống ở đó gần
-      cả đời. Ông không để lại thư hay nhật ký nào. Ngày nay chỉ khoảng 25 bức được tin chắc là của
-      ông.
+    chu: "Tên thật của ông là Jeroen van Aken, con một họa sĩ. Ông lấy họ Bosch theo tên thành phố quê mình, và sống ở đó gần cả đời. Người ta biết rất ít về ông. Chỉ khoảng 25 bức được coi là chắc chắn do ông vẽ."
     nguon:
-      - wiki
+      - national-gallery
+      - encyclopedia
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Hieronymus Bosch"
-    url: https://en.wikipedia.org/wiki/Hieronymus_Bosch
+  - id: national-gallery
+    ten: "National Gallery, London: Hieronymus Bosch"
+    url: https://www.nationalgallery.org.uk/artists/hieronymus-bosch
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Hieronymus Bosch"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1599-biographies/hieronymus-bosch

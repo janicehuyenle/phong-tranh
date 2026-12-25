@@ -68,21 +68,20 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Đây là cây mận nổi tiếng nhất Edo, tức Tokyo ngày nay. Người ta gọi nó là "Mận Rồng Nằm", vì
-      cành uốn xuống đất rồi mọc lên thành thân mới, như con rồng.
+    chu: "Đây là cây mận nổi tiếng nhất Edo, tức Tokyo ngày nay. Người ta gọi nó là \"Mận Rồng Nằm\", vì dáng cây như con rồng nằm cuộn mình. Một cuốn sách thời ấy khen hoa nó trắng tới mức xua được bóng tối."
     nguon:
-      - wiki
+      - brooklyn
+      - thu-vien-tokyo
   - loai: du-kien
-    chu: Tranh nằm trong bộ "Một trăm cảnh đẹp ở Edo", in trong các năm 1856–1859. Edo vừa bị động đất
-      năm 1855, và nhiều cảnh trong bộ là nơi mới dựng lại. Hiroshige mất khi bộ tranh chưa xong.
+    chu: "Tranh nằm trong bộ \"Một trăm cảnh đẹp ở Edo\", bắt đầu in năm 1856. Hiroshige mất năm 1858. Con rể kiêm học trò của ông, về sau cũng lấy tên Hiroshige, làm nốt bộ tranh."
     nguon:
-      - wiki
+      - encyclopedia
+      - sothebys
   - loai: du-kien
-    chu: Năm 1887, Van Gogh vẽ lại bức này bằng sơn dầu. Ông giữ bố cục, nhưng thân cây xám đen thành đỏ
-      và xanh, rồi thêm hai dải viền cam có chữ Nhật.
+    chu: "Năm 1887, Van Gogh vẽ lại bức này bằng sơn dầu. Ông giữ bố cục, nhưng thân cây xám đen thành đỏ và xanh, rồi thêm hai dải viền cam có chữ Nhật."
     nguon:
       - vgm
-      - wiki
+      - art-newspaper
 
 yNghia:
   - loai: dien-giai
@@ -106,15 +105,21 @@ cauHoiNhanh:
   giaiThich: Ông sưu tầm tranh Nhật và chép lại để học bố cục và màu.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Plum Park in Kameido"
-    url: https://en.wikipedia.org/wiki/Plum_Park_in_Kameido
   - id: vgm
     ten: "Bảo tàng Van Gogh, Amsterdam: Flowering Plum Orchard (after Hiroshige)"
     url: https://www.vangoghmuseum.nl/en/collection/s0115V1962
-  - id: bokashi
-    ten: "Wikipedia: Bokashi (printing)"
-    url: https://en.wikipedia.org/wiki/Bokashi_(printing)
   - id: art-newspaper
     ten: "The Art Newspaper: Van Gogh's love of Hiroshige (Martin Bailey)"
     url: https://www.theartnewspaper.com/2025/04/18/van-goghs-love-of-hiroshige-the-japanese-master-of-the-landscape
+  - id: brooklyn
+    ten: "Bảo tàng Brooklyn, New York: Plum Estate, Kameido"
+    url: https://www.brooklynmuseum.org/objects/4202
+  - id: thu-vien-tokyo
+    ten: "Thư viện Thủ đô Tokyo: Edo Famous Spots, Kameido Ume Yashiki"
+    url: https://www.library.metro.tokyo.lg.jp/portals/0/edo/tokyo_library/english/modal/index.html?d=5495
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Ando Hiroshige"
+    url: https://www.encyclopedia.com/people/literature-and-arts/asian-and-middle-eastern-art-biographies/hiroshige
+  - id: sothebys
+    ten: "Sotheby's: 21 Facts About Utagawa Hiroshige"
+    url: https://www.sothebys.com/en/articles/21-facts-about-utagawa-hiroshige

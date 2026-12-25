@@ -6,13 +6,15 @@ sinhTai: Fuendetodos, Tây Ban Nha
 
 tieuSu:
   - loai: du-kien
-    chu: Ông là họa sĩ hàng đầu của triều đình Tây Ban Nha. Năm 1793 ông mắc một trận bệnh nặng không rõ
-      là gì và bị điếc. Từ đó tranh ông tối dần. Người ta gọi ông là bậc thầy cổ điển cuối cùng, và
-      cũng là người hiện đại đầu tiên.
+    chu: "Ông vẽ cho bốn đời vua Tây Ban Nha. Khoảng năm 1793 ông bệnh nặng nhiều tháng, khỏi rồi thì điếc hẳn. Tranh thời trẻ của ông vui tươi, về sau tối dần và nhiều trăn trở. Cuối đời ông sang Pháp sống, và mất ở Bordeaux."
     nguon:
-      - wiki
+      - met
+      - national-gallery
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Francisco Goya"
-    url: https://en.wikipedia.org/wiki/Francisco_Goya
+  - id: met
+    ten: "Bảo tàng Met, New York: Francisco de Goya and the Spanish Enlightenment (James Voorhies, 2003)"
+    url: https://www.metmuseum.org/essays/francisco-de-goya-1746-1828-and-the-spanish-enlightenment
+  - id: national-gallery
+    ten: "National Gallery, London: Francisco de Goya"
+    url: https://www.nationalgallery.org.uk/artists/francisco-de-goya

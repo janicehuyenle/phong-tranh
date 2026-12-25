@@ -72,21 +72,19 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: "Khi gập hai cánh lại, mặt ngoài là một quả cầu xám: Trái Đất lúc mới tạo ra, chưa có người. Mở
-      ra, màu sắc mới ùa tới."
+    chu: "Khi gập hai cánh lại, mặt ngoài là một quả cầu xám: Trái Đất ngày thứ ba, theo Kinh Thánh, khi cây cỏ vừa mọc và chưa có người. Mở ra, màu sắc mới ùa tới."
     nguon:
-      - wiki
+      - gibson
+      - lithub
   - loai: du-kien
-    chu: Người đầu tiên ghi chép về bức tranh là một tu sĩ Ý, năm 1517. Ông thấy nó trong cung điện của
-      bá tước Nassau ở Brussels, chứ không phải trong nhà thờ. Năm 1605 có người gọi nó là "tranh
-      dâu tây".
+    chu: "Người đầu tiên ghi chép về bức tranh là Antonio de Beatis, một tu sĩ Ý, năm 1517. Ông thấy nó trong cung điện của bá tước Nassau ở Brussels, chứ không phải trong nhà thờ. Ông tả nó vừa dễ chịu vừa kỳ lạ."
     nguon:
-      - wiki
+      - gibson
+      - tan
   - loai: du-kien
-    chu: Tên "Vườn lạc thú trần tục" là do người đời sau đặt. Bosch không để lại lời giải thích nào.
+    chu: "Năm 1605, tu sĩ Tây Ban Nha José de Sigüenza gọi đây là tranh \"cây dâu tây\". Theo ông, tranh nói về niềm vui ở đời: như vị và hương dâu tây, vừa thoáng qua đã hết."
     nguon:
-      - wiki
-      - bosch
+      - gibson
 
 yNghia:
   - loai: dien-giai
@@ -118,15 +116,15 @@ cauHoiNhanh:
   giaiThich: "Chúng kể một câu chuyện theo thứ tự: khởi đầu, vui chơi, và kết cục."
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Garden of Earthly Delights"
-    url: https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights
-  - id: bosch
-    ten: "Wikipedia: Hieronymus Bosch"
-    url: https://en.wikipedia.org/wiki/Hieronymus_Bosch
   - id: gibson
     ten: "Walter S. Gibson: The Garden of Earthly Delights, The Iconography of the Central Panel (Netherlands Yearbook for History of Art, 1973)"
     url: https://www.uvm.edu/~hag/bosch/gibson-bosch-iconography.pdf
   - id: belting
     ten: "Nhà xuất bản Penguin Random House: giới thiệu sách Hieronymus Bosch của Hans Belting"
     url: https://penguinrandomhouse.com/books/571101/hieronymus-bosch-by-hans-belting
+  - id: tan
+    ten: "The Art Newspaper: Damned delight, heaven, hell and Hieronymus Bosch (2016)"
+    url: https://www.theartnewspaper.com/2016/03/04/damned-delight-heaven-hell-and-hieronymus-bosch
+  - id: lithub
+    ten: "Literary Hub: What Hieronymus Bosch's Fantastical Triptychs Reveal About the Artist's Worldview"
+    url: https://lithub.com/what-hieronymus-boschs-fantastical-tryptiches-reveal-about-the-artists-worldview/

@@ -71,19 +71,19 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Theo hồi ký của nhà viết kịch Charles Collé, một vị quan đặt vẽ nhân tình của mình trên xích
-      đu, do một giám mục đẩy. Họa sĩ được hỏi đầu tiên đã từ chối.
+    chu: "Theo hồi ký của nhà văn Charles Collé, năm 1767 một vị quan muốn có tranh nhân tình của mình ngồi xích đu, do một giám mục đẩy, còn ông ta thì ngắm từ bên dưới. Họa sĩ được hỏi đầu tiên là Doyen từ chối, rồi giới thiệu Fragonard."
     nguon:
-      - wiki
+      - wallace-ho-so
+      - art-newspaper
   - loai: du-kien
-    chu: Fragonard nhận lời, nhưng đổi vị giám mục thành một người thường.
+    chu: "Fragonard nhận lời, nhưng đổi vị giám mục thành một người thường. Tới nay vẫn chưa ai biết vị quan đặt tranh là ai."
     nguon:
-      - wiki
+      - wallace-ho-so
+      - art-newspaper
   - loai: du-kien
-    chu: Người chủ đầu tiên biết chắc của bức tranh là một viên thu thuế. Năm 1794, thời Cách mạng, ông
-      lên máy chém. Năm 2021 tranh được lau sạch lớp dầu bóng ố vàng, màu mới tươi trở lại.
+    chu: "Về sau tranh thuộc về một viên thu thuế. Năm 1794, thời Cách mạng, ông này lên máy chém. Năm 2021 tranh được lau sạch lớp dầu bóng ố vàng, màu mới tươi trở lại."
     nguon:
-      - wiki
+      - art-newspaper
       - wallace
 
 yNghia:
@@ -119,15 +119,9 @@ cauHoiNhanh:
   giaiThich: Tượng thần tình yêu là kẻ đồng lõa của chàng trai trong bụi.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Swing (Fragonard)"
-    url: https://en.wikipedia.org/wiki/The_Swing_(Fragonard)
   - id: wallace
     ten: "Wallace Collection, London: The Swing"
     url: https://www.wallacecollection.org/explore/explore-in-depth/fragonards-the-swing/
-  - id: fragonard
-    ten: "Wikipedia: Jean-Honoré Fragonard"
-    url: https://en.wikipedia.org/wiki/Jean-Honoré_Fragonard
   - id: wallace-tranh
     ten: "Wallace Collection, London: Les hasards heureux de l'escarpolette"
     url: https://www.wallacecollection.org/explore/collection/search-the-collection/les-hazards-heureux-de-lescarpolette-swing/
@@ -146,3 +140,6 @@ nguon:
   - id: unstuffed
     ten: "Art History Unstuffed: Enlightenment Artistic Styles"
     url: https://arthistoryunstuffed.com/enlightenment-artistic-styles/
+  - id: art-newspaper
+    ten: "The Art Newspaper: Fragonard's The Swing has been restored (2021)"
+    url: https://www.theartnewspaper.com/2021/10/28/fragonards-the-swing-has-been-restoredand-its-saucier-than-ever

@@ -3,13 +3,15 @@ namChu: hoạt động khoảng 1615 đến thập niên 1640
 
 tieuSu:
   - loai: du-kien
-    chu: Ông vẽ cho hai đời vua Mughal là Jahangir và Shah Jahan, nổi tiếng nhất về chân dung. Người ta
-      biết rất ít về đời ông. Từ quần áo ông tự vẽ cho mình, các nhà nghiên cứu cho rằng ông theo
-      đạo Hindu.
+    chu: "Ông vẽ cho hai đời vua Mughal là Jahangir và Shah Jahan. Ông vẽ được đủ thứ: chuyện lịch sử, con vật, hoa văn, chân dung. Dưới một bức chân dung, vua Shah Jahan tự tay ghi rằng tranh vẽ giống mình, và là của Bichitr."
     nguon:
-      - wiki
+      - welch
+      - vam
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Bichitr"
-    url: https://en.wikipedia.org/wiki/Bichitr
+  - id: welch
+    ten: "Stuart Cary Welch: Imperial Mughal Painting (1978), trích trên trang của Frances Pritchett"
+    url: https://franpritchett.com/00routesdata/1600_1699/jahangir/jahangirsufi/jahangirsufi.html
+  - id: vam
+    ten: "Bảo tàng Victoria và Albert, London: Shah Jahan, tranh của Bichitr"
+    url: https://collections.vam.ac.uk/item/O113210/shah-jahan-painting-bichitr

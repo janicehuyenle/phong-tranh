@@ -67,21 +67,20 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Đây là một nửa tác phẩm. Bộ đầy đủ gồm hai bình phong, mỗi cái sáu cánh. Bạn đang xem cái bên
-      phải. Bộ này là quốc bảo của Nhật Bản.
+    chu: "Đây là một nửa tác phẩm. Bộ đầy đủ gồm hai bình phong, mỗi cái sáu cánh. Bạn đang xem cái bên phải. Bộ này là quốc bảo của Nhật Bản."
     nguon:
-      - wiki-ja
-      - wiki
-  - loai: giai-thoai
-    chu: Năm 1593, con trai ông là Kyūzō mất khi mới 26 tuổi. Người ta kể rằng ông vẽ bức này cho chính
-      mình, trong nỗi buồn ấy, chứ không do ai đặt.
+      - kuroda
+      - bunka
+  - loai: dien-giai
+    chu: "Tháng 6 năm 1593, con trai ông là Kyūzō mất khi mới 26 tuổi. Chưa ai biết chắc bức này vẽ năm nào. Nhà nghiên cứu Kuroda Taizō đoán là ngay tháng sau đó, và cái chết của người con có ảnh hưởng tới tranh."
     nguon:
-      - wiki-ja
+      - kuroda
   - loai: du-kien
-    chu: Giấy vẽ mỏng và thô, các mép giấy nối bị lệch, có cả giọt mực văng. Vì vậy có người cho rằng
-      đây vốn là bản phác cho một bức lớn hơn, về sau mới được dựng thành bình phong.
+    chu: "Giấy vẽ thuộc loại thô, hay dùng để phác. Các mép giấy nối bị lệch, có cả giọt mực văng. Vì vậy nhiều người cho rằng đây vốn là bản phác, về sau mới được dựng thành bình phong. Kuroda thì tin nó là bình phong ngay từ đầu."
     nguon:
-      - wiki-ja
+      - kuroda
+      - colbase
+      - waraku
 
 yNghia:
   - loai: dien-giai
@@ -113,12 +112,6 @@ cauHoiNhanh:
   giaiThich: Sương là phần không vẽ. Mắt bạn tự điền vào.
 
 nguon:
-  - id: wiki-ja
-    ten: "Wikipedia tiếng Nhật: 松林図屏風"
-    url: https://ja.wikipedia.org/wiki/松林図屏風
-  - id: wiki
-    ten: "Wikipedia: Hasegawa Tōhaku"
-    url: https://en.wikipedia.org/wiki/Hasegawa_Tōhaku
   - id: kuroda
     ten: "Artscape: Kuroda Taizō nói về Rừng thông (2008, tiếng Nhật)"
     url: https://artscape.jp/artscape/artreport/tankyu/080615_01.html
@@ -128,3 +121,6 @@ nguon:
   - id: bunka
     ten: "Cục Văn hóa Nhật Bản, Cultural Heritage Online: 松林図屏風"
     url: https://online.bunka.go.jp/heritages/detail/456847
+  - id: waraku
+    ten: "Tạp chí Waraku: cuộc đời Hasegawa Tōhaku và bí ẩn quanh Rừng thông (tiếng Nhật)"
+    url: https://intojapanwaraku.com/jpart/1874/

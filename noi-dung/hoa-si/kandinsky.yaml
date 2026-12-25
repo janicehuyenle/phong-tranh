@@ -6,13 +6,19 @@ sinhTai: Moscow, Nga
 
 tieuSu:
   - loai: du-kien
-    chu: Ông học luật và kinh tế, tới 30 tuổi mới học vẽ. Ông biết chơi piano và cello, và hay ví màu
-      sắc với âm thanh. Ông dạy ở trường Bauhaus của Đức từ 1922, cho tới khi trường bị Đức Quốc xã
-      đóng cửa năm 1933.
+    chu: "Ông học luật và kinh tế, tới 30 tuổi mới học vẽ. Ông biết chơi piano và cello, và hay ví màu sắc với âm thanh. Ông dạy ở trường Bauhaus của Đức từ 1922, cho tới khi trường bị Đức Quốc xã đóng cửa năm 1933."
     nguon:
-      - wiki
+      - moma
+      - guggenheim-day-hoc
+      - encyclopedia
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Wassily Kandinsky"
-    url: https://en.wikipedia.org/wiki/Wassily_Kandinsky
+  - id: moma
+    ten: "MoMA, New York: Kandinsky, Compositions (Magdalena Dabrowski, 1995, PDF)"
+    url: https://www.moma.org/documents/moma_catalogue_448_300063127.pdf
+  - id: guggenheim-day-hoc
+    ten: "Guggenheim Bilbao: Composition 8 (tài liệu dạy học)"
+    url: https://guggenheim-bilbao.eus/en/learn/schools/teachers-guides/composition-8
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Wassily Kandinsky"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/wassily-kandinsky

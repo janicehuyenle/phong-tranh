@@ -69,20 +69,20 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Jahangir là vua đời thứ tư của triều Mughal ở Ấn Độ. Vị sultan Ottoman có vẻ không phải một
-      người cụ thể. Còn vua James I thì nhận ra được, vì Bichitr chép theo tranh châu Âu.
+    chu: "Jahangir là vua đời thứ tư của triều Mughal ở Ấn Độ. Vị sultan Ottoman có vẻ không phải một người cụ thể. Còn vua James I thì nhận ra được, vì Bichitr chép theo một bức chân dung từ nước Anh."
     nguon:
-      - wiki
+      - welch
+      - dailyart
   - loai: du-kien
-    chu: "Hai câu thơ Ba Tư trên và dưới tranh nói đại ý: bề ngoài các vua chúa đứng chầu, nhưng lòng
-      nhà vua luôn hướng về bậc tu hành. Phần thơ và viền hoa được thêm vào sau."
+    chu: "Câu thơ Ba Tư trên tranh nói đại ý: bề ngoài các vua chúa đứng trước mặt ông, nhưng ông luôn hướng mắt về các bậc tu hành. Viền hoa bên ngoài thì tới thế kỷ 18 mới thêm vào."
     nguon:
-      - wiki
+      - welch
+      - dailyart
   - loai: du-kien
-    chu: Đưa chính mình vào tranh như một chữ ký, về sau thành thói quen của họa sĩ Mughal.
+    chu: "Bức tranh nhỏ trên tay Bichitr vẽ hai con ngựa và một con voi, quà nhà vua tặng ông. Trong bức tranh nhỏ ấy lại có chính ông, đang cúi gập người cảm ơn."
     nguon:
-      - wiki
-      - bichitr
+      - welch
+      - dailyart
 
 yNghia:
   - loai: dien-giai
@@ -113,18 +113,12 @@ cauHoiNhanh:
   giaiThich: Ông tự vẽ mình vào, tay cầm một bức tranh.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Jahangir Preferring a Sufi Shaikh to Kings"
-    url: https://en.wikipedia.org/wiki/Jahangir_Preferring_a_Sufi_Shaikh_to_Kings
-  - id: bichitr
-    ten: "Wikipedia: Bichitr"
-    url: https://en.wikipedia.org/wiki/Bichitr
-  - id: mughal
-    ten: "Wikipedia: Mughal painting"
-    url: https://en.wikipedia.org/wiki/Mughal_painting
   - id: welch
     ten: "Stuart Cary Welch: Imperial Mughal Painting (1978), trích trên trang của Frances Pritchett"
     url: https://franpritchett.com/00routesdata/1600_1699/jahangir/jahangirsufi/jahangirsufi.html
   - id: whc
     ten: "World History Commons, Đại học George Mason: Jahangir Preferring a Sufi Shaikh to Kings"
     url: https://worldhistorycommons.org/jahangir-preferring-sufi-shaikh-kings
+  - id: dailyart
+    ten: "DailyArt Magazine: Jahangir Preferring a Sufi Shaikh to Kings by Bichitr"
+    url: https://www.dailyartmagazine.com/masterpiece-story-jahangir-preferring-a-sufi-shaikh-to-kings-by-bichitr/
