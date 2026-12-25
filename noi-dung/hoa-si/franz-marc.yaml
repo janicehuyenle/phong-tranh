@@ -6,21 +6,26 @@ sinhTai: Munich, Đức
 
 tieuSu:
   - loai: du-kien
-    chu: Con một họa sĩ phong cảnh. Hồi trẻ ông định học thần học, rồi đổi sang vẽ. Cùng Kandinsky, ông
-      lập nhóm Kỵ sĩ Xanh.
+    chu: "Con một họa sĩ phong cảnh. Hồi trẻ ông học thần học và triết học, rồi đổi sang vẽ. Cùng Kandinsky, ông lập nhóm Kỵ sĩ Xanh."
     nguon:
-      - wiki
-      - ky-si-xanh
+      - ebsco
+      - guggenheim
   - loai: du-kien
-    chu: Ông tử trận ở Verdun năm 1916, lúc 36 tuổi. Tên ông đã có trong danh sách họa sĩ được rút khỏi
-      mặt trận, nhưng lệnh tới quá muộn.
+    chu: "Ông tử trận gần Verdun năm 1916, lúc 36 tuổi. Tên ông đã có trong danh sách họa sĩ được rút khỏi mặt trận. Hôm ấy là ngày cuối cùng ông làm nhiệm vụ."
     nguon:
-      - wiki
+      - dnb
+      - marc-museum
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Franz Marc"
-    url: https://en.wikipedia.org/wiki/Franz_Marc
-  - id: ky-si-xanh
-    ten: "Wikipedia: Der Blaue Reiter"
-    url: https://en.wikipedia.org/wiki/Der_Blaue_Reiter
+  - id: ebsco
+    ten: "EBSCO Research Starters: Franz Marc"
+    url: https://www.ebsco.com/research-starters/history/franz-marc
+  - id: guggenheim
+    ten: "Bảo tàng Guggenheim (trang bán tranh in): Yellow Cow (Gelbe Kuh), 1911"
+    url: https://prints.guggenheimstore.org/detail/393855/marc-yellow-cow-gelbe-kuh-1911
+  - id: dnb
+    ten: "Thư viện Quốc gia Đức: Franz Marc, triển lãm 100 năm Thế chiến thứ nhất"
+    url: https://erster-weltkrieg.dnb.de/WKI/Content/EN/Persons/03-marc-en.html
+  - id: marc-museum
+    ten: "Bảo tàng Franz Marc, Kochel am See (tiếng Đức)"
+    url: https://franz-marc-museum.de/franz-marc/

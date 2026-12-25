@@ -65,29 +65,25 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Franz Marc vẽ gần như toàn thú vật. Ông tin chúng trong sạch hơn con người, sống hòa với thiên
-      nhiên. Khi vẽ, ông cố tưởng tượng con vật cảm thấy gì.
+    chu: "Từ năm 1907, Franz Marc vẽ gần như toàn thú vật. Ông tin chúng còn giữ sự trong sạch mà con người đã mất. Khi vẽ, ông cố cảm nhận nhịp sống trong con vật và cây cỏ."
     nguon:
-      - wiki-de
-      - marc
-  - loai: du-kien
-    chu: "Năm 1910, ông viết cho một người bạn họa sĩ: xanh lam là nam tính và tinh thần, vàng là nữ
-      tính, dịu dàng và vui, đỏ là vật chất, nặng nề."
-    nguon:
-      - mental-floss
-      - wiki
-  - loai: du-kien
-    chu: Hè năm 1911 ông vẽ con bò này, ngay sau chuyến đi Anh cùng Maria Franck, cũng là họa sĩ. Hai
-      người muốn làm đám cưới ở đó. Giấy tờ chính thức thì mãi tới 1913 mới xong.
-    nguon:
-      - wiki-de
+      - guggenheim
       - mental-floss
   - loai: du-kien
-    chu: Cuối năm đó, tranh có mặt ở triển lãm đầu tiên của nhóm Kỵ sĩ Xanh (Der Blaue Reiter) do Marc
-      và Kandinsky lập ra ở Munich.
+    chu: "Năm 1910, ông viết cho một người bạn họa sĩ: xanh lam là nam tính và tinh thần, vàng là nữ tính, dịu dàng và vui, đỏ là vật chất, nặng nề."
     nguon:
-      - wiki-de
-      - ky-si-xanh
+      - mental-floss
+      - guggenheim
+  - loai: du-kien
+    chu: "Năm 1911, năm vẽ con bò này, ông và Maria Franck, cũng là họa sĩ, sang London tìm cách làm đám cưới. Giấy tờ chính thức thì mãi tới tháng 6 năm 1913 mới xong."
+    nguon:
+      - mental-floss
+      - marc-museum
+  - loai: du-kien
+    chu: "Cuối năm đó, Marc, Kandinsky và Gabriele Münter mở triển lãm đầu tiên của nhóm Kỵ sĩ Xanh (Der Blaue Reiter) ở Munich."
+    nguon:
+      - marc-museum
+      - lenbachhaus
 
 yNghia:
   - loai: dien-giai
@@ -122,18 +118,6 @@ cauHoiNhanh:
     vật chất nặng nề."
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Yellow Cow"
-    url: https://en.wikipedia.org/wiki/Yellow_Cow
-  - id: wiki-de
-    ten: "Wikipedia tiếng Đức: Die gelbe Kuh"
-    url: https://de.wikipedia.org/wiki/Die_gelbe_Kuh
-  - id: marc
-    ten: "Wikipedia: Franz Marc"
-    url: https://en.wikipedia.org/wiki/Franz_Marc
-  - id: ky-si-xanh
-    ten: "Wikipedia: Der Blaue Reiter"
-    url: https://en.wikipedia.org/wiki/Der_Blaue_Reiter
   - id: mental-floss
     ten: "Mental Floss: Franz Marc's Yellow Cow"
     url: https://www.mentalfloss.com/article/501956/15-facts-about-franz-marcs-yellow-cow
@@ -143,3 +127,9 @@ nguon:
   - id: guggenheim-day-hoc
     ten: "Bảo tàng Guggenheim: tài liệu dạy học The Great Upheaval (PDF)"
     url: https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-great-upheaval.pdf
+  - id: marc-museum
+    ten: "Bảo tàng Franz Marc, Kochel am See (tiếng Đức)"
+    url: https://franz-marc-museum.de/franz-marc/
+  - id: lenbachhaus
+    ten: "Bảo tàng Lenbachhaus, Munich: The Blue Rider"
+    url: https://www.lenbachhaus.de/en/discover/the-blue-rider

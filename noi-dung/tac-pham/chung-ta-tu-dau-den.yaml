@@ -71,28 +71,23 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: "Gauguin rời Pháp tới Tahiti, một hòn đảo giữa Thái Bình Dương, để tìm một cuộc sống giản dị
-      hơn. Năm 1897 mọi thứ sụp đổ: ông bệnh, mắc nợ, và nhận tin con gái mất ở châu Âu."
+    chu: "Gauguin rời Pháp tới Tahiti, một hòn đảo giữa Thái Bình Dương, để tìm một thiên đường chưa ai chạm tới. Năm 1897 mọi thứ sụp đổ: ông bệnh, mắc nợ, và nhận tin con gái mất ở châu Âu."
     nguon:
-      - wiki
-      - gauguin
+      - mfa
+      - artrkl
   - loai: du-kien
-    chu: Ông viết cho bạn rằng mình không còn muốn sống, và muốn vẽ một bức thật lớn trước đã. Ông nói
-      đã làm ngày đêm suốt một tháng. Sau bức này ông vẫn sống và vẽ thêm mấy năm nữa.
+    chu: "Ông viết cho bạn rằng vẽ xong bức này, ông đã định tìm tới cái chết. Ông nói mình làm xong cả bức trong khoảng một tháng. Sau đó ông vẫn sống và vẽ thêm mấy năm nữa."
     nguon:
-      - wiki
-      - wiki-fr
-      - gauguin
+      - artrkl
+      - met
   - loai: du-kien
-    chu: Ba câu hỏi trong tên tranh có gốc từ hồi đi học. Trường đạo của cậu bé Gauguin có một cuốn sách
-      giáo lý hỏi gần như vậy.
+    chu: "Ba câu hỏi trong tên tranh có lẽ có gốc từ hồi nhỏ. Cuốn sách giáo lý mà cậu bé Gauguin học có những câu hỏi gần như vậy."
     nguon:
-      - wiki
+      - artrkl
   - loai: du-kien
-    chu: Khi tranh được trưng bày ở Paris năm 1898, các nhà phê bình bối rối. Có người nói nếu không có
-      dòng chữ ở góc thì không ai hiểu nổi.
+    chu: "Khi tranh được trưng bày ở Paris năm 1898, các nhà phê bình thấy khó hiểu. Thadée Natanson gọi nó là tối nghĩa, nhưng nói nó mời ta suy ngẫm về bí ẩn của số phận mình."
     nguon:
-      - wiki
+      - mfa
 
 yNghia:
   - loai: dien-giai
@@ -135,15 +130,6 @@ cauHoiNhanh:
   giaiThich: Em bé nằm ở bên phải, bà cụ ngồi ở bên trái. Cuộc đời đi từ phải sang trái.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Where Do We Come From? What Are We? Where Are We Going?"
-    url: https://en.wikipedia.org/wiki/Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F
-  - id: wiki-fr
-    ten: "Wikipedia tiếng Pháp: D'où venons-nous ? Que sommes-nous ? Où allons-nous ?"
-    url: https://fr.wikipedia.org/wiki/D'o%C3%B9_venons-nous_%3F_Que_sommes-nous_%3F_O%C3%B9_allons-nous_%3F
-  - id: gauguin
-    ten: "Wikipedia: Paul Gauguin"
-    url: https://en.wikipedia.org/wiki/Paul_Gauguin
   - id: wbur
     ten: "WBUR, Boston: Greg Cook, Cézanne and Gauguin Side By Side, 2013"
     url: https://www.wbur.org/2013/02/18/cezanne-gauguin-mfa
@@ -156,3 +142,12 @@ nguon:
   - id: childs
     ten: "Nhà xuất bản Đại học California: Elizabeth Childs, Vanishing Paradise (lời giới thiệu sách)"
     url: https://www.ucpress.edu/books/vanishing-paradise/hardcover
+  - id: mfa
+    ten: "Bảo tàng Mỹ thuật Boston (trang bán tranh in): Where Do We Come From?"
+    url: https://customprints.mfa.org/detail/493287/gauguin-where-do-we-come-from-what-are-we-where-are-we-going-1897-98
+  - id: artrkl
+    ten: "ArtRKL: Jack Lowry, How Grief and Debt Shaped Gauguin's Final Masterpiece, 2026"
+    url: https://artrkl.com/blogs/news/how-grief-and-debt-shaped-gauguins-final-masterpiece
+  - id: met
+    ten: "The Metropolitan Museum of Art: Paul Gauguin"
+    url: https://www.metmuseum.org/essays/paul-gauguin-1848-1903

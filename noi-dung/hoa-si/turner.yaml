@@ -6,17 +6,24 @@ sinhTai: London, Anh
 
 tieuSu:
   - loai: du-kien
-    chu: Con một người thợ cắt tóc. Cha ông treo tranh của cậu con trai trong cửa tiệm để bán, giá một
-      shilling. 14 tuổi ông đã vào học Viện Hàn lâm Hoàng gia.
+    chu: "Con một người thợ cắt tóc. Cha ông bày tranh của cậu con trai trong cửa tiệm và khoe rằng con mình sẽ thành họa sĩ. 14 tuổi ông đã vào học Viện Hàn lâm Hoàng gia."
     nguon:
-      - wiki
+      - ebsco
+      - met
   - loai: du-kien
-    chu: Càng về già ông vẽ càng nhòe, chỉ còn ánh sáng và hơi nước. Nhiều người thời đó không ưa. Monet
-      và các họa sĩ Ấn tượng thì học được nhiều từ ông.
+    chu: "Nét vẽ phóng khoáng của ông làm nhiều nhà phê bình thời đó khó chịu. Năm 1871, Monet và Pissarro xem tranh ở London, và Monet lấy cảm hứng từ ông. Nay nhiều người coi ông là người đi trước phái Ấn tượng."
     nguon:
-      - wiki
+      - met
+      - ngv
+      - ebsco
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: J. M. W. Turner"
-    url: https://en.wikipedia.org/wiki/J._M._W._Turner
+  - id: ebsco
+    ten: "EBSCO Research Starters: J. M. W. Turner"
+    url: https://www.ebsco.com/research-starters/history/j-m-w-turner
+  - id: met
+    ten: "The Metropolitan Museum of Art: Joseph Mallord William Turner"
+    url: https://www.metmuseum.org/essays/joseph-mallord-william-turner-1775-1851
+  - id: ngv
+    ten: "National Gallery of Victoria: mốc thời gian về Monet, năm 1871"
+    url: https://ngv.vic.gov.au/monet-timeline/lightboxesweb/6-6.php

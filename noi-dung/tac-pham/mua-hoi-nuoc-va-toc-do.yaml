@@ -80,10 +80,11 @@ cauChuyen:
     nguon:
       - ng
   - loai: du-kien
-    chu: Có tạp chí đùa rằng hãy xem nhanh lên, kẻo tàu lao ra khỏi tranh. Vài người khác thì chê đầu
-      máy là đề tài không xứng với sơn dầu.
+    chu: Nhà văn Thackeray đùa rằng hãy xem nhanh lên, kẻo tàu lao ra khỏi tranh. Một tờ báo thì gọi
+      đây là bức điên rồ nhất mà cũng lộng lẫy nhất của Turner năm ấy.
     nguon:
-      - wiki
+      - thackeray
+      - ng-danh-muc
 
 yNghia:
   - loai: dien-giai
@@ -132,12 +133,15 @@ nguon:
   - id: ng
     ten: National Gallery, London
     url: https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-rain-steam-and-speed-the-great-western-railway
-  - id: wiki
-    ten: "Wikipedia: Rain, Steam and Speed – The Great Western Railway"
-    url: https://en.wikipedia.org/wiki/Rain,_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway
   - id: lrb
     ten: "London Review of Books: Inigo Thomas, The Chase, 2016"
     url: https://www.lrb.co.uk/v38/n20/inigo-thomas/the-chase
   - id: lienhard
     ten: "Đại học Houston: John H. Lienhard, Rain, Steam, and Speed"
     url: https://engines.egr.uh.edu/episode/1366
+  - id: thackeray
+    ten: "Victorian Web: Thackeray viết về Rain, Steam, Speed, 1844"
+    url: https://victorianweb.org/authors/wmt/turner1.html
+  - id: ng-danh-muc
+    ten: "National Gallery, London: danh mục tranh Anh của Judy Egerton"
+    url: https://www.nationalgallery.org.uk/paintings/catalogues/egerton-2000/rain-steam-and-speed-the-great-western-railway

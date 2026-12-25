@@ -70,28 +70,24 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Ophelia là nhân vật trong vở kịch Hamlet của Shakespeare. Đau khổ tới mất trí, cô trèo lên cây
-      liễu treo vòng hoa. Cành gãy, cô rơi xuống suối và cứ thế hát, như không biết mình gặp nguy.
+    chu: "Ophelia là nhân vật trong vở kịch Hamlet của Shakespeare. Cha cô bị chính người yêu là Hamlet giết, và cô đau khổ tới mất trí. Đi hái hoa, cô rơi xuống suối, vừa chìm dần vừa hát."
     nguon:
-      - wiki
+      - tate
   - loai: du-kien
-    chu: Trên sân khấu, thường bạn không thấy cảnh này. Trong kịch, nó chỉ được hoàng hậu kể lại.
-      Millais vẽ ra điều khán giả phải tự tưởng tượng.
+    chu: "Trên sân khấu, thường bạn không thấy cảnh này. Trong kịch, nó chỉ được hoàng hậu kể lại. Millais vẽ ra điều khán giả phải tự tưởng tượng."
     nguon:
-      - wiki
+      - tate
+      - jstor
   - loai: du-kien
-    chu: "Ông vẽ phong cảnh trước, ngay bên bờ sông Hogsmill ở miền nam nước Anh: tới 11 tiếng mỗi ngày,
-      6 ngày mỗi tuần, suốt 5 tháng. Ông than ruồi ở đó cắn quá đau. Trời trở lạnh thì ông dựng một
-      túp lều phủ rơm để vẽ tiếp."
+    chu: "Ông vẽ phong cảnh trước, ngay bên bờ sông Hogsmill ở miền nam nước Anh, suốt 5 tháng. Có ngày ông ngồi tới 11 tiếng, bị ruồi muỗi quấy rầy. Vì vẽ lâu như vậy, trong tranh có những loài hoa vốn không nở cùng mùa."
     nguon:
-      - wiki
+      - tate
+      - eclectic
   - loai: du-kien
-    chu: Cô gái được vẽ sau, trong xưởng ở London. Người mẫu là Elizabeth Siddal, bản thân cũng là họa
-      sĩ. Cô mặc nguyên váy nằm trong bồn tắm, bên dưới có đèn dầu giữ ấm nước. Đèn tắt mà Millais
-      mải vẽ không hay. Cô ốm nặng, và cha cô gửi thư đòi ông trả tiền thuốc.
+    chu: "Cô gái được vẽ sau, trong xưởng ở London. Người mẫu là Elizabeth Siddal, bản thân cũng muốn làm họa sĩ. Cô mặc nguyên váy nằm trong bồn tắm, bên dưới có đèn dầu giữ ấm nước. Một lần đèn tắt mà Millais mải vẽ không hay. Cô ốm, và cha cô đòi ông trả tiền thuốc."
     nguon:
-      - wiki
-      - siddal
+      - tate
+      - jstor
 
 yNghia:
   - loai: dien-giai
@@ -114,8 +110,8 @@ yNghia:
       - johnson
 
 kyThuatTrongTranh:
-  men-son-dau: Millais và bạn ông phết những lớp màu mỏng, trong, lên nền trắng còn ướt. Ánh sáng
-    xuyên qua màu rồi dội lại từ nền trắng, nên lá cây xanh rực như đá quý.
+  men-son-dau: Millais phủ nền thật trắng, có lẽ còn để ướt khi vẽ. Ông ít pha trộn màu và chỉ phết
+    một lớp. Nền trắng sáng lên qua lớp màu, nên lá cây xanh rực như đá quý.
 
 kyThuatGanDung:
   - chiaroscuro
@@ -132,15 +128,6 @@ cauHoiNhanh:
     chịu ruồi và gió ngoài bờ sông.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Ophelia (Millais)"
-    url: https://en.wikipedia.org/wiki/Ophelia_(Millais)
-  - id: siddal
-    ten: "Wikipedia: Elizabeth Siddal"
-    url: https://en.wikipedia.org/wiki/Elizabeth_Siddal
-  - id: nhom
-    ten: "Wikipedia: Pre-Raphaelite Brotherhood"
-    url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood
   - id: johnson
     ten: "Victorian Web: Adrienne Johnson, Momentary Detail in Millais's Ophelia (bài của sinh viên Đại học Brown, 2004)"
     url: https://www.victorianweb.org/victorian/painting/millais/paintings/johnson3.html
@@ -150,3 +137,12 @@ nguon:
   - id: giudici
     ten: "Paolo Giudici: luận án tiến sĩ về bức Ophelia, Royal College of Art, London (PDF)"
     url: https://researchonline.rca.ac.uk/5363/1/Paolo_Giudici_PhD_Thesis_DEPOSIT.pdf
+  - id: tate
+    ten: "Tate, London: The Story of Ophelia"
+    url: https://www.tate.org.uk/art/artworks/millais-ophelia-n01506/story-ophelia
+  - id: jstor
+    ten: "JSTOR Daily: Emily Zarevich, Elizabeth Siddal, the Real-Life Ophelia, 2023"
+    url: https://daily.jstor.org/elizabeth-siddal-the-real-life-ophelia
+  - id: eclectic
+    ten: "The Eclectic Light Company: Work in Progress, John Everett Millais, Ophelia, 2019"
+    url: https://eclecticlight.co/2019/08/01/work-in-progress-john-everett-millais-ophelia/

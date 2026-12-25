@@ -60,8 +60,8 @@ chiTiet:
     x: 36
     y: 15
     phong: 4
-    loi: Triệu Mạnh Phủ ghi tặng tranh cho ai, và ghi ngày tháng. Bốn đoạn chữ còn lại là của vua Càn
-      Long, viết thêm hơn bốn trăm năm sau.
+    loi: Triệu Mạnh Phủ ghi tặng tranh cho ai, và ghi ngày tháng. Các đoạn chữ khác là lời đề của vua
+      Càn Long, thêm vào hơn bốn trăm năm sau.
   - id: la-do
     ten: Cây lá đỏ
     x: 40
@@ -71,29 +71,25 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Triệu Mạnh Phủ từng làm quan mấy năm ở Tế Nam, miền bắc Trung Quốc, nơi có hai ngọn núi này.
-      Rồi ông về quê ở miền nam. Bạn ông là Chu Mật có gốc gác ở vùng Sơn Đông ấy, nhưng chưa từng
-      được tới.
+    chu: "Triệu Mạnh Phủ từng làm quan ở Tế Nam, miền bắc Trung Quốc, nơi có hai ngọn núi này. Rồi ông về quê ở miền nam. Bạn ông là Chu Mật có gốc gác ở vùng Sơn Đông ấy, nhưng chưa từng được tới."
     nguon:
-      - wiki
+      - comuseum
       - chinese-moment
   - loai: du-kien
-    chu: Ông kể cho bạn nghe về cảnh đẹp ở đó, rồi vẽ bức này làm quà.
+    chu: "Ông kể cho bạn nghe về cảnh đẹp ở đó, rồi vẽ bức này theo trí nhớ để làm quà. Ngoài đời, hai ngọn núi cách nhau xa hơn trong tranh nhiều."
     nguon:
-      - wiki
+      - comuseum
       - chinese-moment
   - loai: du-kien
-    chu: Lời đề ghi tháng Chạp năm Nguyên Trinh thứ nhất. Tính theo lịch ngày nay thì rơi vào khoảng đầu
-      năm 1296, nên có sách ghi 1295, có sách ghi 1296.
+    chu: "Lời đề ghi tháng Chạp năm Nguyên Trinh thứ nhất, tức năm 1295. Nhưng tháng Chạp âm lịch thì rơi vào khoảng đầu năm 1296, nên có sách ghi 1295, có sách ghi 1296."
     nguon:
-      - wiki
+      - comuseum
       - chinese-moment
   - loai: du-kien
-    chu: Về sau tranh vào cung nhà Thanh. Vua Càn Long rất mê, tự viết bốn chữ lớn "Thước Hoa thu sắc" ở
-      đầu cuộn, rồi đề thêm mấy đoạn ngay lên trời trong tranh.
+    chu: "Về sau tranh vào cung nhà Thanh. Vua Càn Long rất mê: đầu cuộn có bốn chữ lớn \"Thước Hoa thu sắc\", trong cuộn có chín lần đề chữ. Nhưng theo Hà Viêm Tuyền ở Bảo tàng Cố cung, chữ ấy có thể do một viên quan viết thay vua."
     nguon:
-      - wiki
-      - chinese-moment
+      - hkbu
+      - udn
 
 yNghia:
   - loai: dien-giai
@@ -128,15 +124,18 @@ cauHoiNhanh:
   giaiThich: Chu Mật có gốc ở Sơn Đông nhưng sống ở miền nam. Vua Càn Long thì sống sau đó hơn bốn trăm năm.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Autumn Colors on the Que and Hua Mountains"
-    url: https://en.wikipedia.org/wiki/Autumn_Colors_on_the_Que_and_Hua_Mountains
-  - id: wiki-zh
-    ten: "Wikipedia tiếng Trung: 趙孟頫"
-    url: https://zh.wikipedia.org/wiki/%E8%B6%99%E5%AD%9F%E9%A0%AB
   - id: chinese-moment
     ten: "Chinese Moment: Autumn Colors on the Que and Hua Mountains"
     url: https://chinesemoment.com/?p=6117
   - id: yin-dan
     ten: "Nhân dân Nhật báo: bài của Doãn Đan (Yin Dan), giáo sư Học viện Mỹ thuật Tứ Xuyên, 2026 (tiếng Trung)"
     url: https://www.peopleapp.com/column/30053134259-500007696100
+  - id: comuseum
+    ten: "China Online Museum: Autumn Colors on the Que and Hua Mountains"
+    url: https://www.comuseum.com/painting/masters/zhao-mengfu/autumn-colors-on-the-que-and-hua-mountains/
+  - id: hkbu
+    ten: "Thư viện Đại học Baptist Hồng Kông: Autumn Colors on the Qiao and Hua Mountains"
+    url: https://bcc.lib.hkbu.edu.hk/artcollection/nr1-12/
+  - id: udn
+    ten: "Báo United Daily News, Đài Loan: triển lãm về chữ thật và chữ viết thay của Càn Long, 2026 (tiếng Trung)"
+    url: https://udn.com/news/story/7266/9503931

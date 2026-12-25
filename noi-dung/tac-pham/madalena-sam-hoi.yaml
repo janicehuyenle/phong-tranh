@@ -64,22 +64,20 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Maria Madalena là người theo Chúa Jesus. Ngày xưa, nhà thờ kể rằng cô từng sống sa ngã rồi hối
-      cải. Ở đây là đêm cô bỏ lại đời cũ.
+    chu: "Maria Madalena là người theo Chúa Jesus. Người ta kể rằng cô từ bỏ lạc thú để sống đời sám hối và suy ngẫm. Ở đây là một đêm như thế."
     nguon:
-      - wiki
-      - khoi-lua
+      - met
+      - lacma
   - loai: du-kien
-    chu: "Thế kỷ 17, người Công giáo rất mến vị thánh này. La Tour vẽ cô nhiều lần bên ánh nến, mỗi bức
-      đổi một chút: có bức có gương, có bức không."
+    chu: "Ngày xưa cô là tấm gương cầu nguyện, nhất là với phụ nữ. Theo tạp chí Apollo, La Tour tự tay vẽ đề tài này năm lần. Mỗi bức đổi một chút: ở bức tại Los Angeles, trên bàn có sách và một chiếc roi."
     nguon:
-      - khoi-lua
-      - wiki
+      - lacma
+      - apollo
   - loai: du-kien
-    chu: Khi còn sống ông là họa sĩ của vua Pháp. Sau khi mất, ông bị quên hơn hai trăm năm mươi năm.
-      Mãi tới 1915 một nhà nghiên cứu người Đức mới tìm ra ông.
+    chu: "Khi còn sống ông là họa sĩ của vua Pháp. Sau khi mất, ông bị quên hơn hai trăm năm mươi năm. Mãi tới 1915 nhà nghiên cứu người Đức Hermann Voss mới tìm ra ông."
     nguon:
-      - la-tour
+      - ebsco
+      - apollo
 
 yNghia:
   - loai: dien-giai
@@ -116,17 +114,8 @@ cauHoiNhanh:
 
 nguon:
   - id: met
-    ten: The Metropolitan Museum of Art (dữ liệu mở)
-    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/436839
-  - id: wiki
-    ten: "Wikipedia: Magdalene with Two Flames"
-    url: https://en.wikipedia.org/wiki/Magdalene_with_Two_Flames
-  - id: khoi-lua
-    ten: "Wikipedia: Magdalene with the Smoking Flame"
-    url: https://en.wikipedia.org/wiki/Magdalene_with_the_Smoking_Flame
-  - id: la-tour
-    ten: "Wikipedia: Georges de La Tour"
-    url: https://en.wikipedia.org/wiki/Georges_de_La_Tour
+    ten: The Metropolitan Museum of Art
+    url: https://www.metmuseum.org/art/collection/search/436839
   - id: curationist
     ten: "Curationist: The Penitent Magdalen, Georges de La Tour"
     url: https://curationist.org/works/work-met-436839
@@ -139,3 +128,9 @@ nguon:
   - id: lacma
     ten: "Bảo tàng LACMA, Los Angeles: The Magdalen with the Smoking Flame"
     url: https://unframed.lacma.org/node/3863
+  - id: apollo
+    ten: "Tạp chí Apollo: Michael Prodger, All eyes on Georges de La Tour, 2025"
+    url: https://apollo-magazine.com/georges-de-la-tour-baroque-mannerist-caravaggio-follower-jacquemart-andre/
+  - id: ebsco
+    ten: "EBSCO Research Starters: Georges de La Tour"
+    url: https://www.ebsco.com/research-starters/history/georges-de-la-tour

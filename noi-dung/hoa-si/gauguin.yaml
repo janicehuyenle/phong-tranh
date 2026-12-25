@@ -6,18 +6,19 @@ sinhTai: Paris, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: Hồi nhỏ ông sống mấy năm ở Peru. Lớn lên ông làm nghề môi giới chứng khoán và vẽ lúc rảnh.
-      Khủng hoảng năm 1882 làm ông mất việc, và ông chuyển hẳn sang vẽ.
+    chu: "Hồi nhỏ ông sống mấy năm ở Peru. Lớn lên ông làm nghề môi giới chứng khoán và vẽ lúc rảnh. Sau vụ sụp đổ chứng khoán năm 1882, ông chuyển hẳn sang vẽ."
     nguon:
-      - wiki
+      - met
   - loai: du-kien
-    chu: Từ 1891 ông sống nhiều năm ở Tahiti, rồi mất ở quần đảo Marquesas. Ở Tahiti ông chung sống với
-      những cô gái mới 13, 14 tuổi. Ngày nay nhiều người vẫn quý tranh ông, nhưng nhìn đời ông
-      nghiêm khắc hơn.
+    chu: "Từ 1891 ông sống nhiều năm ở Tahiti, rồi mất ở quần đảo Marquesas. Trong sách của mình, ông kể đã sống như vợ chồng với một cô bé khoảng 13 tuổi. Có nhà nghiên cứu ngờ câu chuyện được thêu dệt. Dù vậy, ngày nay nhiều người nhìn đời ông nghiêm khắc hơn."
     nguon:
-      - wiki
+      - met
+      - art-newspaper
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Paul Gauguin"
-    url: https://en.wikipedia.org/wiki/Paul_Gauguin
+  - id: met
+    ten: "The Metropolitan Museum of Art: Paul Gauguin"
+    url: https://www.metmuseum.org/essays/paul-gauguin-1848-1903
+  - id: art-newspaper
+    ten: "The Art Newspaper: Martin Bailey, Gauguin's Tahitian lover may be more fantasy than reality, 2019"
+    url: https://www.theartnewspaper.com/2019/10/07/gauguins-tahitian-lover-may-be-more-fantasy-than-reality

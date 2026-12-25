@@ -6,22 +6,23 @@ sinhTai: Paris, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: Cha bà là họa sĩ, mất khi bà 12 tuổi. Bà gần như tự học, và mới lớn đã kiếm sống bằng nghề vẽ
-      chân dung.
+    chu: "Cha bà là họa sĩ, mất năm 1767, khi bà 12 tuổi. Bà học thêm từ vài họa sĩ quen và từ tranh của các bậc thầy. Mới 15 tuổi, bà đã vẽ chân dung nuôi mẹ và em."
     nguon:
-      - wiki
-      - ng
+      - met
+      - nmwa
   - loai: du-kien
-    chu: Bà vẽ hoàng hậu Marie Antoinette và gia đình hơn 30 lần. Cách mạng nổ ra năm 1789, bà rời Pháp
-      và vẽ cho giới quý tộc khắp châu Âu.
+    chu: "Bà vẽ hoàng hậu Marie Antoinette và gia đình hơn 30 lần. Cách mạng nổ ra năm 1789, bà rời Pháp và vẽ cho giới quý tộc khắp châu Âu."
     nguon:
       - ng
-      - wiki
+      - met
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Élisabeth Vigée Le Brun"
-    url: https://en.wikipedia.org/wiki/%C3%89lisabeth_Vig%C3%A9e_Le_Brun
   - id: ng
     ten: "National Gallery, London: Self Portrait in a Straw Hat"
     url: https://www.nationalgallery.org.uk/paintings/elisabeth-louise-vigee-le-brun-self-portrait-in-a-straw-hat
+  - id: met
+    ten: "The Metropolitan Museum of Art: Élisabeth Louise Vigée Le Brun"
+    url: https://www.metmuseum.org/essays/elisabeth-louise-vigee-le-brun-1755-1842
+  - id: nmwa
+    ten: "Bảo tàng Quốc gia Phụ nữ trong Nghệ thuật, Washington: Élisabeth Louise Vigée-LeBrun"
+    url: https://nmwa.org/art/artists/elisabeth-louise-vigee-lebrun/

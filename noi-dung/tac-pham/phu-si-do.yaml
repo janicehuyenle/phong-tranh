@@ -67,22 +67,19 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Tranh cùng bộ "Ba mươi sáu cảnh núi Phú Sĩ" với Sóng lừng ngoài khơi Kanagawa. Ở bức kia, ngọn
-      núi bé xíu sau con sóng. Ở đây, nó chiếm gần hết chỗ.
+    chu: "Tranh cùng bộ \"Ba mươi sáu cảnh núi Phú Sĩ\" với Sóng lừng ngoài khơi Kanagawa. Ở bức kia, ngọn núi bé xíu sau con sóng. Ở đây, nó chiếm gần hết chỗ."
     nguon:
-      - wiki
       - cleveland
+      - vam
   - loai: du-kien
-    chu: Cuối hè đầu thu, khi gió nam thổi và trời quang, nắng sớm có thể nhuộm đỏ ngọn núi. Hokusai vẽ
-      đúng lúc ấy. Nhưng khác với các bức khác trong bộ, ông không ghi mình đứng nhìn từ đâu.
+    chu: "Người ta nói rằng cuối hè đầu thu, lúc bình minh, núi Phú Sĩ có thể ngả sang màu đỏ. Hokusai vẽ đúng lúc ấy. Bảo tàng Met để ý thêm một điều: trong tranh không có một bóng người."
     nguon:
-      - wiki
       - cleveland
+      - met
   - loai: du-kien
-    chu: Những bản in sớm nhất có màu nhạt hơn nhiều, nay gọi là "Phú Sĩ hồng" và rất hiếm. Các bản in
-      sau dùng màu đỏ đậm hơn, từ đó mới có tên "Phú Sĩ đỏ".
+    chu: "Cùng một bức mà mỗi lần in một khác. Theo một bài viết của trường Smith College, bản in sớm có màu dịu, còn các bản sau thì núi đỏ rực và nền trời đậm hơn."
     nguon:
-      - wiki
+      - smith
 
 yNghia:
   - loai: dien-giai
@@ -122,12 +119,18 @@ nguon:
   - id: cleveland
     ten: The Cleveland Museum of Art
     url: https://clevelandart.org/art/1930.189
-  - id: wiki
-    ten: "Wikipedia: Fine Wind, Clear Morning"
-    url: https://en.wikipedia.org/wiki/Fine_Wind,_Clear_Morning
   - id: mogi
     ten: "Bảo tàng Mỹ thuật Mogi Honke, Nhật: triển lãm Ba mươi sáu cảnh núi Phú Sĩ, đỏ và xanh, 2023 (tiếng Nhật)"
     url: https://www.momoa.jp/exhibition/524/
   - id: allen
     ten: "Allen Memorial Art Museum, Đại học Oberlin: Fuji in Clear Weather (Red Fuji)"
     url: https://allenartcollection.oberlin.edu/objects/15017
+  - id: met
+    ten: "The Metropolitan Museum of Art: South Wind, Clear Sky (Red Fuji)"
+    url: https://www.metmuseum.org/art/collection/search/55736
+  - id: vam
+    ten: "Bảo tàng Victoria and Albert, London: Clear Day with a Southern Breeze"
+    url: https://collections.vam.ac.uk/item/O129067/fine-wind-clear-weather-gaifu-woodblock-print-katsushika-hokusai/
+  - id: smith
+    ten: "Smith College, Mỹ: Julia Xu, Clear Weather, Southern Breeze, 2019"
+    url: https://sites.smith.edu/interpreting-collections/?p=32

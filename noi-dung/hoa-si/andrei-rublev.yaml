@@ -3,22 +3,23 @@ namChu: khoảng 1360–1430
 
 tieuSu:
   - loai: du-kien
-    chu: Người ta biết rất ít về ông, kể cả nơi sinh. Tên ông xuất hiện lần đầu năm 1405, đứng cuối danh
-      sách những người vẽ một nhà thờ ở điện Kremlin, cùng với Theophanes, bậc thầy từ Byzantine
-      sang.
+    chu: "Người ta biết rất ít về ông. Tên ông xuất hiện lần đầu trong sử sách năm 1405, khi ông vẽ một nhà thờ ở điện Kremlin cùng với Theophanes, bậc thầy người Hy Lạp."
     nguon:
-      - wiki
+      - kremlin
+      - milner-gulland
   - loai: du-kien
-    chu: Ba Ngôi là tác phẩm được tin chắc nhất là của ông. Năm 1988, nhà thờ Chính Thống Nga phong ông
-      làm thánh.
+    chu: "Theo giáo sư Robin Milner-Gulland, muốn tìm hiểu Rublev thì phải bắt đầu từ bức Ba Ngôi. Năm 1988, nhà thờ Chính Thống Nga phong ông làm thánh."
     nguon:
-      - wiki
-      - ba-ngoi
+      - milner-gulland
+      - art-story
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Andrei Rublev"
-    url: https://en.wikipedia.org/wiki/Andrei_Rublev
-  - id: ba-ngoi
-    ten: "Wikipedia: Trinity (Andrei Rublev)"
-    url: https://en.wikipedia.org/wiki/Trinity_(Andrei_Rublev)
+  - id: kremlin
+    ten: "Bảo tàng Điện Kremlin, Moscow: Andrei Rublev"
+    url: https://collectiononline.kreml.ru/en/entity/AVTOR/1596
+  - id: milner-gulland
+    ten: "The Conversation: bài của Robin Milner-Gulland, giáo sư Đại học Sussex, 2023"
+    url: https://theconversation.com/andrey-rublev-has-been-called-the-greatest-russian-artist-who-ever-lived-but-one-of-his-most-famous-works-is-at-risk-under-putin-210744
+  - id: art-story
+    ten: "The Art Story: Andrei Rublev"
+    url: https://theartstory.org/artist/rublev-andrei/

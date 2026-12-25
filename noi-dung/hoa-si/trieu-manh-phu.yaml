@@ -6,21 +6,26 @@ sinhTai: Ngô Hưng (nay là Hồ Châu), Trung Quốc
 
 tieuSu:
   - loai: du-kien
-    chu: Ông thuộc dòng dõi vua nhà Tống, nhưng lại ra làm quan cho nhà Nguyên của người Mông Cổ. Ông
-      nổi tiếng cả về chữ viết, tranh ngựa và tranh phong cảnh.
+    chu: "Ông thuộc dòng dõi vua nhà Tống, nhưng lại ra làm quan cho nhà Nguyên của người Mông Cổ. Ông nổi tiếng cả về chữ viết, tranh ngựa và tranh phong cảnh."
     nguon:
-      - wiki
+      - comuseum
       - chinese-moment
   - loai: du-kien
-    chu: Vợ ông, Quản Đạo Thăng, cũng là nhà thơ, họa sĩ và người viết chữ đẹp. Cháu ngoại họ là Vương
-      Mông, một họa sĩ lớn khác.
+    chu: "Vợ ông, Quản Đạo Thăng, cũng là nhà thơ, họa sĩ và người viết chữ đẹp. Cháu ngoại ông là Vương Mông, một họa sĩ lớn khác."
     nguon:
-      - wiki
+      - quan-dao-thang
+      - co-cung-hk
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Zhao Mengfu"
-    url: https://en.wikipedia.org/wiki/Zhao_Mengfu
   - id: chinese-moment
     ten: "Chinese Moment: Autumn Colors on the Que and Hua Mountains"
     url: https://chinesemoment.com/?p=6117
+  - id: comuseum
+    ten: "China Online Museum: Zhao Mengfu"
+    url: https://www.comuseum.com/painting/masters/zhao-mengfu/
+  - id: quan-dao-thang
+    ten: "Encyclopedia.com (Women in World History): Guan Daosheng"
+    url: https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/guan-daosheng-1262-1319
+  - id: co-cung-hk
+    ten: "Our China Story: hiện vật ở Bảo tàng Cố cung Hồng Kông, thư của Quản Đạo Thăng (tiếng Trung)"
+    url: https://www.ourchinastory.com/zh/amp/4846

@@ -65,33 +65,30 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Yun Du-seo sinh trong một gia đình học thức và giàu có. Ông thi đỗ nhưng không ra làm quan, vì
-      triều đình đang chia phe đấu nhau. Ông ở nhà đọc sách, vẽ, và học cả toán lẫn thiên văn.
+    chu: "Yun Du-seo là cháu trưởng của một dòng họ lớn. Ông thi đỗ nhưng không ra làm quan, vì triều đình đang chia phe đấu nhau. Ông đọc sách, vẽ, và học cả toán lẫn thiên văn."
     nguon:
-      - wiki-ko
+      - encykorea-ong
       - cernuschi
   - loai: du-kien
-    chu: Ở Joseon rất ít họa sĩ tự vẽ mình. Chân dung thường vẽ người khác, mặc áo mũ chỉnh tề, để treo
-      thờ sau khi mất.
+    chu: "Ở Joseon rất ít họa sĩ tự vẽ mình. Chân dung thường vẽ người khác, mặc áo mũ chỉnh tề, để treo thờ sau khi mất."
     nguon:
       - cernuschi
       - korea-herald
   - loai: du-kien
-    chu: Thật ra tranh từng có thân người. Soi bằng tia đặc biệt, các nhà nghiên cứu thấy ông đã phác cả
-      áo. Nay phần áo gần như không còn thấy bằng mắt thường.
+    chu: "Thật ra ban đầu tranh có cả thân người. Trong ảnh chụp in năm 1937 vẫn còn thấy nét phác chiếc áo. Soi bằng tia X, các nhà nghiên cứu còn thấy ông từng vẽ cả tai."
     nguon:
+      - encykorea
       - cernuschi
-      - wiki-ko-tranh
   - loai: du-kien
-    chu: Ông vẽ cả mặt trước và mặt sau tờ giấy. Màu ở mặt sau ẩn hiện qua giấy, giúp màu da có độ đậm nhạt như ý.
+    chu: "Ông tô màu cả ở mặt sau tờ giấy. Màu ẩn hiện qua giấy, giúp màu da có độ đậm nhạt như ý."
     nguon:
       - korea-herald
       - cernuschi
+      - encykorea
   - loai: du-kien
-    chu: Tranh là Quốc bảo số 240 của Hàn Quốc.
+    chu: "Tranh được công nhận là Quốc bảo của Hàn Quốc năm 1987."
     nguon:
-      - wiki-ko
-      - korea-herald
+      - encykorea
 
 yNghia:
   - loai: dien-giai
@@ -117,14 +114,13 @@ kyThuatGanDung:
   - chiaroscuro
 
 cauHoiNhanh:
-  hoi: Nghiên cứu bằng tia đặc biệt đã tìm ra điều gì?
-  dung: Phần áo từng được phác, nay gần như mất
+  hoi: Khuôn mặt trông lơ lửng. Ban đầu trong tranh còn có gì?
+  dung: Phần thân mặc áo, được phác sơ
   sai:
-    - Một khuôn mặt khác bên dưới
+    - Một khuôn mặt thứ hai
     - Chữ ký của con trai ông
-    - Đôi tai bị người sau xóa đi
-  giaiThich: Khuôn mặt trông lơ lửng, nhưng ban đầu ông có phác áo ở dưới. Theo thời gian, phần đó
-    không còn thấy rõ.
+    - Một cái bàn đầy sách
+  giaiThich: Ban đầu ông có phác áo ở dưới. Ảnh chụp in năm 1937 vẫn còn thấy, nay thì gần như mất.
 
 nguon:
   - id: cernuschi
@@ -133,9 +129,9 @@ nguon:
   - id: korea-herald
     ten: "The Korea Herald (bản đăng lại): Gongjae Yun Du-seo"
     url: https://devnewsblogs.blogspot.com/2022/03/visual-history-of-korea-gongjae-yun-du.html
-  - id: wiki-ko
-    ten: "Wikipedia tiếng Hàn: 윤두서"
-    url: https://ko.wikipedia.org/wiki/%EC%9C%A4%EB%91%90%EC%84%9C
-  - id: wiki-ko-tranh
-    ten: "Wikipedia tiếng Hàn: 윤두서 자화상"
-    url: https://ko.wikipedia.org/wiki/%EC%9C%A4%EB%91%90%EC%84%9C_%EC%9E%90%ED%99%94%EC%83%81
+  - id: encykorea
+    ten: "Bách khoa Văn hóa Hàn Quốc: Tự họa của Yun Du-seo (tiếng Hàn)"
+    url: https://encykorea.aks.ac.kr/Article/E0042298
+  - id: encykorea-ong
+    ten: "Bách khoa Văn hóa Hàn Quốc: Yun Du-seo (tiếng Hàn)"
+    url: https://encykorea.aks.ac.kr/Article/E0042297

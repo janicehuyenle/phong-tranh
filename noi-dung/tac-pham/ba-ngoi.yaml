@@ -4,7 +4,7 @@ ngonNguGoc: ru
 hoaSi: andrei-rublev
 nam:
   hienThi: đầu thế kỷ 15
-  tu: 1408
+  tu: 1411
   den: 1427
 kichThuoc:
   cao: 141.5
@@ -65,34 +65,30 @@ chiTietTrangChinh: giua
 
 cauChuyen:
   - loai: du-kien
-    chu: Đây là một icon, tức tranh thánh để cầu nguyện của Chính Thống giáo. Chuyện kể ông Abraham gặp
-      ba người lạ giữa trưa nắng, mời họ ngồi dưới gốc cây và dọn tiệc. Ba người ấy là thiên thần.
+    chu: "Đây là một icon, tức tranh thánh để cầu nguyện của Chính Thống giáo. Chuyện kể ông Abraham gặp ba người lạ giữa trưa nắng, mời họ nghỉ dưới gốc cây và dọn tiệc. Ba người ấy là thiên thần."
     nguon:
-      - wiki
-      - icon
+      - boguslawski
+      - milner-gulland
   - loai: du-kien
-    chu: Các họa sĩ trước thường vẽ cả vợ chồng Abraham và cảnh làm thịt bê. Rublev bỏ gần hết. Ông chỉ
-      giữ ba thiên thần, cái bàn và chiếc chén.
+    chu: "Các họa sĩ trước thường vẽ cả vợ chồng Abraham và cảnh làm thịt bê. Rublev bỏ gần hết. Ông chỉ giữ ba thiên thần, cái bàn và chiếc chén, cùng ngôi nhà, cái cây và ngọn núi phía sau."
     nguon:
-      - wiki
-      - rublev
+      - boguslawski
+      - milner-gulland
   - loai: du-kien
-    chu: Năm vẽ thì chưa ai chắc, các nhà nghiên cứu đoán trong khoảng 1408 đến 1427. Tên Rublev cũng là
-      theo sách vở viết sau đó hơn một trăm năm.
+    chu: "Năm vẽ thì chưa ai chắc. Có người cho là khoảng 1411, có người cho là 1425–1427. Giữa thế kỷ 16, một hội đồng của Giáo hội Nga lấy bức này làm mẫu cho các họa sĩ về sau."
     nguon:
-      - wiki
+      - tretyakov
   - loai: du-kien
-    chu: Suốt mấy thế kỷ, tranh bị bọc trong áo kim loại quý, chỉ hở mặt và tay. Dầu phủ đã đen, lại bị
-      vẽ đè nhiều lần. Năm 1904, người ta tháo lớp bọc và bắt đầu lau sạch. Ai cũng sững sờ vì màu
-      bên dưới.
+    chu: "Suốt mấy thế kỷ, tranh bị bọc trong lớp vỏ kim loại quý, chỉ hở khuôn mặt. Bên dưới, tranh còn bị vẽ đè nhiều lớp. Năm 1904, người ta tháo lớp vỏ và bắt đầu làm sạch, màu tươi của Rublev mới hiện ra."
     nguon:
-      - wiki
-      - wiki-ru
+      - gw2ru
+      - tretyakov
   - loai: du-kien
-    chu: Từ 1929 tranh ở bảo tàng Tretyakov, Moscow. Vài năm gần đây tranh được trao lại cho nhà thờ, dù
-      chuyên gia lo gỗ và màu sẽ hỏng khi di chuyển.
+    chu: "Từ 1929 tranh ở bảo tàng Tretyakov, Moscow. Năm 2023, tổng thống Nga ra lệnh trao tranh lại cho nhà thờ, dù các chuyên gia lo tranh quá mong manh để di chuyển."
     nguon:
-      - wiki
+      - tretyakov
+      - milner-gulland
+      - meduza
 
 yNghia:
   - loai: dien-giai
@@ -136,21 +132,21 @@ cauHoiNhanh:
     nhà, nên tranh nói về Ba Ngôi hơn là về một bữa tiệc.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Trinity (Andrei Rublev)"
-    url: https://en.wikipedia.org/wiki/Trinity_(Andrei_Rublev)
-  - id: wiki-ru
-    ten: "Wikipedia tiếng Nga: Троица (икона Рублёва)"
-    url: https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D0%BE%D0%B8%D1%86%D0%B0_(%D0%B8%D0%BA%D0%BE%D0%BD%D0%B0_%D0%A0%D1%83%D0%B1%D0%BB%D1%91%D0%B2%D0%B0)
-  - id: rublev
-    ten: "Wikipedia: Andrei Rublev"
-    url: https://en.wikipedia.org/wiki/Andrei_Rublev
-  - id: icon
-    ten: "Wikipedia: Icon"
-    url: https://en.wikipedia.org/wiki/Icon
   - id: hunt
     ten: "The Medieval Review (Đại học Indiana): Priscilla Hunt điểm sách Andrey Rublev của Robin Milner-Gulland"
     url: https://scholarworks.iu.edu/journals/index.php/tmr/article/view/39336
   - id: boguslawski
     ten: "Alexander Boguslawski (Rollins College): The Holy Trinity"
     url: https://myweb.rollins.edu/aboguslawski/Ruspaint/trinity.html
+  - id: tretyakov
+    ten: "Tạp chí của Bảo tàng Tretyakov: bài về Holy Trinity của Rublev"
+    url: https://www.tretyakovgallerymagazine.com/node/591
+  - id: milner-gulland
+    ten: "The Conversation: bài của Robin Milner-Gulland, giáo sư Đại học Sussex, 2023"
+    url: https://theconversation.com/andrey-rublev-has-been-called-the-greatest-russian-artist-who-ever-lived-but-one-of-his-most-famous-works-is-at-risk-under-putin-210744
+  - id: gw2ru
+    ten: "Gateway to Russia: Andrei Rublev's famous Trinity icon explained, 2022"
+    url: https://www.gw2ru.com/arts/2938-trinity-icon-andrei-rublev
+  - id: meduza
+    ten: "Báo Meduza: Trinity icon returned to Trinity Lavra, 2026"
+    url: https://meduza.io/en/news/2026/10/06/andrei-rublev-s-trinity-icon-returned-to-russia-s-trinity-lavra-after-repairs-to-climate-controlled-display

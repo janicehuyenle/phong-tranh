@@ -64,28 +64,22 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Khoảng 1781–1782, bà đi Bỉ và Hà Lan, gặp một bức chân dung của Rubens. Người trong tranh đội
-      mũ rộng vành, mặt ở trong bóng râm mà vẫn sáng. Bà mê tới mức tự vẽ mình theo cách ấy.
-    nguon:
-      - ng
-      - wiki
-      - rubens
-  - loai: du-kien
-    chu: Bức của Rubens có biệt danh "Mũ rơm", nhưng mũ trong đó làm bằng nỉ. Vigée Le Brun thì đội mũ
-      rơm thật.
+    chu: "Trong một chuyến đi, bà ghé Antwerp, nay thuộc Bỉ, và gặp một bức chân dung của Rubens. Người trong tranh đội mũ rộng vành, mặt ở trong bóng râm mà vẫn sáng. Bà mê tới mức tự vẽ mình theo cách ấy."
     nguon:
       - ng
   - loai: du-kien
-    chu: Bức đầu tiên vẽ ở Brussels và nay thuộc sở hữu tư nhân. Bức bạn đang xem là bản bà tự vẽ lại,
-      có ký tên. Bà đổi váy tím nhạt thành hồng, thêm mây lên trời, và cho mình cười rõ hơn.
+    chu: "Bức của Rubens có biệt danh \"Mũ rơm\", nhưng mũ trong đó làm bằng nỉ. Vigée Le Brun thì đội mũ rơm thật."
     nguon:
       - ng
   - loai: du-kien
-    chu: Bức chân dung làm bà nổi tiếng hơn. Năm 1783, bà vào Viện Hàn lâm Hoàng gia Pháp, nơi cả thế kỷ
-      chỉ nhận bốn phụ nữ.
+    chu: "Bức đầu tiên vẽ ở Brussels và nay thuộc sở hữu tư nhân. Bức bạn đang xem là bản bà tự vẽ lại, có ký tên. Bà đổi váy tím nhạt thành hồng, thêm mây lên trời, và cho mình cười rõ hơn."
     nguon:
       - ng
-      - wiki
+  - loai: du-kien
+    chu: "Bà kể rằng bức chân dung làm bà nổi tiếng hơn. Năm 1783, bà vào Viện Hàn lâm Hoàng gia Pháp, nơi cả thế kỷ chỉ nhận bốn phụ nữ."
+    nguon:
+      - ng
+      - met
 
 yNghia:
   - loai: dien-giai
@@ -94,9 +88,9 @@ yNghia:
     nguon:
       - ng
   - loai: dien-giai
-    chu: Không tóc giả, không rắc phấn, không áo nịt. Với thời đó, vẻ tự nhiên này là mới mẻ.
+    chu: Không tóc giả, không rắc phấn. Vẽ chân dung trang trọng thời đó, người ta thường đội tóc giả.
+      Bà thì chọn vẻ tự nhiên.
     nguon:
-      - wiki
       - ng
 
 kyThuatTrongTranh:
@@ -116,16 +110,13 @@ cauHoiNhanh:
     - Rembrandt
     - Vermeer
     - Raphael
-  giaiThich: Bà gặp bức chân dung một phụ nữ đội mũ rộng vành của Rubens trong chuyến đi Bỉ và Hà Lan,
+  giaiThich: Bà gặp bức chân dung một phụ nữ đội mũ rộng vành của Rubens khi ghé Antwerp,
     rồi mượn cách chiếu sáng của ông.
 
 nguon:
   - id: ng
     ten: National Gallery, London
     url: https://www.nationalgallery.org.uk/paintings/elisabeth-louise-vigee-le-brun-self-portrait-in-a-straw-hat
-  - id: wiki
-    ten: "Wikipedia: Self-Portrait in a Straw Hat"
-    url: https://en.wikipedia.org/wiki/Self-Portrait_in_a_Straw_Hat
-  - id: rubens
-    ten: "Wikipedia: Portrait of Susanna Lunden"
-    url: https://en.wikipedia.org/wiki/Portrait_of_Susanna_Lunden
+  - id: met
+    ten: "The Metropolitan Museum of Art: Élisabeth Louise Vigée Le Brun"
+    url: https://www.metmuseum.org/essays/elisabeth-louise-vigee-le-brun-1755-1842

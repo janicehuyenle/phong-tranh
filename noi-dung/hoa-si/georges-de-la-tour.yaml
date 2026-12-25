@@ -6,16 +6,22 @@ sinhTai: Vic-sur-Seille, Pháp ngày nay
 
 tieuSu:
   - loai: du-kien
-    chu: Ông là con một người thợ làm bánh ở vùng Lorraine. Ông nổi tiếng nhất với những cảnh đêm chỉ có
-      một ngọn nến, nhưng cũng vẽ cảnh cờ bạc bịp và người ăn xin đánh nhau.
+    chu: "Ông là con một người thợ làm bánh ở vùng Lorraine. Ông nổi tiếng nhất với những cảnh đêm dưới ánh nến, nhưng cũng vẽ cảnh cờ bạc bịp và nhạc công đường phố đánh nhau."
     nguon:
-      - wiki
+      - ebsco
+      - irish-times
   - loai: du-kien
-    chu: Năm 1652, ông và gia đình mất trong một trận dịch.
+    chu: "Ông mất năm 1652 trong một trận dịch ở Lunéville, một tuần sau khi vợ ông mất."
     nguon:
-      - wiki
+      - apollo
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Georges de La Tour"
-    url: https://en.wikipedia.org/wiki/Georges_de_La_Tour
+  - id: ebsco
+    ten: "EBSCO Research Starters: Georges de La Tour"
+    url: https://www.ebsco.com/research-starters/history/georges-de-la-tour
+  - id: irish-times
+    ten: "The Irish Times: Genius will out, 1997"
+    url: https://www.irishtimes.com/news/genius-will-out-1.117157
+  - id: apollo
+    ten: "Tạp chí Apollo: Michael Prodger, All eyes on Georges de La Tour, 2025"
+    url: https://apollo-magazine.com/georges-de-la-tour-baroque-mannerist-caravaggio-follower-jacquemart-andre/
