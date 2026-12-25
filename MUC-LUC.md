@@ -39,3 +39,4 @@ Trạng thái hiện tại và việc còn lại nằm ở [TIEN-DO.md](TIEN-DO.
 | 25/12/2026 | Thay Wikipedia 20 bài từ Bữa tiệc ly | Thay hết Wikipedia ở 20 bài từ Bữa tiệc ly tới Tự họa với cành hoa trà và 16 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | c5e8808, eed053b |
 | 25/12/2026 | Thay Wikipedia 20 bài từ Khóc thương Chúa | Thay hết Wikipedia ở 20 bài từ Khóc thương Chúa tới Chúng ta từ đâu đến và 17 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | b3fd709, ff68805 |
 | 25/12/2026 | Thay Wikipedia 30 bài từ Hoàng hậu Theodora | Thay hết Wikipedia ở 30 bài từ Hoàng hậu Theodora tới Bốn cái cây và 26 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | 193d3b7, 0bdeb38, 9c98101 |
+| 25/12/2026 | Thay Wikipedia 3 bài cuối | Thay hết Wikipedia ở Bụi nhảy múa trong nắng, Điệu nhảy đêm hạ chí, Người huấn luyện rùa và 3 họa sĩ Zorn, Brown, Whistler; bài học và họa sĩ nay không còn Wikipedia; chưa đưa lên mạng | 4712554 |
