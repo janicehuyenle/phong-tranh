@@ -68,30 +68,25 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Đêm 20 tháng 4 năm 1447, hoàng tử Anpyeong mơ thấy mình đi vào xứ hoa đào. Ông kể lại cho An
-      Gyeon. Theo lời hoàng tử viết kèm tranh, họa sĩ vẽ xong chỉ trong ba ngày.
+    chu: "Đêm 20 tháng 4 năm 1447, theo lịch âm, hoàng tử Anpyeong mơ thấy mình đi vào xứ hoa đào. Ông kể lại cho An Gyeon. Theo lời hoàng tử viết kèm tranh, họa sĩ vẽ xong chỉ trong ba ngày."
     nguon:
       - ency
-      - wiki
+      - anpyeong
   - loai: du-kien
-    chu: Đào Nguyên là chuyện của nhà thơ Trung Quốc Đào Uyên Minh. Một người đánh cá đi theo con suối
-      đầy hoa đào, chui qua hang và gặp một ngôi làng yên bình, nơi người ta trốn chiến tranh đã nhiều
-      đời.
+    chu: "Đào Nguyên là chuyện của nhà thơ Trung Quốc Đào Uyên Minh. Một người đánh cá đi theo con suối đầy hoa đào, chui qua hang và gặp một ngôi làng yên bình. Tổ tiên họ trốn loạn lạc tới đây, rồi không ai trở ra nữa."
     nguon:
-      - wiki
+      - columbia
+  - loai: du-kien
+    chu: "Hơn hai mươi người bạn của hoàng tử viết thơ văn khen tranh, chữ còn nguyên tới nay. Sáu năm sau, anh trai hoàng tử cướp quyền, và Anpyeong bị xử chết trên đảo Ganghwa. Ba người từng đề thơ về sau cũng chết, vì muốn đưa vị vua cũ trở lại ngôi."
+    nguon:
       - ency
+      - anpyeong
+      - sau-trung-than
   - loai: du-kien
-    chu: Hơn hai mươi người bạn của hoàng tử viết thơ văn khen tranh, chữ còn nguyên tới nay. Sáu năm
-      sau, anh trai hoàng tử cướp quyền. Anpyeong bị đày rồi bị xử chết. Vài người từng đề thơ cũng chết
-      vì chống lại người anh ấy.
+    chu: "Tranh hiện ở Nhật, trong thư viện Đại học Tenri. Năm 2009, tranh được đưa về Seoul, chỉ trưng bày chín ngày. Người ta xếp hàng nhiều giờ để được xem vài phút."
     nguon:
-      - wiki
-      - ency
-  - loai: du-kien
-    chu: Tranh hiện ở Nhật và là quốc bảo của Nhật. Người ta cho rằng nó bị lấy đi trong cuộc chiến cuối
-      thế kỷ 16. Năm 2009, tranh được đưa về Seoul trưng bày một thời gian ngắn.
-    nguon:
-      - wiki
+      - hankook
+      - korea-net
 
 yNghia:
   - loai: dien-giai
@@ -126,8 +121,20 @@ cauHoiNhanh:
 
 nguon:
   - id: ency
-    ten: 'Bách khoa Văn hóa Hàn Quốc: Mộng du Đào Nguyên đồ (tiếng Hàn)'
+    ten: "Bách khoa Văn hóa Hàn Quốc: Mộng du Đào Nguyên đồ (tiếng Hàn)"
     url: https://encykorea.aks.ac.kr/Article/E0018824
-  - id: wiki
-    ten: 'Wikipedia: Mongyudowondo'
-    url: https://en.wikipedia.org/wiki/Mongyudowondo
+  - id: anpyeong
+    ten: "Bách khoa Văn hóa Hàn Quốc: Hoàng tử Anpyeong (tiếng Hàn)"
+    url: https://encykorea.aks.ac.kr/Article/E0035085
+  - id: sau-trung-than
+    ten: "Bách khoa Văn hóa Hàn Quốc: Sáu bề tôi trung chết vì vua Danjong (tiếng Hàn)"
+    url: https://encykorea.aks.ac.kr/Article/E0025865
+  - id: columbia
+    ten: "Đại học Columbia, Asia for Educators: Peach Blossom Spring của Đào Uyên Minh"
+    url: https://afe.easia.columbia.edu/main_pop/ps/ps_china-taoqian-peachblossom.htm
+  - id: hankook
+    ten: "Báo Hankook Ilbo, 2009: triển lãm 100 năm bảo tàng Hàn Quốc (tiếng Hàn)"
+    url: https://www.hankookilbo.com/news/article/200909282325656498
+  - id: korea-net
+    ten: "Korea.net, trang chính thức của Hàn Quốc: Digital masterpieces return to Seoul"
+    url: https://www.korea.net/NewsFocus/Culture/view?articleId=132671

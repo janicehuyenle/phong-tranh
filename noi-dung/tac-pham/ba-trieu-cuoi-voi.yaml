@@ -66,36 +66,30 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Năm 248, Bà Triệu dẫn dân Cửu Chân, nay thuộc Thanh Hóa, nổi dậy chống nhà Ngô. Cuộc khởi nghĩa
-      bị dập tắt sau vài tháng, bà mất khi còn rất trẻ.
+    chu: "Năm 248, Bà Triệu dẫn dân Cửu Chân, nay thuộc Thanh Hóa, nổi dậy chống nhà Ngô. Nhà Ngô phải đưa thêm 8.000 quân sang mới dập tắt được. Bà mất khi mới ngoài hai mươi tuổi."
     nguon:
-      - wiki-vi
-      - wiki
+      - bao-tang
   - loai: du-kien
-    chu: Chuyện bà cưỡi voi ra trận đã có trong sách sử xưa.
+    chu: "Chuyện bà cưỡi voi ra trận đã có trong sách xưa. Đại Việt sử ký toàn thư chép rằng bà thường ngồi trên đầu voi đánh nhau với giặc."
     nguon:
-      - wiki
+      - di-san
   - loai: giai-thoai
-    chu: Theo truyền thuyết, bà mặc áo giáp vàng, đi guốc ngà, cưỡi voi trắng một ngà. Trong tranh, voi
-      cũng trắng, nhưng nghệ nhân vẽ cho nó đủ hai ngà.
+    chu: "Theo truyền thuyết, bà thu phục được một con voi trắng một ngà rất dữ. Ra trận, bà mặc áo giáp vàng, đi guốc ngà. Trong tranh, voi cũng trắng, nhưng nghệ nhân vẽ cho nó đủ hai ngà."
     nguon:
-      - wiki-vi
+      - bao-tang
   - loai: giai-thoai
-    chu: Câu "Tôi muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ" ai cũng thuộc. Nhưng người ta mới thấy nó
-      trong một cuốn sách thế kỷ 19, nên không chắc bà đã nói vậy.
+    chu: "Câu \"Tôi chỉ muốn cưỡi cơn gió mạnh, đạp luồng sóng dữ\" ai cũng thuộc. Câu ấy có trong Thanh Hóa kỷ thắng, cuốn sách viết xong năm 1903 và gom cả chuyện truyền miệng. Vì vậy khó biết chắc bà đã nói đúng như thế."
     nguon:
-      - wiki-vi
+      - di-san
 
 yNghia:
   - loai: du-kien
-    chu: 'Tranh Đông Hồ có hẳn một nhóm tranh lịch sử: Bà Triệu, Hai Bà Trưng, Trần Hưng Đạo. Xưa kia
-      người ta mua tranh dán tường dịp Tết, hết năm thì thay tranh mới.'
+    chu: "Tranh Đông Hồ có hẳn một nhóm tranh lịch sử: Bà Triệu, Hai Bà Trưng, Trần Hưng Đạo. Xưa kia người ta mua tranh dán tường dịp Tết, hết năm thì thay tranh mới."
     nguon:
       - thanhtra
-      - dong-ho
+      - bao-dau-tu
   - loai: du-kien
-    chu: Tranh khắc gỗ dân gian hay vẽ những anh hùng được dân thờ. Bảo tàng Văn minh châu Á ở Singapore
-      cũng giữ một bản tranh Bà Triệu cưỡi voi, in ở làng Đông Hồ năm 2001.
+    chu: "Tranh khắc gỗ dân gian hay vẽ những anh hùng được dân thờ. Bảo tàng Văn minh châu Á ở Singapore cũng giữ một bản tranh Bà Triệu cưỡi voi, in ở làng Đông Hồ năm 2001."
     nguon:
       - roots
 
@@ -113,18 +107,18 @@ cauHoiNhanh:
   giaiThich: Không có vũ khí nào. Chỗ ngồi trên lưng voi trận đã đủ cho biết bà là ai.
 
 nguon:
-  - id: wiki-vi
-    ten: 'Wikipedia tiếng Việt: Bà Triệu'
-    url: https://vi.wikipedia.org/wiki/Bà_Triệu
-  - id: wiki
-    ten: 'Wikipedia: Lady Triệu'
-    url: https://en.wikipedia.org/wiki/Lady_Triệu
-  - id: dong-ho
-    ten: 'Wikipedia tiếng Việt: Tranh Đông Hồ'
-    url: https://vi.wikipedia.org/wiki/Tranh_Đông_Hồ
+  - id: bao-tang
+    ten: "Bảo tàng Lịch sử Quốc gia: Cuộc khởi nghĩa của Triệu Thị Trinh"
+    url: https://baotanglichsu.vn/vi/Articles/3098/14281/cuoc-khoi-nghia-cua-trieu-thi-trinh.html
+  - id: di-san
+    ten: "Tạp chí Thế giới Di sản: 1770 năm cuộc khởi nghĩa Bà Triệu"
+    url: https://thegioidisan.vn/vi/1770-nam-cuoc-khoi-nghia-ba-trieu-va-nhung-gia-tri-lich-su-truong-ton.html
   - id: thanhtra
-    ten: 'Báo Thanh tra: Nghề tranh Đông Hồ đã thành di sản'
+    ten: "Báo Thanh tra: Nghề tranh Đông Hồ đã thành di sản"
     url: https://thanhtra.com.vn/van-hoa-the-thao-BE2162E3A/nghe-tranh-dong-ho-da-thanh-di-san-EC2AD972.html
+  - id: bao-dau-tu
+    ten: "Báo Đầu tư: Tranh dân gian Đông Hồ và ước vọng hồi sinh một làng nghề"
+    url: https://baodautu.vn/tranh-dan-gian-dong-ho-va-uoc-vong-hoi-sinh-mot-lang-nghe-d114789.html
   - id: roots
-    ten: 'Bảo tàng Văn minh châu Á, Singapore: Lady Trieu Riding on an Elephant'
+    ten: "Bảo tàng Văn minh châu Á, Singapore: Lady Trieu Riding on an Elephant"
     url: https://www.roots.gov.sg/Collection-Landing/listing/1139956

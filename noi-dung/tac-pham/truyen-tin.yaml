@@ -71,27 +71,22 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Thiên thần Gabriel báo cho Maria biết bà sẽ sinh Chúa Jesus. Cảnh này gọi là Truyền tin, một
-      trong những đề tài hay gặp nhất của tranh châu Âu.
-    nguon:
-      - uffizi
-      - wiki
-  - loai: du-kien
-    chu: Tranh làm cho bàn thờ thánh Ansanus trong nhà thờ lớn Siena. Thánh Ansanus đứng bên trái, cầm
-      cờ của thành phố. Vị nữ thánh bên phải thì chưa chắc là ai, có thể là thánh Maxima hoặc thánh Margaret.
+    chu: "Thiên thần Gabriel báo cho Maria biết bà sẽ sinh Chúa Jesus. Cảnh này gọi là Truyền tin."
     nguon:
       - uffizi
   - loai: du-kien
-    chu: Trên khung còn dòng chữ ghi hai người vẽ, Simone Martini và Lippo Memmi, cùng năm 1333. Không
-      ai biết chắc ai vẽ phần nào. Nhiều người nghĩ phần giữa là của Simone.
+    chu: "Tranh làm cho bàn thờ thánh Ansanus trong nhà thờ lớn Siena, một trong bốn bàn thờ dành cho các thánh bảo hộ thành phố. Thánh Ansanus đứng bên trái, cầm cờ của Siena."
     nguon:
       - uffizi
-      - wiki
+      - treccani
   - loai: du-kien
-    chu: Khung gỗ bạn thấy phần lớn làm lại vào thế kỷ 19. Chỉ một mảnh có chữ ký là còn từ khung xưa.
+    chu: "Vị nữ thánh bên phải thì chưa chắc là ai, có thể là thánh Maxima hoặc thánh Margaret. Dưới chân bà có dòng chữ ghi tên Judith, nhưng Uffizi cho biết dòng chữ ấy sai."
     nguon:
-      - wiki
-      - wiki-it
+      - uffizi
+  - loai: du-kien
+    chu: "Tranh có dòng chữ ghi hai người vẽ, Simone Martini và Lippo Memmi, cùng năm 1333. Các nhà phê bình thường cho rằng phần lớn bức tranh là của Simone."
+    nguon:
+      - uffizi
 
 yNghia:
   - loai: dien-giai
@@ -125,18 +120,15 @@ cauHoiNhanh:
     - Lời cầu nguyện của người đặt tranh
     - Đoạn sách Đức Mẹ đang đọc
   giaiThich: Đó là lời Gabriel chào Đức Mẹ, viết thẳng lên nền vàng từ miệng thiên thần tới tai bà. Tên
-    họa sĩ thì ghi ở khung.
+    họa sĩ thì ghi ở dòng chữ khác.
 
 nguon:
   - id: uffizi
-    ten: Bảo tàng Uffizi, Florence
+    ten: "Bảo tàng Uffizi, Florence"
     url: https://www.uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus
-  - id: wiki
-    ten: 'Wikipedia: Annunciation with Saint Margaret and Saint Ansanus'
-    url: https://en.wikipedia.org/wiki/Annunciation_with_Saint_Margaret_and_Saint_Ansanus
-  - id: wiki-it
-    ten: 'Wikipedia tiếng Ý: Annunciazione tra i santi Ansano e Margherita'
-    url: https://it.wikipedia.org/wiki/Annunciazione_tra_i_santi_Ansano_e_Margherita
+  - id: treccani
+    ten: "Bách khoa Treccani, Từ điển tiểu sử người Ý: Simone Martini (tiếng Ý)"
+    url: https://www.treccani.it/enciclopedia/simone-martini_(Dizionario-Biografico)/
   - id: northwestern
     ten: "Đại học Northwestern: Caravans of Gold, tranh nền vàng của Ý"
     url: https://caravans.library.northwestern.edu/works/30/

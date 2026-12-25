@@ -1,6 +1,6 @@
 # Tiến độ Phòng tranh
 
-Cập nhật ngày 24/12/2026. Mục tiêu và quy tắc đầy đủ nằm ở [CLAUDE.md](CLAUDE.md).
+Cập nhật ngày 25/12/2026. Mục tiêu và quy tắc đầy đủ nằm ở [CLAUDE.md](CLAUDE.md).
 
 App: https://janicehuyenle.github.io/phong-tranh/
 
@@ -109,7 +109,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 1 đoạn, là lan can ở Bữa trưa của hội chèo thuyền (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
 4. Đợt 13: đã viết xong ngày 24/12/2026. Việc tiếp theo: chủ dự án thử, đồng ý thì đưa lên mạng; sau đó soạn danh sách đợt 14 cho duyệt. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
-5. Thay Wikipedia ở nội dung cũ (chủ dự án muốn giảm mọi phần, 24/12/2026). Đợt 13 đã xong. 10 bài đầu lộ trình (Mona Lisa tới Sự tạo dựng Adam) và 10 họa sĩ của các bài đó cũng đã xong ngày 24/12/2026, xem mục "Thay hết Wikipedia ở bài cũ". Lượt 2 (Vợ chồng Arnolfini tới Tự do dẫn dắt nhân dân) xong ngày 25/12/2026. Lượt 3 (Vườn lạc thú trần tục tới Thầy đồ Cóc) xong cùng ngày. Lượt 4 (Bữa tiệc ly tới Mười bức lớn nhất, số 7) cũng xong cùng ngày. Lượt 5 (Đấu vật ssireum tới Tự họa với cành hoa trà) cũng xong cùng ngày. Lượt sau bắt đầu từ Khóc thương Chúa. Đếm ngày 24/12/2026, ở đợt 1–12, trước khi làm lượt 1:
+5. Thay Wikipedia ở nội dung cũ (chủ dự án muốn giảm mọi phần, 24/12/2026). Đợt 13 đã xong. 10 bài đầu lộ trình (Mona Lisa tới Sự tạo dựng Adam) và 10 họa sĩ của các bài đó cũng đã xong ngày 24/12/2026, xem mục "Thay hết Wikipedia ở bài cũ". Lượt 2 (Vợ chồng Arnolfini tới Tự do dẫn dắt nhân dân) xong ngày 25/12/2026. Lượt 3 (Vườn lạc thú trần tục tới Thầy đồ Cóc) xong cùng ngày. Lượt 4 (Bữa tiệc ly tới Mười bức lớn nhất, số 7) cũng xong cùng ngày. Lượt 5 (Đấu vật ssireum tới Tự họa với cành hoa trà) cũng xong cùng ngày. Lượt 6 (Khóc thương Chúa tới Quang cảnh Toledo) cũng xong cùng ngày. Lượt sau bắt đầu từ Phú Sĩ đỏ. Đếm ngày 24/12/2026, ở đợt 1–12, trước khi làm lượt 1:
    - Bài học: 102 trong 130 bài còn dùng Wikipedia, 227 đoạn chỉ có Wikipedia hoặc nguồn yếu tương đương.
    - Họa sĩ: 90 trong 114 mục còn dùng, 76 mục chỉ có nguồn loại này.
    - Tranh luyện mắt: 143 trong 164 bức còn dùng, 64 bức chỉ có nguồn loại này.
@@ -228,6 +228,14 @@ Lượt 5, ngày 25/12/2026: 10 bài từ Đấu vật ssireum tới Tự họa 
 - Nguồn nói khác nhau: Kim Hong-do mất năm 1806 theo tạp chí của Bảo tàng Quốc gia Hàn Quốc, còn Bách khoa Văn hóa Hàn Quốc ghi không rõ, nên app giữ "sau 1805".
 - Nguồn yếu hơn: cành lá là vòng đời (Tự họa với cành hoa trà) vẫn dựa vào Obelisk; Watteau, Sesshū, Repin, Gris và Paula dùng Encyclopedia.com. Số người kéo thuyền lấy từ bản tóm tắt của bài nghiên cứu.
 - Đọc được thêm: UNESCO, ijkaa.org, Bảo tàng Kyoto, Thư viện Quốc hội Nhật, Courtauld, LeMO, Bộ Văn hóa Pháp, Thư viện Quốc hội Mỹ, New York Review of Books, Gutenberg Australia. Mở được trong trình duyệt của app: Wikisource, Christie's, Met. Không đọc được: napoleon.org, Goethe-Institut, Folkwang, Europeana.
+
+Lượt 6, ngày 25/12/2026: 10 bài từ Khóc thương Chúa tới Quang cảnh Toledo, và 8 họa sĩ. Van Gogh và nghệ nhân Đông Hồ đã xong từ trước. Hoa hướng dương chỉ thừa dòng nguồn nên chỉ bỏ dòng đó. Những chỗ cần nhớ:
+
+- Đã sửa: Khóc thương Chúa ghi khoảng 1303–1305 (trước ghi 1304–1306), theo trang chính thức của nhà nguyện. Mộng du Đào Nguyên không còn gọi là "quốc bảo của Nhật", vì Korea.net chỉ nói là di sản văn hóa của Nhật; nơi sinh của An Gyeon ghi là phỏng đoán. Câu nói của Bà Triệu nằm trong Thanh Hóa kỷ thắng, xong năm 1903 (trước ghi sách thế kỷ 19). El Greco được tìm lại từ thế kỷ 19 (trước ghi thế kỷ 20). Sofonisba sang Tây Ban Nha năm 1559 làm thị nữ. Lư Sơn có 191 ngày sương mù mỗi năm (trước ghi gần 200 ngày biển mây).
+- Đã bỏ vì chưa thấy nguồn hơn Wikipedia: 625 phần vữa và khoảng 40 người phụ (Khóc thương Chúa); tranh Đào Nguyên bị lấy đi trong chiến tranh cuối thế kỷ 16; khung Truyền tin làm lại ở thế kỷ 19, và câu "một trong những đề tài hay gặp nhất"; hàng cột dở dang (Đức Mẹ cổ dài); Dürer bị coi là kiêu ngạo, tranh treo ở Nuremberg từ gần lúc ông mất; Thẩm Chu chăm mẹ góa; Sofonisba dạy vẽ cho hoàng hậu và học vẽ từ năm 14 tuổi; lâu đài San Servando đặt đúng chỗ (Toledo); Simone học từ sách vẽ tay Pháp.
+- Nguồn nói khác nhau: Quang cảnh Toledo là 1599–1600 theo Met, 1597–1599 theo Web Gallery of Art; bài ghi cả hai. Năm sinh của Giotto: khoảng 1265 hoặc 1267.
+- Nguồn yếu hơn: Dürer dùng Open Culture và Fine Art Connoisseur; Khóc thương Chúa dùng thêm Arte Svelata và Geometrie Fluide; Ván cờ dùng DailyArt và ArtCurious; Thẩm Chu dùng Zhuokearts, China Online Museum và Oak Lores; tranh Đông Hồ dùng Báo Đầu tư và Báo Thanh tra. Phần "Nhìn thật gần" của Đức Mẹ cổ dài (sáu thiên thần, khuôn mặt chưa vẽ xong) chưa có nguồn riêng, giữ như cũ.
+- Đọc được thêm: Treccani, encykorea, Korea.net, Hankook Ilbo, Columbia Asia for Educators, Art Herstory, The Art Newspaper, Berkshire Publishing, thegioidisan.vn, baotanglichsu.vn, cappelladegliscrovegni.it. Mở được trong trình duyệt của app: Met. Không đọc được: Prado, Artnet, World History Encyclopedia, Smarthistory, Frieze, trang di sản của UNESCO, SOAS, Đại học Heidelberg, contents.history.go.kr.
 
 ### Ảnh gốc nhỏ
 
@@ -664,7 +672,7 @@ Tổng cộng 312 bức: 269 ảnh Public domain, 43 ảnh CC0. Giấy phép ghi
 
 | # | Tranh | Tác giả | Năm | Trường phái | Nguồn ảnh | Giấy phép |
 |---|---|---|---|---|---|---|
-| 1 | Khóc thương Chúa<br>`khoc-thuong-chua` | Giotto | khoảng 1304–1306 | Gothic | [Commons](https://commons.wikimedia.org/wiki/File:Compianto_sul_Cristo_morto.jpg) | Public domain |
+| 1 | Khóc thương Chúa<br>`khoc-thuong-chua` | Giotto | khoảng 1303–1305 | Gothic | [Commons](https://commons.wikimedia.org/wiki/File:Compianto_sul_Cristo_morto.jpg) | Public domain |
 | 2 | Hoa hướng dương<br>`hoa-huong-duong` | Vincent van Gogh | tháng 8/1888 | Hậu Ấn tượng | [Commons](https://commons.wikimedia.org/wiki/File:Vincent_Willem_van_Gogh_127.jpg) | Public domain |
 | 3 | Mộng du Đào Nguyên<br>`mong-du-dao-nguyen` | An Gyeon (An Kiên) | 1447 | Hội họa Joseon | [Commons](https://commons.wikimedia.org/wiki/File:Mongyudowondo.jpg) | Public domain |
 | 4 | Tự họa năm 1500<br>`tu-hoa-nam-1500` | Albrecht Dürer | 1500 | Phục Hưng Bắc Âu | [Commons](https://commons.wikimedia.org/wiki/File:Dürer_Alte_Pinakothek.jpg) | Public domain |

@@ -82,14 +82,12 @@ cauChuyen:
       mình vẽ hăng như người Marseille ăn món súp cá.'
     nguon:
       - ng
-      - wiki
   - loai: du-kien
     chu: Bó hoa trong bình có bảy bức cả thảy, vẽ năm 1888 và 1889. Một bức cháy ở Nhật trong Thế chiến
       thứ hai, một bức nằm trong tay tư nhân. Năm bức còn lại treo ở năm bảo tàng. Bạn đang xem bức ở
       London.
     nguon:
       - ng
-      - wiki
   - loai: du-kien
     chu: Gauguin tới vào tháng 10. Hai tháng sau, hai người cãi nhau dữ dội, van Gogh tự cắt tai mình,
       và Gauguin bỏ đi. Họ không gặp lại nhau, nhưng vẫn viết thư.
@@ -134,6 +132,3 @@ nguon:
   - id: vgm
     ten: Bảo tàng Van Gogh, Amsterdam
     url: https://www.vangoghmuseum.nl/en/collection/s0031V1962
-  - id: wiki
-    ten: 'Wikipedia: Sunflowers (Van Gogh series)'
-    url: https://en.wikipedia.org/wiki/Sunflowers_(Van_Gogh_series)

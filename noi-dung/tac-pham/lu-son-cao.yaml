@@ -70,26 +70,24 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Thẩm Chu vẽ bức này năm 1467, khi khoảng bốn mươi tuổi, để mừng thọ bảy mươi của thầy mình là
-      Trần Khoan. Bài thơ trên tranh cũng là lời ca ngợi thầy.
+    chu: "Thẩm Chu vẽ bức này năm 1467, khi khoảng bốn mươi tuổi, để mừng thọ bảy mươi của thầy mình là Trần Khoan. Bài thơ trên tranh cũng là lời ca ngợi thầy."
     nguon:
-      - oak
+      - shine
       - hkbu
   - loai: du-kien
-    chu: Lư Sơn là núi có thật, ở tỉnh Giang Tây, Trung Quốc. Núi nổi tiếng dốc, đẹp và nhiều mây. Gần
-      200 ngày mỗi năm núi chìm trong biển mây.
+    chu: "Lư Sơn là núi có thật, ở tỉnh Giang Tây, Trung Quốc. Núi có nhiều thác nước và rất nhiều sương mù, trung bình 191 ngày mỗi năm."
     nguon:
       - nui
   - loai: du-kien
-    chu: Thầy Trần Khoan có gốc ở tỉnh Giang Tây, nơi có Lư Sơn. Có lẽ vì vậy họa sĩ chọn ngọn núi này.
+    chu: "Thầy Trần Khoan có gốc ở tỉnh Giang Tây, nơi có Lư Sơn. Có lẽ vì vậy họa sĩ chọn ngọn núi này."
     nguon:
       - oak
       - shine
   - loai: du-kien
-    chu: Cụ của Thẩm Chu là bạn của Vương Mông, một trong bốn họa sĩ lớn của thời Nguyên. Thẩm Chu học
-      lối vẽ núi của các họa sĩ ấy.
+    chu: "Cụ của Thẩm Chu là bạn của Vương Mông, một trong bốn họa sĩ lớn của thời Nguyên. Trong bức này, Thẩm Chu vẽ đá và cây theo lối của Vương Mông."
     nguon:
-      - wiki-zh
+      - zhuokearts
+      - shine
 
 yNghia:
   - loai: dien-giai
@@ -126,23 +124,17 @@ cauHoiNhanh:
 
 nguon:
   - id: hkbu
-    ten: 'Thư viện Đại học Baptist Hồng Kông: Lofty Mount Lu'
+    ten: "Thư viện Đại học Baptist Hồng Kông: Lofty Mount Lu"
     url: https://bcc.lib.hkbu.edu.hk/artcollection/nr1-4/
   - id: oak
-    ten: 'Oak Lores: Lofty Mount Lu'
+    ten: "Oak Lores: Lofty Mount Lu"
     url: https://oaklores.com/artwork/painting/lofty-mount-lu
-  - id: wiki
-    ten: 'Wikipedia: Shen Zhou'
-    url: https://en.wikipedia.org/wiki/Shen_Zhou
-  - id: wiki-zh
-    ten: 'Wikipedia tiếng Trung: Thẩm Chu'
-    url: https://zh.wikipedia.org/wiki/沈周
   - id: nui
-    ten: 'Wikipedia: Mount Lu'
-    url: https://en.wikipedia.org/wiki/Mount_Lu
-  - id: commons
-    ten: 'Wikimedia Commons: thông tin tranh'
-    url: https://commons.wikimedia.org/wiki/File:Lofty_Mt.Lu_by_Shen_Zhou.jpg
+    ten: "Bách khoa Trung Quốc của nhà xuất bản Berkshire: Mount Lu"
+    url: https://www.berkshirepublishing.com/ecph-china/2018/01/09/mount-lu/
+  - id: zhuokearts
+    ten: "Zhuokearts, trang mỹ thuật Trung Quốc: họa sĩ Thẩm Chu thời Minh (tiếng Trung)"
+    url: https://www.zhuokearts.com/html/20130907/196547.html
   - id: shine
     ten: "Shanghai Daily (đăng lại trên China Story): Lofty Mount Lu, A Special Birthday Gift"
     url: https://www.chinastory.cn/ywdbk/chinastory/wap/en/detail/20190628/1012700000042741561685802673173441_1.html

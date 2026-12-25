@@ -4,20 +4,23 @@ sinhTai: Siena, Ý
 
 tieuSu:
   - loai: du-kien
-    chu: Ông là họa sĩ hàng đầu của thành Siena. Nét vẽ mềm, trang trí nhiều và có vẻ quý phái, một phần
-      nhờ ông học từ sách vẽ tay của Pháp. Ông qua đời khi đang làm việc cho triều đình Giáo hoàng ở Avignon.
+    chu: "Ông là họa sĩ hàng đầu của thành Siena. Tranh ông trang trí nhiều và có vẻ quý phái, gần với nghệ thuật Gothic của Pháp. Khoảng giữa những năm 1330, ông chuyển tới Avignon, nơi Giáo hoàng đang ở, và mất tại đó năm 1344."
     nguon:
-      - wiki
+      - national-gallery
+      - encyclopedia
   - loai: du-kien
-    chu: Lippo Memmi, người cùng ký tên trên bức Truyền tin, là anh em vợ với ông. Hai người chung một
-      xưởng vẽ. Ông cũng là bạn của nhà thơ Petrarch.
+    chu: "Lippo Memmi, người cùng ký tên trên bức Truyền tin, là anh em vợ với ông. Hai người chung một xưởng vẽ. Ông cũng là bạn của nhà thơ Petrarch."
     nguon:
       - uffizi
+      - national-gallery
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: Simone Martini'
-    url: https://en.wikipedia.org/wiki/Simone_Martini
+  - id: national-gallery
+    ten: "National Gallery, London: Simone Martini"
+    url: https://www.nationalgallery.org.uk/artists/simone-martini
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Simone Martini"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1599-biographies/simone-martini
   - id: uffizi
-    ten: 'Bảo tàng Uffizi: Truyền tin'
+    ten: "Bảo tàng Uffizi: Truyền tin"
     url: https://www.uffizi.it/en/artworks/annunciation-with-st-margaret-and-st-ansanus

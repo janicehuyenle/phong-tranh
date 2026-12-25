@@ -3,18 +3,27 @@ namChu: khoảng 1267–1337
 
 tieuSu:
   - loai: du-kien
-    chu: Ông là họa sĩ và kiến trúc sư người Florence. Nhà nguyện Scrovegni ở Padua là tác phẩm lớn nhất
-      của ông. Năm 1334, thành Florence giao ông thiết kế tháp chuông nhà thờ lớn. Ngoài những việc ấy,
-      đời ông có rất ít điều chắc chắn.
+    chu: "Ông là họa sĩ và kiến trúc sư, làm việc nhiều nhất ở Florence. Trang chính thức của Nhà nguyện Scrovegni gọi loạt tranh tường ở đó là kiệt tác lớn nhất của ông. Năm 1334, Florence giao ông trông coi việc xây nhà thờ lớn. Tháp chuông thường được cho là do ông thiết kế."
     nguon:
-      - wiki
+      - scrovegni
+      - national-gallery
+      - encyclopedia
   - loai: giai-thoai
-    chu: Chuyện kể rằng họa sĩ Cimabue gặp một cậu bé chăn cừu đang vẽ cừu lên đá, giống tới mức ông nhận
-      cậu làm học trò. Cậu bé là Giotto. Nhiều học giả ngày nay cho đây chỉ là truyền thuyết.
+    chu: "Chuyện kể rằng họa sĩ Cimabue gặp một cậu bé chăn cừu đang vẽ lên phiến đá, và thán phục tới mức nhận cậu làm học trò. Cậu bé là Giotto. Bách khoa Treccani cho rằng không nên coi đây là chuyện có thật."
     nguon:
-      - wiki
+      - encyclopedia
+      - treccani
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: Giotto'
-    url: https://en.wikipedia.org/wiki/Giotto
+  - id: national-gallery
+    ten: "National Gallery, London: Giotto"
+    url: https://www.nationalgallery.org.uk/artists/giotto
+  - id: treccani
+    ten: "Bách khoa Treccani, Từ điển tiểu sử người Ý: Giotto (tiếng Ý)"
+    url: https://www.treccani.it/enciclopedia/giotto-di-bondone_(Dizionario-Biografico)/
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Giotto"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1599-biographies/giotto
+  - id: scrovegni
+    ten: "Trang chính thức của Nhà nguyện Scrovegni, Padua"
+    url: https://www.cappelladegliscrovegni.it/index.php/en/

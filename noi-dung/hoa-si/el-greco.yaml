@@ -6,17 +6,20 @@ sinhTai: Đảo Crete, Hy Lạp
 
 tieuSu:
   - loai: du-kien
-    chu: Tên thật là Doménikos Theotokópoulos. "El Greco" nghĩa là "người Hy Lạp". Ông học vẽ tranh thánh
-      ở Crete, qua Venice và Rome, rồi năm 1577 tới Toledo, Tây Ban Nha và ở lại đó tới cuối đời.
+    chu: "Tên thật là Doménikos Theotokópoulos. \"El Greco\" nghĩa là \"người Hy Lạp\". Ông học vẽ tranh thánh ở Crete, qua Venice và Rome. Tới năm 1577 ông đã ở Toledo, Tây Ban Nha, và ở lại đó tới cuối đời."
     nguon:
-      - wiki
+      - national-gallery
+      - met-tieu-su
   - loai: du-kien
-    chu: Người cùng thời thấy tranh ông khó hiểu. Phải tới thế kỷ 20 ông mới được quý trọng, và được xem
-      là người đi trước của Biểu hiện và Lập thể.
+    chu: "Ông muốn vẽ cho vua Philip II nhưng vua không ưng. Sau khi mất, ông bị quên lãng rất lâu. Tới thế kỷ 19 người ta mới tìm lại tranh ông. Về sau Picasso và nhóm Kỵ sĩ Xanh của Franz Marc rất quý ông."
     nguon:
-      - wiki
+      - national-gallery
+      - met-tieu-su
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: El Greco'
-    url: https://en.wikipedia.org/wiki/El_Greco
+  - id: national-gallery
+    ten: "National Gallery, London: El Greco"
+    url: https://www.nationalgallery.org.uk/artists/el-greco
+  - id: met-tieu-su
+    ten: "Bảo tàng Met: El Greco (1541–1614)"
+    url: https://www.metmuseum.org/essays/el-greco-1541-1614

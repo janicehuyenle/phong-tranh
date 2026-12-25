@@ -70,35 +70,29 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: 'Họa sĩ khi ấy khoảng 23 tuổi. Ba cô gái là em ruột bà: Lucia bên trái, Europa ở giữa, Minerva
-      bên phải.'
+    chu: "Họa sĩ khi ấy khoảng 23 tuổi. Ba cô gái là em ruột bà: Lucia bên trái, Europa ở giữa, Minerva bên phải."
     nguon:
-      - wiki
+      - treccani
       - utpictura
   - loai: du-kien
-    chu: Nhà viết tiểu sử Vasari thấy bức này ở nhà cha bà tại Cremona. Ông khen các nhân vật sống động
-      tới mức chỉ còn thiếu tiếng nói.
+    chu: "Nhà viết tiểu sử Vasari thấy bức này ở nhà cha bà tại Cremona. Ông khen các nhân vật sống động tới mức chỉ còn thiếu tiếng nói."
     nguon:
-      - wiki
       - daily
   - loai: du-kien
-    chu: Bà được cha cho học vẽ từ năm mười bốn tuổi. Nhưng con gái nhà nền nếp không được vẽ theo người
-      mẫu khỏa thân như nam giới. Người trong nhà thì lúc nào cũng có sẵn để vẽ.
+    chu: "Bà được học vẽ từ tuổi thiếu niên, với họa sĩ Bernardino Campi. Nhưng phụ nữ thời ấy không được vẽ người mẫu nam, nhất là người mẫu khỏa thân. Người trong nhà thì lúc nào cũng có sẵn để vẽ."
     nguon:
-      - sofo
+      - treccani
+      - artcurious
 
 yNghia:
   - loai: dien-giai
-    chu: Cờ vua thời đó được coi là trò của đàn ông, để khoe trí mưu. Ở đây không có người đàn ông nào.
-      Ba cô gái tự chơi, tự nghĩ, tự cười.
+    chu: "Cờ vua thời đó được coi là trò của đàn ông, để khoe trí mưu. Ở đây không có người đàn ông nào. Ba cô gái tự chơi, tự nghĩ, tự cười."
     nguon:
-      - wiki
       - daily
+      - artcurious
   - loai: dien-giai
-    chu: Áo thêu, ngọc trai và tấm thảm quý cho thấy gia đình có dòng dõi. Người hầu ăn mặc giản dị càng
-      làm điều đó rõ hơn.
+    chu: "Áo thêu, ngọc trai và tấm thảm quý cho thấy địa vị của gia đình. Nhưng tạp chí DailyArt cho rằng tranh không chỉ để khoe của. Nó cho thấy ba cô gái có học và biết tính nước cờ."
     nguon:
-      - wiki
       - daily
 
 kyThuatTrongTranh:
@@ -121,15 +115,15 @@ cauHoiNhanh:
   giaiThich: Họa sĩ ghi ngay trên cạnh bàn cờ rằng bà vẽ ba em gái và người hầu của mình.
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: The Game of Chess (Sofonisba Anguissola)'
-    url: https://en.wikipedia.org/wiki/The_Game_of_Chess_(Sofonisba_Anguissola)
-  - id: sofo
-    ten: 'Wikipedia: Sofonisba Anguissola'
-    url: https://en.wikipedia.org/wiki/Sofonisba_Anguissola
+  - id: treccani
+    ten: "Bách khoa Treccani, Từ điển tiểu sử người Ý: Sofonisba Anguissola (tiếng Ý)"
+    url: https://www.treccani.it/enciclopedia/sofonisba-anguissola_(Dizionario-Biografico)/
   - id: daily
-    ten: 'DailyArt Magazine: The Game of Chess'
+    ten: "DailyArt Magazine: The Game of Chess"
     url: https://www.dailyartmagazine.com/game-of-chess-by-sofonisba-anguissola/
+  - id: artcurious
+    ten: "ArtCurious (chương trình về lịch sử mỹ thuật): Sofonisba Anguissola"
+    url: https://www.artcuriouspodcast.com/artcuriouspodcast/ccoctober22
   - id: utpictura
-    ten: Utpictura18, Đại học Aix-Marseille (tiếng Pháp)
+    ten: "Utpictura18, Đại học Aix-Marseille (tiếng Pháp)"
     url: https://utpictura18.univ-amu.fr/en/notice/8305-chess-players-sofonisba-anguissola

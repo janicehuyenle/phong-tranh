@@ -4,20 +4,20 @@ sinhTai: Cremona, Ý
 
 tieuSu:
   - loai: du-kien
-    chu: Bà là chị cả trong nhà bảy anh chị em, sáu gái một trai. Cha mẹ cho bà học vẽ với họa sĩ địa
-      phương, điều hiếm có với con gái thời ấy. Michelangelo từng xem tranh và nhận ra tài của bà.
+    chu: "Bà là chị cả trong nhà bảy anh chị em, sáu gái một trai. Bà được học vẽ với hai họa sĩ địa phương, điều hiếm có với con gái thời ấy. Vasari và Michelangelo đều quý tài của bà."
     nguon:
-      - wiki
+      - treccani
+      - art-newspaper
   - loai: du-kien
-    chu: Năm 1559, bà sang Tây Ban Nha dạy vẽ cho hoàng hậu và vẽ chân dung hoàng gia. Bà sống tới ngoài
-      90 tuổi.
+    chu: "Năm 1559, vua Tây Ban Nha Philip II mời bà sang Madrid. Trên giấy tờ bà là thị nữ của hoàng hậu, nhưng bà vẽ chân dung cho hoàng gia nhiều năm. Bà mất năm 1625, khi đã ngoài 90 tuổi."
     nguon:
-      - wiki
+      - treccani
+      - art-newspaper
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: Sofonisba Anguissola'
-    url: https://en.wikipedia.org/wiki/Sofonisba_Anguissola
-  - id: utpictura
-    ten: 'Utpictura18, Đại học Aix-Marseille: Ván cờ (tiếng Pháp)'
-    url: https://utpictura18.univ-amu.fr/en/notice/8305-chess-players-sofonisba-anguissola
+  - id: treccani
+    ten: "Bách khoa Treccani, Từ điển tiểu sử người Ý: Sofonisba Anguissola (tiếng Ý)"
+    url: https://www.treccani.it/enciclopedia/sofonisba-anguissola_(Dizionario-Biografico)/
+  - id: art-newspaper
+    ten: "The Art Newspaper, 2019: triển lãm Sofonisba Anguissola và Lavinia Fontana ở Prado"
+    url: https://www.theartnewspaper.com/2019/10/22/pioneering-renaissance-artists-sofonisba-anguissola-and-lavinia-fontana-are-united-for-prado-show

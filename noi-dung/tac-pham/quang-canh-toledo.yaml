@@ -65,44 +65,40 @@ chiTiet:
     x: 14.5
     y: 48.5
     phong: 4
-    loi: Khác với nhiều nơi khác trong tranh, lâu đài này được đặt đúng chỗ.
+    loi: Khối nhà nhạt màu trên ngọn đồi thấp, trông như đang nổi trên một đám mây.
 
 cauChuyen:
   - loai: du-kien
-    chu: El Greco sinh ở Crete, Hy Lạp, và sống ở Toledo, Tây Ban Nha, từ năm 1577 tới khi mất. Tranh
-      phong cảnh của ông nay chỉ còn hai bức, và cả hai đều vẽ thành phố này.
+    chu: "El Greco sinh ở Crete, Hy Lạp. Tới năm 1577 ông đã ở Toledo, Tây Ban Nha, và sống ở đó tới khi mất. Tranh phong cảnh của ông nay chỉ còn hai bức, và cả hai đều vẽ thành phố này."
     nguon:
-      - wiki
-      - greco
+      - national-gallery
+      - wga
   - loai: du-kien
-    chu: Thời ấy ở Tây Ban Nha hầu như không ai vẽ phong cảnh riêng một mình. Đây có thể là một trong
-      những bức đầu tiên.
+    chu: "Thời ấy hiếm ai vẽ phong cảnh riêng một mình. Web Gallery of Art xếp bức này vào số những tranh phong cảnh độc lập sớm nhất của phương Tây."
     nguon:
-      - wiki
+      - wga
   - loai: du-kien
-    chu: Nhiều công trình bị dời khỏi chỗ thật. Họa sĩ giữ những nơi tiêu biểu, rồi xếp lại theo ý mình.
+    chu: "Từ góc nhìn này, đáng lẽ không thấy nhà thờ lớn. Họa sĩ dời nó tới cạnh cung điện hoàng gia. Bảo tàng The Met nói ông vui vẻ xếp lại cả thành phố theo ý mình."
     nguon:
-      - wiki
+      - wga
+      - met
   - loai: du-kien
-    chu: Năm vẽ còn được bàn cãi. Bảo tàng The Met, nơi giữ tranh, ghi khoảng 1599–1600.
+    chu: "Năm vẽ còn được bàn cãi. The Met, nơi giữ tranh, ghi khoảng 1599–1600. Web Gallery of Art thì gắn nó với một đơn đặt tranh những năm 1597–1599."
     nguon:
       - met
-      - wiki
+      - wga
 
 yNghia:
   - loai: dien-giai
-    chu: "Thành phố đứng trên cao, sát với trời. Đây có phải một Toledo của tinh thần? Các học giả chưa đồng
-      ý với nhau. David Davies tin El Greco chịu ảnh hưởng sâu của các nhà thần bí, coi đời người là chuyến
-      đi tìm \"thành phố của Chúa\". John Elliott thì nói chưa có bằng chứng nào cho thấy điều đó."
+    chu: "Thành phố đứng trên cao, sát với trời. Đây có phải một Toledo của tinh thần? Các học giả chưa đồng ý với nhau. David Davies tin El Greco chịu ảnh hưởng sâu của các nhà thần bí, coi đời người là chuyến đi tìm \"thành phố của Chúa\". John Elliott thì nói chưa có bằng chứng nào cho thấy điều đó."
     nguon:
       - caa
   - loai: dien-giai
-    chu: "Vì sao phong cảnh này lại xếp vào Kiểu cách? Vì màu gắt, ánh sáng lạ, và thành phố bị xếp lại theo
-      ý họa sĩ. Nhưng cái nhãn này còn được bàn cãi. Có học giả thấy Kiểu cách rất quan trọng với tranh ông
-      lúc chín muồi. Davies lại cho rằng ông đã bỏ nó để quay về với tranh Byzantine của quê nhà."
+    chu: "Vì sao phong cảnh này lại xếp vào Kiểu cách? Vì màu gắt, ánh sáng lạ, và thành phố bị xếp lại theo ý họa sĩ. The Met cũng xếp nghệ thuật của ông vào thế giới Kiểu cách, nơi trí tưởng tượng quan trọng hơn việc chép lại thiên nhiên. Nhưng cái nhãn này còn được bàn cãi: Davies cho rằng ông đã bỏ nó để quay về với tranh Byzantine của quê nhà."
     nguon:
-      - caa
+      - met-tieu-su
       - kieu-cach
+      - caa
 
 kyThuatTrongTranh:
   but-phap-tu-do: Nhìn mây và bụi cỏ phía trước. Nét cọ dài, nhanh, để lộ rõ. Lùi lại thì thành gió và
@@ -127,17 +123,20 @@ cauHoiNhanh:
 
 nguon:
   - id: met
-    ten: The Metropolitan Museum of Art (dữ liệu mở)
-    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/436575
-  - id: wiki
-    ten: 'Wikipedia: View of Toledo'
-    url: https://en.wikipedia.org/wiki/View_of_Toledo
-  - id: greco
-    ten: 'Wikipedia: El Greco'
-    url: https://en.wikipedia.org/wiki/El_Greco
+    ten: "The Metropolitan Museum of Art: View of Toledo"
+    url: https://www.metmuseum.org/art/collection/search/436575
+  - id: met-tieu-su
+    ten: "Bảo tàng Met: El Greco (1541–1614)"
+    url: https://www.metmuseum.org/essays/el-greco-1541-1614
+  - id: wga
+    ten: "Web Gallery of Art: A View of Toledo"
+    url: https://www.wga.hu/html_m/g/greco_el/11/1104grec.html
+  - id: national-gallery
+    ten: "National Gallery, London: El Greco"
+    url: https://www.nationalgallery.org.uk/artists/el-greco
   - id: kieu-cach
-    ten: 'Wikipedia: Mannerism'
-    url: https://en.wikipedia.org/wiki/Mannerism
+    ten: "National Gallery, London: từ điển thuật ngữ, Mannerism"
+    url: https://www.nationalgallery.org.uk/paintings/glossary/mannerism
   - id: caa
     ten: "caa.reviews (Hội Nghệ thuật Đại học Mỹ): bài điểm sách và triển lãm El Greco, 2003–2004"
     url: https://caareviews.org/reviews/720

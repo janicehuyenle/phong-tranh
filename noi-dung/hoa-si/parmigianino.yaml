@@ -6,13 +6,19 @@ sinhTai: Parma, Ý
 
 tieuSu:
   - loai: du-kien
-    chu: Tên thật là Francesco Mazzola. "Parmigianino" nghĩa là "cậu bé thành Parma". Ông nổi tiếng từ
-      rất trẻ. Tới Rome, ông được khen là Raphael tái sinh. Năm 1527, quân lính cướp phá Rome và sự nghiệp
-      của ông ở đó dang dở. Ông mất năm 37 tuổi.
+    chu: "Tên thật là Francesco Mazzola. \"Parmigianino\" nghĩa là \"cậu bé thành Parma\". Ông có tài từ rất trẻ. Tới Rome, ông được khen là Raphael tái sinh. Năm 1527, quân lính cướp phá Rome, ông phải bỏ đi Bologna rồi về Parma. Ông mất năm 37 tuổi."
     nguon:
-      - wiki
+      - uffizi
+      - treccani
+      - encyclopedia
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: Parmigianino'
-    url: https://en.wikipedia.org/wiki/Parmigianino
+  - id: uffizi
+    ten: "Bảo tàng Uffizi: Đức Mẹ cổ dài"
+    url: https://www.uffizi.it/en/artworks/parmigianino-madonna-long-neck
+  - id: treccani
+    ten: "Bách khoa Treccani, Từ điển tiểu sử người Ý: Parmigianino (tiếng Ý)"
+    url: https://www.treccani.it/enciclopedia/mazzola-francesco-detto-il-parmigianino_(Dizionario-Biografico)/
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Parmigianino"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1599-biographies/parmigianino

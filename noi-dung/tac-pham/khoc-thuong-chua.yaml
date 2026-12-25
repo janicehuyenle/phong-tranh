@@ -3,9 +3,9 @@ tenGoc: Compianto sul Cristo morto
 ngonNguGoc: it
 hoaSi: giotto
 nam:
-  hienThi: khoảng 1304–1306
-  tu: 1304
-  den: 1306
+  hienThi: khoảng 1303–1305
+  tu: 1303
+  den: 1305
 kichThuoc:
   cao: 185
   rong: 200
@@ -72,33 +72,27 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Chúa Jesus vừa được hạ khỏi thập giá. Đức Mẹ ôm đầu con, bà Maria Mađalêna đỡ đôi chân. Bên phải,
-      Nicôđêmô và Giuse người Arimathê đứng chờ để lo việc chôn cất.
+    chu: "Chúa Jesus vừa được hạ khỏi thập giá. Đức Mẹ ôm con, bà Maria Mađalêna đỡ đôi chân. Hai người đàn ông đứng bên phải là Nicôđêmô và Giuse người Arimathê. Giuse vắt trên vai tấm vải để liệm Chúa."
     nguon:
-      - wiki
-      - wiki-it
+      - arte-svelata
   - loai: du-kien
-    chu: Tranh nằm trong nhà nguyện của Enrico Scrovegni, một người giàu ở Padua. Giotto cùng khoảng 40
-      người phụ vẽ kín tường và trần. Người ta đếm được 625 phần vữa, mỗi phần vẽ trong một ngày.
+    chu: "Tranh nằm trong nhà nguyện của Enrico Scrovegni, một thương gia giàu ở Padua. Giotto có nhiều người phụ. Theo bách khoa Treccani, ông tự vẽ phần lớn các gương mặt và những dáng người khó, còn người phụ lo phần chuẩn bị và những chỗ dễ hơn."
     nguon:
+      - treccani
       - scrovegni
   - loai: du-kien
-    chu: Nhà nguyện rất dễ hư vì hơi ẩm. Khách vào xem ngày nay phải ngồi 15 phút trong một phòng riêng,
-      chờ hơi ẩm trên người giảm bớt.
+    chu: "Tranh tường ở đây rất sợ không khí thay đổi. Khách phải chờ trong một phòng điều hòa, rồi cửa tự động chỉ mở một lần cho cả nhóm vào. Mỗi lượt xem khoảng 15 phút."
     nguon:
-      - scrovegni
+      - tham-quan
 
 yNghia:
   - loai: dien-giai
-    chu: "Cái cây trụi lá như cũng chịu tang. Nhưng nhìn kỹ thì cành có chồi. Trang mỹ thuật Geometrie Fluide đọc đó
-      là hy vọng, là đường đi từ cái chết sang sự sống đời đời."
+    chu: "Cái cây trụi lá như cũng chịu tang. Nhưng nhìn kỹ thì cành có chồi. Trang mỹ thuật Geometrie Fluide đọc đó là hy vọng, là đường đi từ cái chết sang sự sống đời đời."
     nguon:
       - arte-svelata
       - geometrie
   - loai: dien-giai
-    chu: "Trước Giotto, tranh thánh ở Ý theo lối Byzantine, tức lối vẽ của đế quốc Đông La Mã, trang nghiêm và ít
-      khối. National Gallery ở London gọi Giotto là người giải phóng hội họa Ý khỏi lối ấy. Người trong tranh ông
-      có sức nặng, có nét mặt, và đứng trong không gian đáng tin."
+    chu: "Trước Giotto, tranh thánh ở Ý theo lối Byzantine, tức lối vẽ của đế quốc Đông La Mã, trang nghiêm và ít khối. National Gallery ở London gọi Giotto là người giải phóng hội họa Ý khỏi lối ấy. Người trong tranh ông có sức nặng, có nét mặt, và đứng trong không gian đáng tin."
     nguon:
       - national-gallery
 
@@ -121,18 +115,15 @@ cauHoiNhanh:
   giaiThich: Triền đá chạy chéo từ cái cây xuống góc trái, đúng chỗ Đức Mẹ ôm lấy con.
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: Lamentation (The Mourning of Christ)'
-    url: https://en.wikipedia.org/wiki/Lamentation_(The_Mourning_of_Christ)
-  - id: wiki-it
-    ten: 'Wikipedia tiếng Ý: Compianto sul Cristo morto'
-    url: https://it.wikipedia.org/wiki/Compianto_sul_Cristo_morto_(Giotto)
   - id: scrovegni
-    ten: 'Wikipedia: Scrovegni Chapel'
-    url: https://en.wikipedia.org/wiki/Scrovegni_Chapel
-  - id: giotto
-    ten: 'Wikipedia: Giotto'
-    url: https://en.wikipedia.org/wiki/Giotto
+    ten: "Trang chính thức của Nhà nguyện Scrovegni, Padua"
+    url: https://www.cappelladegliscrovegni.it/index.php/en/
+  - id: tham-quan
+    ten: "Nhà nguyện Scrovegni: cách vào tham quan (tiếng Ý)"
+    url: https://www.cappelladegliscrovegni.it/index.php/it/9-uncategorised/76-svolgimento-della-visita
+  - id: treccani
+    ten: "Bách khoa Treccani, Từ điển tiểu sử người Ý: Giotto (tiếng Ý)"
+    url: https://www.treccani.it/enciclopedia/giotto-di-bondone_(Dizionario-Biografico)/
   - id: arte-svelata
     ten: "Arte Svelata: Il compianto del Cristo morto di Giotto (tiếng Ý)"
     url: https://www.artesvelata.it/compianto-cristo-morto-giotto/

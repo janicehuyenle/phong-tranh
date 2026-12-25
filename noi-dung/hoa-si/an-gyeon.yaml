@@ -1,24 +1,29 @@
 ten: An Gyeon (An Kiên)
 namChu: sống ở thế kỷ 15
-sinhTai: Seosan, Hàn Quốc
+sinhTai: Seosan, Hàn Quốc (phỏng đoán)
 
 tieuSu:
   - loai: du-kien
-    chu: Ông là họa sĩ cung đình đầu triều Joseon. Hoàng tử Anpyeong, người mê thư pháp và tranh, là người
-      bảo trợ thân thiết của ông.
+    chu: "Ông là họa sĩ cung đình đầu triều Joseon. Hoàng tử Anpyeong là người bảo trợ thân thiết của ông. Nhờ được xem bộ sưu tập tranh cổ của hoàng tử, ông dựng nên lối vẽ riêng."
     nguon:
-      - ency
-      - wiki
+      - ency-an
+      - anpyeong
   - loai: du-kien
-    chu: Ông và những người theo ông lập nên trường phái tranh núi non có ảnh hưởng nhất đầu triều Joseon.
-      Lối vẽ ấy còn lan sang Nhật Bản.
+    chu: "Họa sĩ cung đình thời ấy chỉ được lên tới một bậc quan nhất định. Ông là người đầu tiên vượt qua giới hạn đó. Nhiều người đi theo lối vẽ núi non của ông, và ảnh hưởng ấy sang tới Nhật Bản."
     nguon:
-      - wiki
+      - ency-an
+      - an-phai
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: An Kyŏn'
-    url: https://en.wikipedia.org/wiki/An_Kyŏn
-  - id: ency
-    ten: 'Bách khoa Văn hóa Hàn Quốc: Mộng du Đào Nguyên đồ (tiếng Hàn)'
-    url: https://encykorea.aks.ac.kr/Article/E0018824
+  - id: ency-an
+    ten: "Bách khoa Văn hóa Hàn Quốc: An Gyeon (tiếng Hàn)"
+    url: https://encykorea.aks.ac.kr/Article/E0034491
+  - id: an-phai
+    ten: "Bách khoa Văn hóa Hàn Quốc: trường phái An Gyeon (tiếng Hàn)"
+    url: https://encykorea.aks.ac.kr/Article/E0069639
+  - id: anpyeong
+    ten: "Bách khoa Văn hóa Hàn Quốc: Hoàng tử Anpyeong (tiếng Hàn)"
+    url: https://encykorea.aks.ac.kr/Article/E0035085
+  - id: seosan
+    ten: "Thành phố Seosan: Nhà tưởng niệm An Gyeon (tiếng Hàn)"
+    url: https://www.seosan.go.kr/public/contents.do?key=839

@@ -6,12 +6,11 @@ sinhTai: Nuremberg, Đức
 
 tieuSu:
   - loai: du-kien
-    chu: Con một thợ kim hoàn. Mới ngoài hai mươi, ông đã nổi tiếng khắp châu Âu nhờ tranh khắc gỗ. Ông
-      từng sang Ý, quen biết các họa sĩ lớn ở đó, rồi viết sách về phối cảnh và tỉ lệ cơ thể.
+    chu: "Con một thợ kim hoàn. Mới ba mươi tuổi, ông đã vẽ xong hoặc bắt đầu ba bộ tranh khắc gỗ nổi tiếng nhất của mình. Ông sang Ý hai lần để học hỏi, rồi viết sách về phối cảnh và tỉ lệ cơ thể."
     nguon:
-      - wiki
+      - met
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: Albrecht Dürer'
-    url: https://en.wikipedia.org/wiki/Albrecht_Dürer
+  - id: met
+    ten: "Bảo tàng Met: Albrecht Dürer (1471–1528)"
+    url: https://www.metmuseum.org/essays/albrecht-durer-1471-1528

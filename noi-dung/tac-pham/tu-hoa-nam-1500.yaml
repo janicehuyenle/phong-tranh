@@ -70,37 +70,30 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Dürer vẽ bức này đầu năm 1500, ngay trước sinh nhật 29 tuổi. Đây là bức cuối trong ba bức tự
-      họa bằng sơn của ông. Hai bức trước vẽ một chàng trai ăn diện, còn bức này thì nghiêm hẳn.
+    chu: "Dürer vẽ bức này năm 1500, ngay trước sinh nhật 29 tuổi. Đây là bức cuối trong ba bức tự họa bằng sơn của ông. Bức năm 1498 vẽ một chàng trai ăn diện, còn bức này thì nghiêm hẳn."
     nguon:
-      - wiki
+      - open-culture
   - loai: du-kien
-    chu: Vào năm 1500, người ta hầu như không vẽ chân dung người thường nhìn thẳng chính diện. Tư thế
-      ấy dành cho hình Chúa. Người khác thì quay nghiêng, hoặc quay ba phần tư.
+    chu: "Vào năm 1500, tư thế nhìn thẳng chính diện thường dành cho hình Chúa. Chân dung người thường hay quay ba phần tư, và hai bức tự họa trước của Dürer cũng vậy."
     nguon:
-      - wiki
+      - open-culture
   - loai: du-kien
-    chu: Tranh có lẽ được treo ở Nuremberg từ gần lúc ông mất cho tới năm 1805. Năm đó tranh được bán
-      cho hoàng gia Bavaria.
+    chu: "Tranh ở Nuremberg, quê họa sĩ, cho tới năm 1805. Năm đó tranh được mua về Munich."
     nguon:
-      - wiki
       - pinakothek
 
 yNghia:
   - loai: dien-giai
-    chu: 'Mặt chính diện, tóc rẽ giữa, tay như ban phước: ông vẽ mình theo khuôn của tranh Chúa. Có người
-      coi là kiêu ngạo. Có người hiểu là lời nhận rằng tài năng do Chúa ban.'
+    chu: "Mặt chính diện, tóc rẽ giữa, tay đưa lên như ban phước: ông vẽ mình theo khuôn của tranh Chúa. Nhiều học giả hiểu đó là cách nói rằng họa sĩ là người thợ được Chúa truyền cảm hứng."
     nguon:
-      - wiki
       - pinakothek
+      - connoisseur
   - loai: dien-giai
-    chu: 'Ánh nhìn và bàn tay là hai thứ một họa sĩ cần nhất: nhìn và làm. Bức tranh đặt cả hai ngay trước
-      mặt bạn.'
+    chu: "Ánh nhìn và bàn tay là hai thứ một họa sĩ cần nhất: nhìn và làm. Bức tranh đặt cả hai ngay trước mặt bạn."
     nguon:
       - pinakothek
   - loai: dien-giai
-    chu: "Chữ A và D là tên ông. Nhưng số 1500 nằm ngay phía trên, nên còn đọc được là \"Anno Domini\", tức \"năm của
-      Chúa\". Nhà nghiên cứu Joseph Koerner còn thấy cả dáng người và bàn tay lặp lại hình hai chữ ấy."
+    chu: "Chữ A và D là tên ông. Nhưng số 1500 nằm ngay phía trên, nên còn đọc được là \"Anno Domini\", tức \"năm của Chúa\". Nhà nghiên cứu Joseph Koerner còn thấy cả dáng người và bàn tay lặp lại hình hai chữ ấy."
     nguon:
       - open-culture
 
@@ -126,11 +119,11 @@ cauHoiNhanh:
 
 nguon:
   - id: pinakothek
-    ten: Alte Pinakothek, Munich
+    ten: "Alte Pinakothek, Munich"
     url: https://www.sammlung.pinakothek.de/en/artwork/Qlx2QpQ4Xq
-  - id: wiki
-    ten: 'Wikipedia: Self-Portrait (Dürer, Munich)'
-    url: https://en.wikipedia.org/wiki/Self-Portrait_(Dürer,_Munich)
+  - id: connoisseur
+    ten: "Tạp chí Fine Art Connoisseur: Anno Domini, 1500"
+    url: https://fineartconnoisseur.com/2017/06/portrait-of-the-week-anno-domini-1500/
   - id: open-culture
     ten: "Open Culture: The Genius of Albrecht Dürer Revealed in Four Self-Portraits"
     url: https://www.openculture.com/2013/07/the_genius_of_albrecht_durer_revealed_in_four_self-portraits.html

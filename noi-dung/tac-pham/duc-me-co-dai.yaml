@@ -72,38 +72,30 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Bà Elena Baiardi đặt tranh cho nhà thờ ở Parma. Hợp đồng ghi phải xong trong năm tháng. Gần sáu
-      năm sau, họa sĩ mất, tranh vẫn nằm trong xưởng.
+    chu: "Bà Elena Baiardi đặt tranh cho nhà thờ ở Parma. Hợp đồng ghi phải xong trong năm tháng. Gần sáu năm sau, họa sĩ mất, tranh vẫn nằm trong xưởng."
     nguon:
       - uffizi
-      - wiki-it
+      - treccani
   - loai: du-kien
-    chu: 'Hai năm sau, người ta vẫn đưa tranh lên bàn thờ và thêm một dòng chữ Latin dưới chân cột. Đại
-      ý: số phận không cho Francesco Mazzola xứ Parma làm xong.'
+    chu: "Hai năm sau, người ta vẫn đưa tranh lên bàn thờ và thêm một dòng chữ Latin dưới chân cột. Đại ý: số phận không cho Francesco Mazzola xứ Parma làm xong."
     nguon:
       - uffizi
   - loai: du-kien
-    chu: Chỗ nền bên phải trông lạ một phần vì dở dang. Nhìn lên trên là một cây cột, nhìn xuống dưới
-      lại thấy chân của cả một hàng cột.
+    chu: "Năm 1698, hoàng tử Ferdinando nhà Medici mua được bức này. Trong thư, ông khen tranh như do Raphael vẽ nét, và màu thì tuyệt đẹp."
     nguon:
       - uffizi
-      - wiki
 
 yNghia:
   - loai: dien-giai
-    chu: 'Cột trắng cạnh Đức Mẹ nhắc tới một bài thánh ca ca ngợi bà: "cổ người như cây cột". Vậy cái
-      cổ dài có thể vừa là nét đẹp, vừa là lời khen.'
+    chu: "Cột trắng cạnh Đức Mẹ nhắc tới một bài thánh ca ca ngợi bà: \"cổ người như cây cột\". Vậy cái cổ dài có thể vừa là nét đẹp, vừa là lời khen."
     nguon:
       - uffizi
-      - wiki-it
   - loai: dien-giai
-    chu: "Nhà sử học Gombrich cho rằng họa sĩ cố ý: ông vẽ cả cái cột cao lạ thường để ta thấy ông thích dáng dài.
-      Ông muốn chứng tỏ sự cân đối hoàn hảo không phải là con đường duy nhất để đẹp."
+    chu: "Nhà sử học Gombrich cho rằng họa sĩ cố ý: ông vẽ cả cái cột cao lạ thường để ta thấy ông thích dáng dài. Ông muốn chứng tỏ sự cân đối hoàn hảo không phải là con đường duy nhất để đẹp."
     nguon:
       - gombrich
   - loai: dien-giai
-    chu: Trên chiếc bình thiên thần ôm có bóng mờ của cây thập giá. Đứa trẻ đang ngủ, còn tương lai của
-      nó đã hiện ra trên bình.
+    chu: "Trên chiếc bình thiên thần ôm có bóng mờ của cây thập giá. Đứa trẻ đang ngủ, còn tương lai của nó đã hiện ra trên bình."
     nguon:
       - uffizi
 
@@ -127,14 +119,11 @@ cauHoiNhanh:
 
 nguon:
   - id: uffizi
-    ten: Bảo tàng Uffizi, Florence
+    ten: "Bảo tàng Uffizi, Florence"
     url: https://www.uffizi.it/en/artworks/parmigianino-madonna-long-neck
-  - id: wiki
-    ten: 'Wikipedia: Madonna with the Long Neck'
-    url: https://en.wikipedia.org/wiki/Madonna_with_the_Long_Neck
-  - id: wiki-it
-    ten: 'Wikipedia tiếng Ý: Madonna dal collo lungo'
-    url: https://it.wikipedia.org/wiki/Madonna_dal_collo_lungo
+  - id: treccani
+    ten: "Bách khoa Treccani, Từ điển tiểu sử người Ý: Parmigianino (tiếng Ý)"
+    url: https://www.treccani.it/enciclopedia/mazzola-francesco-detto-il-parmigianino_(Dizionario-Biografico)/
   - id: gombrich
     ten: "Crooked Timber: John Holbo trích sách The Story of Art của E. H. Gombrich"
     url: https://crookedtimber.org/2013/03/02/fervent-and-furious-the-hawkeye-initiative-as-late-mannerism/

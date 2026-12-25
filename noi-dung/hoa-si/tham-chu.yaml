@@ -6,21 +6,22 @@ sinhTai: Tô Châu, Trung Quốc
 
 tieuSu:
   - loai: du-kien
-    chu: Ông sinh trong một nhà giàu gần Tô Châu và cả đời không đi thi làm quan. Ông ở nhà vẽ, làm thơ
-      và chăm mẹ góa. Ông mở đầu Ngô phái, nhóm họa sĩ văn nhân ở vùng Tô Châu.
+    chu: "Ông sinh trong một nhà giàu ở Tô Châu và cả đời không đi thi làm quan, chỉ đọc sách, làm thơ và vẽ. Ông mở đầu Ngô phái, nhóm họa sĩ văn nhân ở vùng Tô Châu."
     nguon:
-      - wiki
-      - wiki-zh
+      - shine
+      - comuseum
   - loai: giai-thoai
-    chu: Người ta kể ông hiền tới mức ai xin tranh cũng cho, kể cả người buôn bán, trẻ chăn trâu. Có kẻ
-      làm tranh giả rồi nhờ ông đề chữ, ông cũng vui vẻ nhận lời.
+    chu: "Người ta kể ông hiền tới mức ai xin tranh cũng cho, kể cả người buôn bán, trẻ chăn trâu. Có kẻ làm tranh giả rồi nhờ ông đề chữ, ông cũng vui vẻ nhận lời."
     nguon:
-      - wiki-zh
+      - zhuokearts
 
 nguon:
-  - id: wiki
-    ten: 'Wikipedia: Shen Zhou'
-    url: https://en.wikipedia.org/wiki/Shen_Zhou
-  - id: wiki-zh
-    ten: 'Wikipedia tiếng Trung: Thẩm Chu'
-    url: https://zh.wikipedia.org/wiki/沈周
+  - id: shine
+    ten: "Shanghai Daily (đăng lại trên China Story): Lofty Mount Lu, A Special Birthday Gift"
+    url: https://www.chinastory.cn/ywdbk/chinastory/wap/en/detail/20190628/1012700000042741561685802673173441_1.html
+  - id: comuseum
+    ten: "China Online Museum: Shen Zhou"
+    url: https://www.comuseum.com/painting/masters/shen-zhou/
+  - id: zhuokearts
+    ten: "Zhuokearts, trang mỹ thuật Trung Quốc: họa sĩ Thẩm Chu thời Minh (tiếng Trung)"
+    url: https://www.zhuokearts.com/html/20130907/196547.html
