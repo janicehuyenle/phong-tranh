@@ -97,7 +97,6 @@ yNghia:
       đang chia rẽ vì tôn giáo. Cây thánh giá khuất sau rèm lại gợi hy vọng.
     nguon:
       - ng
-      - wiki
 
 kyThuatTrongTranh:
   men-son-dau: Lông thú mềm, lụa hồng bóng, kim loại lạnh, mỗi thứ một chất. Sơn dầu khô chậm nên Holbein kịp tả
@@ -123,6 +122,6 @@ nguon:
   - id: ng
     ten: "National Gallery, London: The Ambassadors"
     url: https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors
-  - id: wiki
-    ten: "Wikipedia: The Ambassadors (Holbein)"
-    url: https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)
+  - id: encyclopedia
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Hans Holbein the Younger"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/hans-holbein-younger

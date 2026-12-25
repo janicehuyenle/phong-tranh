@@ -79,16 +79,17 @@ cauChuyen:
       - bilbao
   - loai: du-kien
     chu: Bà dặn giữ kín tranh ít nhất hai mươi năm sau khi mình mất. Mãi tới triển lãm ở Guggenheim New York năm
-      2018–2019, hơn 600.000 người mới tới xem.
+      2018–2019, bà mới thật sự nổi tiếng. Hơn 600.000 người tới xem.
     nguon:
-      - wiki
+      - pompidou
+      - artforum
 
 yNghia:
   - loai: dien-giai
-    chu: Trong tranh bà, xanh dương thường chỉ phần nữ, vàng chỉ phần nam, hồng và đỏ chỉ tình yêu. Hai nửa tìm về nhau là
-      ý bà theo đuổi suốt loạt tranh.
+    chu: Trong tranh bà, xanh dương thường chỉ phần nữ, vàng chỉ phần nam. Hai nửa tìm về nhau là ý bà theo đuổi suốt
+      loạt tranh.
     nguon:
-      - wiki
+      - moderna-tuoi-tho
       - moderna
   - loai: dien-giai
     chu: "Sách thường ghi tranh trừu tượng ra đời khoảng 1910–1913, với Kandinsky. Hilma af Klint bắt đầu loạt tranh
@@ -118,12 +119,15 @@ nguon:
   - id: moderna
     ten: "Moderna Museet, Stockholm: The Ten Largest"
     url: https://guide.modernamuseet.se/stockholm/en/collection/hilma-af-klint/de-tio-storsta/
+  - id: moderna-tuoi-tho
+    ten: "Moderna Museet, Stockholm: Childhood, The Ten Largest, No 1-2"
+    url: https://guide.modernamuseet.se/stockholm/en/collection/hilma-af-klint/barnaaldern/
   - id: bilbao
     ten: "Guggenheim Bilbao: The Ten Largest (1907)"
     url: https://www.guggenheim-bilbao.eus/en/exhibition/the-ten-largest-1907
-  - id: wiki
-    ten: "Wikipedia: Hilma af Klint"
-    url: https://en.wikipedia.org/wiki/Hilma_af_Klint
   - id: pompidou
     ten: "Centre Pompidou: Hilma af Klint, the unsung pioneer of abstraction"
     url: https://www.centrepompidou.fr/en/magazine/article/hilma-af-klint-the-unsung-pioneer-of-abstraction
+  - id: artforum
+    ten: "Artforum, 2019: Guggenheim Museum's Hilma af Klint Exhibition Draws Record Number of Visitors"
+    url: https://www.artforum.com/news/guggenheim-museum-s-hilma-af-klint-exhibition-draws-record-number-of-visitors-79484

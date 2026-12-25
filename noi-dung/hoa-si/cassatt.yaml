@@ -6,12 +6,15 @@ sinhTai: Allegheny, Pennsylvania, Mỹ
 
 tieuSu:
   - loai: du-kien
-    chu: Bà là người Mỹ, sống phần lớn đời mình ở Pháp. Năm 1877, Degas mời bà triển lãm cùng nhóm Ấn tượng.
-      Bà hay vẽ đời sống của phụ nữ và tình mẹ con. Bà cũng ủng hộ phong trào đòi quyền bầu cử cho phụ nữ.
+    chu: "Bà là người Mỹ, sống phần lớn đời mình ở Pháp. Năm 1877, Degas mời bà vào nhóm Ấn tượng, và bà là người Mỹ duy nhất trong nhóm. Bà hay vẽ đời sống của phụ nữ và tình mẹ con. Năm 1915, bà tham gia một buổi gây quỹ ủng hộ phong trào đòi quyền bầu cử cho phụ nữ."
     nguon:
-      - wiki
+      - met
+      - nmwa
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Mary Cassatt"
-    url: https://en.wikipedia.org/wiki/Mary_Cassatt
+  - id: met
+    ten: "Bảo tàng Met, New York: Mary Stevenson Cassatt (H. Barbara Weinberg, 2004)"
+    url: https://www.metmuseum.org/essays/mary-stevenson-cassatt-1844-1926
+  - id: nmwa
+    ten: "Bảo tàng Quốc gia Phụ nữ trong Nghệ thuật, Washington: 5 Fast Facts, Mary Cassatt"
+    url: https://nmwa.org/blog/5-fast-facts/5-fast-facts-mary-cassatt/

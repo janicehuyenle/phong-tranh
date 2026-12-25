@@ -27,7 +27,7 @@ anh:
   moTa: Ngọn núi xanh tím nhô cao giữa bầu trời loang màu xanh và tím. Bên dưới là đồng bằng ghép từ những mảng cọ vuông
     xanh lá, vàng đất, lẫn vài mái nhà cam. Tiền cảnh là mảng cây tối.
 
-cauMoDau: Ngọn núi ông vẽ đi vẽ lại suốt gần ba mươi năm.
+cauMoDau: Ngọn núi ông vẽ đi vẽ lại cho tới cuối đời.
 
 quanSat:
   - hoi: Nheo mắt lại. Bạn thấy đồng ruộng, hay thấy những miếng màu?
@@ -67,33 +67,27 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Ngọn núi này ở gần Aix-en-Provence, quê của Cézanne ở miền nam nước Pháp. Ông vẽ nó khoảng tám mươi lần, cả
-      sơn dầu lẫn màu nước.
+    chu: "Ngọn núi này ở gần Aix-en-Provence, quê của Cézanne ở miền nam nước Pháp. Ông vẽ nó khoảng tám mươi lần: 36 bức sơn dầu và 45 bức màu nước."
     nguon:
-      - wiki
+      - cleveland
   - loai: du-kien
-    chu: Năm 1902, ông dựng xưởng vẽ trên đồi Les Lauves, phía bắc thành phố. Từ đó nhìn ra thấy trọn đồng bằng và ngọn
-      núi. Bức này thuộc loạt tranh cuối đời ấy.
+    chu: "Năm 1902, ông dựng xong xưởng vẽ trên đồi Les Lauves, phía bắc thành phố. Đi thêm khoảng một cây số lên gần đỉnh đồi là thấy trọn đồng bằng và ngọn núi. Bức này thuộc loạt tranh cuối đời ấy."
     nguon:
-      - wiki
+      - christies
       - philadelphia
   - loai: du-kien
-    chu: Monet muốn bắt một khoảnh khắc. Cézanne thì quay lại cùng một chỗ nhiều lần. Trong tranh ông khó biết đang là mấy
-      giờ hay mùa nào.
+    chu: "Năm 1906, ông viết cho con trai rằng mình có thể bận rộn cả tháng mà không cần đổi chỗ. Chỉ cần nghiêng sang phải hay sang trái một chút là đã có một cảnh mới."
     nguon:
-      - wiki
+      - christies
 
 yNghia:
   - loai: dien-giai
-    chu: "Cézanne nói ông muốn biến tranh Ấn tượng thành thứ vững chắc và bền lâu, như tranh trong bảo tàng. Vì vậy ở
-      đây ta khó thấy một khoảnh khắc nắng mưa, mà thấy cái khung chắc nịch của ngọn núi."
+    chu: "Cézanne nói ông muốn biến tranh Ấn tượng thành thứ vững chắc và bền lâu, như tranh trong bảo tàng. Ông dựng hình khối bằng màu. Vì vậy ở đây ta khó thấy một khoảnh khắc nắng mưa, mà thấy cái khung chắc nịch của ngọn núi."
     nguon:
       - national-gallery
-      - wiki
+      - met
   - loai: dien-giai
-    chu: "Cézanne mất năm 1906. Mùa hè 1908, Braque tới đúng vùng L'Estaque mà ông từng vẽ để làm việc. Maurice
-      Tuchman, trong một bài nói ở Guggenheim, nói Cézanne ảnh hưởng tới Lập thể còn nhiều hơn cả điêu khắc châu
-      Phi."
+    chu: "Cézanne mất năm 1906. Mùa hè 1908, Braque tới đúng vùng L'Estaque mà ông từng vẽ để làm việc. Maurice Tuchman, trong một bài nói ở Guggenheim, nói Cézanne ảnh hưởng tới Lập thể còn nhiều hơn cả điêu khắc châu Phi."
     nguon:
       - nyrb
       - guggenheim
@@ -120,15 +114,15 @@ cauHoiNhanh:
   giaiThich: Ghi lại từng giờ là việc của Monet. Cézanne tìm thứ không đổi, nên mỗi lần vẽ là một lần hiểu thêm.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Mont Sainte-Victoire (Cézanne)"
-    url: https://en.wikipedia.org/wiki/Mont_Sainte-Victoire_(C%C3%A9zanne)
-  - id: cezanne
-    ten: "Wikipedia: Paul Cézanne"
-    url: https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne
-  - id: wikidata
-    ten: "Wikidata: Mont Sainte-Victoire (E1936-1-1)"
-    url: https://www.wikidata.org/wiki/Q20808604
+  - id: cleveland
+    ten: "Bảo tàng Cleveland: Mount Sainte-Victoire"
+    url: https://www.clevelandart.org/art/1958.21
+  - id: christies
+    ten: "Christie's: La Montagne Sainte-Victoire vue des Lauves"
+    url: https://www.christies.com.cn/lot/lot-5812210
+  - id: met
+    ten: "Bảo tàng Met, New York: Paul Cézanne (James Voorhies, 2004)"
+    url: https://www.metmuseum.org/essays/paul-cezanne-1839-1906
   - id: philadelphia
     ten: "Philadelphia Museum of Art: Mont Sainte-Victoire"
     url: https://philamuseum.org/collection/object/102997

@@ -1,19 +1,21 @@
 ten: Shin Yun-bok
-namChu: 1758 – khoảng 1813
+namChu: 1758 – không rõ năm mất
 
 tieuSu:
   - loai: du-kien
-    chu: Ông còn có bút hiệu Hyewon. Cha và ông nội đều là họa sĩ cung đình của triều Joseon. Người ta biết
-      rất ít về đời ông. Ông nổi tiếng vì vẽ phụ nữ, kỹ nữ và những cuộc hẹn hò ở phố thị.
+    chu: "Ông còn có bút hiệu Hyewon. Cha và ông nội đều là họa sĩ cung đình của triều Joseon. Ông nổi tiếng vì vẽ phụ nữ, kỹ nữ và những cuộc hẹn hò ở phố thị."
     nguon:
-      - wiki
+      - bach-khoa
+      - aks
   - loai: giai-thoai
-    chu: Có chuyện kể ông bị đuổi khỏi viện họa của triều đình vì vẽ quá táo bạo. Nhưng cũng có nhà nghiên
-      cứu cho rằng ông chưa từng làm ở đó.
+    chu: "Có lời kể ông bị đuổi khỏi viện họa của triều đình vì hay vẽ chuyện yêu đương. Nhưng ghi chép về đời ông còn lại quá ít, nên khó mà biết chắc."
     nguon:
-      - wiki
+      - aks
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Sin Yunbok"
-    url: https://en.wikipedia.org/wiki/Shin_Yun-bok
+  - id: bach-khoa
+    ten: "Bách khoa Văn hóa Dân tộc Hàn Quốc (tiếng Hàn): Shin Yun-bok"
+    url: https://encykorea.aks.ac.kr/Article/E0033258
+  - id: aks
+    ten: "Viện Nghiên cứu Hàn Quốc học (tiếng Hàn): Shin Yun-bok"
+    url: https://dh.aks.ac.kr/Edu/wiki/index.php/%EC%8B%A0%EC%9C%A4%EB%B3%B5

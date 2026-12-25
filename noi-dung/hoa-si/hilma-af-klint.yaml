@@ -2,21 +2,23 @@ ten: Hilma af Klint
 nam:
   sinh: 1862
   mat: 1944
-sinhTai: Thụy Điển
+sinhTai: Solna, Thụy Điển
 
 tieuSu:
   - loai: du-kien
-    chu: Bà học Viện Mỹ thuật ở Stockholm. Bà cùng bốn người bạn nữ lập nhóm "Năm người", thường họp nhau để
-      tìm cách liên lạc với các linh hồn. Từ 1906, bà vẽ những bức trừu tượng lớn, sớm hơn tranh trừu
-      tượng thuần túy của Kandinsky và Mondrian.
+    chu: "Bà học Viện Mỹ thuật Hoàng gia ở Stockholm. Bà cùng bốn người bạn nữ lập nhóm \"Năm người\", thường họp nhau để tìm cách liên lạc với các linh hồn. Từ 1906, bà vẽ những bức trừu tượng lớn, sớm hơn tranh trừu tượng đầu tiên của Kandinsky vài năm."
     nguon:
-      - wiki
+      - nam-nguoi
+      - pompidou
   - loai: du-kien
-    chu: Bà dặn người cháu giữ kín các tranh ấy ít nhất hai mươi năm sau khi bà mất.
+    chu: "Bà tin tranh mình đi trước thời đại, nên dặn chờ ít nhất hai mươi năm sau khi bà mất mới đem ra cho người ta xem."
     nguon:
-      - wiki
+      - pompidou
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Hilma af Klint"
-    url: https://en.wikipedia.org/wiki/Hilma_af_Klint
+  - id: nam-nguoi
+    ten: "Guggenheim Bilbao: Spiritual Drawings, The Five (1896–1908)"
+    url: https://www.guggenheim-bilbao.eus/en/exhibition/spiritual-drawings-the-five-1896-1908
+  - id: pompidou
+    ten: "Centre Pompidou: Hilma af Klint, the unsung pioneer of abstraction"
+    url: https://www.centrepompidou.fr/en/magazine/article/hilma-af-klint-the-unsung-pioneer-of-abstraction

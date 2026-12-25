@@ -6,13 +6,11 @@ sinhTai: Vô Tích, Trung Quốc
 
 tieuSu:
   - loai: du-kien
-    chu: Tên phiên âm quốc tế là Ni Zan. Ông sinh trong nhà giàu. Giữa lúc loạn lạc cuối thời Nguyên, ông
-      cho hết của cải, xuống sống trên một chiếc thuyền và đi vẽ khắp nơi. Ông được xếp vào bốn họa sĩ
-      lớn của thời Nguyên.
+    chu: "Tên phiên âm quốc tế là Ni Zan. Ông sinh trong một nhà buôn giàu có. Khoảng năm 1350, giữa lúc loạn lạc cuối thời Nguyên, ông chia hết của cải cho họ hàng rồi bỏ nhà đi. Suốt hai mươi năm sau, ông sống trên một chiếc thuyền, trôi qua các sông hồ. Ông được xếp vào bốn họa sĩ lớn của thời Nguyên."
     nguon:
-      - wiki
+      - encyclopedia
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Ni Zan"
-    url: https://en.wikipedia.org/wiki/Ni_Zan
+  - id: encyclopedia
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Ni Tsan"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ni-tsan

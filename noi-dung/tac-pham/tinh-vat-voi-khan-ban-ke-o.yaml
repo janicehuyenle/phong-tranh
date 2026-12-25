@@ -48,7 +48,8 @@ chiTiet:
     x: 62
     y: 26
     phong: 4
-    loi: Nhãn chai chỉ còn chữ "eau", tiếng Pháp nghĩa là nước. Nhưng trong chai là rượu vang đỏ.
+    loi: Nhãn chai rượu vang chỉ còn chữ "eau". Có thể là đuôi của "Beaujolais", tên một loại vang. Cũng có thể là
+      đuôi của "taureau", tiếng Pháp nghĩa là bò tót.
   - id: to-bao
     ten: Tờ báo
     x: 77
@@ -71,41 +72,34 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Gris là người Tây Ban Nha sống ở Paris. Ông vẽ bức này vào tháng 3 năm 1915, giữa Thế chiến thứ nhất.
+    chu: "Gris là người Tây Ban Nha sống ở Paris. Ông vẽ bức này vào mùa xuân năm 1915, giữa Thế chiến thứ nhất."
     nguon:
-      - wiki
       - met
   - loai: du-kien
-    chu: Cũng tháng đó, ông viết thư cho người bán tranh của mình. Ông mừng vì tranh đã liền thành một khối, không còn
-      là bản kê đồ vật nữa.
+    chu: "Tháng 3 năm đó, ông viết thư cho người bán tranh của mình. Ông mừng vì tranh đã bắt đầu liền thành một khối, không còn là bản kê đồ vật nữa."
     nguon:
-      - wiki
-  - loai: giai-thoai
-    chu: Ông mê hình tam giác. Bạn ông kể, một lần thấy cái ly hình tam giác, ông reo lên rằng cuối cùng hội họa cũng
-      ảnh hưởng tới đời sống.
-    nguon:
-      - wiki
+      - christies
   - loai: du-kien
-    chu: Năm 2014, tranh được bán với giá 34,8 triệu bảng, cao nhất từ trước tới lúc đó cho một bức của Gris. Người mua
-      là bảo tàng Met.
+    chu: "Các nhà phục chế của Met soi thấy ông kẻ ô khăn bàn bằng bút chì rồi mới tô từng ô. Lúc sơn còn ướt, ông lấy vật nhọn cào lên cho giống sợi vải."
     nguon:
-      - wiki
+      - met-phuc-che
+  - loai: du-kien
+    chu: "Năm 2014, tranh được bán với giá 34,8 triệu bảng, cao nhất từ trước tới lúc đó cho một bức của Gris. Nay nó thuộc về bảo tàng Met."
+    nguon:
+      - rtbf
+      - met
 
 yNghia:
   - loai: dien-giai
-    chu: Có người thấy các món đồ ghép lại thành đầu một con bò tót, con vật gắn với quê hương Tây Ban Nha của ông.
+    chu: "Theo bảo tàng Met, Gris rất giỏi giấu hình. Các món đồ trên bàn ghép lại thành đầu một con bò tót."
     nguon:
-      - wiki
-      - art-story
+      - met
   - loai: dien-giai
-    chu: Thử ghép nhé. Cái tách ở dưới là mõm, vòng tròn đen trắng là mắt, chai bia là tai, đường cong của cây đàn bên trái
-      là sừng.
+    chu: "Thử ghép nhé. Cái tách ở dưới là mõm, vòng tròn đen trắng là mắt, chai bia là tai, đường cong của cây đàn bên trái là sừng."
     nguon:
-      - art-story
-      - worleygig
+      - met
   - loai: dien-giai
-    chu: Lập thể không phá đồ vật cho vui. Bạn biết cái chai tròn ở miệng và thẳng ở thân, nên họa sĩ cho bạn thấy cả hai
-      cùng lúc.
+    chu: "Lập thể không phá đồ vật cho vui. Bạn biết cái chai tròn ở miệng và thẳng ở thân, nên họa sĩ cho bạn thấy cả hai cùng lúc."
     nguon:
       - tate
 
@@ -125,17 +119,17 @@ cauHoiNhanh:
 
 nguon:
   - id: met
-    ten: "The Met (API mở): Still Life with Checked Tablecloth"
-    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/646469
-  - id: wiki
-    ten: "Wikipedia: Still Life with Checked Tablecloth"
-    url: https://en.wikipedia.org/wiki/Still_Life_with_Checked_Tablecloth
+    ten: "Bảo tàng Met, New York: Still Life with Checked Tablecloth"
+    url: https://www.metmuseum.org/art/collection/search/646469
+  - id: met-phuc-che
+    ten: "Bảo tàng Met, New York: Juan Gris's Still Life with Checked Tablecloth (Isabelle Duvernois, 2016)"
+    url: https://www.metmuseum.org/perspectives/juan-gris-still-life-with-checked-tablecloth
+  - id: christies
+    ten: "Christie's: Guitare sur une table (trích thư Gris gửi Kahnweiler)"
+    url: https://www.christies.com.cn/lot/lot-5737634
+  - id: rtbf
+    ten: "Đài RTBF, Bỉ (tiếng Pháp): Vente aux enchères record à Londres"
+    url: https://www.rtbf.be/article/vente-aux-encheres-record-a-londres-emmenee-par-une-oeuvre-du-cubiste-juan-gris-8193834
   - id: tate
     ten: "Tate: Cubism"
     url: https://www.tate.org.uk/art/art-terms/c/cubism
-  - id: art-story
-    ten: "The Art Story: Juan Gris"
-    url: https://www.theartstory.org/artist/gris-juan/artworks/
-  - id: worleygig
-    ten: "Blog Worleygig: Still Life with Checked Tablecloth"
-    url: https://worleygig.com/2017/09/11/modern-art-monday-presents-juan-gris-still-life-with-checked-tablecloth/

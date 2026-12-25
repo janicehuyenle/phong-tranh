@@ -63,28 +63,25 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Tên quen gọi là "cô gái vắt sữa", nhưng chị là người hầu làm việc bếp. Vermeer vẽ bức này khi
-      còn chưa tới ba mươi tuổi.
+    chu: "Tên quen gọi là \"cô gái vắt sữa\", nhưng chị là người hầu làm việc bếp. Vermeer sinh năm 1632, nên khi vẽ bức này ông còn chưa tới ba mươi tuổi."
     nguon:
-      - wiki
+      - rijks
+      - essential-vermeer
   - loai: du-kien
-    chu: Năm 2022, Rijksmuseum soi thấy trên tường, sau đầu chị, từng có một giá treo bình. Chỗ góc dưới từng có
-      một cái giỏ. Vermeer đã vẽ đè lên cả hai, để lại bức tường trống.
+    chu: "Năm 2022, Rijksmuseum soi thấy trên tường, sau đầu chị, từng có một giá treo bình. Góc dưới bên phải từng có một cái giỏ đựng than hồng để sưởi ấm trẻ sơ sinh. Vermeer đã vẽ đè lên cả hai."
     nguon:
-      - wiki
+      - rijks-2022
   - loai: dien-giai
-    chu: "Chị đang nấu gì? Nhà sử học nghệ thuật Harry Rand đoán là bánh pudding từ bánh mì cũ và sữa, nên phải rót
-      thật đều tay. Không phải ai cũng đồng ý. Có thể chị chỉ nấu món bánh mì sữa đơn giản cho trẻ nhỏ."
+    chu: "Chị đang nấu gì? Nhà sử học nghệ thuật Harry Rand đoán là bánh pudding từ bánh mì cũ và sữa, nên phải rót thật đều tay. Không phải ai cũng đồng ý. Có thể chị chỉ nấu món bánh mì sữa đơn giản cho trẻ nhỏ."
     nguon:
       - essential-vermeer
 
 yNghia:
   - loai: dien-giai
-    chu: Tranh Hà Lan thời ấy hay vẽ người hầu lười biếng hoặc lẳng lơ. Vermeer vẽ chị đứng vững như một pho
-      tượng, chăm chú vào việc. Một công việc bình thường bỗng thành trang trọng.
+    chu: "Thời ấy ở Hà Lan, người hầu bếp hay bị mang tiếng lẳng lơ, và nhiều tranh cũng vẽ họ như vậy. Vermeer vẽ chị đứng vững như một pho tượng, chăm chú vào việc. Một công việc bình thường bỗng thành trang trọng."
     nguon:
       - rijks
-      - wiki
+      - essential-vermeer
 
 kyThuatTrongTranh:
   chiaroscuro: Nắng từ cửa sổ chiếu lên trán, vai và cánh tay, nửa mặt kia chìm trong bóng. Nhờ vậy thân người có
@@ -112,9 +109,9 @@ nguon:
   - id: rijks
     ten: "Rijksmuseum: The Milkmaid"
     url: https://www.rijksmuseum.nl/en/collection/SK-A-2344
-  - id: wiki
-    ten: "Wikipedia: The Milkmaid (Vermeer)"
-    url: https://en.wikipedia.org/wiki/The_Milkmaid_(Vermeer)
+  - id: rijks-2022
+    ten: "Rijksmuseum, 2022: major discoveries on Vermeer's The Milkmaid"
+    url: https://www.rijksmuseum.nl/en/press/press-releases/rijksmuseum-reveals-major-discoveries-on-vermeer-s-painting-the-milkmaid
   - id: essential-vermeer
     ten: "Essential Vermeer: The Milkmaid (trang chuyên khảo về Vermeer)"
     url: https://essentialvermeer.com/catalogue/milkmaid.html

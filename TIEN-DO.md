@@ -109,7 +109,7 @@ Mỗi thẻ có hai cách hỏi, đổi qua lại theo số lần đã ôn (`src
 2. Nguồn uy tín cho đoạn diễn giải của bài cũ: đã làm hết danh sách ngày 24/12/2026, còn sót 1 đoạn, là lan can ở Bữa trưa của hội chèo thuyền (xem mục bên dưới).
 3. Đợt 11: đã lên mạng ngày 24/12/2026. Chủ dự án xem trên điện thoại, có gì chưa ổn thì sửa.
 4. Đợt 13: đã viết xong ngày 24/12/2026. Việc tiếp theo: chủ dự án thử, đồng ý thì đưa lên mạng; sau đó soạn danh sách đợt 14 cho duyệt. Hạn chế tranh Ấn Độ, ưu tiên tranh nổi tiếng và có nguồn vững về trường phái.
-5. Thay Wikipedia ở nội dung cũ (chủ dự án muốn giảm mọi phần, 24/12/2026). Đợt 13 đã xong. 10 bài đầu lộ trình (Mona Lisa tới Sự tạo dựng Adam) và 10 họa sĩ của các bài đó cũng đã xong ngày 24/12/2026, xem mục "Thay hết Wikipedia ở bài cũ". Lượt 2 (Vợ chồng Arnolfini tới Tự do dẫn dắt nhân dân) xong ngày 25/12/2026. Lượt 3 (Vườn lạc thú trần tục tới Thầy đồ Cóc) xong cùng ngày. Lượt sau bắt đầu từ Bữa tiệc ly. Đếm ngày 24/12/2026, ở đợt 1–12, trước khi làm lượt 1:
+5. Thay Wikipedia ở nội dung cũ (chủ dự án muốn giảm mọi phần, 24/12/2026). Đợt 13 đã xong. 10 bài đầu lộ trình (Mona Lisa tới Sự tạo dựng Adam) và 10 họa sĩ của các bài đó cũng đã xong ngày 24/12/2026, xem mục "Thay hết Wikipedia ở bài cũ". Lượt 2 (Vợ chồng Arnolfini tới Tự do dẫn dắt nhân dân) xong ngày 25/12/2026. Lượt 3 (Vườn lạc thú trần tục tới Thầy đồ Cóc) xong cùng ngày. Lượt 4 (Bữa tiệc ly tới Mười bức lớn nhất, số 7) cũng xong cùng ngày. Lượt sau bắt đầu từ Đấu vật ssireum. Đếm ngày 24/12/2026, ở đợt 1–12, trước khi làm lượt 1:
    - Bài học: 102 trong 130 bài còn dùng Wikipedia, 227 đoạn chỉ có Wikipedia hoặc nguồn yếu tương đương.
    - Họa sĩ: 90 trong 114 mục còn dùng, 76 mục chỉ có nguồn loại này.
    - Tranh luyện mắt: 143 trong 164 bức còn dùng, 64 bức chỉ có nguồn loại này.
@@ -213,6 +213,13 @@ Lượt 3, ngày 25/12/2026: 10 bài từ Vườn lạc thú trần tục tới 
 - Nguồn nói khác nhau: Guggenheim Bilbao có trang ghi mua Composition VIII năm 1929, có trang ghi 1930, nên bài không ghi năm. National Gallery ghi Goya điếc năm 1792, Met ghi khoảng 1793; bài ghi "khoảng năm 1793".
 - Nguồn yếu hơn: viền hoa thế kỷ 18 của tranh Jahangir dựa vào DailyArt Magazine; vụ ám sát Marat dựa vào EBSCO; ai làm nốt bộ tranh của Hiroshige dựa vào Sotheby's; tiểu sử David, Fragonard, Manet dùng thêm Encyclopedia.com.
 - Đọc được thêm: Quỹ Goya ở Aragón, sách PDF của MoMA về Kandinsky, V&A, LACMA, EBSCO Research Starters, Sotheby's, Serai và Waraku (tiếng Nhật), Literary Hub. Mở được trong trình duyệt của app: Bảo tàng Brooklyn, các trang triển lãm cũ của MoMA. Không đọc được: Smithsonian (bắt xác minh), British Academy, Burlington, TheCollector, Artnet, World History Encyclopedia.
+
+Lượt 4, ngày 25/12/2026: 10 bài từ Bữa tiệc ly tới Mười bức lớn nhất, số 7, và 8 họa sĩ. Leonardo và Vermeer đã xong từ trước. Những chỗ cần nhớ:
+
+- Đã sửa: Bữa tiệc ly nay ghi phần do tay Leonardo còn "không quá một nửa" (trước ghi hai phần năm), cửa bị đục vào thế kỷ 17, tranh đã bắt đầu hỏng năm 1517. Cái giỏ trong Người hầu rót sữa là giỏ than sưởi, người ta đã biết có giỏ từ trước, năm 2022 mới nhận ra nó là gì. Tranh Juan Gris ghi "mùa xuân năm 1915", vì Christie's ghi ngày lá thư lệch nhau (6/3 và 26/3). Shin Yun-bok không rõ năm mất. Abu'l Hasan khoảng 1588 – khoảng 1635, sinh ở triều đình Mughal. Hilma af Klint sinh ở Solna.
+- Đã bỏ vì chưa thấy nguồn hơn Wikipedia: vẽ khoảng ba năm, lúc làm lúc nghỉ (Bữa tiệc ly); người hầu bị coi là lười (Người hầu rót sữa); so với Monet và khó biết mấy giờ, mùa nào (Sainte-Victoire, thay bằng thư năm 1906 gửi con trai); cái ly tam giác (Juan Gris, thay bằng chuyện kẻ ô bút chì và cào sơn ướt); khổ tranh dài học từ Nhật (Tắm cho bé); hồng và đỏ chỉ tình yêu, chuyện người cháu và Mondrian (Hilma); Shin Yun-bok có thể chưa từng làm ở viện họa.
+- Nguồn yếu hơn: hai chú tiểu nhìn trộm (Ngày Đoan Ngọ) dựa vào blog tiếng Hàn; Dung Tất trai, Nghê Toản, Gris và nguồn thứ hai của Các sứ thần dùng Encyclopedia.com; Bữa tiệc ly dùng thêm EBSCO. Năm 1910 bảo tàng có bức Tắm cho bé là suy từ mã hiện vật 1910.2.
+- Đọc được thêm: Bách khoa Văn hóa Dân tộc Hàn Quốc, tạp chí Emerging Infectious Diseases của CDC, NMWA, Bảo tàng Cleveland, Quỹ Mapfre, Artforum, The Spectator, Fordham, Moderna Museet. Mở được trong trình duyệt của app: Met, Cenacolo Vinciano, Christie's, Iranica. Không đọc được: Viện Nghệ thuật Chicago, Artnet, Royal Academy, Princeton, Thyssen, Smarthistory.
 
 ### Ảnh gốc nhỏ
 

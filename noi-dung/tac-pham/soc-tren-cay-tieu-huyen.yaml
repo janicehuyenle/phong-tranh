@@ -65,32 +65,27 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Vua Jahangir của triều Mughal rất mê chim thú và cây cỏ. Họa sĩ của ông tập quan sát con vật kỹ như nhà
-      khoa học.
+    chu: "Vua Jahangir của triều Mughal rất mê chim thú và cây cỏ. Mấy con sóc sống động tới mức họa sĩ hẳn đã được nhìn tận mắt, có thể trong vườn thú của vua."
     nguon:
       - thu-vien-anh
-      - wiki
+      - cdc
   - loai: dien-giai
-    chu: Ai vẽ bức này vẫn còn bàn cãi. Mặt sau có hai danh hiệu, một của Abu'l Hasan và một của Mansur, nên có người
-      cho rằng hai ông vẽ chung. Thư viện Anh thì nghĩ cả hai đều chỉ Abu'l Hasan, và chưa dám chắc là ông.
+    chu: "Ai vẽ bức này vẫn còn bàn cãi. Mặt sau có hai danh hiệu, một của Abu'l Hasan và một thường dùng cho Mansur, nên có người cho rằng hai ông vẽ chung. Thư viện Anh thì nghĩ cả hai đều chỉ Abu'l Hasan, và chưa dám chắc là ông."
     nguon:
       - thu-vien-anh
-      - wiki
+      - apollo
   - loai: du-kien
-    chu: Góc dưới bên trái từng bị cắt mất một mẩu nhỏ. Có lẽ chỗ đó ghi tên họa sĩ.
+    chu: "Góc dưới bên trái từng bị cắt mất một mẩu nhỏ. Có lẽ chỗ đó ghi tên họa sĩ."
     nguon:
       - thu-vien-anh
 
 yNghia:
   - loai: dien-giai
-    chu: Tay không mà trèo cây bắt sóc thì khó tin quá. Nhiều nhà nghiên cứu nghĩ đây là một ẩn dụ, trên cao là thiên
-      nhiên tự do, dưới gốc là con người với lòng ham muốn.
+    chu: "Tay không mà trèo cây bắt sóc thì khó tin quá. Nhà nghiên cứu W.G. Archer là người đầu tiên gợi ý đây là một ẩn dụ. Thư viện Anh đọc tiếp: trên cao là thiên nhiên tự do, dưới gốc là con người với lòng ham muốn."
     nguon:
       - thu-vien-anh
   - loai: dien-giai
-    chu: "Murad Khan Mumtaz, vừa là họa sĩ vừa là nhà nghiên cứu, đọc khác hẳn. Đây là một nhà tu Hồi giáo khổ hạnh
-      đang trèo lên cây sự sống, không phải thợ săn. Dấu hiệu là những vết bỏng nhỏ trên cánh tay, dấu nhập môn
-      của một dòng tu."
+    chu: "Murad Khan Mumtaz, vừa là họa sĩ vừa là nhà nghiên cứu, đọc khác hẳn. Đây là một nhà tu Hồi giáo khổ hạnh đang trèo lên cây sự sống, không phải thợ săn. Dấu hiệu là những vết bỏng nhỏ trên cánh tay, dấu nhập môn của một dòng tu."
     nguon:
       - mumtaz
 
@@ -114,9 +109,12 @@ nguon:
   - id: thu-vien-anh
     ten: "Thư viện Anh: Johnson 1,30"
     url: https://searcharchives.bl.uk/catalog/041-003286485
-  - id: wiki
-    ten: "Wikipedia: Squirrels in a Plane Tree"
-    url: https://en.wikipedia.org/wiki/Squirrels_in_a_Plane_Tree
+  - id: cdc
+    ten: "Emerging Infectious Diseases (CDC, Mỹ), 2009: bài về bìa tạp chí, Squirrels in a Plane Tree"
+    url: https://wwwnc.cdc.gov/eid/article/15/9/ac-1509_article
+  - id: apollo
+    ten: "Tạp chí Apollo: The Mughal emperors who forged a new artistic tradition"
+    url: https://apollo-magazine.com/mughal-art-diverse-influences-global-victoria-albert-museum/
   - id: mumtaz
     ten: "Hyphen: phỏng vấn Murad Khan Mumtaz"
     url: https://hyphenonline.com/2025/01/10/murad-khan-mumtaz-theres-a-huge-european-bias-in-art-scholarship/

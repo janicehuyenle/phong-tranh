@@ -79,7 +79,7 @@ cauChuyen:
     chu: Từ giữa đời, ông vẽ đi vẽ lại một kiểu cảnh gồm vài cái cây bên này, khoảng nước rộng, bờ núi bên kia.
       Bức này được coi là tiêu biểu cho lối vẽ ấy.
     nguon:
-      - wiki
+      - encyclopedia
       - quang-minh
 
 yNghia:
@@ -117,9 +117,9 @@ nguon:
   - id: quang-minh
     ten: "Báo Quang Minh (đăng lại trên Sina): Tiểu trai dung tất độ niên hoa"
     url: https://finance.sina.cn/2026-07-31/detail-inikrrtt1027243.d.html?vt=4
-  - id: wiki
-    ten: "Wikipedia: Ni Zan"
-    url: https://en.wikipedia.org/wiki/Ni_Zan
+  - id: encyclopedia
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Ni Tsan"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ni-tsan
   - id: hkbu
     ten: "Thư viện Đại học Baptist Hồng Kông: The Jung-hsi Studio"
     url: https://bcc.lib.hkbu.edu.hk/artcollection/nr1-44/

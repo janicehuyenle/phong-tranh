@@ -4,13 +4,11 @@ sinhTai: Augsburg, Đức
 
 tieuSu:
   - loai: du-kien
-    chu: Gọi là "Con" để phân biệt với cha ông, cũng là họa sĩ tên Hans Holbein. Ông làm việc ở Basel,
-      Thụy Sĩ, rồi sang Anh và trở thành họa sĩ của vua Henry VIII. Nhiều gương mặt thời ấy ngày nay
-      ta biết được là nhờ tranh ông.
+    chu: "Gọi là \"Con\" để phân biệt với cha ông, cũng là họa sĩ tên Hans Holbein. Ông làm việc ở Basel, Thụy Sĩ, rồi sang Anh và trở thành họa sĩ của vua Henry VIII. Ông vẽ chân dung nhà vua và nhiều quý tộc trong triều. Ông mất ở London vì dịch hạch."
     nguon:
-      - wiki
+      - ng
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Hans Holbein the Younger"
-    url: https://en.wikipedia.org/wiki/Hans_Holbein_the_Younger
+  - id: ng
+    ten: "National Gallery, London: Hans Holbein the Younger"
+    url: https://www.nationalgallery.org.uk/artists/hans-holbein-the-younger

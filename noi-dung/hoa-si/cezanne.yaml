@@ -6,16 +6,22 @@ sinhTai: Aix-en-Provence, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: Tranh ông từng bị chê cười, tới năm 1895 mới có triển lãm riêng đầu tiên. Ông khuyên người trẻ hãy
-      nhìn thiên nhiên qua hình trụ, hình cầu và hình nón. Các họa sĩ Lập thể sau này học ông rất nhiều.
+    chu: "Mãi tới năm 1895, khi đã 56 tuổi, ông mới có triển lãm riêng đầu tiên. Ông khuyên người trẻ hãy nhìn thiên nhiên qua hình trụ, hình cầu và hình nón. Các họa sĩ Lập thể sau này học ông rất nhiều."
     nguon:
-      - wiki
+      - met
+      - artforum
   - loai: du-kien
-    chu: Tháng 10 năm 1906, ông mắc mưa bão khi đang vẽ ngoài đồng, bị viêm phổi rồi mất.
+    chu: "Tháng 10 năm 1906, ông mắc mưa lớn khi đang vẽ ngoài trời. Hôm sau ông vẫn dậy sớm vẽ tiếp. Khoảng một tuần sau thì ông mất vì viêm phổi."
     nguon:
-      - wiki
+      - spectator
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Paul Cézanne"
-    url: https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne
+  - id: met
+    ten: "Bảo tàng Met, New York: Paul Cézanne (James Voorhies, 2004)"
+    url: https://www.metmuseum.org/essays/paul-cezanne-1839-1906
+  - id: artforum
+    ten: "Artforum: Cézanne on Solids and Spaces"
+    url: https://www.artforum.com/features/cezanne-on-solids-and-spaces-209329/
+  - id: spectator
+    ten: "The Spectator: Carpenter of colour (Laura Gascoigne)"
+    url: https://spectator.co.uk/article/carpenter-of-colour

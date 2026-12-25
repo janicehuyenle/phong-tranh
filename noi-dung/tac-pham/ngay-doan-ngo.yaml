@@ -69,28 +69,27 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Đoan Ngọ là ngày 5 tháng 5 âm lịch, tiếng Hàn gọi là Dano. Hôm đó phụ nữ gội đầu và chơi đu, còn đàn ông đấu
-      vật. Việt Nam cũng có tết này.
+    chu: "Đoan Ngọ là ngày 5 tháng 5 âm lịch, tiếng Hàn gọi là Dano. Hôm đó người ta gội đầu bằng nước xương bồ, chơi đu và đấu vật. Việt Nam cũng có tết này."
     nguon:
       - dano
   - loai: du-kien
-    chu: Ngày thường phụ nữ ít được ra ngoài. Riêng ngày này họ được chơi thoải mái.
+    chu: "Ngày thường phụ nữ khó mà ra ngoài theo ý mình. Riêng ngày này họ được phép ra ngoài đánh đu."
     nguon:
-      - itwiki
+      - dano
+      - seoul
   - loai: du-kien
-    chu: Bức này nằm trong một tập 30 tranh của Shin Yun-bok. Tập tranh từng lưu lạc sang Nhật. Năm 1930, nhà sưu tập
-      Jeon Hyeong-pil mua lại ở Osaka, và nay nó là Quốc bảo số 135 của Hàn Quốc.
+    chu: "Bức này nằm trong một tập 30 tranh của Shin Yun-bok. Tập tranh từng lưu lạc sang Nhật. Năm 1930, nhà sưu tập Jeon Hyeong-pil mua lại ở Osaka, và nay nó là Quốc bảo số 135 của Hàn Quốc."
     nguon:
       - tap-tranh
 
 yNghia:
   - loai: dien-giai
-    chu: Nhiều người cho rằng các cô là kỹ nữ, vì họ đều đội tóc giả lớn. Xã hội Joseon rất nghiêm về lễ giáo, nên vẽ
-      cảnh này là táo bạo.
+    chu: "Nhiều người cho rằng các cô là kỹ nữ, vì họ đều đội tóc giả lớn. Phần lớn tập tranh này cũng kể chuyện kỹ nữ và khách chơi ở Seoul. Xã hội Joseon rất nghiêm về lễ giáo, nên vẽ cảnh này là táo bạo."
     nguon:
+      - tap-tranh
       - best-of-korea
   - loai: dien-giai
-    chu: Hai chú tiểu đang nhìn trộm, và chúng ta cũng đang nhìn. Họa sĩ như trêu luôn cả người xem tranh.
+    chu: "Hai chú tiểu đang nhìn trộm, và chúng ta cũng đang nhìn. Họa sĩ như trêu luôn cả người xem tranh."
     nguon:
       - brunch
 
@@ -114,14 +113,14 @@ cauHoiNhanh:
 
 nguon:
   - id: tap-tranh
-    ten: "Wikipedia: Hyewon pungsokdo"
-    url: https://en.wikipedia.org/wiki/Hyewon_pungsokdo
-  - id: itwiki
-    ten: "IT Wiki (tiếng Hàn): Danopungjeong"
-    url: https://itwiki.kr/w/%EB%8B%A8%EC%98%A4%ED%92%8D%EC%A0%95
+    ten: "Bách khoa Văn hóa Dân tộc Hàn Quốc (tiếng Hàn): tập tranh phong tục của Shin Yun-bok"
+    url: https://encykorea.aks.ac.kr/Article/E0063625
   - id: dano
-    ten: "Wikipedia: Dano (festival)"
-    url: https://en.wikipedia.org/wiki/Dano_(Korean_festival)
+    ten: "Bách khoa Văn hóa Dân tộc Hàn Quốc (tiếng Hàn): Dano"
+    url: https://encykorea.aks.ac.kr/Article/E0013638
+  - id: seoul
+    ten: "Báo Seoul Shinmun, 2008 (tiếng Hàn): những người phụ nữ đánh đu trong tranh Joseon"
+    url: https://m.seoul.co.kr/news/2008/11/24/20081124026001
   - id: best-of-korea
     ten: "Best of Korea: Three Giants of Joseon Art"
     url: https://bestofkorea.com/giants-of-joseon-art-3-korean-artists-you-must-know/

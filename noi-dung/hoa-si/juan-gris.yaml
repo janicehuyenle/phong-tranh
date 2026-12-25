@@ -6,13 +6,15 @@ sinhTai: Madrid, Tây Ban Nha
 
 tieuSu:
   - loai: du-kien
-    chu: Tên thật là José Victoriano González-Pérez. Ông học kỹ thuật, rồi sang Paris năm 1906 và vẽ tranh
-      châm biếm cho báo để sống. Tới 1911 ông mới vẽ nghiêm túc. Tranh Lập thể của ông rõ ràng, ngăn nắp
-      và nhiều màu hơn tranh Picasso và Braque cùng thời.
+    chu: "Tên thật là José Victoriano González. Ông học kỹ thuật, rồi sang Paris năm 1906 và vẽ tranh cho các báo để sống. Tới khoảng 1910 ông mới dồn hết sức vào hội họa. Tranh Lập thể của ông sáng sủa, chặt chẽ. Tranh cắt dán thời đầu của ông thường có màu mạnh hơn của Picasso và Braque."
     nguon:
-      - wiki
+      - encyclopedia
+      - mapfre
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Juan Gris"
-    url: https://en.wikipedia.org/wiki/Juan_Gris
+  - id: encyclopedia
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Juan Gris"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/juan-gris
+  - id: mapfre
+    ten: "Quỹ Mapfre, Tây Ban Nha: Juan Gris"
+    url: https://fundacionmapfre.org/en/art-and-culture/collections/juan-gris

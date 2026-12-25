@@ -65,19 +65,18 @@ chiTietTrangChinh: hai-guong-mat
 
 cauChuyen:
   - loai: du-kien
-    chu: Năm 1890, Cassatt xem một triển lãm lớn về tranh khắc gỗ Nhật ở Paris và mê ngay. Góc nhìn từ trên cao, hoa
-      văn phẳng và khổ tranh dài của bức này đều học từ đó.
+    chu: "Năm 1890, Cassatt xem một triển lãm lớn về tranh khắc gỗ Nhật ở Paris và mê ngay. Từ đó bà hay chọn góc nhìn lạ, làm phẳng không gian và cho hoa văn tràn khắp tranh, như ở bức này."
     nguon:
-      - wiki
+      - nmwa
+      - cdc
   - loai: du-kien
-    chu: Thập niên 1880, nước Pháp nhiều lần có dịch tả. Người ta kêu gọi tắm rửa thường xuyên và khuyên mẹ tự chăm
-      con. Cảnh tắm cho bé khi ấy là chuyện rất mới.
+    chu: "Giữa thập niên 1880, nước Pháp có mấy đợt dịch tả. Nhà nước khuyên người dân tắm rửa thường xuyên. Các bà mẹ cũng được khuyên tự chăm con, thay vì thuê người."
     nguon:
-      - wiki
+      - cdc
   - loai: du-kien
-    chu: Bảo tàng Art Institute of Chicago mua bức này năm 1910. Giờ nó là một trong những tranh được yêu thích nhất ở đó.
+    chu: "Bảo tàng Art Institute of Chicago có bức này từ năm 1910. Gần một trăm năm sau, năm 2006, nó lên bìa một tạp chí y khoa của Mỹ chuyên về bệnh truyền nhiễm."
     nguon:
-      - wiki
+      - cdc
 
 yNghia:
   - loai: dien-giai
@@ -112,15 +111,12 @@ cauHoiNhanh:
   giaiThich: Cassatt xem triển lãm tranh in Nhật ở Paris năm 1890. Ba năm sau bà vẽ bức này.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Child's Bath"
-    url: https://en.wikipedia.org/wiki/The_Child%27s_Bath
-  - id: cassatt
-    ten: "Wikipedia: Mary Cassatt"
-    url: https://en.wikipedia.org/wiki/Mary_Cassatt
-  - id: wikidata
-    ten: "Wikidata: The Child's Bath (1910.2)"
-    url: https://www.wikidata.org/wiki/Q3172226
+  - id: cdc
+    ten: "Emerging Infectious Diseases (CDC, Mỹ), 2006: bài về bìa tạp chí, The Child's Bath"
+    url: https://wwwnc.cdc.gov/eid/article/12/11/AC-1211
+  - id: nmwa
+    ten: "Bảo tàng Quốc gia Phụ nữ trong Nghệ thuật, Washington: 5 Fast Facts, Mary Cassatt"
+    url: https://nmwa.org/blog/5-fast-facts/5-fast-facts-mary-cassatt/
   - id: apollo
     ten: "Tạp chí Apollo: How Mary Cassatt created a school of her own"
     url: https://apollo-magazine.com/how-mary-cassatt-created-a-school-of-her-own/

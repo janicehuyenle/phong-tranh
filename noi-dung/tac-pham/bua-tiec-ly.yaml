@@ -61,33 +61,28 @@ chiTiet:
     x: 51
     y: 88
     phong: 3
-    loi: Năm 1652 người ta đục một cửa ra vào ngay giữa tranh, mất luôn phần chân của Chúa. Sau đó cửa được
-      bịt lại.
+    loi: Thế kỷ 17, người ta trổ một cửa ra vào ngay giữa bức tường, mất luôn phần chân của Chúa. Sau đó cửa
+      được bịt lại.
 
 cauChuyen:
   - loai: du-kien
-    chu: Công tước Ludovico Sforza của Milan đặt Leonardo vẽ bức này. Ông vẽ khoảng ba năm, lúc làm lúc nghỉ.
-      Bức tường ấy thuộc phòng ăn của tu viện.
+    chu: "Công tước Ludovico Sforza của Milan đặt Leonardo vẽ bức này. Nó phủ kín bức tường phía bắc của phòng ăn trong tu viện, nơi các tu sĩ ngồi ăn và cầu nguyện."
     nguon:
-      - wiki
+      - bao-tang
   - loai: du-kien
-    chu: Vẽ tường thời đó thường dùng fresco, tức là vẽ lên vữa còn ướt và phải thật nhanh. Leonardo thích sửa
-      tới sửa lui, nên ông vẽ trên tường đã khô. Cách này cho màu đẹp nhưng sơn không bám. Chưa đầy hai mươi
-      năm sau, tranh đã bong.
+    chu: "Vẽ tường thời đó thường dùng fresco, tức là vẽ lên vữa còn ướt và phải thật nhanh. Leonardo thích sửa tới sửa lui, nên ông vẽ trên tường đã khô. Màu chỉ nằm trên mặt tường chứ không ngấm vào. Năm 1517 đã có người ghi rằng tranh bắt đầu hỏng."
     nguon:
-      - wiki
+      - phuc-che
       - lumen
   - loai: giai-thoai
-    chu: Người ta kể vị tu viện trưởng than phiền Leonardo vẽ quá chậm. Ông đáp rằng mình còn đang tìm một
-      gương mặt đủ xấu xa cho Judas. Nếu tìm không ra, ông sẽ mượn mặt vị tu viện trưởng.
+    chu: "Vasari kể vị tu viện trưởng sốt ruột, tới than với công tước rằng Leonardo vẽ quá chậm. Leonardo đáp mình còn thiếu gương mặt của Judas. Nếu tìm mãi không ra, ông sẽ mượn mặt vị tu viện trưởng. Công tước nghe xong cười ngất."
     nguon:
-      - wiki
+      - vasari
   - loai: du-kien
-    chu: Đợt phục chế cuối kéo dài hơn hai mươi năm, xong vào 1999. Chỉ còn chừng hai phần năm mặt tranh là
-      nét vẽ của Leonardo.
+    chu: "Đợt phục chế cuối kéo dài hơn hai mươi năm, xong vào 1999. Người ta gỡ các lớp sơn mà đời sau vẽ đè lên. Phần do chính tay Leonardo vẽ còn lại không quá một nửa."
     nguon:
-      - wiki
-      - lumen
+      - phuc-che
+      - art-newspaper
 
 yNghia:
   - loai: dien-giai
@@ -125,9 +120,21 @@ cauHoiNhanh:
     dần.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Last Supper (Leonardo)"
-    url: https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)
+  - id: bao-tang
+    ten: "Bảo tàng Cenacolo Vinciano, Milan: History"
+    url: https://cenacolovinciano.org/en/museum/history/
+  - id: phuc-che
+    ten: "Bảo tàng Cenacolo Vinciano, Milan: Backstage (kỹ thuật và phục chế)"
+    url: https://cenacolovinciano.org/en/museum/backstage/
+  - id: vasari
+    ten: "Giorgio Vasari, Life of Leonardo da Vinci (Đại học Fordham đăng lại)"
+    url: https://sourcebooks.web.fordham.edu/source/vasari1.asp
+  - id: art-newspaper
+    ten: "The Art Newspaper, 1998: Leonardo's Last Supper restored"
+    url: https://www.theartnewspaper.com/1998/11/01/leonardos-last-supper-restored-a-wreck-but-an-authentic-wreck
+  - id: ebsco
+    ten: "EBSCO Research Starters: Restored Last Supper Goes on Display"
+    url: https://www.ebsco.com/research-starters/history/restored-last-supper-goes-display
   - id: lumen
     ten: "Lumen Learning, Art History II: The Last Supper"
     url: https://courses.lumenlearning.com/suny-arthistory2/chapter/the-last-supper/
