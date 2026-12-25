@@ -38,3 +38,4 @@ Trạng thái hiện tại và việc còn lại nằm ở [TIEN-DO.md](TIEN-DO.
 | 25/12/2026 | Thay Wikipedia 20 bài từ Vợ chồng Arnolfini | Thay hết Wikipedia ở 20 bài từ Vợ chồng Arnolfini tới Thầy đồ Cóc và 18 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | 7fc3964, 5d351fb |
 | 25/12/2026 | Thay Wikipedia 20 bài từ Bữa tiệc ly | Thay hết Wikipedia ở 20 bài từ Bữa tiệc ly tới Tự họa với cành hoa trà và 16 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | c5e8808, eed053b |
 | 25/12/2026 | Thay Wikipedia 20 bài từ Khóc thương Chúa | Thay hết Wikipedia ở 20 bài từ Khóc thương Chúa tới Chúng ta từ đâu đến và 17 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | b3fd709, ff68805 |
+| 25/12/2026 | Thay Wikipedia 10 bài từ Hoàng hậu Theodora | Thay hết Wikipedia ở 10 bài từ Hoàng hậu Theodora tới Đảo người chết và 9 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | 193d3b7 |
