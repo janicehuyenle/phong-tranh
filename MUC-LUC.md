@@ -36,3 +36,4 @@ Trạng thái hiện tại và việc còn lại nằm ở [TIEN-DO.md](TIEN-DO.
 | 24/12/2026 | Viết tranh đợt 13 | Viết xong 10 bài học và 8 tranh luyện mắt của đợt 13 (có 7 tranh Úc); thay hết Wikipedia ở đợt 13 bằng nguồn uy tín hơn; chưa đưa lên mạng, chờ chủ dự án thử | d33ff89, 3f5690f |
 | 24/12/2026 | Thay Wikipedia 10 bài đầu lộ trình | Thay hết Wikipedia ở 10 bài từ Mona Lisa tới Sự tạo dựng Adam và 10 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | de52ef7 |
 | 25/12/2026 | Thay Wikipedia 20 bài từ Vợ chồng Arnolfini | Thay hết Wikipedia ở 20 bài từ Vợ chồng Arnolfini tới Thầy đồ Cóc và 18 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | 7fc3964, 5d351fb |
+| 25/12/2026 | Thay Wikipedia 10 bài từ Bữa tiệc ly | Thay hết Wikipedia ở 10 bài từ Bữa tiệc ly tới Mười bức lớn nhất, số 7 và 8 họa sĩ; sửa vài chỗ ghi sai; chưa đưa lên mạng | c5e8808 |
