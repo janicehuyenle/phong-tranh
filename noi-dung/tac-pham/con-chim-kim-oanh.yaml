@@ -55,30 +55,34 @@ chiTiet:
     loi: C. Fabritius, 1654. Ông mất đúng trong năm này.
 cauChuyen:
   - loai: du-kien
-    chu: Thời đó người ta hay nuôi kim oanh và dạy nó làm trò. Chim thả một cái xô bé như cái đê khâu xuống bát nước rồi tự kéo lên uống. Tên tiếng Hà Lan
-      của nó, puttertje, nhắc tới trò kéo nước ấy.
+    chu: "Thời đó người ta hay nuôi kim oanh và dạy nó làm trò. Chim thả một cái xô bé như cái đê khâu xuống bát
+      nước rồi tự kéo lên uống. Tên tiếng Hà Lan của nó, puttertje, nhắc tới trò kéo nước ấy."
     nguon:
-      - wiki
+      - mauritshuis
   - loai: du-kien
-    chu: Ngày 12 tháng 10 năm 1654, kho thuốc súng ở Delft phát nổ, phá một phần tư thành phố. Fabritius đang ngồi vẽ thì nhà sập. Ông mất ở tuổi 32,
-      nhiều tranh mất theo.
+    chu: "Ngày 12 tháng 10 năm 1654, kho thuốc súng ở Delft phát nổ, phá một phần lớn thành phố. Fabritius đang
+      vẽ chân dung cho một người khách. Bảy giờ sau người ta đào được ông ra, còn sống, nhưng ông mất không lâu
+      sau đó. Ông 32 tuổi."
     nguon:
-      - fabritius
-      - wiki
+      - codart
+      - dutchnews
   - loai: du-kien
-    chu: Khi sửa tranh năm 2003, người ta thấy mặt sơn có nhiều vết lõm nhỏ, có từ lúc sơn chưa khô hẳn. Có thể đó là dấu của vụ nổ.
+    chu: "Khi sửa tranh năm 2003, người ta thấy mặt sơn có nhiều vết lõm nhỏ, như bị vật gì bắn vào. Có thể đó
+      là dấu của vụ nổ, lúc tranh còn mới vẽ."
     nguon:
-      - wiki
+      - dutchnews
   - loai: du-kien
-    chu: Sau đó hơn hai trăm năm không ai biết bức tranh ở đâu. Năm 1859, một nhà phê bình người Pháp thấy nó ở Brussels.
+    chu: "Hai trăm năm sau, nhà báo Pháp Thoré-Bürger mê bức này. Ông cũng là người góp công lớn đưa tên tuổi
+      Vermeer trở lại. Năm 1865, một gia đình ở Brussels trao bức tranh cho ông. Ông khoe rằng màu lông chim còn
+      tươi như hôm mới vẽ."
     nguon:
-      - wiki
+      - mauritshuis
+      - dutchnews
 yNghia:
   - loai: dien-giai
     chu: "Tranh vẽ để đánh lừa mắt, tiếng Pháp gọi là trompe-l'œil. Chim to như thật, bóng đổ lên tường như thật. Nhà nghiên cứu Linda Stone-Ferrier đoán bức tranh từng gắn ở mé trong một khung cửa sổ nhìn ra phố, để người đi ngang giật mình."
     nguon:
       - jhna
-      - wiki
   - loai: dien-giai
     chu: "Trong tranh đạo thời trước, kim oanh nhắc tới Chúa Jesus chịu nạn. Truyền thuyết kể nó rút một cái gai trên đầu Chúa nên bị máu bắn đỏ mặt. Fabritius có nghĩ tới điều đó không thì ta không biết."
     nguon:
@@ -97,14 +101,17 @@ cauHoiNhanh:
     - Ông rời Hà Lan sang Ý
     - Ông bắt đầu học với Rembrandt
     - Ông được bầu làm thị trưởng
-  giaiThich: Vụ nổ ngày 12 tháng 10 năm 1654 phá sập xưởng vẽ. Ông mới 32 tuổi.
+  giaiThich: Vụ nổ ngày 12 tháng 10 năm 1654 phá một phần lớn thành phố. Ông mới 32 tuổi.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Goldfinch (painting)"
-    url: https://en.wikipedia.org/wiki/The_Goldfinch_(painting)
-  - id: fabritius
-    ten: "Wikipedia: Carel Fabritius"
-    url: https://en.wikipedia.org/wiki/Carel_Fabritius
+  - id: mauritshuis
+    ten: "Mauritshuis: Carel Fabritius, The Goldfinch"
+    url: https://www.mauritshuis.nl/en/our-collection/artworks/605-the-goldfinch
+  - id: codart
+    ten: "CODART: Carel Fabritius, de jonge meester (triển lãm 2004)"
+    url: https://www.codart.nl/exhibitions/details/225/
+  - id: dutchnews
+    ten: "DutchNews: 10 things you might like to know about The Goldfinch (dẫn sách của Deborah Davis)"
+    url: https://www.dutchnews.nl/2015/09/10-things-you-might-like-to-know-about-the-goldfinch
   - id: jhna
     ten: "Journal of Historians of Netherlandish Art 8:1 (2016), Linda Stone-Ferrier về The Goldfinch"
     url: https://jhna.org/wp-content/uploads/2018/12/JHNA_8.1_StoneFerrier_MP12pn.pdf

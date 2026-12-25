@@ -5,12 +5,21 @@ nam:
 sinhTai: Birmingham, Anh
 tieuSu:
   - loai: du-kien
-    chu: Ông học thần học ở Oxford, định làm mục sư. Gặp Rossetti, ông và người bạn William Morris bỏ dở để theo nghệ thuật.
-    nguon: [wiki]
+    chu: "Ông học thần học ở Oxford và quen William Morris ở đó. Xem tranh của Rossetti, cả hai bỏ dở việc học
+      đạo, lên London theo nghệ thuật."
+    nguon:
+      - mapfre
+      - dnb
   - loai: du-kien
-    chu: Ngoài tranh, ông còn vẽ mẫu gạch men, thảm và rất nhiều cửa kính màu. Nhiều nhà thờ ở Anh nay vẫn còn.
-    nguon: [wiki]
+    chu: "Ngoài tranh, ông còn vẽ mẫu gạch men, thảm, đồ trang sức và hàng trăm mẫu cửa kính màu. Phần lớn cửa
+      kính do công ty của Morris làm."
+    nguon:
+      - mapfre
+      - dnb
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Edward Burne-Jones"
-    url: https://en.wikipedia.org/wiki/Edward_Burne-Jones
+  - id: mapfre
+    ten: "Quỹ Fundación MAPFRE: Edward Burne-Jones"
+    url: https://fundacionmapfre.org/en/art-and-culture/collections/edward-burne-jones
+  - id: dnb
+    ten: "Dictionary of National Biography, phụ trương 1901 (Wikisource): Edward Coley Burne-Jones"
+    url: https://en.wikisource.org/wiki/Dictionary_of_National_Biography,_1901_supplement/Burne-Jones,_Edward_Coley

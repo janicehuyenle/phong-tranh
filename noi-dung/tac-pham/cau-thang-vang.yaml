@@ -54,22 +54,26 @@ chiTiet:
     loi: Thử tìm chỗ đặt chân ở đây. Có mấy bậc gần như dựng đứng, họa sĩ vẽ sai độ sâu.
 cauChuyen:
   - loai: du-kien
-    chu: Năm 1871, Burne-Jones sang Ý, chép tranh tường của Piero della Francesca. Về nhà ông phác hàng loạt ý tưởng, trong đó có bức này. Bốn năm sau ông mới bắt tay vẽ.
+    chu: "Năm 1871, Burne-Jones sang Ý, chép tranh tường của Piero della Francesca ở Arezzo. Năm sau ông phác
+      hàng loạt ý tưởng, trong đó có bức này. Mãi tới năm 1876 ông mới bắt tay vẽ lên vải."
     nguon:
-      - wiki
+      - danh-muc
   - loai: du-kien
-    chu: Vẽ lai rai bốn năm, rồi cuối cùng phải chạy. Tháng 4 năm 1880, ông hoàn thành chỉ vài ngày trước khi triển lãm mở cửa.
+    chu: "Vẽ lai rai bốn năm, rồi cuối cùng phải chạy. Ngày 22 tháng 4 năm 1880, chỉ vài ngày trước triển lãm,
+      vợ ông ghi nhật ký: tranh đã xong, và người vẽ cũng gần xong luôn."
     nguon:
-      - wiki
+      - danh-muc
   - loai: du-kien
-    chu: Thân người thì vẽ theo người mẫu chuyên nghiệp. Còn khuôn mặt là của các cô gái quen biết, có con gái ông và con gái Thủ tướng Gladstone.
+    chu: "Thân người thì vẽ theo người mẫu chuyên nghiệp. Còn nhiều khuôn mặt là của các cô gái quen biết, có
+      con gái ông và con gái chính khách Gladstone, người vừa trở lại làm Thủ tướng năm ấy."
     nguon:
-      - wiki
+      - danh-muc
 yNghia:
   - loai: dien-giai
-    chu: Phần lớn tranh Tiền Raphael kể một câu chuyện có sẵn trong sách. Bức này thì không. Nó chỉ gợi một tâm trạng, nên nhiều người coi nó đã bước sang Tượng trưng.
+    chu: "Phần lớn tranh Tiền Raphael kể một câu chuyện có sẵn trong sách. Bức này thì không. Nó chỉ gợi một
+      tâm trạng, vừa bí ẩn vừa mơ hồ. Hơn mười năm sau, đó cũng là điều các họa sĩ Tượng trưng theo đuổi."
     nguon:
-      - wiki
+      - danh-muc
       - vicweb
   - loai: dien-giai
     chu: Thời ấy có một ý rất được ưa, rằng mọi nghệ thuật đều muốn được như âm nhạc. Nhạc không cần kể chuyện mà vẫn làm ta xúc động. Bức tranh này cũng vậy.
@@ -90,14 +94,14 @@ cauHoiNhanh:
   hoi: Bức tranh kể câu chuyện nào?
   dung: Không câu chuyện nào, chỉ gợi một tâm trạng
   sai:
-    - Đám cưới của một nàng công chúa
+    - Chuyện nàng công chúa ngủ trong rừng
     - Các nàng thơ xuống núi Olympus
     - Một cảnh trong truyện vua Arthur
   giaiThich: Khác nhiều tranh khác của ông, bức này không dựa vào sách nào.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Golden Stairs"
-    url: https://en.wikipedia.org/wiki/The_Golden_Stairs
+  - id: danh-muc
+    ten: "Burne-Jones Catalogue Raisonné: The Golden Stairs (John Christian, Anne Anderson)"
+    url: https://www.eb-j.org/browse-artwork-detail/ODg1
   - id: vicweb
     ten: "The Victorian Web: The Golden Stairs (dẫn lời Tate Britain)"
     url: https://victorianweb.org/painting/bj/paintings/45.html

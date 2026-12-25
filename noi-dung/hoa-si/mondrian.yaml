@@ -5,15 +5,31 @@ nam:
 sinhTai: Amersfoort, Hà Lan
 tieuSu:
   - loai: du-kien
-    chu: Ông bắt đầu bằng tranh phong cảnh Hà Lan. Về sau ông chỉ còn dùng đường ngang, đường dọc, ba màu đỏ, vàng, xanh lam cùng đen, trắng, xám.
-    nguon: [wiki, kunstmuseum]
+    chu: "Ông bắt đầu bằng tranh phong cảnh Hà Lan. Về sau ông chỉ còn dùng đường ngang, đường dọc, ba màu đỏ,
+      vàng, xanh lam cùng đen, trắng, xám."
+    nguon:
+      - kunstmuseum
+      - art-story
   - loai: du-kien
-    chu: Cuối đời ông sống ở New York và mê nhạc jazz. Ông dán những mẩu giấy màu lên tường xưởng vẽ rồi đổi chỗ mãi.
-    nguon: [wiki]
+    chu: "Ông mê nhạc jazz và mê nhảy. Nghe tin Hà Lan cấm điệu Charleston, ông thề không về nước nữa. Năm 1940
+      ông sang New York. Ở đó ông dán băng giấy màu lên tranh, dời qua dời lại tới khi ưng mới vẽ."
+    nguon:
+      - bach-khoa
+      - artforum
+      - pompidou
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Piet Mondrian"
-    url: https://en.wikipedia.org/wiki/Piet_Mondrian
   - id: kunstmuseum
     ten: "Kunstmuseum Den Haag: The Grey Tree"
     url: https://www.kunstmuseum.nl/en/collection/grey-tree
+  - id: art-story
+    ten: "The Art Story: Piet Mondrian"
+    url: https://www.theartstory.org/artist/mondrian-piet/
+  - id: bach-khoa
+    ten: "Encyclopedia.com: Piet Mondrian"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/piet-mondrian
+  - id: artforum
+    ten: "Artforum: Mondrian the New Yorker"
+    url: https://www.artforum.com/features/mondrian-the-new-yorker-209757/
+  - id: pompidou
+    ten: "Centre Pompidou: Focus on New York City by Piet Mondrian"
+    url: https://www.centrepompidou.fr/en/magazine/article/focus-on-new-york-city-by-piet-mondrian

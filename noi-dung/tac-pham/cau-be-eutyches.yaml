@@ -55,27 +55,32 @@ chiTiet:
     loi: Môi khép, không cười cũng không buồn. Dưới môi có một vệt bóng, nhờ vậy cằm nổi lên thành khối.
 cauChuyen:
   - loai: du-kien
-    chu: Đây là tranh dành cho người đã khuất. Tấm gỗ được đặt lên mặt xác ướp và giữ bằng những dải vải quấn, trông như một ô
-      cửa sổ để người chết nhìn ra.
+    chu: "Đây là tranh dành cho người đã khuất. Tấm gỗ được đặt lên mặt xác ướp và giữ bằng lớp vải quấn ngoài
+      cùng."
     nguon:
-      - wiki
-      - fayum
+      - met
   - loai: du-kien
-    chu: Dòng chữ ghi "Eutyches, người được giải phóng của Kasanios". Nghĩa là cậu từng là nô lệ rồi được trả tự do. Phần chữ
-      phía sau nhắc tới Herakleides và Evandros, nhưng các nhà nghiên cứu đọc mỗi người một khác.
+    chu: "Dòng chữ ghi \"Eutyches, người được giải phóng của Kasanios\". Nghĩa là cậu từng là nô lệ rồi được trả
+      tự do. Phần chữ phía sau nhắc tới Herakleides và Evandros, nhưng các nhà nghiên cứu đọc mỗi người một khác."
     nguon:
-      - wiki
+      - met
   - loai: du-kien
-    chu: Người ta biết khoảng 900 bức như thế này. Phần lớn đến từ vùng Fayum, nên hay được gọi chung là chân dung Fayum. Khí
-      hậu Ai Cập nóng và khô đã giữ màu gần như mới.
+    chu: "Eutyches là tên Hy Lạp, nghĩa là \"may mắn\". Theo giáo sư sử học Roger Bagnall, tên này có lẽ do
+      người chủ đặt, không phải cha mẹ cậu."
     nguon:
-      - fayum
+      - met
+  - loai: du-kien
+    chu: "Trên thế giới còn khoảng một nghìn bức như thế này, chỉ chừng ba phần trăm có ghi tên người trong
+      tranh. Người ta hay gọi chung là chân dung Fayum, dù không phải bức nào cũng đến từ vùng Fayum."
+    nguon:
+      - getty-2020
+      - met
 yNghia:
   - loai: dien-giai
     chu: "Các nhà nghiên cứu hay nói những chân dung này đứng ở chỗ ba thế giới gặp nhau. Ướp xác là tục Ai Cập. Vẽ mặt người có sáng tối là lối Hy Lạp. Vẻ ngoài của người trong tranh thì theo La Mã."
     nguon:
+      - met
       - getty-2020
-      - fayum
   - loai: dien-giai
     chu: "Vì sao phải vẽ mặt cho người chết? Giới nghiên cứu còn bàn. Có người ngờ rằng tranh là để người sống tưởng nhớ một con người cụ thể, gần với bia mộ ở những vùng khác của đế quốc La Mã."
     nguon:
@@ -99,12 +104,6 @@ nguon:
   - id: met
     ten: "The Met: Portrait of the Boy Eutyches"
     url: https://www.metmuseum.org/art/collection/search/547951
-  - id: wiki
-    ten: "Wikipedia: Portrait of the Boy Eutyches"
-    url: https://en.wikipedia.org/wiki/Portrait_of_the_Boy_Eutyches
-  - id: fayum
-    ten: "Wikipedia: Fayum mummy portraits"
-    url: https://en.wikipedia.org/wiki/Fayum_mummy_portraits
   - id: getty-2020
     ten: "Getty: Mummy Portraits of Roman Egypt (2020)"
     url: https://www.getty.edu/publications/mummyportraits/downloads/SvobodaCartwright_MummyPortraits.pdf

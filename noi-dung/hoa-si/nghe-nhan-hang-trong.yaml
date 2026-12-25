@@ -3,15 +3,19 @@ namChu: nhiều thế hệ, không ghi tên
 voDanh: true
 tieuSu:
   - loai: du-kien
-    chu: Họ làm việc quanh các phố Hàng Trống, Hàng Nón, Hàng Hòm, Hàng Quạt ở Hà Nội. Khu này chuyên đồ thờ, trống, quạt, lọng, cờ.
-    nguon: [wiki-vi]
+    chu: "Họ làm việc quanh các phố Hàng Trống, Hàng Nón, Hàng Hòm, Hàng Quạt ở Hà Nội. Người vẽ mẫu gọi là
+      người \"ra mẫu\", thường là người giỏi nhất nhóm. Có mẫu phải mất hàng tháng mới xong."
+    nguon:
+      - dai-doan-ket
   - loai: du-kien
-    chu: Tranh chỉ in nét đen rồi tô tay, nên không tờ nào giống hẳn tờ nào. Có bức mất ba, bốn ngày mới xong.
-    nguon: [wiki-vi]
+    chu: "Tranh chỉ in nét hàng loạt, còn màu thì tô tay từng bức, nên bức nào cũng có nét riêng."
+    nguon:
+      - sggp
+      - dai-doan-ket
 nguon:
-  - id: wiki-vi
-    ten: "Wikipedia tiếng Việt: Tranh Hàng Trống"
-    url: https://vi.wikipedia.org/wiki/Tranh_Hàng_Trống
-  - id: wiki
-    ten: "Wikipedia: Hàng Trống painting"
-    url: https://en.wikipedia.org/wiki/Hàng_Trống_painting
+  - id: dai-doan-ket
+    ten: "Báo Đại Đoàn Kết: Tranh Hàng Trống"
+    url: https://daidoanket.vn/tranh-hang-trong-10054590.html
+  - id: sggp
+    ten: "Báo Sài Gòn Giải Phóng: Người giữ nghề cho tranh Hàng Trống"
+    url: https://www.sggp.org.vn/nguoi-giu-nghe-cho-tranh-hang-trong-post244913.html

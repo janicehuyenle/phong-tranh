@@ -54,18 +54,23 @@ chiTiet:
     loi: Tên và năm xếp gọn trong một ô vuông, trông như con dấu.
 cauChuyen:
   - loai: du-kien
-    chu: Năm 1917 đang có chiến tranh. Schiele được chuyển về một kho quân nhu ở Vienna, việc nhẹ, nên lại có thì giờ vẽ. Năm sau, cúm Tây Ban Nha cướp đi vợ ông đang mang thai, rồi ba ngày sau tới ông. Ông mới 28 tuổi.
+    chu: "Năm 1917 đang có chiến tranh. Schiele đi lính nhưng không phải ra trận, và đầu năm ấy được chuyển về
+      Vienna. Năm sau, cúm Tây Ban Nha cướp đi vợ ông đang mang thai, rồi ba ngày sau tới ông. Ông mới 28 tuổi."
     nguon:
-      - schiele
+      - bach-khoa
   - loai: du-kien
-    chu: Bức tranh từng treo trong phòng nghe nhạc của Josef Morgenstern, một người Do Thái sưu tập tranh ở Vienna. Khi Đức Quốc xã tới, vợ chồng ông phải bỏ trốn và gửi tranh cho một người bạn. Năm 1942, ông bị đưa tới Auschwitz và bị giết ở đó.
+    chu: "Bức tranh từng treo trong phòng nghe nhạc của Josef Morgenstern, một người Do Thái ở Vienna. Năm 1938,
+      Đức Quốc xã tới, vợ chồng ông phải bỏ trốn và gửi tranh cho một người bạn làm luật sư. Năm 1942, ông bị đưa
+      tới Auschwitz và bị giết ở đó."
     nguon:
-      - morgenstern
+      - lexikon
   - loai: du-kien
-    chu: Năm 1943, bảo tàng nhà nước Áo mua bức tranh. Sau chiến tranh, bà Alice, vợ ông, viết rằng họ chưa bao giờ bán nó. Mãi tới năm 2020, hội đồng của Áo mới khuyến nghị trả tranh cho những người thừa kế.
+    chu: "Năm 1943, bảo tàng nhà nước Áo mua bức tranh từ một nhà buôn. Bà Alice, vợ ông, sống sót nhờ ẩn náu ở
+      Brussels. Tới năm 1959 bà mới biết tranh ở đâu. Mãi năm 2020, hội đồng của Áo mới khuyến nghị trả tranh cho
+      những người thừa kế."
     nguon:
+      - lexikon
       - restitution
-      - morgenstern
 yNghia:
   - loai: dien-giai
     chu: Một bài báo Áo gọi bức này là khúc ca buồn dâng cho thiên nhiên. Bốn cây dẻ mùa thu đứng gần như đối xứng, trước ráng chiều đỏ.
@@ -77,10 +82,10 @@ yNghia:
       - leopold
       - leopold-2
   - loai: dien-giai
-    chu: "Bầu trời xếp thành từng dải ngang, gần lối trang trí của Ly khai. Nhưng cảm xúc mạnh thì khiến Bảo tàng Leopold xếp tranh cây của ông vào Biểu hiện. Bức này nằm giữa hai bên."
+    chu: "Schiele lớn lên từ lối vẽ của Klimt, rồi rời nó để đi về phía cảm xúc mạnh. Vì thế Bảo tàng Leopold xếp tranh cây của ông vào Biểu hiện. Nhưng ông vẫn bày tranh với nhóm Ly khai. Bức này nằm giữa hai bên."
     nguon:
       - leopold
-      - schiele
+      - bach-khoa
 kyThuatTrongTranh:
   but-phap-tu-do: Bầu trời quét bằng những nhát cọ khô, để lộ lớp màu bên dưới. Hãy phóng to dải mây quanh mặt trời.
 kyThuatGanDung:
@@ -96,18 +101,18 @@ cauHoiNhanh:
     - Vì tranh hỏng quá nặng
   giaiThich: Chủ cũ là Josef Morgenstern, bị giết ở Auschwitz. Gia đình ông chưa bao giờ bán bức tranh.
 nguon:
-  - id: morgenstern
-    ten: "Wikipedia: Josef Morgenstern"
-    url: https://en.wikipedia.org/wiki/Josef_Morgenstern
+  - id: lexikon
+    ten: "Lexikon der österreichischen Provenienzforschung: Josef Morgenstern (tiếng Đức)"
+    url: https://www.lexikon-provenienzforschung.org/morgenstern-josef
   - id: restitution
     ten: "Jewish News from Austria: Art Restitution Advisory Council Recommends Restitution of Egon Schiele Painting"
     url: https://archive.jewishnews.at/in-the-media/2020/3/9/art-restitution-advisory-council-recommends-restitution-of-egon-schiele-painting-at-the-belvedere
   - id: standard
     ten: "Der Standard: Belvedere, Egon-Schiele-Gemälde kurz vor Restitution"
     url: https://www.derstandard.at/story/2000115293502/egon-schiele-vier-baeume-und-ein-restitutionsfall
-  - id: schiele
-    ten: "Wikipedia: Egon Schiele"
-    url: https://en.wikipedia.org/wiki/Egon_Schiele
+  - id: bach-khoa
+    ten: "Encyclopedia.com: Egon Schiele"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/schiele-egon
   - id: leopold
     ten: "Bảo tàng Leopold, Vienna: Egon Schiele, Small Tree in Late Autumn"
     url: https://onlinecollection.leopoldmuseum.org/en/object/533-small-tree-in-late-autumn

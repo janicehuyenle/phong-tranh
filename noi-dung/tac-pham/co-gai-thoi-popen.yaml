@@ -51,19 +51,21 @@ chiTiet:
     loi: Bên phải là tên bộ tranh. Bên trái là chữ ký của Utamaro, ông tự xưng là người xem tướng.
 cauChuyen:
   - loai: du-kien
-    chu: Tranh thuộc một bộ xem tướng phụ nữ, mỗi tờ một kiểu người. Tên bộ hứa mười tờ, nhưng nay chỉ biết có tám. Tờ này lạ ở chỗ nó có mặt dưới cả hai tên khác nhau của bộ tranh.
+    chu: "Tranh thuộc một bộ xem tướng phụ nữ, mỗi tờ một kiểu người. Tên bộ hứa mười kiểu, nhưng nay người ta
+      biết ít nhất tám tờ. Tờ này lạ ở chỗ nó có mặt dưới cả hai tên khác nhau của bộ tranh."
     nguon:
-      - wiki
+      - fiorillo
   - loai: du-kien
-    chu: Popen là món đồ chơi lạ từ nước ngoài, lúc ấy đang thịnh. Cô gái có lẽ là con một nhà buôn khá giả.
+    chu: "Popen là món đồ chơi lạ từ nước ngoài, lúc ấy đang thịnh. Cô gái có lẽ là con một nhà buôn khá giả."
     nguon:
-      - wiki
+      - fiorillo
       - waraku
   - loai: du-kien
-    chu: Trước đó, tranh người đẹp thường vẽ cả người. Utamaro và chủ nhà in Tsutaya Jūzaburō kéo thật gần, chỉ còn đầu và vai. Kiểu này gọi là ōkubi-e, tranh đầu to.
+    chu: "Khoảng năm 1792, Utamaro và chủ nhà in Tsutaya Jūzaburō kéo tranh người đẹp lại thật gần, chỉ còn đầu
+      và vai. Trước đó chỉ tranh diễn viên mới vẽ như vậy. Kiểu này gọi là ōkubi-e, tranh đầu to."
     nguon:
-      - wiki
-      - wiki-ja
+      - nippon
+      - fiorillo
 yNghia:
   - loai: dien-giai
     chu: "Đồ thủy tinh thổi như popen có lẽ theo thuyền người Hoa hoặc người Hà Lan vào Nhật, qua cảng Nagasaki. Cầm nó trên tay, cô gái là người rất hợp thời. Người Nhật khi ấy gọi vẻ thanh lịch, sành điệu đó là fūryū."
@@ -86,18 +88,12 @@ cauHoiNhanh:
     - Lọ đựng nước hoa
   giaiThich: Đáy thủy tinh mỏng phồng ra xẹp vào theo hơi thở, nghe như "po-pen".
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Fujin Sōgaku Jittai and Fujo Ninsō Juppin"
-    url: https://en.wikipedia.org/wiki/Fujin_Sōgaku_Jittai_and_Fujo_Ninsō_Juppin
-  - id: waraku
-    ten: "Waraku: Your Guide to Utamaro’s Young Woman Blowing a Poppin"
-    url: https://intojapanwaraku.com/art/1615/
-  - id: wiki-ja
-    ten: "Wikipedia tiếng Nhật: 婦人相学十躰・婦女人相十品"
-    url: https://ja.wikipedia.org/wiki/婦人相学十躰・婦女人相十品
-  - id: popen-ja
-    ten: "Wikipedia tiếng Nhật: ぽぴん"
-    url: https://ja.wikipedia.org/wiki/ぽぴん
   - id: fiorillo
     ten: "Viewing Japanese Prints (John Fiorillo): Utamaro & Physiognomy"
     url: https://www.viewingjapaneseprints.net/texts/topics_faq/utamaro_physiognomy.html
+  - id: nippon
+    ten: "Nippon.com: Kitagawa Utamaro"
+    url: https://www.nippon.com/en/japan-topics/b11602/
+  - id: waraku
+    ten: "Waraku: Your Guide to Utamaro’s Young Woman Blowing a Poppin"
+    url: https://intojapanwaraku.com/art/1615/

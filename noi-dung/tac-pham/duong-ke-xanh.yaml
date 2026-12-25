@@ -48,23 +48,27 @@ chiTiet:
     loi: Viền áo xanh nhạt với những chấm đậm đặt thật nhanh. Bên cạnh là cam và đỏ, hai màu đối chọi với xanh.
 cauChuyen:
   - loai: du-kien
-    chu: Đây là Amélie, vợ của Matisse. Cũng năm 1905, ông vẽ cô trong bức Người đàn bà đội mũ. Hai bức cách nhau chỉ vài tháng.
+    chu: "Đây là Amélie, vợ của Matisse. Cũng năm 1905, ông vẽ cô trong bức Người đàn bà đội mũ. Hai bức cách
+      nhau chỉ vài tháng."
     nguon:
-      - wiki
+      - moma
+      - sfmoma
   - loai: du-kien
-    chu: Mùa hè năm đó Matisse ở Collioure, một làng chài bên Địa Trung Hải, cùng bạn là André Derain. Hai người thử dùng màu thật rực, không cần giống ngoài đời.
+    chu: "Mùa hè năm đó Matisse ở Collioure, một làng chài bên Địa Trung Hải, cùng bạn là André Derain. Hai
+      người thử dùng màu thật rực, không cần giống ngoài đời. Làng nhỏ không có người mẫu, nên Amélie ngồi mẫu cho
+      cả hai."
     nguon:
-      - wiki
+      - met
   - loai: du-kien
-    chu: Matisse nói rằng khi ông đặt màu xanh lá, đó không phải là cỏ, và màu xanh lam không phải là trời. Điều quan trọng là các màu hợp nhau hay chọi nhau.
+    chu: "Matisse nói rằng khi ông đặt màu xanh lá, đó không phải là cỏ, và màu xanh lam không phải là trời. Với
+      ông, màu là một sức mạnh. Bốn, năm màu trong tranh va vào nhau để nói lên cảm xúc."
     nguon:
-      - wiki
+      - met
 yNghia:
   - loai: dien-giai
     chu: Chân dung xưa nay hay có một bên sáng, một bên tối. Matisse giữ cách đó nhưng đổi thành màu. Bên sáng là hồng, bên kia là vàng, còn vệt xanh là ranh giới.
     nguon:
       - webmuseum
-      - wiki
   - loai: dien-giai
     chu: "John Elderfield, người viết sách về Matisse cho bảo tàng MoMA, để ý rằng người mẫu của Matisse hay như đang ở đâu đâu. Ở bức này, bà nhìn về phía ta mà dường như không thấy ta. Vì thế khuôn mặt vừa gần vừa khó đoán."
     nguon:
@@ -88,9 +92,12 @@ cauHoiNhanh:
     - Tả lớp phấn trang điểm
   giaiThich: Matisse dùng màu để tả sáng tối. Một bên mặt ngả hồng, một bên ngả vàng, vệt xanh nằm ở giữa.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Green Stripe"
-    url: https://en.wikipedia.org/wiki/The_Green_Stripe
+  - id: met
+    ten: "The Met: Vertigo of Color, Matisse, Derain, and the Origins of Fauvism"
+    url: https://www.metmuseum.org/exhibitions/vertigo-of-color/visiting-guide
+  - id: sfmoma
+    ten: "SFMOMA: Femme au chapeau (Woman with a Hat)"
+    url: https://www.sfmoma.org/artwork/91.161/
   - id: webmuseum
     ten: "WebMuseum: Green Stripe (Madame Matisse)"
     url: https://ftp.icm.edu.pl/wm/paint/auth/matisse/green-stripe

@@ -54,36 +54,40 @@ chiTiet:
     loi: Núi phía sau không có nét viền, chỉ là mảng mực loãng. Nhạt đi một chút là đã xa thêm mấy dặm.
 cauChuyen:
   - loai: du-kien
-    chu: Hoàng Công Vọng bắt đầu vẽ cuộn này khi đã gần tám mươi. Ông mang nó theo bên mình, có hứng thì thêm vài nét, cứ thế mấy năm.
-      Ông tặng nó cho một đạo sĩ tên hiệu là Vô Dụng.
+    chu: "Hoàng Công Vọng bắt đầu vẽ cuộn này khi đã gần tám mươi. Ông phác cả cuộn trong một lần ngồi, rồi có
+      hứng thì thêm vài nét, cứ thế ba năm. Ông vẽ nó cho một người bạn tu Đạo tên hiệu là Vô Dụng."
     nguon:
-      - wiki-zh
-      - wiki
+      - washington
+      - introvigne
+      - ho-hieu-minh
   - loai: du-kien
-    chu: Ba trăm năm sau, tranh thuộc về Ngô Hồng Dụ. Năm 1650, sắp mất, ông sai đốt tranh để mang theo. Người cháu cứu ra khỏi lửa, nhưng tranh đã
-      đứt làm hai.
+    chu: "Ba trăm năm sau, tranh thuộc về Ngô Hồng Dụ. Năm 1650, sắp mất, ông sai đốt tranh để mang theo. Người
+      cháu cứu ra khỏi lửa, nhưng tranh đã đứt làm hai."
     nguon:
-      - wiki
-      - wiki-zh
+      - introvigne
+      - ho-hieu-minh
+      - taipei-times
   - loai: du-kien
-    chu: Phần đầu ngắn, chỉ hơn nửa mét, nay ở Hàng Châu. Phần sau dài hơn sáu mét, nay ở Đài Bắc, và bạn đang xem một đoạn của phần này. Năm
-      2011, hai phần được bày cạnh nhau, lần đầu sau hơn ba thế kỷ rưỡi.
+    chu: "Phần đầu ngắn, chỉ hơn nửa mét, nay ở Hàng Châu. Phần sau dài hơn sáu mét, nay ở Đài Bắc, và bạn đang
+      xem một đoạn của phần này. Năm 2011, hai phần được bày cạnh nhau, lần đầu sau hơn ba thế kỷ rưỡi."
     nguon:
-      - wiki
-      - wiki-zh
+      - taipei-times
+      - introvigne
   - loai: du-kien
-    chu: Vua Càn Long từng có cả bức thật lẫn một bức chép, và ông chọn nhầm. Ông viết 55 lời bình lên bức chép. Nhờ vậy bức thật còn nguyên những
-      khoảng giấy trống.
+    chu: "Vua Càn Long từng có cả bức thật lẫn một bức chép, và ông chọn nhầm. Suốt hơn năm mươi năm, ông viết
+      55 lời đề lên bức chép. Bức thật thì bị cất vào kho. Nhờ vậy ngày nay nó còn nguyên những khoảng giấy
+      trống."
     nguon:
-      - wiki-zh
+      - the-paper
+      - vuong-hong-vi
 yNghia:
   - loai: dien-giai
-    chu: Hoàng Công Vọng từng làm quan nhỏ, vướng một vụ án và có lẽ đã ngồi tù. Sau đó ông theo Đạo giáo, về sống ở vùng núi này. Cuộn tranh giống
-      một lần đi dạo thong thả hơn là một phong cảnh hoành tráng.
+    chu: "Hoàng Công Vọng từng làm quan nhỏ, mất chức vì bị buộc tội về chuyện thuế, có lúc sống bằng nghề
+      xem bói. Rồi ông theo Đạo giáo. Xem tranh cuộn thì mở tới đâu xem tới đó, nên cuộn này giống một lần đi
+      dạo thong thả hơn là một phong cảnh hoành tráng."
     nguon:
-      - hoang
-      - wiki
       - washington
+      - introvigne
       - ngv
   - loai: dien-giai
     chu: "Đây là lối tranh của văn nhân. Họ không sống nhờ người đặt tranh, nên vẽ để tu dưỡng và để nói lòng mình. Hơn ba trăm năm sau, họa sĩ Vương Nguyên Kỳ thời Thanh khuyên: muốn học bức này thì học cái thần, đừng chép cái vỏ."
@@ -105,18 +109,24 @@ cauHoiNhanh:
     - Tranh bị rách khi chở qua biển
   giaiThich: Năm 1650, Ngô Hồng Dụ sai đốt tranh. Người cháu cứu được, nhưng tranh đã cháy đứt.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Dwelling in the Fuchun Mountains"
-    url: https://en.wikipedia.org/wiki/Dwelling_in_the_Fuchun_Mountains
-  - id: wiki-zh
-    ten: "Wikipedia tiếng Trung: 富春山居图"
-    url: https://zh.wikipedia.org/wiki/富春山居图
-  - id: hoang
-    ten: "Wikipedia: Huang Gongwang"
-    url: https://en.wikipedia.org/wiki/Huang_Gongwang
-  - id: ngv
-    ten: "National Gallery of Victoria, Art Journal 41: Mae Anna Pang về cuộn Phú Xuân của Vương Nguyên Kỳ"
-    url: https://www.ngv.vic.gov.au/essay/transmission-and-transformation-the-art-of-imitation-in-wang-yuanqis-fuchun-mountains-scroll-2/
   - id: washington
     ten: "Đại học Washington, A Visual Sourcebook of Chinese Civilization: Huang Gongwang"
     url: https://depts.washington.edu/chinaciv/painting/4yuanlmo2.htm
+  - id: ngv
+    ten: "National Gallery of Victoria, Art Journal 41: Mae Anna Pang về cuộn Phú Xuân của Vương Nguyên Kỳ"
+    url: https://www.ngv.vic.gov.au/essay/transmission-and-transformation-the-art-of-imitation-in-wang-yuanqis-fuchun-mountains-scroll-2/
+  - id: introvigne
+    ten: "Bitter Winter: Massimo Introvigne, The Best Painting Ever May Well Be One Split in Two (2023)"
+    url: https://bitterwinter.org/?p=41305
+  - id: ho-hieu-minh
+    ten: "Aisixiang: Hồ Hiểu Minh, kiếp trước và kiếp này của Phú Xuân sơn cư (tiếng Trung)"
+    url: https://www.aisixiang.com/data/43071.html
+  - id: taipei-times
+    ten: "Taipei Times, 2/6/2011: hai phần cuộn tranh gặp lại nhau ở Bảo tàng Cố cung"
+    url: https://www.taipeitimes.com/News/taiwan/archives/2011/06/02/2003504772
+  - id: the-paper
+    ten: "The Paper (Bành Phái): vua Càn Long và hai cuộn Phú Xuân sơn cư (tiếng Trung)"
+    url: https://www.thepaper.cn/newsDetail_forward_2218561
+  - id: vuong-hong-vi
+    ten: "Aisixiang: Vương Hồng Vĩ, chuyện thật giả của Phú Xuân sơn cư (tiếng Trung)"
+    url: https://www.aisixiang.com/data/143823.html

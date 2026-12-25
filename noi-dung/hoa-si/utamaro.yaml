@@ -2,12 +2,20 @@ ten: Kitagawa Utamaro
 namChu: khoảng 1753–1806
 tieuSu:
   - loai: du-kien
-    chu: Không ai biết chắc ông sinh ở đâu, cha mẹ là ai. Ông nổi tiếng khắp Nhật nhờ tranh người đẹp vẽ gần, và cũng vẽ côn trùng rất tinh.
-    nguon: [wiki]
+    chu: "Không ai biết chắc ông sinh ở đâu, cha mẹ là ai. Ông nổi tiếng nhờ tranh người đẹp vẽ gần. Trước đó,
+      năm 1788, ông từng vẽ cả một cuốn sách về côn trùng."
+    nguon:
+      - sothebys
+      - nippon
   - loai: du-kien
-    chu: Năm 1804, ông bị bắt vì làm tranh về một vị tướng cầm quyền thời trước, điều bị cấm. Ông bị xích tay năm mươi ngày, và hai năm sau thì mất.
-    nguon: [wiki]
+    chu: "Năm 1804, ông bị bắt vì vẽ Toyotomi Hideyoshi, vị tướng cầm quyền hồi thế kỷ 16, điều bị cấm. Ông bị
+      phạt xích tay năm mươi ngày."
+    nguon:
+      - sothebys
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Utamaro"
-    url: https://en.wikipedia.org/wiki/Utamaro
+  - id: sothebys
+    ten: "Sotheby’s: 21 Facts About Kitagawa Utamaro"
+    url: https://www.sothebys.com/en/articles/21-facts-about-kitagawa-utamaro
+  - id: nippon
+    ten: "Nippon.com: Kitagawa Utamaro"
+    url: https://www.nippon.com/en/japan-topics/b11602/

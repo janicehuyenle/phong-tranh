@@ -56,7 +56,6 @@ cauChuyen:
     chu: Mùa thu năm ấy, ở Amsterdam có triển lãm tranh của Picasso và Braque. Mondrian là một trong những người tổ chức. Tranh Lập thể tác động mạnh tới ông.
     nguon:
       - kunstmuseum
-      - mondrian
   - loai: du-kien
     chu: Trước đó vài năm, ông từng vẽ một cái cây với màu đỏ và xanh lam rực rỡ. Giờ cũng là cây, nhưng ông bỏ gần hết màu, chỉ giữ xám, đen, trắng.
     nguon:
@@ -92,15 +91,9 @@ nguon:
   - id: kunstmuseum
     ten: "Kunstmuseum Den Haag: The Grey Tree"
     url: https://www.kunstmuseum.nl/en/collection/grey-tree
-  - id: wiki
-    ten: "Wikipedia: Gray Tree"
-    url: https://en.wikipedia.org/wiki/Gray_Tree
   - id: cay
     ten: "piet-mondrian.org: The Gray Tree"
     url: https://www.piet-mondrian.org/the-gray-tree.jsp
-  - id: mondrian
-    ten: "Wikipedia: Piet Mondrian"
-    url: https://en.wikipedia.org/wiki/Piet_Mondrian
   - id: artforum
     ten: "Artforum: Son of Cézanne (David Sylvester)"
     url: https://www.artforum.com/features/son-of-cezanne-226414/

@@ -5,15 +5,27 @@ nam:
 sinhTai: Thường Thục, Giang Tô, Trung Quốc
 tieuSu:
   - loai: du-kien
-    chu: Ông lên mười thì nhà Tống mất, nhà Nguyên của người Mông Cổ lên thay. Đường làm quan hẹp lại. Ông làm chức nhỏ, vướng vào một vụ án rồi bỏ hết để theo Đạo giáo.
-    nguon: [wiki]
+    chu: "Ông vốn họ Lục, sau làm con nuôi nhà họ Hoàng. Ông học giỏi, thi đỗ, nhưng chỉ làm quan một thời gian
+      ngắn thì mất chức vì bị buộc tội về chuyện thuế. Có lúc ông sống bằng nghề xem bói, rồi theo Đạo giáo."
+    nguon:
+      - ho-hieu-minh
+      - washington
   - loai: du-kien
-    chu: Khoảng năm mươi tuổi ông mới học vẽ nghiêm túc. Về sau ông được kể là người lớn tuổi nhất trong bốn bậc thầy của thời Nguyên.
-    nguon: [phu-xuan, wiki]
+    chu: "Cũng như nhiều văn nhân thời ấy, ông cầm bút vẽ khá muộn. Về sau ông được kể là một trong bốn bậc thầy
+      của thời Nguyên."
+    nguon:
+      - introvigne
+      - ngv
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Huang Gongwang"
-    url: https://en.wikipedia.org/wiki/Huang_Gongwang
-  - id: phu-xuan
-    ten: "Wikipedia: Dwelling in the Fuchun Mountains"
-    url: https://en.wikipedia.org/wiki/Dwelling_in_the_Fuchun_Mountains
+  - id: washington
+    ten: "Đại học Washington, A Visual Sourcebook of Chinese Civilization: Huang Gongwang"
+    url: https://depts.washington.edu/chinaciv/painting/4yuanlmo2.htm
+  - id: ngv
+    ten: "National Gallery of Victoria, Art Journal 41: Mae Anna Pang về cuộn Phú Xuân của Vương Nguyên Kỳ"
+    url: https://www.ngv.vic.gov.au/essay/transmission-and-transformation-the-art-of-imitation-in-wang-yuanqis-fuchun-mountains-scroll-2/
+  - id: introvigne
+    ten: "Bitter Winter: Massimo Introvigne, The Best Painting Ever May Well Be One Split in Two (2023)"
+    url: https://bitterwinter.org/?p=41305
+  - id: ho-hieu-minh
+    ten: "Aisixiang: Hồ Hiểu Minh, kiếp trước và kiếp này của Phú Xuân sơn cư (tiếng Trung)"
+    url: https://www.aisixiang.com/data/43071.html

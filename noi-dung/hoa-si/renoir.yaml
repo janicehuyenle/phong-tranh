@@ -5,12 +5,27 @@ nam:
 sinhTai: Limoges, Pháp
 tieuSu:
   - loai: du-kien
-    chu: Con một thợ may nghèo. Mười ba tuổi ông nghỉ học đi làm ở xưởng sứ, rảnh thì vào bảo tàng Louvre xem tranh.
-    nguon: [wiki]
+    chu: "Con một thợ may nghèo. Mười ba tuổi ông đi học nghề ở một xưởng sứ, vẽ hoa lên bát đĩa. Giờ nghỉ trưa
+      ông chạy sang bảo tàng Louvre tập vẽ."
+    nguon:
+      - ebsco
+      - bach-khoa
+  - loai: du-kien
+    chu: "Về già ông bị viêm khớp, tay co quắp. Có lúc phải buộc cọ vào tay, ông vẫn vẽ."
+    nguon:
+      - bach-khoa
   - loai: giai-thoai
-    chu: Năm 1871, Paris đang loạn, có người thấy ông ngồi vẽ bên sông Seine thì tưởng là gián điệp và định ném xuống nước. Một người chỉ huy nhận ra ông là ân nhân cũ nên cứu.
-    nguon: [wiki]
+    chu: "Năm 1871, Paris đang loạn, có người thấy ông ngồi vẽ bên sông Seine thì tưởng là gián điệp và đem đi
+      xử bắn. Raoul Rigault, một người cầm đầu, nhận ra ông là ân nhân từng giấu mình lúc trốn chạy, nên cứu."
+    nguon:
+      - sothebys
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Pierre-Auguste Renoir"
-    url: https://en.wikipedia.org/wiki/Pierre-Auguste_Renoir
+  - id: ebsco
+    ten: "EBSCO: Pierre-Auguste Renoir"
+    url: https://www.ebsco.com/research-starters/history/pierre-auguste-renoir
+  - id: bach-khoa
+    ten: "Encyclopedia.com: Pierre-Auguste Renoir"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/pierre-auguste-renoir
+  - id: sothebys
+    ten: "Sotheby’s: 21 Facts About Pierre-Auguste Renoir"
+    url: https://www.sothebys.com/en/articles/21-facts-about-pierre-auguste-renoir

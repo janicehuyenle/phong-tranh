@@ -5,12 +5,20 @@ nam:
 sinhTai: Tulln, Áo
 tieuSu:
   - loai: du-kien
-    chu: Năm 1907 ông tìm gặp Klimt. Klimt quý tài cậu học trò, mua tranh, còn đổi tranh của mình lấy tranh của cậu.
-    nguon: [wiki]
+    chu: "Mười bảy tuổi, ông tìm gặp Klimt. Klimt nhận dìu dắt, giúp ông bán tranh vẽ, tìm người mẫu, giới thiệu
+      ông với các xưởng mỹ nghệ ở Vienna."
+    nguon:
+      - sothebys
   - loai: du-kien
-    chu: Ông nổi tiếng với những dáng người gầy, vặn vẹo và nhiều bức tự họa. Ông mất vì cúm Tây Ban Nha khi mới 28 tuổi, ba ngày sau vợ.
-    nguon: [wiki]
+    chu: "Ông nổi tiếng với những bức tự họa cường điệu, màu không giống thật, để lộ cảm xúc. Ông mất vì cúm Tây
+      Ban Nha khi mới 28 tuổi, ba ngày sau vợ."
+    nguon:
+      - bach-khoa
+      - sothebys
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Egon Schiele"
-    url: https://en.wikipedia.org/wiki/Egon_Schiele
+  - id: sothebys
+    ten: "Sotheby’s: 21 Facts About Egon Schiele"
+    url: https://www.sothebys.com/en/articles/21-facts-about-egon-schiele
+  - id: bach-khoa
+    ten: "Encyclopedia.com: Egon Schiele"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/schiele-egon

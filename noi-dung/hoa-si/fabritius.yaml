@@ -5,15 +5,23 @@ nam:
 sinhTai: Middenbeemster, Hà Lan
 tieuSu:
   - loai: du-kien
-    chu: Lúc đầu ông làm thợ mộc, rồi vào học ở xưởng của Rembrandt tại Amsterdam. Thầy hay đặt người sáng trên nền tối. Trò làm ngược lại, đặt hình sẫm trên nền sáng.
-    nguon: [wiki, kim-oanh]
+    chu: "Khoảng năm 1641 tới 1643, ông học ở xưởng của Rembrandt tại Amsterdam. Về sau ông có lối riêng: đặt
+      hình sẫm trên nền sáng, ánh sáng mát và dịu."
+    nguon:
+      - national-gallery
+      - mauritshuis
   - loai: du-kien
-    chu: Chỉ còn khoảng một tá tranh của ông. Vermeer, cũng sống ở Delft, từng có ba bức trong nhà.
-    nguon: [wiki, kim-oanh]
+    chu: "Chỉ còn khoảng một tá tranh của ông. Vermeer, cũng sống ở Delft, từng có vài bức trong nhà."
+    nguon:
+      - mauritshuis
+      - dutchnews
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Carel Fabritius"
-    url: https://en.wikipedia.org/wiki/Carel_Fabritius
-  - id: kim-oanh
-    ten: "Wikipedia: The Goldfinch (painting)"
-    url: https://en.wikipedia.org/wiki/The_Goldfinch_(painting)
+  - id: national-gallery
+    ten: "National Gallery, London: Carel Fabritius"
+    url: https://www.nationalgallery.org.uk/artists/carel-fabritius
+  - id: mauritshuis
+    ten: "Mauritshuis: Carel Fabritius, The Goldfinch"
+    url: https://www.mauritshuis.nl/en/our-collection/artworks/605-the-goldfinch
+  - id: dutchnews
+    ten: "DutchNews: 10 things you might like to know about The Goldfinch (dẫn sách của Deborah Davis)"
+    url: https://www.dutchnews.nl/2015/09/10-things-you-might-like-to-know-about-the-goldfinch

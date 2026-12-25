@@ -54,32 +54,36 @@ chiTiet:
     loi: Đây là Gustave Caillebotte, bạn thân, cũng là họa sĩ và mê chèo thuyền. Ông vẽ bức Phố Paris, ngày mưa.
 cauChuyen:
   - loai: du-kien
-    chu: Chỗ này có thật, là quán Fournaise bên sông Seine, ở Chatou. Con trai chủ quán, lo việc cho thuê thuyền, đứng tựa lan can bên trái. Con gái chủ quán chống cằm ở phía sau.
+    chu: "Chỗ này có thật, là quán Fournaise bên sông Seine, ở Chatou. Con trai chủ quán đứng tựa lan can bên
+      trái. Cô gái chống tay lên lan can ở phía sau có lẽ là con gái chủ quán."
     nguon:
-      - wiki
       - phillips
+      - phillips-ban-be
   - loai: du-kien
-    chu: Chỗ của Aline ban đầu dành cho một cô khác. Renoir bực mình với cô ấy nên vẽ Aline thay vào.
+    chu: "Chỗ của Aline ban đầu dành cho một cô khác. Renoir bực mình vì cô ấy hỗn, nên vẽ Aline thay vào. Mười
+      năm sau, hai người cưới nhau."
     nguon:
-      - wiki
+      - smithsonian
+      - sothebys
   - loai: du-kien
-    chu: Tranh bày ở triển lãm Ấn tượng năm 1882, ba nhà phê bình khen là đẹp nhất phòng. Một người khác thì viết rằng giá Renoir biết vẽ thì tranh đã rất xinh.
+    chu: "Tụ họp đủ mười bốn người mẫu đã khó, lúc vẽ Renoir lại hay ngờ vực mình, sửa tới sửa lui. Nhưng khi
+      tranh ra mắt năm 1882, người ta khen nhiều."
     nguon:
-      - wiki
+      - smithsonian
   - loai: du-kien
-    chu: Nhà sưu tập Duncan Phillips đuổi theo bức này suốt mười năm. Năm 1923 ông mua được với giá 125.000 đô la. Ông tin rằng chỉ riêng nó cũng đủ kéo người ta tới bảo tàng của mình.
+    chu: "Nhà sưu tập Duncan Phillips đuổi theo bức này hơn mười năm. Năm 1923 ông mua được với giá 125.000 đô
+      la. Ông tin rằng người ta sẽ đi hàng nghìn dặm tới nhà ông để xem nó."
     nguon:
-      - wiki
-      - phillips
+      - smithsonian
 yNghia:
   - loai: dien-giai
     chu: "Trong một bàn ăn có đủ kiểu người: cô thợ may, diễn viên, nhà báo, nhà thơ, một ông mũ cao làm ngân hàng. Một buổi trưa ven sông xóa bớt khoảng cách giữa họ."
     nguon:
       - phillips
   - loai: dien-giai
-    chu: Lan can chia tranh làm hai. Một bên chật kín người, bên kia gần như trống. Nhờ khoảng trống ấy ta thở được, và nhìn ra sông.
+    chu: "Cảnh này có lẽ chưa từng diễn ra đúng như thế. Nhưng người trong tranh phần lớn là bạn thật của Renoir. Ai nghiêng về phía ai, ai nhìn ai, đều như gợi ra một mối quan hệ."
     nguon:
-      - wiki
+      - smithsonian
   - loai: du-kien
     chu: "Trông như một khoảnh khắc chụp vội, nhưng Renoir sửa đi sửa lại nhiều tháng. Khi soi tranh, bảo tàng thấy tấm bạt che nắng là thêm vào sau. Lúc đầu, chỗ ấy là trời, cây và cả cây cầu."
     nguon:
@@ -103,9 +107,15 @@ nguon:
   - id: phillips
     ten: "The Phillips Collection: Luncheon of the Boating Party"
     url: https://www.phillipscollection.org/collection/luncheon-boating-party
-  - id: wiki
-    ten: "Wikipedia: Luncheon of the Boating Party"
-    url: https://en.wikipedia.org/wiki/Luncheon_of_the_Boating_Party
+  - id: phillips-ban-be
+    ten: "The Phillips Collection: Renoir and Friends (triển lãm 2017)"
+    url: https://www.phillipscollection.org/event/2017-10-06-renoir-and-friends-luncheon-boating-party
   - id: phillips-soi
     ten: "The Phillips Collection: Beneath the Surface of Luncheon of the Boating Party (Part 2)"
     url: https://www.phillipscollection.org/blog/2017-12-06-beneath-surface-luncheon-boating-party-part-2
+  - id: smithsonian
+    ten: "Tạp chí Smithsonian: New Exhibit Looks Behind (and Beneath) Famed Renoir Painting, 2017"
+    url: https://www.smithsonianmag.com/smart-news/new-exhibit-looks-behind-and-beneath-famed-renoir-painting-180965178/
+  - id: sothebys
+    ten: "Sotheby’s: 21 Facts About Pierre-Auguste Renoir"
+    url: https://www.sothebys.com/en/articles/21-facts-about-pierre-auguste-renoir

@@ -56,21 +56,23 @@ chiTiet:
     loi: Trắng, đen, vàng, xanh, đỏ. Năm màu cờ cũng là năm màu của năm con hổ.
 cauChuyen:
   - loai: du-kien
-    chu: Tranh này thuộc dòng Hàng Trống, làm ở khu phố cổ Hà Nội. Đông Hồ là tranh của làng quê, còn Hàng Trống là tranh của người
-      thành thị.
+    chu: "Tranh này thuộc dòng Hàng Trống, làm ở mấy phố cổ Hà Nội như Hàng Trống, Hàng Nón, Hàng Hòm, Hàng
+      Quạt. Tranh Đông Hồ có bao nhiêu màu thì in bấy nhiêu lượt. Hàng Trống chỉ in nét, còn màu thì vẽ tay hết."
     nguon:
-      - wiki-vi
-      - wiki
+      - dai-doan-ket
   - loai: du-kien
-    chu: Hàng Trống có hai loại, tranh Tết và tranh thờ. Ngũ hổ là tranh thờ, hay gặp ở đền phủ của đạo Mẫu.
+    chu: "Hàng Trống có tranh Tết và tranh thờ. Ngũ hổ là tranh thờ. Cúng xong, nhiều nhà đốt tranh cũ theo tục
+      lệ, nên không ít mẫu quý đã mất."
     nguon:
-      - wiki-vi
+      - dai-doan-ket
+      - dai-doan-ket-2
   - loai: du-kien
-    chu: Cuối thế kỷ 19, gần Tết, tranh bày la liệt trên hè phố Hàng Trống, Hàng Nón. Sau này nghề tàn dần, có nhà đốt cả ván khắc. Các
-      nguồn chúng tôi đọc chỉ còn nhắc tới một nghệ nhân lâu năm là Lê Đình Nghiên.
+    chu: "Cuối thế kỷ 19, đầu thế kỷ 20, tranh bày la liệt dọc phố. Sau này nghề tàn dần, có nhà bán rẻ ván
+      khắc, thậm chí đem làm củi. Năm 2016, báo Đại Đoàn Kết viết rằng chỉ còn một nghệ nhân làm tranh này là Lê
+      Đình Nghiên, có con trai nối nghề."
     nguon:
-      - vnbusiness
-      - wiki-vi
+      - phap-luat
+      - dai-doan-ket
 yNghia:
   - loai: dien-giai
     chu: "Năm màu là năm hành, tức năm yếu tố mà người xưa tin là làm nên vạn vật. Hổ xanh là Mộc, phương Đông. Hổ đỏ là Hỏa, phương Nam.
@@ -101,18 +103,21 @@ cauHoiNhanh:
     - Người thợ chỉ có năm màu mực
   giaiThich: Kim, Mộc, Thủy, Hỏa, Thổ. Bốn con giữ bốn phương, hổ vàng giữ trung tâm.
 nguon:
+  - id: dai-doan-ket
+    ten: "Báo Đại Đoàn Kết: Tranh Hàng Trống"
+    url: https://daidoanket.vn/tranh-hang-trong-10054590.html
+  - id: dai-doan-ket-2
+    ten: "Báo Đại Đoàn Kết: Tranh Hàng Trống kể tích chuyện xưa"
+    url: https://daidoanket.vn/tranh-hang-trong-ke-tich-chuyen-xua-10275915.html
+  - id: phap-luat
+    ten: "Báo Pháp luật Việt Nam: Tranh Hàng Trống, sức sống mãnh liệt"
+    url: https://baophapluat.vn/tranh-hang-trong-suc-song-manh-liet-post190608.html
   - id: vnbusiness
     ten: "VnBusiness: Tranh Ngũ hổ trong văn hóa ngày Tết"
     url: https://vnbusiness.vn/tranh-ngu-ho-trong-van-hoa-ngay-tet.html
   - id: vna
     ten: "VietnamPlus: Ngu Ho painting, a message of brilliant colours"
     url: https://en.vietnamplus.vn/ngu-ho-painting-a-message-of-brilliant-colours-post234317.vnp
-  - id: wiki-vi
-    ten: "Wikipedia tiếng Việt: Tranh Hàng Trống"
-    url: https://vi.wikipedia.org/wiki/Tranh_Hàng_Trống
-  - id: wiki
-    ten: "Wikipedia: Hàng Trống painting"
-    url: https://en.wikipedia.org/wiki/Hàng_Trống_painting
   - id: nghien-cuu-ton-giao
     ten: "Tạp chí Nghiên cứu Tôn giáo, số 8 (2024): Tín ngưỡng thờ hổ của người Việt hiện nay"
     url: https://vjol.info.vn/rsr/article/download/126423/103761

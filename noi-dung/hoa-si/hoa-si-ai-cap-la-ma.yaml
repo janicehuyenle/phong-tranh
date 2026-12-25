@@ -3,12 +3,19 @@ namChu: thế kỷ 1–3, không ghi tên
 voDanh: true
 tieuSu:
   - loai: du-kien
-    chu: Gần như không bức chân dung xác ướp nào cho biết ai vẽ. Thời ấy họa sĩ được coi là thợ thủ công, không phải nghệ sĩ.
-    nguon: [fayum]
+    chu: "Tới nay chưa có bức chân dung xác ướp nào chắc chắn mang chữ ký họa sĩ. Trên bức Cậu bé Eutyches có
+      mấy chữ \"tôi đã ký\", nhưng không rõ đó là người vẽ hay người làm chứng khi cậu được trả tự do."
+    nguon:
+      - met
   - loai: du-kien
-    chu: Họ có hai cách vẽ, dùng sáp màu nóng hoặc màu pha keo. Tranh sáp thường rực và dày màu hơn.
-    nguon: [fayum]
+    chu: "Họ vẽ bằng sáp ong, hoặc bằng màu pha keo hay trứng. Tranh sáp thường dày, còn hằn dấu dụng cụ. Tranh
+      màu keo thì phẳng và mờ hơn. Soi kỹ thì có vẻ nhiều họa sĩ dùng cả mấy thứ trong một bức."
+    nguon:
+      - getty-2020
 nguon:
-  - id: fayum
-    ten: "Wikipedia: Fayum mummy portraits"
-    url: https://en.wikipedia.org/wiki/Fayum_mummy_portraits
+  - id: met
+    ten: "The Met: Portrait of the Boy Eutyches"
+    url: https://www.metmuseum.org/art/collection/search/547951
+  - id: getty-2020
+    ten: "Getty: Mummy Portraits of Roman Egypt (2020)"
+    url: https://www.getty.edu/publications/mummyportraits/downloads/SvobodaCartwright_MummyPortraits.pdf
