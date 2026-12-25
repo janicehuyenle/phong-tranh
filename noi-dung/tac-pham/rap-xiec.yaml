@@ -7,7 +7,7 @@ nam:
   tu: 1890
   den: 1891
 kichThuoc:
-  cao: 185
+  cao: 186
   rong: 152
 chatLieu: Sơn dầu trên vải
 noiTrungBay: Bảo tàng Orsay, Paris
@@ -72,24 +72,27 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Đây là rạp Fernando ở Paris, gần xưởng vẽ của Seurat. Nhiều họa sĩ hay lui tới chỗ này, như Renoir, Degas và
-      Toulouse-Lautrec.
+    chu: "Đây là rạp Fernando ở Paris, gần xưởng vẽ của Seurat. Nhiều họa sĩ hay lui tới chỗ này, như
+      Renoir, Degas và Toulouse-Lautrec."
     nguon:
-      - wiki
+      - wga
   - loai: du-kien
-    chu: Tháng 3 năm 1891, ông đem tranh đi triển lãm khi chưa xong. Ít ngày sau ông ốm và mất, mới 31 tuổi. Con trai nhỏ của
-      ông mất hai tuần sau đó.
+    chu: "Tháng 3 năm 1891, ông đem tranh đi triển lãm khi chưa xong. Ít ngày sau ông ốm và mất, mới
+      31 tuổi. Con trai ông, mới hơn một tuổi, mắc bệnh giống cha và mất hai tuần sau đó."
     nguon:
-      - wiki
-      - seurat
+      - cdc
+      - encyclopedia
   - loai: du-kien
-    chu: Nhìn bức tranh thật, có chỗ còn thấy nền trắng và lưới đường kẻ xanh ông dùng để dựng hình.
+    chu: "Seurat vẽ cả khung ngoài của tranh, nhưng cũng chưa xong. Bạn bè làm nốt phần khung giúp
+      ông."
     nguon:
-      - wiki
+      - lich-su
   - loai: du-kien
-    chu: Mẹ ông treo tranh trong chính căn phòng ông mất. Về sau họa sĩ Paul Signac, bạn ông, mua lại.
+    chu: "Họa sĩ Paul Signac, bạn ông, có được bức này năm 1900. Hơn hai mươi năm sau, Signac chịu bán
+      cho một nhà sưu tập Mỹ, với điều kiện là sau này người ấy để lại tranh cho bảo tàng Louvre. Nhờ
+      vậy tranh ở lại Paris."
     nguon:
-      - wiki
+      - lich-su
 
 yNghia:
   - loai: dien-giai
@@ -111,8 +114,8 @@ yNghia:
       - flam
 
 kyThuatTrongTranh:
-  cham-mau: Seurat không trộn vàng với xanh trên bảng màu. Ông đặt chấm vàng cạnh chấm xanh, để mắt bạn tự trộn khi lùi ra xa.
-    Phóng to rồi thu nhỏ vài lần, bạn sẽ thấy màu đổi.
+  cham-mau: Seurat đặt những chấm màu khác nhau sát cạnh nhau, màu ấm cạnh màu lạnh, sáng cạnh tối. Đứng gần bạn thấy từng
+    chấm. Lùi ra xa, chúng như rung lên. Phóng to rồi thu nhỏ vài lần, bạn sẽ thấy khác hẳn.
 
 kyThuatGanDung:
   - net-co-roi
@@ -128,12 +131,18 @@ cauHoiNhanh:
   giaiThich: Ông vẫn đem tranh đi triển lãm khi chưa xong, rồi mất chỉ ít ngày sau.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Circus (Seurat)"
-    url: https://en.wikipedia.org/wiki/The_Circus_(Seurat)
-  - id: seurat
-    ten: "Wikipedia: Georges Seurat"
-    url: https://en.wikipedia.org/wiki/Georges_Seurat
+  - id: wga
+    ten: "Web Gallery of Art: The Circus"
+    url: https://www.wga.hu/html_m/s/seurat/figures/zcircus1.html
+  - id: cdc
+    ten: "Tạp chí Emerging Infectious Diseases (CDC, Mỹ): Death of Seurat, 2005"
+    url: https://wwwnc.cdc.gov/eid/article/11/1/04-0269_article
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Georges Seurat"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/georges-seurat
+  - id: lich-su
+    ten: "The History of Art: The Circus (Le Cirque), dẫn Bảo tàng Orsay"
+    url: https://www.thehistoryofart.org/georges-seurat/circus/
   - id: flam
     ten: "The New York Review of Books: Jack Flam, The Enigma of Georges Seurat"
     url: https://www.nybooks.com/?p=20939

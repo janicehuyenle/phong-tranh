@@ -27,7 +27,7 @@ anh:
   moTa: Hòn đảo nhỏ vách đá dựng đứng, giữa đảo là hàng cây bách đen cao vút. Trên mặt nước lặng, một chiếc thuyền
     con đang vào bờ, chở một người trùm vải trắng đứng trước cỗ quan tài.
 
-cauMoDau: Một bức tranh lặng đến mức có tiếng gõ cửa là giật mình.
+cauMoDau: Một hòn đảo, một con thuyền nhỏ, và im lặng đến lạ.
 
 quanSat:
   - hoi: Bạn nghe thấy tiếng gì trong bức tranh này?
@@ -62,32 +62,33 @@ chiTiet:
     x: 70
     y: 50
     phong: 5
-    loi: Từ bản này trở đi, Böcklin ghi hai chữ đầu tên mình, A.B., lên một phòng mộ ở vách bên phải.
+    loi: Một khung cửa nhỏ dẫn vào vách đá. Bên dưới, dây leo đỏ và mấy khóm hoa vẫn mọc.
 
 cauChuyen:
   - loai: du-kien
-    chu: Năm 1880, bà Marie Berna, một góa phụ trẻ, ghé xưởng của Böcklin ở Florence. Bà xin một bức tranh "để mơ".
-      Theo ý bà, ông thêm cỗ quan tài và người áo trắng, để nhớ người chồng đã mất.
+    chu: "Năm 1880, bà Marie Berna, một góa phụ trẻ, ghé xưởng của Böcklin ở Florence. Bà xin một bức
+      tranh \"để mơ\". Theo ý bà, ông thêm cỗ quan tài và người áo trắng, để nhớ người chồng đã mất."
     nguon:
       - berlin
-      - wiki
+      - met
   - loai: du-kien
-    chu: Ông vẽ đề tài này năm lần. Bạn đang xem bản thứ ba, làm cho nhà buôn tranh Fritz Gurlitt. Chính Gurlitt đặt cái tên
-      Đảo người chết, và cho in ra bán.
+    chu: "Ông vẽ đề tài này năm lần. Bạn đang xem bản thứ ba, làm cho nhà buôn tranh Fritz Gurlitt.
+      Chính Gurlitt đặt cái tên Đảo người chết. Ông còn nhờ họa sĩ Max Klinger làm một bản khắc để in ra
+      nhiều tờ."
     nguon:
       - berlin
-      - wiki
+      - ghdi
   - loai: du-kien
-    chu: Tranh in bán chạy khắp nơi. Nhà văn Nabokov viết rằng nhà nào ở Berlin cũng treo một tờ. Freud để một bản trong
-      phòng làm việc. Bản gốc này từng thuộc về Hitler.
+    chu: "Tranh in bán chạy khắp nơi. Nhà văn Nabokov viết rằng nhà nào ở Berlin cũng treo một tờ.
+      Freud để một bản trong phòng làm việc. Hitler cũng rất thích bức này."
     nguon:
-      - wiki
+      - spectator
+      - ghdi-1890
   - loai: du-kien
-    chu: Xưởng của Böcklin ở gần một nghĩa trang tại Florence, nơi con gái nhỏ của ông yên nghỉ. Ông có mười bốn người con,
-      tám người mất trước cha.
+    chu: "Con gái ông, Maria, được chôn ở nghĩa trang Anh tại Florence. Các học giả cho rằng nghĩa
+      trang ấy phần nào gợi ra bức tranh. Ông có mười bốn người con, tám người mất trước cha."
     nguon:
-      - wiki
-      - bocklin
+      - spectator
 
 yNghia:
   - loai: dien-giai
@@ -126,21 +127,15 @@ cauHoiNhanh:
     - Họa sĩ vẽ lại một đám tang có thật
     - Đó là cảnh trong một vở kịch
     - Hitler yêu cầu vẽ thêm
-  giaiThich: Bà Marie Berna muốn một bức tranh để mơ và để nhớ. Hitler mua bản này rất lâu sau khi họa sĩ mất.
+  giaiThich: Bà Marie Berna muốn một bức tranh để mơ và để nhớ. Người chèo thuyền đưa bóng áo trắng và cỗ quan tài vào đảo.
 
 nguon:
   - id: berlin
     ten: "Bảo tàng Nhà nước Berlin: Die Toteninsel"
     url: https://recherche.smb.museum/detail/967648
-  - id: wiki
-    ten: "Wikipedia: Isle of the Dead (painting)"
-    url: https://en.wikipedia.org/wiki/Isle_of_the_Dead_(painting)
-  - id: bocklin
-    ten: "Wikipedia: Arnold Böcklin"
-    url: https://en.wikipedia.org/wiki/Arnold_B%C3%B6cklin
-  - id: tuong-trung
-    ten: "Wikipedia: Symbolism (movement)"
-    url: https://en.wikipedia.org/wiki/Symbolism_(movement)
+  - id: met
+    ten: "Bảo tàng Met: Island of the Dead"
+    url: https://www.metmuseum.org/art/collection/search/435683
   - id: spectator
     ten: "The Spectator: William Newton, Böcklin brings out the dead, 2024"
     url: https://spectator.com/article/bocklin-brings-out-the-dead/
@@ -153,3 +148,6 @@ nguon:
   - id: ghdi
     ten: "Viện Lịch sử Đức (GHDI): Arnold Böcklin, Island of the Dead (1883)"
     url: https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/arnold-boecklin-island-of-the-dead-die-toteninsel-1883
+  - id: ghdi-1890
+    ten: "Viện Lịch sử Đức (GHDI): The Isle of the Dead, phần nước Đức 1890–1918"
+    url: https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/arnold-boecklin-the-isle-of-the-dead-1883

@@ -4,16 +4,27 @@ voDanh: true
 
 tieuSu:
   - loai: du-kien
-    chu: "Không ai ghi lại tên những người thợ đã ghép các bức khảm ở San Vitale. Người ta chỉ biết ông chủ ngân hàng Julius Argentarius bỏ tiền xây nhà thờ."
-    nguon: [san-vitale]
+    chu: "Không ai biết tên những người thợ đã ghép các bức khảm ở San Vitale. Người ta chỉ biết ai bỏ
+      tiền xây nhà thờ: Julianus Argentarius, một chủ ngân hàng."
+    nguon:
+      - fit
+      - ravenna
+      - brewminate
   - loai: du-kien
-    chu: "Thế kỷ 6, Ravenna là thủ phủ của phần đất Ý thuộc Byzantine, và là trung tâm làm tranh khảm."
-    nguon: [kham]
+    chu: "Ravenna từng là kinh đô của người Ostrogoth, rồi bị hoàng đế Justinian chiếm. Nhà thờ khởi
+      công năm 525, tới năm 547 thì giám mục Maximian làm lễ khánh thành. Ông cũng là người đặt làm phần
+      trang trí bên trong."
+    nguon:
+      - ravenna
+      - fit
 
 nguon:
-  - id: san-vitale
-    ten: "Wikipedia: Basilica of San Vitale"
-    url: https://en.wikipedia.org/wiki/Basilica_of_San_Vitale
-  - id: kham
-    ten: "Wikipedia: Mosaic"
-    url: https://en.wikipedia.org/wiki/Mosaic
+  - id: ravenna
+    ten: "Ravenna Mosaici: Basilica of San Vitale"
+    url: https://www.ravennamosaici.it/en/basilica-of-san-vitale/
+  - id: fit
+    ten: "Fashion History Timeline, trường FIT, New York: 545–549, San Vitale"
+    url: https://fashionhistory.fitnyc.edu/545-549-san-vitale/
+  - id: brewminate
+    ten: "Brewminate: Byzantine Art as Propaganda, Justinian and Theodora at Ravenna"
+    url: https://brewminate.com/byzantine-art-as-propaganda-justinian-and-theodora-at-ravenna/

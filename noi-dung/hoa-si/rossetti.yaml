@@ -6,16 +6,21 @@ sinhTai: London, Anh
 
 tieuSu:
   - loai: du-kien
-    chu: "Con một học giả người Ý sống lưu vong ở London. Ông vừa vẽ vừa làm thơ. Em gái ông là nhà thơ Christina Rossetti."
-    nguon: [wiki]
+    chu: "Con một học giả người Ý sống lưu vong ở London. Ông vừa vẽ vừa làm thơ. Em gái ông là nhà
+      thơ Christina Rossetti."
+    nguon:
+      - encyclopedia
+      - christina
   - loai: du-kien
-    chu: "Ông là một trong những người lập ra nhóm Tiền Raphael năm 1848, cùng Millais và Hunt."
-    nguon: [nhom]
+    chu: "Ông là một trong những người lập ra nhóm Tiền Raphael năm 1848, cùng Millais và Hunt. Nhóm
+      chỉ tồn tại khoảng năm năm."
+    nguon:
+      - encyclopedia
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Dante Gabriel Rossetti"
-    url: https://en.wikipedia.org/wiki/Dante_Gabriel_Rossetti
-  - id: nhom
-    ten: "Wikipedia: Pre-Raphaelite Brotherhood"
-    url: https://en.wikipedia.org/wiki/Pre-Raphaelite_Brotherhood
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Dante Gabriel Rossetti"
+    url: https://www.encyclopedia.com/people/literature-and-arts/english-literature-19th-cent-biographies/dante-gabriel-rossetti
+  - id: christina
+    ten: "Encyclopedia.com: Christina Georgina Rossetti"
+    url: https://www.encyclopedia.com/people/literature-and-arts/english-literature-19th-cent-biographies/christina-georgina-rossetti

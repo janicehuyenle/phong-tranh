@@ -3,13 +3,21 @@ namChu: hoạt động khoảng 1595–1650
 
 tieuSu:
   - loai: du-kien
-    chu: "Họa sĩ cung đình Mughal, người theo đạo Hindu. Anh em của ông, Payag, cũng là họa sĩ có tiếng."
-    nguon: [wiki]
+    chu: "Họa sĩ cung đình Mughal, làm việc cho hoàng đế Jahangir rồi tới con trai là Shah Jahan. Anh
+      em của ông, Payag, cũng là họa sĩ trong triều."
+    nguon:
+      - va
+      - met
   - loai: du-kien
-    chu: "Ông được nhớ tới vì vẽ người rất thật và đầy cảm thông."
-    nguon: [wiki]
+    chu: "Ông vẽ nhiều chân dung người trong triều. Theo Bảo tàng Met, các họa sĩ của Jahangir không
+      chỉ có kỹ thuật hoàn hảo, họ còn cho thấy được tính cách từng người."
+    nguon:
+      - met
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Balchand"
-    url: https://en.wikipedia.org/wiki/Balchand
+  - id: va
+    ten: "Bảo tàng Victoria và Albert, London: chân dung do Balchand vẽ, khoảng 1630"
+    url: https://collections.vam.ac.uk/item/O1263518/painting-balchand/
+  - id: met
+    ten: "Bảo tàng Met: Four Portraits, Folio from the Shah Jahan Album"
+    url: https://www.metmuseum.org/art/collection/search/451275

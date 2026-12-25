@@ -6,16 +6,22 @@ sinhTai: Vinh, Nghệ An
 
 tieuSu:
   - loai: du-kien
-    chu: "Họa sĩ và thầy giáo, có tài liệu ghi là Lê Huy Miến. Ông học vẽ ở Paris vào đầu thập niên 1890, rồi về nước dạy học gần như cả đời."
-    nguon: [wiki]
+    chu: "Họa sĩ và thầy giáo, có tài liệu ghi là Lê Huy Miến. Ông học ở xưởng vẽ của Gérôme tại Paris
+      từ năm 1890 tới 1894, rồi về nước, dạy học gần như cả đời."
+    nguon:
+      - dang
+      - tuoi-tre
   - loai: du-kien
-    chu: "Hai anh em Nguyễn Tất Đạt và Nguyễn Tất Thành, tức Chủ tịch Hồ Chí Minh sau này, từng học với ông ở Vinh. Sau này ông đứng đầu trường Quốc Tử Giám ở Huế. Năm 1929 ông bị mù và về hưu."
-    nguon: [hue]
+    chu: "Hai anh em Nguyễn Tất Đạt và Nguyễn Tất Thành, tức Chủ tịch Hồ Chí Minh sau này, từng học
+      với ông ở Trường Quốc học Huế. Sau này ông đứng đầu trường Quốc Tử Giám. Năm 1929 ông bị mù và
+      nghỉ hưu, không có nhà riêng. Học trò góp tiền mua cho thầy một căn nhà ngói."
+    nguon:
+      - tuoi-tre
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia tiếng Việt: Lê Văn Miến"
-    url: https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_Mi%E1%BA%BFn
-  - id: hue
-    ten: "Thương hiệu và Công luận: Họa sĩ Lê Văn Miến từng có tác phẩm chân dung tự họa"
-    url: https://thuonghieucongluan.com.vn/hoa-si-le-van-mien-tung-co-tac-pham-chan-dung-tu-hoa-a214234.html
+  - id: dang
+    ten: "Nguyễn Đình Đăng: Lê Văn Miến, Antonello da Messina của Việt Nam?, chuyên khảo dựa trên hồ sơ lưu trữ của trường Mỹ thuật Paris, 2014"
+    url: https://nguyendinhdang.wordpress.com/2014/11/16/le-van-mien-antonello-da-messina-cua-viet-nam/
+  - id: tuoi-tre
+    ten: "Báo Tuổi Trẻ: Lê Văn Miến, người thầy truyền lửa, họa sĩ đầu tiên của Việt Nam, 2026"
+    url: https://tuoitre.vn/le-van-mien-nguoi-thay-truyen-lua-hoa-si-dau-tien-cua-viet-nam-20260427221531166.htm

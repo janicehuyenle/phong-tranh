@@ -61,26 +61,28 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Inayat Khan là một trong những người hầu cận thân thiết của Jahangir, hoàng đế Mughal ở Ấn Độ. Ông
-      nghiện thuốc phiện và rượu, sức khỏe suy dần rồi đổ bệnh nặng.
+    chu: "Inayat Khan là một trong những người hầu cận thân thiết của Jahangir, hoàng đế Mughal ở Ấn
+      Độ. Ông nghiện thuốc phiện và rượu, sức khỏe suy dần rồi đổ bệnh nặng."
     nguon:
-      - wiki
+      - hoi-ky
+      - met
   - loai: du-kien
-    chu: Tháng 10 năm 1618, ông xin về nhà ở Agra. Vua muốn gặp ông trước khi đi, nên người ta khiêng ông tới
-      bằng kiệu. Vua sững sờ khi thấy ông gầy như vậy, và sai họa sĩ trong triều vẽ lại.
+    chu: "Năm 1618, ông xin về thành phố Agra. Vua bảo ông tới gặp trước khi đi, nên người ta khiêng
+      ông tới bằng kiệu. Vua sững sờ: chỉ còn da bọc xương. Ông viết rằng chưa họa sĩ nào vẽ được một
+      người gầy đến thế, rồi sai họa sĩ của mình vẽ lại."
     nguon:
-      - wiki
-      - oak
+      - hoi-ky
+      - palyu
   - loai: du-kien
-    chu: Vua khuyên ông cầu nguyện, tặng ông một nghìn rupee đi đường. Hôm sau ông mất. Vua tự tay ghi lại chuyện
-      này trong hồi ký.
+    chu: "Vua khuyên ông đừng quên cầu nguyện, đừng lo cho người ở lại, và tặng ông hai nghìn rupee đi
+      đường. Hôm sau ông mất. Chuyện này do chính nhà vua kể trong hồi ký."
     nguon:
-      - wiki
+      - hoi-ky
   - loai: du-kien
-    chu: Bức vẽ nháp vẫn còn, nay ở Bảo tàng Mỹ thuật Boston. Trên bức tranh màu có dòng chữ ghi đây là tác phẩm
-      của Balchand.
+    chu: "Có hai bức cùng vẽ cảnh này. Bức vẽ nháp bằng mực nay ở Bảo tàng Mỹ thuật Boston. Bức tranh
+      màu bạn đang xem là của Balchand."
     nguon:
-      - wiki
+      - palyu
 
 yNghia:
   - loai: dien-giai
@@ -113,15 +115,12 @@ cauHoiNhanh:
   giaiThich: Jahangir kể lại trong hồi ký. Ông vua này tò mò với mọi thứ, từ con vật lạ tới một con người đang lìa đời.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Death of Inayat Khan"
-    url: https://en.wikipedia.org/wiki/The_Death_of_Inayat_Khan
-  - id: balchand
-    ten: "Wikipedia: Balchand"
-    url: https://en.wikipedia.org/wiki/Balchand
-  - id: oak
-    ten: "Oak Lores: The Death of Inayat Khan"
-    url: https://oaklores.com/artwork/painting/the-death-of-inayat-khan-the-dying-inayat-khan/interpretation/2763
+  - id: hoi-ky
+    ten: "Hồi ký của Jahangir, bản tiếng Anh của Rogers và Beveridge, tập 2 (Project Gutenberg)"
+    url: https://www.gutenberg.org/cache/epub/53716/pg53716-images.html
+  - id: met
+    ten: "Bảo tàng Met: Four Portraits, Folio from the Shah Jahan Album"
+    url: https://www.metmuseum.org/art/collection/search/451275
   - id: palyu
     ten: "Journal of the Lucas Graduate Conference, Đại học Leiden: Cheryl Ann Palyu, Dying Inayat Khan, 2015"
     url: https://hdl.handle.net/1887/31524

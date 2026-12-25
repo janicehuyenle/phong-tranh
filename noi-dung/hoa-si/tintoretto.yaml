@@ -6,13 +6,26 @@ sinhTai: Venice, Ý
 
 tieuSu:
   - loai: du-kien
-    chu: "Tên thật là Jacopo Robusti, con một người thợ nhuộm. Ông sống gần như cả đời ở Venice và nổi tiếng vì vẽ rất nhanh, nét rất bạo."
-    nguon: [wiki]
-  - loai: du-kien
-    chu: "Ông từng ghi lên tường phòng mình câu này: nét vẽ của Michelangelo, màu của Titian. Con gái Marietta hồi nhỏ hay mặc đồ con trai theo cha đi làm, lớn lên cũng là họa sĩ có tiếng."
-    nguon: [wiki]
+    chu: "Tên thật là Jacopo Robusti, con một người thợ nhuộm. Ông sống gần như cả đời ở Venice. Để
+      dựng cảnh, ông nặn người nhỏ bằng sáp, bày lên một sân khấu tí hon rồi rọi đèn vào xem sáng tối."
+    nguon:
+      - ng
+      - wga-tieu-su
+  - loai: giai-thoai
+    chu: "Theo người viết tiểu sử Ridolfi, ông ghi lên tường xưởng câu này: nét vẽ của Michelangelo,
+      màu của Titian. Ridolfi cũng kể con gái ông, Marietta, hồi nhỏ mặc đồ con trai để theo cha đi làm.
+      Lớn lên cô là họa sĩ chân dung có tiếng."
+    nguon:
+      - wga-tieu-su
+      - ebsco
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Tintoretto"
-    url: https://en.wikipedia.org/wiki/Tintoretto
+  - id: ng
+    ten: "National Gallery, London: Jacopo Tintoretto"
+    url: https://www.nationalgallery.org.uk/artists/jacopo-tintoretto
+  - id: wga-tieu-su
+    ten: "Web Gallery of Art: Tintoretto, tiểu sử"
+    url: https://www.wga.hu/bio_m/t/tintoret/biograph.html
+  - id: ebsco
+    ten: "EBSCO Research Starters: Marietta Robusti Tintoretto"
+    url: https://www.ebsco.com/research-starters/biography/marietta-robusti-tintoretto

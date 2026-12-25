@@ -7,12 +7,27 @@ sinhTai: Basel, Thụy Sĩ
 tieuSu:
   - loai: du-kien
     chu: "Con một nhà buôn lụa. Ông sống nhiều năm ở Ý và mê thần thoại, biển, tàn tích cổ."
-    nguon: [wiki]
+    nguon:
+      - art-story
+      - encyclopedia
   - loai: du-kien
-    chu: "Lúc sống ông rất nổi tiếng, mất rồi thì bị chê là lỗi thời. Các họa sĩ như de Chirico và Dalí lại rất phục ông."
-    nguon: [wiki]
+    chu: "Lúc sống ông rất nổi tiếng, nhất là ở Đức. Về sau ông bị chê nhiều rồi gần như bị quên.
+      Nhưng tranh ông gợi ý cho những họa sĩ như de Chirico và Dalí."
+    nguon:
+      - ghdi-1890
+      - spectator
+      - art-story
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Arnold Böcklin"
-    url: https://en.wikipedia.org/wiki/Arnold_B%C3%B6cklin
+  - id: art-story
+    ten: "The Art Story: Arnold Böcklin"
+    url: https://theartstory.org/amp/artist/bocklin-arnold/
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Arnold Böcklin"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/arnold-bocklin
+  - id: spectator
+    ten: "The Spectator: William Newton, Böcklin brings out the dead, 2024"
+    url: https://spectator.com/article/bocklin-brings-out-the-dead/
+  - id: ghdi-1890
+    ten: "Viện Lịch sử Đức (GHDI): The Isle of the Dead, phần nước Đức 1890–1918"
+    url: https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/arnold-boecklin-the-isle-of-the-dead-1883

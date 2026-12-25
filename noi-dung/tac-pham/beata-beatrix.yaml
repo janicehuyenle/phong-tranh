@@ -44,7 +44,7 @@ chiTiet:
     x: 76
     y: 68
     phong: 2.6
-    loi: Chim bồ câu, sứ giả của tình yêu, có vòng sáng mảnh trên đầu. Nó mang tới một bông anh túc trắng, loài hoa
+    loi: Chim bồ câu vốn là biểu tượng của tình yêu, ở đây lại là sứ giả của cái chết. Nó mang tới một bông anh túc trắng, loài hoa
       của giấc ngủ và cái chết.
   - id: dong-ho
     ten: Đồng hồ mặt trời
@@ -67,26 +67,32 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Dante Alighieri là nhà thơ Ý sống hơn bảy trăm năm trước. Ông yêu Beatrice từ xa, và viết cả một cuốn sách
-      về cô, Cuộc đời mới. Beatrice mất khi còn rất trẻ.
+    chu: "Dante Alighieri là nhà thơ Ý sống hơn bảy trăm năm trước. Ông yêu Beatrice từ xa, và viết cả
+      một cuốn sách về cô, Cuộc đời mới. Beatrice mất năm 24 tuổi."
     nguon:
       - dailyart
-      - wiki
   - loai: du-kien
-    chu: Họa sĩ mang đúng tên nhà thơ ấy, Dante Gabriel Rossetti. Từ trẻ ông đã dịch Cuộc đời mới sang tiếng Anh.
+    chu: "Họa sĩ mang đúng tên nhà thơ ấy, Dante Gabriel Rossetti. Từ năm 17 tuổi ông đã bắt đầu dịch
+      Cuộc đời mới sang tiếng Anh."
     nguon:
-      - wiki
+      - encyclopedia
   - loai: du-kien
-    chu: Người mẫu là vợ ông, Elizabeth Siddal. Bạn đã gặp cô rồi, cô từng nằm trong bồn tắm cho Millais vẽ Ophelia.
-      Năm 1862 cô mất vì dùng quá liều laudanum, một thứ thuốc có thuốc phiện. Rossetti vẽ bức này sau khi cô mất,
-      dựa vào nhiều bản vẽ cũ.
+    chu: "Người mẫu là vợ ông, Elizabeth Siddal. Bạn đã gặp cô rồi, cô từng nằm trong bồn tắm cho
+      Millais vẽ Ophelia. Năm 1862 cô mất vì dùng quá liều laudanum, một thứ thuốc có thuốc phiện."
     nguon:
-      - wiki
-      - rossetti
+      - encyclopedia
+      - wmg
+      - jstor
   - loai: du-kien
-    chu: Ông chôn theo vợ tập thơ chép tay của mình. Bảy năm sau, ông cho mở mộ lấy thơ về in.
+    chu: "Người ta thường nói Rossetti vẽ bức này sau khi vợ mất. Nhà nghiên cứu Virginia Surtees cho
+      rằng ông đã bắt đầu từ trước. Trong một lá thư cuối năm 1863, ông kể vừa tìm lại được bức vẽ dở
+      đầu vợ mình trong vai Beatrice, bỏ đó từ nhiều năm."
     nguon:
-      - rossetti
+      - wmg
+  - loai: du-kien
+    chu: "Ông chôn theo vợ tập thơ chép tay của mình. Bảy năm sau, ông cho mở mộ lấy thơ về in."
+    nguon:
+      - encyclopedia
 
 yNghia:
   - loai: dien-giai
@@ -104,7 +110,6 @@ yNghia:
   - loai: dien-giai
     chu: Bông anh túc có lẽ nhắc tới laudanum, vì thuốc phiện làm từ cây anh túc.
     nguon:
-      - wiki
       - dailyart
 
 kyThuatTrongTranh:
@@ -127,18 +132,18 @@ cauHoiNhanh:
   giaiThich: Cũng chính Elizabeth Siddal làm mẫu cho Ophelia của Millais.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Beata Beatrix"
-    url: https://en.wikipedia.org/wiki/Beata_Beatrix
   - id: victorian
     ten: "The Victorian Web: Beata Beatrix"
     url: https://victorianweb.org/painting/dgr/paintings/edwards4.html
   - id: dailyart
     ten: "DailyArt Magazine: Symbolism in Beata Beatrix"
     url: https://www.dailyartmagazine.com/symbolism-in-beata-beatrix/
-  - id: rossetti
-    ten: "Wikipedia: Dante Gabriel Rossetti"
-    url: https://en.wikipedia.org/wiki/Dante_Gabriel_Rossetti
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Dante Gabriel Rossetti"
+    url: https://www.encyclopedia.com/people/literature-and-arts/english-literature-19th-cent-biographies/dante-gabriel-rossetti
   - id: wmg
     ten: "William Morris Gallery, London: Study of Elizabeth Siddal for 'Beata Beatrix'"
     url: https://wmgallery.org.uk/?p=11408
+  - id: jstor
+    ten: "JSTOR Daily: Emily Zarevich, Elizabeth Siddal, the Real-Life Ophelia, 2023"
+    url: https://daily.jstor.org/elizabeth-siddal-the-real-life-ophelia

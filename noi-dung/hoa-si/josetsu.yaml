@@ -3,16 +3,28 @@ namChu: hoạt động đầu thế kỷ 15
 
 tieuSu:
   - loai: du-kien
-    chu: "Một nhà sư họa sĩ ở Kyoto, thuộc lớp người Nhật đầu tiên vẽ tranh mực theo lối Trung Quốc. Có nguồn ghi ông sinh ở Trung Quốc rồi sang Nhật."
-    nguon: [wiki, bat-ca]
+    chu: "Một nhà sư họa sĩ ở chùa Shōkoku-ji, Kyoto. Ông học lối vẽ mực của Trung Quốc thời Nam Tống,
+      và là một trong những người mở đường cho tranh mực ở Nhật."
+    nguon:
+      - irohani
+      - kotobank
   - loai: du-kien
-    chu: "Có lẽ ông là thầy của Shūbun, một họa sĩ tranh mực nổi tiếng khác. Ngoài ra người ta biết rất ít về đời ông."
-    nguon: [wiki]
+    chu: "Không ai biết ông sinh và mất năm nào. Học trò của ông là Shūbun, một họa sĩ tranh mực nổi
+      tiếng khác. Sesshū, bậc thầy đời sau, cũng coi ông là người đi trước của mình."
+    nguon:
+      - quoc-bao
+      - columbia
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Josetsu"
-    url: https://en.wikipedia.org/wiki/Josetsu
-  - id: bat-ca
-    ten: "Wikipedia: Catching a catfish with a gourd"
-    url: https://en.wikipedia.org/wiki/Catching_a_catfish_with_a_gourd
+  - id: kotobank
+    ten: "Kotobank (từ điển bách khoa Nhật): 瓢鮎図"
+    url: https://kotobank.jp/word/%E7%93%A2%E9%AE%8E%E5%9B%B3-121384
+  - id: irohani
+    ten: "Irohani Art (tiếng Nhật): bài về 瓢鮎図 của Josetsu"
+    url: https://irohani.art/study/47010/
+  - id: quoc-bao
+    ten: "Wander Kokuho (trang về quốc bảo Nhật Bản): 瓢鮎図"
+    url: https://wanderkokuho.com/201-00019/
+  - id: columbia
+    ten: "Encyclopedia.com (The Columbia Encyclopedia): Josetsu"
+    url: https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/josetsu

@@ -61,22 +61,22 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Lúc ấy tháp Eiffel là công trình cao nhất thế giới, biểu tượng của thời hiện đại. Từ năm 1909, Robert Delaunay vẽ đi vẽ lại
-      ngọn tháp này.
+    chu: "Tháp Eiffel dựng cho triển lãm thế giới năm 1889 ở Paris. Delaunay vẽ nó lần đầu năm 1909,
+      để mừng ngày đính hôn với họa sĩ Sonia Terk. Sau đó ông vẽ đi vẽ lại, ít nhất ba mươi tác phẩm."
     nguon:
-      - wiki
-      - delaunay
+      - bilbao
   - loai: du-kien
-    chu: Khi ông trưng bức này năm 1912, có người chê là chưa xong. Ông sửa lại rất nhiều. So ảnh chụp cũ với bản ông trưng lần nữa năm
-      1923, người ta thấy cả bố cục cũng đổi.
+    chu: "Năm 1912, bức này được đem trưng và in trong sách khi còn dở. Delaunay có thói quen bỏ dở
+      tranh, lâu sau mới quay lại. Vì vậy các nhà nghiên cứu vẫn bàn xem ông vẽ xong nó lúc nào. Tranh
+      thường được ghi hai mốc: 1911 và 1923."
     nguon:
-      - wiki
+      - guggenheim
   - loai: du-kien
-    chu: Vợ ông, Sonia Delaunay, cũng là họa sĩ. Hai người cùng bạn bè mở ra một nhánh riêng của Lập thể, nhiều màu và gần trừu tượng hơn.
-      Nhà thơ Apollinaire đặt tên cho nó là Orphism.
+    chu: "Nhà thơ Apollinaire đặt cho lối vẽ nhiều màu và gần trừu tượng của Delaunay một cái tên
+      riêng: Orphism, theo tên Orpheus, chàng nhạc sĩ có phép lạ trong thần thoại Hy Lạp."
     nguon:
-      - delaunay
-      - loat-tranh
+      - encyclopedia
+      - guggenheim
 
 yNghia:
   - loai: dien-giai
@@ -110,26 +110,20 @@ kyThuatGanDung:
 
 cauHoiNhanh:
   hoi: Vì sao tranh ghi năm 1911 mà còn sửa về sau?
-  dung: Vì bị chê là chưa xong, ông sửa lại nhiều
+  dung: Vì ông trưng tranh khi chưa xong, về sau mới vẽ tiếp
   sai:
     - Vì tháp Eiffel được sơn lại màu khác
     - Vì tranh bị cháy trong chiến tranh
     - Vì vợ ông vẽ tiếp sau khi ông mất
-  giaiThich: Tranh được trưng năm 1912, và lần nữa năm 1923 với bố cục đã khác. Ông mất năm 1941.
+  giaiThich: Năm 1912 tranh được đem trưng khi còn dở. Delaunay hay bỏ dở tranh rồi lâu sau mới quay lại.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Champs de Mars: The Red Tower"
-    url: https://en.wikipedia.org/wiki/Champs_de_Mars:_The_Red_Tower
-  - id: delaunay
-    ten: "Wikipedia: Robert Delaunay"
-    url: https://en.wikipedia.org/wiki/Robert_Delaunay
-  - id: loat-tranh
-    ten: "Wikipedia: Eiffel Tower (Delaunay series)"
-    url: https://en.wikipedia.org/wiki/Eiffel_Tower_(Delaunay_series)
   - id: bilbao
     ten: "Bảo tàng Guggenheim Bilbao: Eiffel Tower, hướng dẫn cho giáo viên"
     url: https://www.guggenheim-bilbao.eus/en/learn/schools/teachers-guides/eiffel-tower
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Robert Delaunay"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/robert-delaunay
   - id: guggenheim
     ten: "Bảo tàng Guggenheim: sách Visions of Paris, Robert Delaunay's Series, 1997 (Internet Archive)"
     url: https://archive.org/details/parisro00dela

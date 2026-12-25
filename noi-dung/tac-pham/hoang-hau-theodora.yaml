@@ -40,7 +40,7 @@ chiTiet:
     y: 27
     phong: 5
     loi: Mắt to, nhìn thẳng. Vương miện nặng ngọc trai, thả từng chuỗi dài xuống ngực. Vòng vàng sau
-      đầu cho biết quyền lực của bà là do Chúa ban.
+      đầu làm bà trông như một vị thánh.
   - id: chen-vang
     ten: Chiếc chén vàng
     x: 37
@@ -74,21 +74,22 @@ cauChuyen:
     nguon:
       - theodora
   - loai: du-kien
-    chu: Justinian lên ngôi năm 527 và bà thành hoàng hậu. Ông gọi bà là người cùng bàn bạc việc nước.
+    chu: Justinian lên ngôi năm 527 và bà thành hoàng hậu. Bà cùng ông lo mọi việc hệ
+      trọng. Tên hai người được ghi cạnh nhau trên tường nhà thờ và cổng thành.
     nguon:
       - theodora
   - loai: giai-thoai
-    chu: Năm 532, dân nổi loạn đốt phá kinh thành. Vua định bỏ chạy. Procopius kể rằng Theodora đứng lên
-      nói bà thà chết khi còn mặc áo tím hoàng gia. Vua ở lại, và giữ được ngai. Nhiều nhà sử học cho
-      rằng bài nói đã được Procopius thêm thắt.
+    chu: Năm 532, dân nổi loạn đốt phá kinh thành. Vua định bỏ chạy, thuyền đã đợi sẵn. Sử sách xưa kể
+      rằng Theodora đứng lên nói bà không muốn sống tới ngày phải cởi áo tím hoàng gia. Vua ở lại, và
+      giữ được ngai.
     nguon:
       - theodora
   - loai: du-kien
     chu: Bức khảm nằm trong một nhà thờ ở Ravenna, nước Ý. Đối diện bà, trên bức tường bên kia, là chồng
       bà cùng đoàn tùy tùng. Cả hai chưa từng tới Ravenna.
     nguon:
-      - san-vitale
       - ravenna
+      - fit
   - loai: du-kien
     chu: Hơn một nghìn ba trăm năm sau, Gustav Klimt tới đây hai lần trong năm 1903 và mê những mảng vàng
       này. Sau đó ông bước vào thời kỳ vàng của mình, có bức Nụ hôn.
@@ -126,15 +127,12 @@ cauHoiNhanh:
   giaiThich: Diễn viên thời đó bị coi rẻ tới mức phải có luật mới thì Justinian mới cưới được bà.
 
 nguon:
-  - id: san-vitale
-    ten: "Wikipedia: Basilica of San Vitale"
-    url: https://en.wikipedia.org/wiki/Basilica_of_San_Vitale
   - id: ravenna
     ten: "Ravenna Mosaici: Basilica of San Vitale"
     url: https://www.ravennamosaici.it/en/basilica-of-san-vitale/
   - id: theodora
-    ten: "Wikipedia: Theodora (wife of Justinian I)"
-    url: https://en.wikipedia.org/wiki/Theodora_(wife_of_Justinian_I)
+    ten: "Encyclopedia.com: Theodora"
+    url: https://www.encyclopedia.com/people/history/ancient-history-late-roman-and-byzantine-biographies/theodora
   - id: fit
     ten: "Fashion History Timeline, trường FIT, New York: 545–549, San Vitale"
     url: https://fashionhistory.fitnyc.edu/545-549-san-vitale/

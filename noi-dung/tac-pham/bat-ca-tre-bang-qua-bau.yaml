@@ -70,22 +70,28 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Câu đố là của Ashikaga Yoshimochi, vị tướng quân đang cầm quyền ở Nhật. Ông sai Josetsu, một nhà
-      sư họa sĩ, vẽ nó ra.
+    chu: "Câu đố là của Ashikaga Yoshimochi, vị tướng quân đang cầm quyền ở Nhật. Ông sai Josetsu, một
+      nhà sư họa sĩ, vẽ nó ra."
     nguon:
       - kyoto
-      - wiki-ja
+      - kotobank
   - loai: du-kien
-    chu: Rồi ông bảo các thiền sư giỏi nhất Kyoto trả lời. 31 vị làm 31 bài thơ, viết kín phần trên của
-      cuộn tranh. Ảnh trong app chỉ có phần hình ở dưới.
+    chu: "Rồi ông bảo các thiền sư giỏi nhất Kyoto trả lời. 31 vị làm 31 bài thơ, viết kín phần trên
+      của cuộn tranh. Ảnh trong app chỉ có phần hình ở dưới."
     nguon:
       - kyoto
-      - wiki
+      - kotobank
   - loai: du-kien
-    chu: "Ban đầu đây là một tấm bình phong nhỏ đặt cạnh chỗ ngồi của tướng quân: một mặt là tranh, mặt kia
-      là thơ. Về sau người ta mới ghép lại thành tranh treo."
+    chu: "Các câu trả lời rất tếu. Một vị khuyên bôi thêm dầu lên quả bầu cho trơn hẳn. Vị khác bảo
+      bắt được thì đem nấu canh."
     nguon:
-      - wiki-ja
+      - irohani
+  - loai: du-kien
+    chu: "Ban đầu đây là một tấm bình phong nhỏ đặt cạnh chỗ ngồi của tướng quân: một mặt là tranh,
+      mặt kia là thơ. Về sau người ta mới ghép lại thành tranh treo."
+    nguon:
+      - kotobank
+      - irohani
 
 yNghia:
   - loai: dien-giai
@@ -115,18 +121,18 @@ cauHoiNhanh:
     - Chân dung tướng quân Yoshimochi
     - Bản đồ chùa Taizō-in
     - Công thức nấu cá trê
-  giaiThich: Mỗi thiền sư viết một bài, bài sau nối ý bài trước. Hiếm có bức tranh nào mang nhiều thơ đến vậy.
+  giaiThich: Mỗi thiền sư viết một bài. Hiếm có bức tranh nào mang nhiều thơ đến vậy.
 
 nguon:
   - id: kyoto
     ten: "Bảo tàng Quốc gia Kyoto: Catching a Catfish with a Gourd"
     url: https://www.kyohaku.go.jp/eng/learn/home/dictio/kaiga/fushigi/
-  - id: wiki
-    ten: "Wikipedia: Catching a catfish with a gourd"
-    url: https://en.wikipedia.org/wiki/Catching_a_catfish_with_a_gourd
-  - id: wiki-ja
-    ten: "Wikipedia tiếng Nhật: 瓢鮎図"
-    url: https://ja.wikipedia.org/wiki/%E7%93%A2%E9%AE%8E%E5%9B%B3
+  - id: kotobank
+    ten: "Kotobank (từ điển bách khoa Nhật): 瓢鮎図"
+    url: https://kotobank.jp/word/%E7%93%A2%E9%AE%8E%E5%9B%B3-121384
+  - id: irohani
+    ten: "Irohani Art (tiếng Nhật): bài về 瓢鮎図 của Josetsu"
+    url: https://irohani.art/study/47010/
   - id: lippit
     ten: "Viện Nghiên cứu Getty: Yukio Lippit, Japanese Zen Buddhism and the Impossible Painting (giới thiệu buổi nói chuyện, 2014)"
     url: https://www.getty.edu/research/exhibitions_events/events/lippit_zen.html

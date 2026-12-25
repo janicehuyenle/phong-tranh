@@ -6,6 +6,9 @@ nam:
   hienThi: khoảng 1898–1905
   tu: 1898
   den: 1905
+kichThuoc:
+  cao: 68
+  rong: 97
 chatLieu: Sơn dầu
 noiTrungBay: Bảo tàng Mỹ thuật Việt Nam, Hà Nội
 
@@ -57,34 +60,41 @@ chiTiet:
     y: 48
     phong: 4.5
     timDuoc: false
-    loi: Từng nếp khăn có chỗ sáng, chỗ tối, nên trông tròn và thật. Đây là lối vẽ ông học ở Paris.
+    loi: Từng nếp khăn có chỗ sáng, chỗ tối, nên trông tròn và thật. Đây là lối vẽ học từ châu Âu.
 
 cauChuyen:
   - loai: du-kien
-    chu: Lê Văn Miến sinh năm 1874 ở Vinh. Triều đình Huế cho ông sang Paris học từ năm 1889. Ở đó, ông được vào học tại xưởng
-      của Jean-Léon Gérôme, một họa sĩ Pháp rất nổi tiếng.
+    chu: "Lê Văn Miến sinh năm 1874 ở Vinh. Năm 1889 ông sang Paris học trường Thuộc địa. Năm sau, ông
+      được nhận vào xưởng vẽ của Jean-Léon Gérôme, một họa sĩ Pháp rất nổi tiếng."
     nguon:
-      - wiki
+      - dang
   - loai: du-kien
-    chu: Thầy và trường muốn cho ông dự một giải thưởng lớn, Giải La Mã. Ông không được thi vì không có quốc tịch Pháp.
+    chu: "Gérôme khen ông là một trong những học trò giỏi nhất. Năm 1894, thầy và trường xin cho ông
+      dự một cuộc thi lớn, Giải La Mã. Ông không được thi tiếp vì không có quốc tịch Pháp."
     nguon:
-      - wiki
+      - dang
   - loai: du-kien
-    chu: Về nước, ông làm ở nhà in rồi đi dạy học. Sau này ông đứng đầu trường Quốc Tử Giám ở Huế, ngôi trường cao nhất của triều
-      đình.
+    chu: "Về nước, ông làm ở nhà in rồi đi dạy học. Sau này ông đứng đầu trường Quốc Tử Giám ở Huế,
+      ngôi trường cao nhất của triều đình."
     nguon:
-      - wiki
+      - tuoi-tre
       - hue
   - loai: du-kien
-    chu: Tranh của ông còn lại rất ít. Bức này đã hư hỏng nặng, và có người cho rằng ông chưa vẽ xong. Năm vẽ cũng chưa chắc,
-      có bài viết ghi 1898.
+    chu: "Năm 2014, một triển lãm ở Hà Nội bày ảnh chụp cuối thế kỷ 19. Trong đó có một lớp học giống
+      hệt bức tranh này. Trên vải còn dấu kim châm để đồ hình theo ảnh. Tranh mới vẽ tới lớp lót nâu thì
+      bỏ dở, nay hư hỏng nặng."
     nguon:
-      - wiki
-      - tap-chi
+      - dang
+  - loai: dien-giai
+    chu: "Có chắc đây là tranh của Lê Văn Miến không? Họa sĩ, nhà nghiên cứu Nguyễn Đình Đăng thấy
+      cách vẽ khác hẳn hai bức chân dung chắc chắn của ông. Theo ông Đăng, khả năng chỉ khoảng một nửa,
+      và nên ghi là \"được cho là của Lê Văn Miến\". Nhiều sách báo vẫn ghi thẳng tên Lê Văn Miến."
+    nguon:
+      - dang
 
 yNghia:
   - loai: dien-giai
-    chu: Bình văn là đọc và bàn luận văn chương. Ông dùng sơn dầu, chất liệu của phương Tây, để vẽ một việc rất Việt Nam.
+    chu: Bình văn là đọc và bàn luận văn chương. Người vẽ dùng sơn dầu, chất liệu của phương Tây, để vẽ một việc rất Việt Nam.
     nguon:
       - tap-chi
   - loai: dien-giai
@@ -92,7 +102,7 @@ yNghia:
       họa sĩ sơn dầu đầu tiên của nước ta.
     nguon:
       - tap-chi
-      - hue
+      - tuoi-tre
 
 kyThuatTrongTranh:
   chiaroscuro: Nền nâu tối, ánh sáng chỉ rơi lên mặt, khăn và giấy. Nhờ sáng tối mà người có khối, khác hẳn tranh khắc gỗ dân gian
@@ -113,9 +123,12 @@ cauHoiNhanh:
   giaiThich: Trường Mỹ thuật Đông Dương mãi tới 1925 mới mở. Ông đã học ở xưởng của Gérôme tại Paris từ thập niên 1890.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia tiếng Việt: Lê Văn Miến"
-    url: https://vi.wikipedia.org/wiki/L%C3%AA_V%C4%83n_Mi%E1%BA%BFn
+  - id: dang
+    ten: "Nguyễn Đình Đăng: Lê Văn Miến, Antonello da Messina của Việt Nam?, chuyên khảo dựa trên hồ sơ lưu trữ của trường Mỹ thuật Paris, 2014"
+    url: https://nguyendinhdang.wordpress.com/2014/11/16/le-van-mien-antonello-da-messina-cua-viet-nam/
+  - id: tuoi-tre
+    ten: "Báo Tuổi Trẻ: Lê Văn Miến, người thầy truyền lửa, họa sĩ đầu tiên của Việt Nam, 2026"
+    url: https://tuoitre.vn/le-van-mien-nguoi-thay-truyen-lua-hoa-si-dau-tien-cua-viet-nam-20260427221531166.htm
   - id: tap-chi
     ten: "Tạp chí Giáo dục Nghệ thuật: Bản sắc Việt trong tranh sơn dầu của họa sĩ Việt Nam"
     url: https://vjol.info.vn/tcgiaoducnghethuat/article/download/79924/68014

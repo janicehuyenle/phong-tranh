@@ -6,13 +6,18 @@ sinhTai: Paris, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: "Thi trượt, ông nói với gia đình là muốn làm họa sĩ, và được cho đi học vẽ trang trí. Ban đầu ông vẽ bằng những ô màu lớn như gạch khảm."
-    nguon: [wiki]
+    chu: "Ông không ham học ở trường, nên đi học việc với một người làm phông màn sân khấu. Ông không
+      theo trường mỹ thuật nào."
+    nguon:
+      - encyclopedia
   - loai: du-kien
-    chu: "Ông cưới họa sĩ Sonia Terk năm 1910. Với ông, màu sắc tự nó đã đủ sức nói, không cần đồ vật. Franz Marc và nhiều họa sĩ khác chịu ảnh hưởng của ông."
-    nguon: [wiki]
+    chu: "Ông cưới họa sĩ Sonia Terk năm 1910, và hai người cùng theo đuổi những ý tưởng về màu. Với
+      ông, màu sắc tự nó đã đủ sức nói, không cần đồ vật. Năm 1911 ông trưng tranh cùng nhóm Kỵ sĩ Xanh
+      ở Đức."
+    nguon:
+      - encyclopedia
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Robert Delaunay"
-    url: https://en.wikipedia.org/wiki/Robert_Delaunay
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Robert Delaunay"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/robert-delaunay

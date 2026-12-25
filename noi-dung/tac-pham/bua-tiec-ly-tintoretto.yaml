@@ -73,22 +73,27 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Tintoretto vẽ Bữa tiệc ly nhiều lần trong đời. Những bức đầu ông đặt bàn nằm ngang như mọi người. Tới
-      bức này, vào những năm cuối đời, ông xoay cả căn phòng.
+    chu: "Tintoretto vẽ Bữa tiệc ly nhiều lần trong đời. Bức này thuộc những năm cuối. Nó treo trên
+      bức tường bên phải, gần bàn thờ. Vì vậy ông đặt bàn chéo: từ trong nhà thờ nhìn lên, bàn ăn như
+      nối dài ra từ bàn thờ thật."
     nguon:
-      - wiki
+      - wga
   - loai: du-kien
-    chu: Tên thật của ông là Jacopo Robusti. Cha ông làm thợ nhuộm, nên người ta gọi ông là Tintoretto, "cậu bé
-      thợ nhuộm". Ông vẽ nhanh và hăng tới mức có thêm biệt danh "Người cuồng nhiệt".
+    chu: "Tên thật của ông là Jacopo Robusti. Cha ông làm thợ nhuộm, tiếng Ý là tintore, nên người ta
+      gọi ông là Tintoretto. Ông giành việc rất dữ, sẵn sàng lấy giá rẻ hơn, nên nhiều họa sĩ khác không
+      ưa."
     nguon:
-      - tintoretto
+      - ng
+      - wga-tieu-su
   - loai: du-kien
-    chu: Tranh rộng hơn năm mét rưỡi, treo cạnh bàn thờ một nhà thờ trên đảo ở Venice. Tường đối diện là cảnh
-      dân Israel nhận bánh từ trời giữa sa mạc. Con trai Domenico có phụ ông làm hai bức này. Tintoretto mất
-      tháng 5 năm 1594.
+    chu: "Nhà thờ này nằm trên một hòn đảo ở Venice. Cùng chỗ với Bữa tiệc ly còn có bức vẽ dân Israel
+      giữa sa mạc, lúc được bánh từ trời. Chuyện ấy được coi
+      là điềm báo trước của thánh lễ. Tintoretto mất năm
+      1594."
     nguon:
-      - lich-su
-      - tintoretto
+      - wga
+      - hors-cadre
+      - ng
 
 yNghia:
   - loai: dien-giai
@@ -97,7 +102,7 @@ yNghia:
       điều đó: Chúa có mặt trong bánh và rượu, dù mắt ta không thấy."
     nguon:
       - paul
-      - lich-su
+      - wga
   - loai: dien-giai
     chu: "Evelyn March Phillipps, tác giả một cuốn sách về Tintoretto, thấy căn phòng giống một dinh thự
       sa sút đã thành quán trọ. Người hầu vẫn mải bưng dọn, không ai biết điều thiêng liêng đang diễn ra
@@ -108,7 +113,7 @@ yNghia:
     chu: "Bố cục lệch, chiều sâu gắt là kiểu của phái Kiểu cách. Còn thứ ánh sáng huyền bí thì theo
       Benjamin Paul, Tintoretto đã mở lối cho Baroque."
     nguon:
-      - wiki
+      - ng
       - paul
 
 kyThuatTrongTranh:
@@ -133,15 +138,18 @@ cauHoiNhanh:
     thờ.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Last Supper (Tintoretto)"
-    url: https://en.wikipedia.org/wiki/Last_Supper_(Tintoretto)
-  - id: lich-su
-    ten: "The History of Art: Tintoretto's Last Supper at San Giorgio Maggiore"
-    url: https://www.thehistoryofart.org/tintoretto/last-supper/
-  - id: tintoretto
-    ten: "Wikipedia: Tintoretto"
-    url: https://en.wikipedia.org/wiki/Tintoretto
+  - id: wga
+    ten: "Web Gallery of Art: The Last Supper, San Giorgio Maggiore"
+    url: https://www.wga.hu/html_m/t/tintoret/5_1580s/3lastsup.html
+  - id: wga-tieu-su
+    ten: "Web Gallery of Art: Tintoretto, tiểu sử"
+    url: https://www.wga.hu/bio_m/t/tintoret/biograph.html
+  - id: ng
+    ten: "National Gallery, London: Jacopo Tintoretto"
+    url: https://www.nationalgallery.org.uk/artists/jacopo-tintoretto
+  - id: hors-cadre
+    ten: "Hors Cadre, Paris: The Last Supper (Tintoretto)"
+    url: https://horscadre.paris/en/the-last-supper-tintoretto/
   - id: paul
     ten: "Artforum: Benjamin Paul, bài về Tintoretto ở Venice Biennale 2011"
     url: https://www.artforum.com/features/benjamin-paul-198230/

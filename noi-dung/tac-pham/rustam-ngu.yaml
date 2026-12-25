@@ -63,24 +63,26 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Rustam (còn viết Rostam) là anh hùng lớn nhất trong Sách của các vua, bộ sử thi của Iran do nhà thơ
-      Ferdowsi viết. Vua của ông bị quỷ bắt, ông lên đường đi cứu và phải qua bảy thử thách. Đây là thử
-      thách đầu tiên.
+    chu: "Rustam (còn viết Rostam) là anh hùng lớn nhất trong Sách của các vua, bộ sử thi của Iran do
+      nhà thơ Ferdowsi viết. Vua của ông bị quỷ bắt, ông lên đường đi cứu và phải qua bảy thử thách. Đây
+      là thử thách đầu tiên."
     nguon:
-      - bay-thu-thach
+      - bao-tang-anh
+      - lacma
   - loai: du-kien
-    chu: Ông nằm nghỉ giữa đám lau sậy. Sư tử tới, lao vào con ngựa. Rakhsh dùng răng và vó giết chết nó. Ồn
-      quá, Rustam mới tỉnh, thấy sư tử chết và ngựa bị thương, bèn chăm cho ngựa rồi đi tiếp.
+    chu: "Ông nằm nghỉ giữa đám lau sậy, không biết đó là hang ổ của sư tử. Sư tử về, định hạ con ngựa
+      trước. Rakhsh dùng vó và răng giết chết nó. Rustam tỉnh dậy, chẳng khen mà còn mắng ngựa: sao
+      không gọi ta? Rồi ông ngủ tiếp."
     nguon:
-      - bay-thu-thach
+      - zimmern-6
   - loai: du-kien
-    chu: Chỉ mình Rakhsh chở nổi Rustam, vì ông quá khỏe và quá nặng với những con ngựa khác. Rakhsh cũng chỉ
-      nhận một mình ông làm chủ.
+    chu: "Lúc chọn ngựa, Rustam ấn tay lên lưng từng con để thử. Con nào cũng khuỵu xuống, cho tới khi
+      ông gặp Rakhsh. Trước đó, chưa ai cưỡi được nó."
     nguon:
-      - rakhsh
+      - zimmern-5
   - loai: dien-giai
-    chu: "Theo Bảo tàng Anh, tranh được cho là vẽ cho một cuốn Sách của các vua của triều Safavid. Cuốn
-      sách ấy không bao giờ làm xong. Bức này nay là một tờ rời."
+    chu: "Theo Bảo tàng Anh, tranh được cho là vẽ cho một cuốn Sách của các vua của triều Safavid.
+      Cuốn sách ấy không bao giờ làm xong. Bức này nay là một tờ rời."
     nguon:
       - bao-tang-anh
 
@@ -115,15 +117,15 @@ cauHoiNhanh:
   giaiThich: Rustam chỉ tỉnh dậy khi mọi việc đã xong. Tahmasp là ông vua đặt làm cuốn sách, không có trong chuyện.
 
 nguon:
-  - id: bay-thu-thach
-    ten: "Wikipedia: Rostam's Seven Labours"
-    url: https://en.wikipedia.org/wiki/Rostam%27s_Seven_Labours
-  - id: rakhsh
-    ten: "Wikipedia: Rakhsh"
-    url: https://en.wikipedia.org/wiki/Rakhsh
-  - id: tahmasp
-    ten: "Wikipedia: Shahnameh of Shah Tahmasp"
-    url: https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp
   - id: bao-tang-anh
     ten: "Bảo tàng Anh, phòng Hồi giáo: Rostam sleeping while Rakhsh fights a lion"
     url: https://islamicworld.britishmuseum.org/collection/RFM797
+  - id: lacma
+    ten: "Bảo tàng LACMA, Los Angeles: Rakhsh Saves Rustam from a Lion"
+    url: https://collections.lacma.org/object/4117
+  - id: zimmern-5
+    ten: "Ferdowsi: The Epic of Kings, bản kể lại của Helen Zimmern, chương Rustem (MIT Classics)"
+    url: https://classics.mit.edu/Ferdowsi/kings.5.rustem.html
+  - id: zimmern-6
+    ten: "Ferdowsi: The Epic of Kings, bản kể lại của Helen Zimmern, chương The March into Mazinderan (MIT Classics)"
+    url: https://classics.mit.edu/Ferdowsi/kings.6.marchintomazinderan.html

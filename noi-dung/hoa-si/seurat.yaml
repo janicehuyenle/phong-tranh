@@ -6,13 +6,24 @@ sinhTai: Paris, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: "Ông nghĩ ra cách vẽ bằng chấm màu nhỏ. Bức Chiều Chủ nhật trên đảo Grande Jatte mất hai năm và khoảng 60 bản phác."
-    nguon: [wiki]
+    chu: "Ông nổi tiếng với cách vẽ bằng những chấm màu nhỏ. Bức Chiều Chủ nhật trên đảo Grande Jatte
+      mất hai năm. Tới nay còn hơn 50 bản vẽ thử của bức này."
+    nguon:
+      - encyclopedia
   - loai: du-kien
-    chu: "Ông kín tiếng tới mức giấu mọi người chuyện mình có bạn gái và con trai. Ông mất năm 31 tuổi."
-    nguon: [wiki]
+    chu: "Ông kín tiếng tới mức gia đình và bạn thân không hề biết ông có bạn gái và con trai. Chỉ vài
+      ngày trước khi ông mất, họ mới hay. Ông mất năm 31 tuổi."
+    nguon:
+      - flam
+      - cdc
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Georges Seurat"
-    url: https://en.wikipedia.org/wiki/Georges_Seurat
+  - id: encyclopedia
+    ten: "Encyclopedia.com: Georges Seurat"
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1600-present-biographies/georges-seurat
+  - id: flam
+    ten: "The New York Review of Books: Jack Flam, The Enigma of Georges Seurat"
+    url: https://www.nybooks.com/?p=20939
+  - id: cdc
+    ten: "Tạp chí Emerging Infectious Diseases (CDC, Mỹ): Death of Seurat, 2005"
+    url: https://wwwnc.cdc.gov/eid/article/11/1/04-0269_article
