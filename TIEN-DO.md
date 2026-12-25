@@ -264,6 +264,13 @@ Lượt 10, ngày 25/12/2026: 10 bài từ Con chim kim oanh tới Bốn cái c�
 - Nguồn yếu hơn: Con chim kim oanh dùng DutchNews (dẫn sách của Deborah Davis); chuyện đốt Phú Xuân sơn cư dùng Bitter Winter và Aisixiang, khớp với Taipei Times; Renoir, Utamaro, Schiele dùng bài của nhà đấu giá Sotheby's; Mondrian dùng Encyclopedia.com và The Art Story; Đường kẻ xanh vẫn dùng WebMuseum. Câu "Lê Đình Nghiên là nghệ nhân duy nhất" theo báo năm 2016, nên bài ghi rõ năm.
 - Mở được trong trình duyệt của app: Mauritshuis, Met, Tate (trang nghiên cứu), Smithsonian, Wikisource. Đọc được thêm: danh mục tranh Burne-Jones (eb-j.org), Lexikon Provenienzforschung, Centre Pompidou, Nippon.com, CODART. Không đọc được: Belvedere, Cố cung Đài Bắc, China Online Museum, Bảo tàng Delaware, Hugh Lane, Thyssen, NPR.
 
+Lượt 11, ngày 25/12/2026: 3 bài cuối (Bụi nhảy múa trong nắng, Điệu nhảy đêm hạ chí, Người huấn luyện rùa) và 3 họa sĩ Anders Zorn, Ford Madox Brown, Whistler. **Cả 140 bài học và mọi họa sĩ nay không còn dùng Wikipedia.** Trường phái, kỹ thuật, so sánh và tranh luyện mắt vẫn còn, chưa làm. Những chỗ cần nhớ:
+
+- Đã sửa: tên Bụi nhảy múa trong nắng lấy từ thơ của Sophus Michaëlis, in năm 1918 (SMK); câu hỏi nhanh của bài đổi theo. Người huấn luyện rùa: Bảo tàng Pera nói thẳng họa sĩ lấy chính mình làm mẫu (trước ghi "nhiều người cho rằng").
+- Đã bỏ vì chưa thấy nguồn hơn Wikipedia: lúc trưng bày Hammershøi chỉ gọi tranh là Nắng; lễ hạ chí đang mai một ở quê Zorn (thay bằng nhạc dân gian dần bị quên, theo giáo sư Mats Rehnberg). Câu "Bảo tàng Pera cũng nghiêng về cách hiểu nhà cải cách" chỉ có DailyArt kể lại, trang của Pera đã đọc không nói vậy, nên thay bằng Wendy Shaw.
+- Nguồn yếu hơn: Người huấn luyện rùa vẫn dựa vào DailyArt ở giá bán năm 2004, ý kiến của Wendy Shaw và Edhem Eldem. Bài gốc của Eldem (Muqarnas, 2012) chưa đọc được. Câu "bức tranh cũng là một cách gìn giữ" (Zorn) là suy ra từ hai nguồn, không nguồn nào nói thẳng.
+- Đọc được: hammershoi.smk.dk, Hamburger Kunsthalle (trang triển lãm), zorn.se, peramuseum.org, danh mục Whistler của Đại học Glasgow (có tiểu sử nhiều họa sĩ khác). Không đọc được: Thyssen, OpenEdition, Kulturkanon của Đan Mạch, Smartify, Daily Sabah.
+
 ### Ảnh gốc nhỏ
 
 Các ảnh này rộng dưới 1.400 điểm nên phóng to sẽ mềm. Nếu tìm được ảnh tốt hơn, đúng giấy phép, thì thay và tăng số trong `KHO_ANH`.
@@ -350,10 +357,10 @@ Soạn ngày 24/12/2026. Chủ dự án muốn chờ đủ cả đợt 12 rồi 
 Ghi chú sau khi viết:
 
 - Thung lũng Mexico: danh sách đề nghị Hiện thực, lúc viết đổi sang **Lãng mạn**, vì bài của Emmanuel Ortega (Smarthistory) đặt tranh này cạnh phong cảnh Lãng mạn Đức. Đọc qua bản đăng trên LibreTexts.
-- Bụi nhảy múa trong nắng: nhãn Tượng trưng mới thấy ở Wikipedia. Đoạn diễn giải dựa vào Bảo tàng Cleveland, viết về một bức khác cùng căn hộ. Kích thước lấy theo khung căng vải của SMK.
+- Bụi nhảy múa trong nắng: nhãn Tượng trưng theo Hamburger Kunsthalle. Đoạn diễn giải dựa vào Bảo tàng Cleveland, viết về một bức khác cùng căn hộ. Kích thước lấy theo khung căng vải của SMK.
 - Điệu nhảy đêm hạ chí: lời của Nationalmuseum đọc trên Commons, trang bảo tàng chỉ hiện tên tranh.
 - Bên hồ: Ấn tượng ở đây là lối pha trộn, trong bài có nói rõ. Nguồn lệch nhau về tuổi Teruko (23 hay 24) và chuyện lúc ấy hai người đã cưới chưa.
-- Người huấn luyện rùa: tên nhạc cụ (ney, nakkare) lấy từ Wikipedia. Xếp Hiện thực vì lối vẽ hàn lâm tả thật.
+- Người huấn luyện rùa: tên nhạc cụ (ney, nakkare) theo sách hướng dẫn của Bảo tàng Pera. Xếp Hiện thực vì lối vẽ hàn lâm tả thật.
 - Bắt giữ Diponegoro: bài của Werner Kraus trên Persée chỉ đọc được phần mở đầu, nên không ghi làm nguồn.
 - **Đã loại C (Cây cầu) và D (Cây tuyết tùng cô đơn)** ngày 24/12/2026: chủ dự án muốn thay những bức không nổi tiếng mà nguồn về trường phái lại yếu. Thay bằng hai bức sau, chủ dự án đã duyệt, đã viết xong cùng ngày:
   - Ở Moulin Rouge (At the Moulin Rouge), Henri de Toulouse-Lautrec, Pháp, 1892–1895, Hậu Ấn tượng, Viện Nghệ thuật Chicago. [Commons](https://commons.wikimedia.org/wiki/File:Henri_de_Toulouse-Lautrec,_At_the_Moulin_Rouge.jpg), 1392 × 1218, PD. Nguồn đã đọc: [National Gallery London về họa sĩ](https://www.nationalgallery.org.uk/artists/henri-de-toulouse-lautrec) (gọi thẳng là Hậu Ấn tượng), [Wikipedia](https://en.wikipedia.org/wiki/At_the_Moulin_Rouge).

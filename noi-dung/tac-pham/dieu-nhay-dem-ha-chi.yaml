@@ -66,15 +66,15 @@ cauChuyen:
     chu: "Ông vẽ bức này suốt tháng sáu và một phần tháng bảy, chỉ vẽ sau khi mặt trời lặn để bắt đúng thứ ánh sáng ấy."
     nguon: [nationalmuseum]
   - loai: du-kien
-    chu: "Zorn từng sống nhiều năm ở nước ngoài và vẽ chân dung cho ba tổng thống Mỹ. Năm 1896 ông về quê ở vùng Dalarna và lo giữ gìn nhạc, lễ hội trong làng."
-    nguon: [eclectic-zorn, wiki-zorn]
+    chu: "Zorn từng sống tám năm ở Paris và vẽ chân dung cho ba tổng thống Mỹ. Năm 1896 ông về hẳn quê nhà ở vùng Dalarna, rồi vẽ ngày càng nhiều về đời sống dân làng."
+    nguon: [zorn-museum]
 yNghia:
   - loai: dien-giai
     chu: "Bảo tàng Quốc gia Thụy Điển để ý rằng cây cột không nằm giữa tranh. Điều Zorn muốn ta cảm nhận là điệu nhảy, mùi đêm hè và ánh sáng."
     nguon: [nationalmuseum]
   - loai: dien-giai
-    chu: "Lễ hạ chí lúc ấy đang mai một ở quê ông. Zorn coi việc có mặt và lo trang trí cây cột là bổn phận thiêng liêng. Bức tranh vì thế cũng là một cách gìn giữ."
-    nguon: [nationalmuseum, wiki-zorn]
+    chu: "Cuối thế kỷ 19, những điệu nhạc cũ dần bị quên, có người còn coi tiếng vĩ cầm là tội lỗi. Zorn thì coi việc có mặt và lo trang trí cây cột là bổn phận thiêng liêng. Có thể xem bức tranh cũng là một cách gìn giữ."
+    nguon: [nationalmuseum, rehnberg]
 kyThuatTrongTranh:
   but-phap-tu-do: "Nhìn bãi cỏ và gấu váy. Nét cọ nhanh, lộ rõ, kéo theo chiều xoay của người nhảy."
 kyThuatGanDung:
@@ -91,9 +91,9 @@ nguon:
   - id: nationalmuseum
     ten: "Bảo tàng Quốc gia Thụy Điển (Nationalmuseum): lời giới thiệu tranh, đăng trên Wikimedia Commons"
     url: "https://commons.wikimedia.org/wiki/File:Midsummer_Dance_(Anders_Zorn)_-_Nationalmuseum_-_18607.tif"
-  - id: eclectic-zorn
-    ten: "The Eclectic Light Company: In Memoriam Anders Zorn (2020)"
-    url: "https://eclecticlight.co/2020/08/22/in-swedish-country-in-memoriam-anders-zorn-1860-1920/"
-  - id: wiki-zorn
-    ten: "Wikipedia: Midsummer Dance"
-    url: "https://en.wikipedia.org/wiki/Midsummer_Dance"
+  - id: zorn-museum
+    ten: "Bảo tàng Zorn, Mora: Anders Zorn"
+    url: "https://zorn.se/en/about-us/anders-zorn/"
+  - id: rehnberg
+    ten: "Giáo sư Mats Rehnberg: Sveriges första spelmansstämma hölls i Gesunda (hội quê Sollerön, Thụy Điển)"
+    url: "https://www.sollero-hembygd.se/wp-content/uploads/2012/10/Sveriges-forsta-spelmansstamma.pdf"

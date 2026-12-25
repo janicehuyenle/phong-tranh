@@ -33,7 +33,7 @@ chiTiet:
     x: 46
     y: 35
     phong: 3
-    loi: "Lưng khom, mắt dõi xuống sàn. Nhiều người cho rằng họa sĩ vẽ chính mình."
+    loi: "Lưng khom, mắt dõi xuống sàn. Họa sĩ lấy chính mình làm mẫu."
   - id: rua-an-la
     ten: "Ba con rùa và lá xanh"
     x: 24
@@ -64,13 +64,13 @@ cauChuyen:
     nguon: [ernie]
   - loai: du-kien
     chu: "Tranh ra mắt ở Paris năm 1906. Ở quê nhà, phải tới sau khi ông mất, công chúng mới biết tới nó qua một bản in đen trắng."
-    nguon: [dailyart]
+    nguon: [pera-salon, dailyart]
   - loai: du-kien
     chu: "Năm 2004, bức tranh được bán với giá 3,5 triệu đô la, cao nhất từ trước tới lúc ấy cho một bức tranh Thổ Nhĩ Kỳ."
     nguon: [dailyart]
 yNghia:
   - loai: dien-giai
-    chu: "Nhiều người xem ông lão là một nhà cải cách: kiên nhẫn dùng nghệ thuật để lay chuyển một xã hội chậm chạp. Bảo tàng Pera cũng nghiêng về cách hiểu này."
+    chu: "Nhiều người xem ông lão là một nhà cải cách: kiên nhẫn dùng nghệ thuật để lay chuyển một xã hội chậm chạp. Nhà sử học nghệ thuật Wendy Shaw cũng hiểu theo hướng này."
     nguon: [dailyart]
   - loai: dien-giai
     chu: "Nhưng họa sĩ chưa bao giờ nói vậy. Nhà sử học Edhem Eldem nhắc rằng ý nghĩa ấy chỉ được gán sau khi ông mất. Tới nay các nhà nghiên cứu vẫn còn tranh luận."
@@ -94,6 +94,9 @@ nguon:
   - id: ernie
     ten: "Usman Ahmedani, Encyclopedia of Romantic Nationalism in Europe (Đại học Amsterdam): Osman Hamdi Bey"
     url: "https://ernie.uva.nl/viewer.p/21/56/object/131-253604"
-  - id: wiki-rua
-    ten: "Wikipedia: The Tortoise Trainer"
-    url: "https://en.wikipedia.org/wiki/The_Tortoise_Trainer"
+  - id: pera-sach
+    ten: "Bảo tàng Pera, Istanbul: sách hướng dẫn giáo viên về bộ tranh Đông phương, trang 20 (nhạc cụ, người mẫu)"
+    url: "https://www.peramuseum.org/images/pdf/ogretmen-kitapcik/intersecting-worlds-tgbv2.pdf"
+  - id: pera-salon
+    ten: "Bảo tàng Pera: From the Age of Reason to the Tortoise Trainer"
+    url: "https://www.peramuseum.org/blog/from-the-age-of-reason-to-the-tortoise-trainer/1566"

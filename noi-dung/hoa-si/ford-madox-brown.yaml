@@ -6,7 +6,7 @@ sinhTai: Calais, Pháp
 tieuSu:
   - loai: du-kien
     chu: Họa sĩ người Anh, thân với nhóm Tiền Raphael nhưng không vào nhóm. Ông vẽ rất kỹ và rất chậm. Bức "Công việc" mất cả chục năm mới xong.
-    nguon: [ford, victorian-web]
+    nguon: [ford, victorian-web, rossetti, glasgow]
 nguon:
   - id: ford
     ten: "Ford Madox Hueffer: Ford Madox Brown, a Record of his Life and Work (1896)"
@@ -14,6 +14,9 @@ nguon:
   - id: victorian-web
     ten: "The Victorian Web: The Last of England"
     url: https://www.victorianweb.org/painting/fmb/paintings/frauenhofer2.html
-  - id: wiki
-    ten: "Wikipedia: Ford Madox Brown"
-    url: https://en.wikipedia.org/wiki/Ford_Madox_Brown
+  - id: rossetti
+    ten: "William Michael Rossetti, Encyclopædia Britannica 1911 (Wikisource): Ford Madox Brown"
+    url: https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Brown,_Ford_Madox
+  - id: glasgow
+    ten: "Đại học Glasgow, danh mục tranh Whistler: tiểu sử Ford Madox Brown"
+    url: https://www.whistlerpaintings.gla.ac.uk/catalogue/biog/?nid=BrowFM

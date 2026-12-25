@@ -6,14 +6,14 @@ sinhTai: "Mora, Thụy Điển"
 tieuSu:
   - loai: du-kien
     chu: "Họa sĩ Thụy Điển, nổi tiếng khắp thế giới nhờ tranh chân dung. Ông từng vẽ ba tổng thống Mỹ."
-    nguon: [eclectic-zorn]
+    nguon: [zorn-museum]
   - loai: du-kien
-    chu: "Sau nhiều năm ở nước ngoài, ông về sống ở quê và giữ gìn nhạc, lễ hội của vùng Dalarna."
-    nguon: [wiki-zorn]
+    chu: "Sau nhiều năm ở nước ngoài, ông về sống ở quê. Năm 1906 ông mở cuộc thi thổi kèn sừng và kéo vĩ cầm để nhạc cũ khỏi bị quên. Từ đó, những hội thi như vậy lan ra khắp Thụy Điển."
+    nguon: [zorn-museum, rehnberg]
 nguon:
-  - id: eclectic-zorn
-    ten: "The Eclectic Light Company: In Memoriam Anders Zorn (2020)"
-    url: "https://eclecticlight.co/2020/08/22/in-swedish-country-in-memoriam-anders-zorn-1860-1920/"
-  - id: wiki-zorn
-    ten: "Wikipedia: Midsummer Dance"
-    url: "https://en.wikipedia.org/wiki/Midsummer_Dance"
+  - id: zorn-museum
+    ten: "Bảo tàng Zorn, Mora: Anders Zorn"
+    url: "https://zorn.se/en/about-us/anders-zorn/"
+  - id: rehnberg
+    ten: "Giáo sư Mats Rehnberg: Sveriges första spelmansstämma hölls i Gesunda (hội quê Sollerön, Thụy Điển)"
+    url: "https://www.sollero-hembygd.se/wp-content/uploads/2012/10/Sveriges-forsta-spelmansstamma.pdf"

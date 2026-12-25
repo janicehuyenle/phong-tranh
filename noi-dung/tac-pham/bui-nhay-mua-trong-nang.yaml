@@ -57,8 +57,8 @@ cauChuyen:
     chu: "Căn phòng này có thật. Hammershøi và vợ, Ida, sống ở số 30 phố Strandgade, Copenhagen. Ông vẽ căn hộ ấy hết lần này tới lần khác."
     nguon: [cleveland, irish-times]
   - loai: du-kien
-    chu: "Lúc trưng bày, ông chỉ gọi tranh là Nắng, hoặc Tia nắng. Cái tên Bụi nhảy múa trong nắng về sau mới có."
-    nguon: [wiki-bui, smk]
+    chu: "Tên chính của tranh chỉ là Tia nắng, hoặc Nắng. Bụi nhảy múa trong nắng là lời thơ của Sophus Michaëlis, in trong cuốn sách về Hammershøi năm 1918, hai năm sau khi ông mất."
+    nguon: [smk]
   - loai: du-kien
     chu: "Bảo tàng Đan Mạch soi kỹ bức tranh và thấy ông kẻ khung và độ nghiêng của tia nắng trước, rồi mới tô màu vào giữa. Lớp sơn mỏng tới mức còn lộ nét chì."
     nguon: [smk]
@@ -67,21 +67,21 @@ yNghia:
     chu: "Bảo tàng Cleveland gọi Hammershøi là họa sĩ của những căn phòng yên ắng và bí ẩn. Phòng gần như trống, cửa đóng, màu trầm: chừng ấy đủ gợi một nỗi niềm mà ông không nói ra."
     nguon: [cleveland]
   - loai: dien-giai
-    chu: "Ông gần như không bao giờ giải thích tranh mình. Người ta hay xếp ông vào lối Tượng trưng, vì tranh gợi tâm trạng nhiều hơn là kể chuyện."
-    nguon: [irish-times, wiki-bui]
+    chu: "Ông gần như không bao giờ giải thích tranh mình. Bảo tàng Hamburger Kunsthalle ở Đức xem ông là một gương mặt lớn của phái Tượng trưng, lối vẽ gợi tâm trạng nhiều hơn là kể chuyện."
+    nguon: [irish-times, hamburg]
 kyThuatTrongTranh:
   chiaroscuro: "Cả phòng chìm trong xám. Chỉ khung cửa và vệt nắng dưới sàn là sáng, nên mắt ta cứ đi theo tia nắng."
 kyThuatGanDung:
   - phoi-canh-tuyen-tinh
   - men-son-dau
 cauHoiNhanh:
-  hoi: "Lúc trưng bày, họa sĩ gọi bức tranh này là gì?"
-  dung: "Nắng"
+  hoi: "Cái tên Bụi nhảy múa trong nắng từ đâu mà có?"
+  dung: "Từ một bài thơ"
   sai:
-    - "Căn phòng cô đơn"
-    - "Cánh cửa đóng"
-    - "Buổi sáng của Ida"
-  giaiThich: "Tên gốc rất đơn giản. Cái tên thơ mộng về bụi nhảy múa về sau mới có."
+    - "Từ một bản nhạc"
+    - "Từ một lá thư của vợ họa sĩ"
+    - "Từ một câu chuyện cổ tích"
+  giaiThich: "Nhà thơ Sophus Michaëlis viết thơ về tranh của Hammershøi. Tên chính của tranh đơn giản hơn: Tia nắng, hoặc Nắng."
 nguon:
   - id: cleveland
     ten: "Bảo tàng Cleveland: Strandgade, Sunshine (một bức khác của Hammershøi)"
@@ -92,6 +92,6 @@ nguon:
   - id: smk
     ten: "Bảo tàng SMK, Copenhagen: The Vilhelm Hammershøi Digital Archive, Sunbeams or Sunshine"
     url: "https://hammershoi.smk.dk/?p=1629"
-  - id: wiki-bui
-    ten: "Wikipedia: Dust Motes Dancing in Sunbeams"
-    url: "https://en.wikipedia.org/wiki/Dust_Motes_Dancing_in_Sunbeams"
+  - id: hamburg
+    ten: "Bảo tàng Hamburger Kunsthalle: triển lãm Vilhelm Hammershøi (2003)"
+    url: "https://hamburger-kunsthalle.de/en/vilhelm-hammershoi"
