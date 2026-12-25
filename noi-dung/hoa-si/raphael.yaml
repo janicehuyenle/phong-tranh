@@ -5,15 +5,21 @@ nam:
 sinhTai: Urbino, Ý
 tieuSu:
   - loai: du-kien
-    chu: Cha ông là họa sĩ ở triều đình Urbino, mất khi ông mới 11 tuổi. Năm 1508 ông tới Rome vẽ cho giáo hoàng,
-      và điều hành một xưởng vẽ rất đông người.
+    chu: "Cha ông là họa sĩ ở triều đình Urbino, mất khi ông mới 11 tuổi. Năm 1508 ông tới Rome vẽ cho giáo
+      hoàng. Năm 1514, ông còn được giao trông coi việc xây nhà thờ Thánh Phêrô."
     nguon:
-      - wiki
+      - ng
+      - ebsco
   - loai: du-kien
-    chu: Ông thường được nhắc cùng Leonardo và Michelangelo như ba bậc thầy của Phục Hưng. Ông mất năm 37 tuổi.
+    chu: "Ông thường được nhắc cùng Leonardo và Michelangelo như ba bậc thầy của Phục Hưng. Ông mất năm 37
+      tuổi."
     nguon:
-      - wiki
+      - ebsco
+      - ng
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Raphael"
-    url: https://en.wikipedia.org/wiki/Raphael
+  - id: ng
+    ten: "National Gallery, London: Raphael"
+    url: https://www.nationalgallery.org.uk/artists/raphael
+  - id: ebsco
+    ten: "EBSCO Research Starters: Raphael"
+    url: https://www.ebsco.com/research-starters/history/raphael

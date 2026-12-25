@@ -53,27 +53,27 @@ chiTiet:
     loi: Từng mảng màu phẳng, cạnh sắc như đá vỡ. Hoa nở mà lạnh và cứng.
 cauChuyen:
   - loai: du-kien
-    chu: Con quỷ này bước ra từ thơ. Nhà thơ Nga Lermontov kể về một con quỷ lang thang, đem lòng yêu một công
-      chúa xứ Gruzia. Nụ hôn của nó làm nàng chết.
+    chu: "Con quỷ này bước ra từ thơ. Nhà thơ Nga Lermontov kể về một con quỷ lang thang, đem lòng yêu công chúa
+      Tamara. Cuối cùng nàng chết trong vòng tay nó."
     nguon:
-      - wiki
+      - vestnik
   - loai: du-kien
-    chu: Đang vẽ minh họa cho sách Lermontov, Vrubel làm luôn bức tranh lớn này, trong nhà của ông bầu nghệ thuật
-      Savva Mamontov ở Moskva. Tranh bị chê gay gắt.
+    chu: "Vrubel bắt đầu bức này tháng 5 năm 1890. Ông tin con quỷ sẽ làm mình nổi tiếng. Cùng thời gian ấy, ông
+      vẽ minh họa cho sách của Lermontov. Nhà phê bình Stasov chê những con quỷ trong sách là suy đồi, ghê tởm."
     nguon:
-      - wiki
-      - vrubel
-      - wiki-ru
+      - vestnik
   - loai: du-kien
-    chu: Trước đó ở Kiev, ông vừa vẽ tranh thánh trong nhà thờ, vừa vẽ thử con quỷ. Cha ông xem bản đầu thì ghê
-      sợ. Ông hủy bản ấy.
+    chu: "Trước đó ở Kiev, ông vừa vẽ tranh thánh trong nhà thờ, vừa vẽ thử con quỷ. Bản đầu tiên, ông tự tay
+      hủy."
     nguon:
-      - vrubel
+      - artstory
+      - vestnik
   - loai: du-kien
-    chu: Hình ảnh con quỷ theo ông hơn mười năm. Năm 1902, sau khi vẽ xong Con quỷ gục ngã, ông phải vào viện vì
-      bệnh tâm thần.
+    chu: "Hình ảnh con quỷ theo ông hơn mười năm. Năm 1902, ông vẽ Con quỷ gục ngã. Cũng năm ấy ông phát bệnh
+      tâm thần, phải vào bệnh viện."
     nguon:
-      - vrubel
+      - vestnik
+      - rollins
 yNghia:
   - loai: dien-giai
     chu: "Vrubel nói con quỷ của ông không hẳn là ác. Cha ông kể lại trong một lá thư: đó là một
@@ -90,8 +90,8 @@ yNghia:
     nguon:
       - taroutina
 kyThuatTrongTranh:
-  impasto: Vrubel dùng dao vẽ đặt từng mảng sơn phẳng cạnh nhau. Các mảng có cạnh sắc như pha lê, nên nhiều
-    người thấy tranh giống kính màu nhà thờ.
+  impasto: Vrubel đặt từng mảng sơn dày cạnh nhau, như người thợ ghép đá khảm. Các mảng có cạnh sắc như pha lê,
+    nên nhiều người thấy tranh giống kính màu nhà thờ.
 kyThuatGanDung:
   - net-co-roi
   - but-phap-tu-do
@@ -104,20 +104,17 @@ cauHoiNhanh:
     - Một câu chuyện trong Kinh Thánh
     - Một vở kịch của Shakespeare
     - Một giấc mơ thời thơ ấu của họa sĩ
-  giaiThich: Trong thơ, con quỷ yêu một công chúa Gruzia và mất nàng.
+  giaiThich: Trong thơ, con quỷ yêu công chúa Tamara và mất nàng.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Demon Seated"
-    url: https://en.wikipedia.org/wiki/The_Demon_Seated
-  - id: vrubel
-    ten: "Wikipedia: Mikhail Vrubel"
-    url: https://en.wikipedia.org/wiki/Mikhail_Vrubel
-  - id: wiki-ru
-    ten: "Wikipedia tiếng Nga: Демон сидящий"
-    url: https://ru.wikipedia.org/wiki/Демон_сидящий
   - id: taroutina
     ten: "Maria Taroutina: From Angels to Demons, trong sách Modernism and the Spiritual in Russian Art, Open Book Publishers, 2017 (PDF)"
     url: https://books.openbookpublishers.com/10.11647/obp.0115.pdf
   - id: vestnik
-    ten: "Tạp chí Vestnik: Dueling Demons, Mikhail Vrubel’s Demon Seated and Demon Downcast, 2012"
+    ten: "Tạp chí Vestnik: Sara Elizabeth Hecker, Dueling Demons, Mikhail Vrubel’s Demon Seated and Demon Downcast, 2012"
     url: https://museumstudiesabroad.org/dueling-demons-mikhail-vrubels-demon-seated-and-demon-downcast/
+  - id: artstory
+    ten: "The Art Story: Mikhail Vrubel"
+    url: https://www.theartstory.org/artist/vrubel-mikhail/
+  - id: rollins
+    ten: "Đại học Rollins: Alexander Boguslawski, Mikhail Aleksandrovich Vrubel"
+    url: https://myweb.rollins.edu/aboguslawski/Ruspaint/vrubel.html

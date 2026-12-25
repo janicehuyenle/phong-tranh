@@ -63,26 +63,27 @@ chiTiet:
       và đôi cá."
 cauChuyen:
   - loai: du-kien
-    chu: Đây là một trang lịch trong sách kinh cầu nguyện của công tước Berry, em vua Pháp. Tên sách nghĩa là
-      “Những giờ kinh rất giàu sang”. Ba anh em nhà Limbourg vẽ cho ông.
+    chu: "Đây là một trang lịch trong sách kinh cầu nguyện của công tước Berry. Ông là con, là em, rồi là chú
+      của các vua Pháp. Tên sách nghĩa là “Những giờ kinh rất giàu sang”. Ba anh em nhà Limbourg vẽ cho ông."
     nguon:
-      - wiki
-      - limbourg
+      - chantilly
+      - nash
   - loai: du-kien
-    chu: Năm 1416, cả ba anh em lẫn công tước đều qua đời, có lẽ vì dịch hạch. Cuốn sách dở dang. Nhiều chục năm
-      sau, họa sĩ khác mới vẽ nốt.
+    chu: "Năm 1416, cả ba anh em lẫn công tước đều qua đời, có lẽ vì dịch hạch. Cuốn sách dở dang. Nhiều chục
+      năm sau, họa sĩ khác mới vẽ nốt."
     nguon:
-      - wiki
-      - limbourg
+      - chantilly
+      - nash
   - loai: du-kien
-    chu: Ai vẽ trang tháng Hai thì các nhà nghiên cứu chưa thống nhất. Có người cho là Paul, một trong ba anh em.
-      Có người cho là một họa sĩ đến sau.
+    chu: "Ai vẽ phần nào trong bộ lịch thì tới nay vẫn còn bàn cãi. Có thể anh em Limbourg đã phác mọi cảnh, rồi
+      để dở vài trang. Hai, ba chục năm sau, một họa sĩ khác lặng lẽ tô tiếp."
     nguon:
-      - wiki-fr
+      - nash
   - loai: du-kien
-    chu: Hai người ngồi trong cùng vén áo sát lửa, lộ cả thân dưới. Người vẽ không hề giấu chuyện ấy.
+    chu: "Hai người ngồi trong cùng vén áo sát lửa, lộ cả thân dưới. Người vẽ không hề giấu chuyện ấy."
     nguon:
-      - wiki-fr
+      - bolli
+      - moleiro
 yNghia:
   - loai: dien-giai
     chu: "Trang tháng Giêng trước đó vẽ công tước mở tiệc bên lò sưởi. Lật sang tháng Hai là nông
@@ -91,11 +92,11 @@ yNghia:
     nguon:
       - alexander
   - loai: dien-giai
-    chu: "Đây thường được gọi là phong cảnh tuyết đầu tiên trong hội họa châu Âu. Người ta hay dẫn ý
-      này theo nhà sử học nghệ thuật Panofsky."
+    chu: "Một bộ bách khoa về danh nhân gọi đây là phong cảnh tuyết đầu tiên trong hội họa. Người vẽ còn để
+      ý cả những dấu chân in trên tuyết."
     nguon:
       - bach-khoa
-      - wiki-fr
+      - nash
   - loai: dien-giai
     chu: "Nông dân ở đây trông thật, nhưng là qua mắt nhà quý tộc. Alexander cho rằng họa sĩ cố ý vẽ
       họ hở hang để họ trông quê kệch, thô lỗ. Ông thấy trong đó cái nhìn coi thường, pha chút sợ
@@ -103,7 +104,7 @@ yNghia:
     nguon:
       - alexander
 kyThuatTrongTranh:
-  mau-nuoc-duc: Màu dày, kín, vẽ trên da bê mỏng. Màu xanh ở vòm làm từ đá lapis lazuli rất đắt. Trang giấy chỉ
+  mau-nuoc-duc: Màu dày, kín, vẽ trên da bê mỏng. Màu xanh ở vòm làm từ đá lapis lazuli rất đắt. Trang sách chỉ
     cao 29 cm mà đếm được từng tổ ong.
 kyThuatGanDung:
   - tempera
@@ -119,15 +120,18 @@ cauHoiNhanh:
     - Trên cửa một lâu đài
   giaiThich: Sách kinh của người giàu thường mở đầu bằng 12 tháng, mỗi tháng một công việc.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Très Riches Heures du Duc de Berry"
-    url: https://en.wikipedia.org/wiki/Très_Riches_Heures_du_Duc_de_Berry
-  - id: wiki-fr
-    ten: "Wikipedia tiếng Pháp: Les Très Riches Heures du duc de Berry"
-    url: https://fr.wikipedia.org/wiki/Les_Très_Riches_Heures_du_duc_de_Berry
-  - id: limbourg
-    ten: "Wikipedia: Limbourg brothers"
-    url: https://en.wikipedia.org/wiki/Limbourg_brothers
+  - id: chantilly
+    ten: "Lâu đài Chantilly: Les Très Riches Heures du duc de Berry"
+    url: https://les-tres-riches-heures.chateaudechantilly.fr/
+  - id: nash
+    ten: "Tạp chí Apollo: Susie Nash, The Mona Lisa of medieval manuscripts, 2025"
+    url: https://apollo-magazine.com/?p=1030289
+  - id: bolli
+    ten: "Đại học Utah Valley: Christine M. Bolli, Limbourg Brothers, Très Riches Heures (bài của Smarthistory)"
+    url: https://uen.pressbooks.pub/arth2720/chapter/limbourg-brothers-tres-riches-heures/
+  - id: moleiro
+    ten: "Nhà xuất bản M. Moleiro: The Très Riches Heures du Duc de Berry, February"
+    url: https://moleiro.com/en/books-of-hours/the-trs-riches-heures-du-duc-de-berry/miniatura/tralari
   - id: alexander
     ten: "Jonathan Alexander: Labeur and Paresse, tạp chí The Art Bulletin, 1990 (đọc qua bản đăng của Đại học Oneonta)"
     url: https://www.jstor.org/stable/3045750

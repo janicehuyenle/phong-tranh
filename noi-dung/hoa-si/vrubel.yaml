@@ -5,16 +5,20 @@ nam:
 sinhTai: Omsk, Nga
 tieuSu:
   - loai: du-kien
-    chu: Ông mồ côi mẹ từ năm ba tuổi. Ông từng vẽ tranh tường trong nhà thờ ở Kiev, và học được vẻ lấp lánh của
-      tranh khảm Byzantine.
+    chu: "Ông mồ côi mẹ từ năm ba tuổi. Ông từng giúp phục hồi tranh tường trong nhà thờ Thánh Cyril ở Kiev, và
+      học được lối tranh khảm Byzantine từ đó."
     nguon:
-      - wiki
+      - artstory
   - loai: du-kien
-    chu: Vợ ông là ca sĩ opera Nadezhda Zabela, người mẫu quen thuộc của ông. Những năm cuối đời ông bệnh nặng và
-      bị mù.
+    chu: "Vợ ông là ca sĩ opera Nadezhda Zabela, người mẫu quen thuộc của ông. Đầu những năm 1900 ông mắc bệnh
+      tâm thần nặng, tới năm 1906 thì mù."
     nguon:
-      - wiki
+      - artstory
+      - bakhrushin
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Mikhail Vrubel"
-    url: https://en.wikipedia.org/wiki/Mikhail_Vrubel
+  - id: artstory
+    ten: "The Art Story: Mikhail Vrubel"
+    url: https://www.theartstory.org/artist/vrubel-mikhail/
+  - id: bakhrushin
+    ten: "Bảo tàng Sân khấu Bakhrushin, Moskva: Mikhail Vrubel"
+    url: https://collectiononline.gctm.ru/en/entity/PERSON/202129

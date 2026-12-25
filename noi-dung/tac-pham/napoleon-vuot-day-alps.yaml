@@ -22,7 +22,7 @@ anh:
   ghiCong: Wikimedia Commons
   moTa: Napoléon mặc quân phục xanh, áo choàng vàng cam tung bay, cưỡi ngựa trắng đang dựng hai chân trước. Tay
     phải ông chỉ lên cao. Phía sau là núi và những người lính nhỏ kéo pháo.
-cauMoDau: Hôm ấy trời đẹp, và ông cưỡi một con la.
+cauMoDau: Ngoài đời, hôm ấy ông cưỡi một con la.
 quanSat:
   - hoi: Con ngựa đang hoảng. Còn người cưỡi thì sao?
     goiY: So mắt ngựa với mắt người.
@@ -34,8 +34,8 @@ chiTiet:
     x: 64
     y: 20
     phong: 4
-    loi: Bình thản, trẻ, nhìn thẳng vào bạn. Ông không chịu ngồi làm mẫu, nên David phải dựa vào một bức tượng bán
-      thân.
+    loi: Bình thản, trẻ, nhìn thẳng vào bạn. Ông không chịu ngồi làm mẫu, nên David phải dựa vào một bức chân dung có từ
+      trước.
   - id: ten-khac-da
     ten: Tên khắc trên đá
     x: 13
@@ -57,26 +57,32 @@ chiTiet:
     loi: Mắt trợn, miệng há, bờm tung. Ngựa càng dữ thì người cưỡi trông càng vững.
 cauChuyen:
   - loai: du-kien
-    chu: Tháng 5 năm 1800, Napoléon đưa quân qua đèo Saint-Bernard để đánh quân Áo ở Ý. Trời hôm ấy đẹp. Ông ngồi
-      trên lưng một con la, có người dẫn đường.
+    chu: "Tháng 5 năm 1800, Napoléon đưa quân qua đèo Saint-Bernard để đánh quân Áo ở Ý. Quân đi trước, vài ngày
+      sau ông mới theo, ngồi trên lưng một con la."
     nguon:
-      - wiki
+      - pollitt
+      - thuy-si
   - loai: du-kien
-    chu: "Vua Tây Ban Nha đặt David vẽ bức này, làm quà cho tình bạn mới giữa hai nước. Napoléon dặn họa sĩ: vẽ ta
+    chu: "Dọc đường con la trượt chân, suýt đưa ông xuống vực. Người dẫn đường tên là Dorsaz đã kịp cứu."
+    nguon:
+      - tung-ngay
+  - loai: du-kien
+    chu: "Vua Tây Ban Nha đặt David vẽ bức này, vì muốn giữ quan hệ tốt với Pháp. Napoléon dặn họa sĩ: vẽ ta
       điềm tĩnh trên lưng một con ngựa hung hăng."
     nguon:
-      - wiki
+      - louvre
+      - pollitt
   - loai: du-kien
-    chu: Napoléon không chịu ngồi mẫu. David mượn bộ quân phục ông mặc ở trận Marengo, rồi bắt con trai mình ngồi
-      trên đầu thang để vẽ dáng.
+    chu: "Napoléon không chịu ngồi mẫu. David mượn bộ quân phục ông mặc ở trận Marengo, rồi cho con trai mình
+      mặc vào, ngồi trên đầu thang để vẽ dáng."
     nguon:
-      - wiki
+      - pollitt
   - loai: du-kien
-    chu: Napoléon thích quá, đặt thêm ba bản. David còn vẽ một bản giữ cho mình, thành năm bản. Bức bạn đang xem
-      là bản đầu, nhận ra nhờ áo choàng vàng cam.
+    chu: "Napoléon thích quá, đặt thêm ba bản. David còn vẽ một bản để lại trong xưởng, thành năm bản. Bức bạn
+      đang xem là bản đầu."
     nguon:
-      - wiki
-      - wiki-fr
+      - pollitt
+      - thuy-si
 yNghia:
   - loai: dien-giai
     chu: "Đây là tranh tuyên truyền. Bảo tàng Louvre viết rằng bức tranh đưa Bonaparte vào huyền
@@ -89,9 +95,9 @@ yNghia:
       Hannibal và Charlemagne, ông xếp Napoléon vào hàng những người chinh phục lớn."
     nguon:
       - thuy-si
-      - wiki-fr
+      - louvre
 kyThuatTrongTranh:
-  men-son-dau: David phủ hai, ba lớp sơn mỏng trên nền trắng, lớp cuối thì vuốt cho nhẵn. Nhìn mông ngựa và áo
+  men-son-dau: Sơn phủ mỏng và vuốt cho nhẵn. Nhìn mông ngựa và áo
     choàng, bạn gần như không thấy nét cọ.
 kyThuatGanDung:
   - chiaroscuro
@@ -105,15 +111,15 @@ cauHoiNhanh:
     - Ngồi kiệu do lính khiêng
   giaiThich: Con ngựa dựng vó là do ông muốn được vẽ như vậy.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Napoleon Crossing the Alps"
-    url: https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps
-  - id: wiki-fr
-    ten: "Wikipedia tiếng Pháp: Bonaparte franchissant le Grand-Saint-Bernard"
-    url: https://fr.wikipedia.org/wiki/Bonaparte_franchissant_le_Grand-Saint-Bernard
+  - id: pollitt
+    ten: "Lumen Learning: Ben Pollitt, David’s Napoleon Crossing the Alps (bài của Khan Academy)"
+    url: https://courses.lumenlearning.com/suny-arthistory2/chapter/davids-napoleon-crossing-the-alps/
   - id: louvre
     ten: "Bảo tàng Louvre: Un chef charismatique (triển lãm Jacques-Louis David, 2025–2026)"
     url: https://www.louvre.fr/expositions-et-evenements/expositions/jacques-louis-david/oeuvres-en-lumiere/un-chef-charismatique
   - id: thuy-si
     ten: "Bảo tàng Quốc gia Thụy Sĩ: Barbara Basting, Napoleon and his memorable alpine crossing"
     url: https://blog.nationalmuseum.ch/en/2026/09/napoleon-and-his-memorable-alpine-crossing/
+  - id: tung-ngay
+    ten: "Napoleon-Empire.org: The Italian Campaign of 1800 day by day"
+    url: https://www.napoleon-empire.org/en/battles/second-campaign-italy-day-by-day.php

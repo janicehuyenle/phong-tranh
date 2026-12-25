@@ -34,8 +34,8 @@ chiTiet:
     x: 50
     y: 93
     phong: 2.4
-    loi: Một cậu chống cằm, một cậu khoanh tay, trông như đang chán. Hai cậu đã lên tem, bưu thiếp, áo thun, cả
-      tất chân.
+    loi: Một cậu chống cằm, một cậu khoanh tay, trông như đang chán. Vậy mà hai cậu nổi tiếng đến mức có
+      mặt trên cả tem thư.
   - id: guong-mat
     ten: Đức Mẹ và Chúa Hài Đồng
     x: 43
@@ -64,24 +64,34 @@ chiTiet:
     loi: Cô quay đi, mắt nhìn xuống, hướng về hai cậu bé và về phía mọi người ở dưới.
 cauChuyen:
   - loai: du-kien
-    chu: Giáo hoàng Julius II đặt bức này năm 1512 cho nhà thờ thánh Sixtus ở Piacenza. Tiếng Ý gọi vị thánh ấy là
-      Sisto, nên tranh có tên Sistine. Nó không nằm trong nhà nguyện Sistine.
+    chu: "Giáo hoàng Julius II đặt bức này năm 1512 cho nhà thờ thánh Sixtus ở Piacenza. Tiếng Ý gọi vị thánh ấy
+      là Sisto, nên tranh có tên Sistine. Nó không nằm trong nhà nguyện Sistine."
     nguon:
-      - wiki
+      - tretyakov
+      - dailyart
   - loai: giai-thoai
-    chu: Năm 1754, tranh về Dresden. Người ta kể vua Augustus dời cả ngai vàng sang một bên để treo nó cho đẹp.
+    chu: "Năm 1754, tranh về Dresden. Người ta kể vua Augustus dời cả ngai vàng sang một bên để ngắm tranh cho
+      rõ."
     nguon:
-      - wiki
+      - apollo
+      - dailyart
   - loai: giai-thoai
-    chu: Về hai cậu bé, có chuyện kể rằng con của cô người mẫu hay vào xem Raphael vẽ, ông thấy dáng ngộ quá nên
-      vẽ luôn. Chuyện khác thì kể ông gặp hai đứa trẻ đứng nhìn tủ kính hàng bánh.
+    chu: "Về hai cậu bé, có chuyện kể rằng con của cô người mẫu vào xem Raphael vẽ, ông thấy dáng ngộ quá nên vẽ
+      luôn. Chuyện khác thì kể ông gặp hai đứa trẻ đứng nhìn cửa kính tiệm bánh."
     nguon:
-      - wiki
+      - dailyart
   - loai: du-kien
-    chu: Trong Thế chiến thứ hai, tranh được giấu trong một đường hầm. Quân đội Liên Xô đem nó về Moskva. Mười năm
-      sau, năm 1955, họ quyết định trả lại.
+    chu: "Từ năm 1803, người ta đã chép riêng hai cậu bé, bỏ hết phần còn lại của tranh. Về sau hai cậu có mặt
+      trên đồ sứ, ga giường, sô-cô-la và cả tem thư."
     nguon:
-      - wiki
+      - dresden
+  - loai: du-kien
+    chu: "Trong Thế chiến thứ hai, tranh được giấu trong một đường hầm xe lửa. Quân đội Liên Xô tìm thấy và đem
+      về Moskva. Mười năm sau, năm 1955, tranh trở lại Dresden."
+    nguon:
+      - dailyart
+      - apollo
+      - tretyakov
 yNghia:
   - loai: dien-giai
     chu: Rèm mở như trên sân khấu. Trời bỗng hiện ra trước mắt, và Đức Mẹ như đang bước về phía bạn, đem con cho
@@ -109,9 +119,18 @@ cauHoiNhanh:
     - Vì tranh có sáu nhân vật
   giaiThich: Sixtus, tiếng Ý là Sisto, chính là vị giáo hoàng áo vàng bên trái.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Sistine Madonna"
-    url: https://en.wikipedia.org/wiki/Sistine_Madonna
+  - id: dresden
+    ten: "Gemäldegalerie Alte Meister, Dresden: The Sistine Madonna"
+    url: https://gemaeldegalerie.skd.museum/en/exhibitions/sistine-madonna/
+  - id: tretyakov
+    ten: "Tạp chí của Bảo tàng Tretyakov: The Sistine Madonna in Dresden and Moscow, 2020"
+    url: https://www.tretyakovgallerymagazine.com/articles/1-2020-66/sistine-madonna-dresden-and-moscow
+  - id: apollo
+    ten: "Tạp chí Apollo: King of the Zwinger, Dresden’s most important museum is more majestic than ever"
+    url: https://apollo-magazine.com/?p=947623
+  - id: dailyart
+    ten: "DailyArt Magazine: Masterpiece Story, Sistine Madonna by Raphael"
+    url: https://www.dailyartmagazine.com/raphael-cherubs-sistine-madonna/
   - id: colourlex
     ten: "ColourLex: Raphael, The Sistine Madonna"
     url: https://colourlex.com/project/raphael-sistine-madonna/

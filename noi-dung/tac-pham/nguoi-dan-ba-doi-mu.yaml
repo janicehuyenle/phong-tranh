@@ -56,28 +56,30 @@ chiTiet:
     loi: Găng dài màu xanh lá, mấy chấm hồng trông như hoa thêu.
 cauChuyen:
   - loai: du-kien
-    chu: "Người trong tranh là Amélie, vợ của Matisse. Có người hỏi hôm ấy cô mặc màu gì. Ông đáp: màu đen chứ còn
-      gì nữa. Không rõ ông nói thật hay đùa."
+    chu: "Người trong tranh là Amélie, vợ của Matisse. Có người hỏi hôm ấy cô mặc màu gì. Ông đáp: màu đen chứ
+      còn gì nữa. Không rõ ông nói thật hay đùa."
     nguon:
       - sfmoma
-      - wiki
+      - clark
   - loai: du-kien
-    chu: Matisse vẽ bức này khá vội cho triển lãm mùa thu ở Paris năm 1905. Bạn bè và cả ông chủ tịch triển lãm
-      khuyên ông đừng treo, sợ ông bẽ mặt. Ông vẫn treo.
+    chu: "Matisse vẽ bức này khá vội cho triển lãm mùa thu ở Paris năm 1905. Bạn bè và cả ông chủ tịch triển lãm
+      khuyên ông đừng treo, sợ ông bẽ mặt. Ông vẫn treo."
     nguon:
       - sfmoma
   - loai: du-kien
-    chu: Người xem đổ tới đông nhất trước bức này, phần lớn là để chê. Trong phòng có một pho tượng kiểu Phục
-      Hưng. Nhà phê bình Louis Vauxcelles viết rằng đó là Donatello giữa bầy dã thú. Từ đó cả nhóm mang tên Dã
-      thú.
+    chu: "Người xem kéo tới rất đông để chế giễu. Trong phòng có hai pho tượng kiểu Phục Hưng. Nhà phê bình
+      Louis Vauxcelles viết rằng đó là Donatello giữa bầy dã thú. Từ đó cả nhóm mang tên Dã thú."
     nguon:
-      - wiki
-      - fauvism
+      - clark
+      - castro
   - loai: du-kien
-    chu: Hai anh em người Mỹ, Leo và Gertrude Stein, mua bức tranh với giá 500 franc. Matisse đang nản lòng, nhờ
-      vậy mà vững tin trở lại.
+    chu: "Leo Stein, một người Mỹ sống ở Paris, bảo chưa từng thấy vệt sơn nào kinh khủng đến thế. Vậy mà ông và
+      em gái Gertrude vẫn mua tranh, giá 500 franc. Matisse đang choáng vì bị chê khắp nơi, nghe có người mua thì
+      ngỡ ngàng."
     nguon:
-      - wiki
+      - castro
+      - time
+      - unger
 yNghia:
   - loai: dien-giai
     chu: "Nhà sử học nghệ thuật T.J. Clark đặt bức này cạnh Người đàn bà áo xanh của Cézanne. Người
@@ -91,7 +93,7 @@ yNghia:
     nguon:
       - castro
 kyThuatTrongTranh:
-  but-phap-tu-do: Nét cọ to, nhanh, mỗi chỗ một kiểu. Nhiều người thời ấy tưởng tranh chưa vẽ xong.
+  but-phap-tu-do: Nét cọ to, nhanh, mỗi chỗ một kiểu. Có chỗ còn lộ cả mặt vải và nét chì bên dưới.
 kyThuatGanDung:
   - net-co-roi
   - impasto
@@ -103,20 +105,20 @@ cauHoiNhanh:
     - Matisse tự đặt cho nhóm mình
     - Vì nhóm này chuyên vẽ thú rừng
     - Từ tên quán cà phê nơi họ gặp nhau
-  giaiThich: Louis Vauxcelles ví pho tượng trong phòng như Donatello đứng giữa bầy dã thú. Tiếng Pháp là “fauves”.
+  giaiThich: Louis Vauxcelles ví tượng trong phòng như Donatello đứng giữa bầy dã thú. Tiếng Pháp là “fauves”.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Woman with a Hat"
-    url: https://en.wikipedia.org/wiki/Woman_with_a_Hat
   - id: sfmoma
     ten: "SFMOMA: Femme au chapeau (Woman with a Hat)"
     url: https://www.sfmoma.org/artwork/91.161/
-  - id: fauvism
-    ten: "Wikipedia: Fauvism"
-    url: https://en.wikipedia.org/wiki/Fauvism
-  - id: clark
-    ten: "London Review of Books: T.J. Clark, Madame Matisse’s Hat, 2008"
-    url: https://www.lrb.co.uk/the-paper/v30/n16/t.j.-clark/madame-matisse-s-hat
   - id: castro
     ten: "SFMOMA: Matisse’s Femme au chapeau: From Scandal to Icon"
     url: https://www.sfmoma.org/read/matisses-femme-au-chapeau-from-scandal-to-icon/
+  - id: clark
+    ten: "London Review of Books: T.J. Clark, Madame Matisse’s Hat, 2008"
+    url: https://www.lrb.co.uk/the-paper/v30/n16/t.j.-clark/madame-matisse-s-hat
+  - id: unger
+    ten: "Literary Hub: Miles J. Unger, How Leo and Gertrude Stein Revolutionized the Art World"
+    url: https://lithub.com/how-leo-and-gertrude-stein-changed-the-art-world/
+  - id: time
+    ten: "Tạp chí TIME: Matisse’s American Patrons"
+    url: https://content.time.com/time/subscriber/article/0,33009,895984,00.html

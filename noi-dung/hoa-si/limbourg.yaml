@@ -3,16 +3,21 @@ namChu: sinh khoảng 1385–1388, mất 1416
 sinhTai: Nijmegen, nay thuộc Hà Lan
 tieuSu:
   - loai: du-kien
-    chu: Ba anh em tên là Herman, Paul và Jean. Hai người được gửi sang Paris học nghề kim hoàn. Trên đường về nhà
-      tránh dịch, họ bị bắt giữ ở Brussels nửa năm, tới khi công tước Bourgogne trả tiền chuộc.
+    chu: "Ba anh em tên là Herman, Paul và Jean. Herman và Jean được gửi sang Paris học nghề kim hoàn. Trên
+      đường về nhà tránh dịch, họ bị bắt giữ ở Brussels, tới khi công tước Bourgogne trả tiền chuộc."
     nguon:
-      - wiki
+      - farber
   - loai: du-kien
-    chu: Sau đó họ vẽ sách cho công tước Berry, được ông tặng nhẫn, tiền và cả nhà. Cả ba mất năm 1416, khi chưa
-      ai tới 30 tuổi.
+    chu: "Sau đó họ vẽ sách cho công tước Berry. Paul được ông tặng nhẫn vàng và một ngôi nhà rất lớn. Có năm
+      mới, ba anh em tặng lại công tước một cuốn sách giả làm bằng gỗ để đùa. Cả ba mất năm 1416, khi mới chừng ba
+      mươi tuổi."
     nguon:
-      - wiki
+      - farber
+      - bach-khoa
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Limbourg brothers"
-    url: https://en.wikipedia.org/wiki/Limbourg_brothers
+  - id: farber
+    ten: "Đại học Oneonta: Allen Farber, The Limbourg Brothers"
+    url: https://www.oneonta.edu/faculty/farberas/arth/arth214_folder/limbourg_biography.html
+  - id: bach-khoa
+    ten: "Encyclopedia.com: The Limbourg Brothers"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/limbourg-brothers

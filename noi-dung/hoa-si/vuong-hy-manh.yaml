@@ -1,16 +1,16 @@
 ten: Vương Hy Mạnh
-namChu: sinh 1096, mất khi mới ngoài 20 tuổi
+namChu: sinh 1096, mất khi mới khoảng 20 tuổi
 tieuSu:
   - loai: du-kien
-    chu: Tên phiên âm quốc tế là Wang Ximeng. Ông học vẽ trong triều đình nhà Tống và được chính hoàng đế Tống Huy
-      Tông chỉ dạy. Ông chỉ để lại một bức tranh.
+    chu: "Tên phiên âm quốc tế là Wang Ximeng. Ông học vẽ trong triều đình nhà Tống và được chính hoàng đế Tống
+      Huy Tông chỉ dạy. Ông chỉ để lại một bức tranh."
     nguon:
-      - wiki
       - sothebys
+      - du-huy
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Wang Ximeng"
-    url: https://en.wikipedia.org/wiki/Wang_Ximeng
   - id: sothebys
     ten: "Sotheby’s: Zhang Daqian’s Reinvention of Wang Ximeng’s Singular Masterpiece"
     url: https://www.sothebys.com/en/articles/zhang-daqians-reinvention-of-wang-ximengs-singular-masterpiece
+  - id: du-huy
+    ten: "The Paper (Bành Phái): Dư Huy, bài về họ và cái chết sớm của Vương Hy Mạnh (tiếng Trung)"
+    url: https://www.thepaper.cn/newsDetail_forward_7724167

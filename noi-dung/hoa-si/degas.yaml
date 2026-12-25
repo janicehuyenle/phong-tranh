@@ -5,15 +5,20 @@ nam:
 sinhTai: Paris, Pháp
 tieuSu:
   - loai: du-kien
-    chu: Ông là một trong những người lập ra nhóm Ấn tượng, nhưng không thích cái tên ấy, chỉ nhận mình là họa sĩ
-      hiện thực. Ông cũng ít vẽ ngoài trời. Hơn nửa số tranh của ông vẽ vũ công.
+    chu: "Ông là một trong những người lập ra nhóm Ấn tượng, nhưng không thích cái tên ấy, chỉ nhận mình là họa
+      sĩ hiện thực. Ông cũng ít vẽ phong cảnh ngoài trời. Riêng về vũ công ballet, ông làm khoảng 1.500 tác phẩm."
     nguon:
-      - wiki
+      - met
   - loai: du-kien
-    chu: Ông nổi tiếng dí dỏm mà cay nghiệt, sống một mình cả đời. Cuối đời ông gần như mù.
+    chu: "Ông sống khép kín, nhưng nổi tiếng nói chuyện hay. Về già mắt ông kém dần, nên ông chuyển sang phấn
+      màu và nặn tượng nhiều hơn."
     nguon:
-      - wiki
+      - ng
+      - met
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Edgar Degas"
-    url: https://en.wikipedia.org/wiki/Edgar_Degas
+  - id: met
+    ten: "Bảo tàng Met, New York: Edgar Degas (1834–1917): Painting and Drawing"
+    url: https://www.metmuseum.org/essays/edgar-degas-1834-1917-painting-and-drawing
+  - id: ng
+    ten: "National Gallery, London: Hilaire-Germain-Edgar Degas"
+    url: https://www.nationalgallery.org.uk/artists/hilaire-germain-edgar-degas

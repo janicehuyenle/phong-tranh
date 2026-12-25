@@ -5,15 +5,19 @@ nam:
 sinhTai: Laval, Pháp
 tieuSu:
   - loai: du-kien
-    chu: Ông nổi tiếng nhờ tranh rừng nhiệt đới, mà cả đời chưa hề rời nước Pháp. Ông nhìn cây trong nhà kính, thú
-      nhồi bông và sách tranh trẻ em rồi tưởng tượng ra.
+    chu: "Ông nổi tiếng nhờ tranh rừng nhiệt đới, dù có lẽ cả đời chưa rời nước Pháp. Ông hay tới vườn bách thảo
+      và sở thú ở Paris, xem thêm bưu thiếp, hình trên báo, rồi tưởng tượng ra."
     nguon:
-      - wiki
+      - artstory
   - loai: du-kien
-    chu: Năm 1908, Picasso mở một bữa tiệc mừng ông ngay trong xưởng vẽ, nửa thật nửa đùa.
+    chu: "Năm 1908, Picasso mở một bữa tiệc mừng ông ngay trong xưởng vẽ. Có người coi đó là trò đùa giễu ông,
+      có người coi là lời tôn vinh thật lòng."
     nguon:
-      - wiki
+      - moma
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Henri Rousseau"
-    url: https://en.wikipedia.org/wiki/Henri_Rousseau
+  - id: artstory
+    ten: "The Art Story: Henri Rousseau"
+    url: https://www.theartstory.org/artist/rousseau-henri/
+  - id: moma
+    ten: "MoMA: Henri Rousseau, sách triển lãm, 1985 (PDF)"
+    url: https://www.moma.org/documents/moma_catalogue_1706_300296456.pdf

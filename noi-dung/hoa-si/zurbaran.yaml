@@ -5,15 +5,19 @@ nam:
 sinhTai: Fuente de Cantos, Tây Ban Nha
 tieuSu:
   - loai: du-kien
-    chu: Ông chuyên vẽ thầy tu, nữ tu và các thánh cho những tu viện ở Seville. Ông vẽ vải trắng giỏi tới mức
-      thành dấu hiệu riêng.
+    chu: "Ông vẽ chủ yếu cho các dòng tu ở Seville: thầy tu, các thánh, tĩnh vật giản dị. Áo dòng trắng nổi bật
+      trên nền tối là nét hay gặp trong tranh ông."
     nguon:
-      - wiki
+      - ng
+      - artstory
   - loai: giai-thoai
     chu: "Người ta kể vua Philip IV từng đặt tay lên vai ông mà nói: họa sĩ của vua, vua của các họa sĩ."
     nguon:
-      - wiki
+      - artstory
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Francisco de Zurbarán"
-    url: https://en.wikipedia.org/wiki/Francisco_de_Zurbarán
+  - id: ng
+    ten: "National Gallery, London: Francisco de Zurbarán"
+    url: https://www.nationalgallery.org.uk/artists/francisco-de-zurbaran
+  - id: artstory
+    ten: "The Art Story: Francisco de Zurbarán"
+    url: https://www.theartstory.org/artist/zurbaran-francisco-de/

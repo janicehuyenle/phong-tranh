@@ -5,15 +5,24 @@ nam:
 sinhTai: Le Cateau-Cambrésis, Pháp
 tieuSu:
   - loai: du-kien
-    chu: Ông học luật và đi làm ở tòa án. Năm 1889, ông bị viêm ruột thừa, phải nằm dưỡng bệnh, mẹ đem cho hộp
-      màu. Ông gọi đó là tìm thấy thiên đường, và bỏ luật đi vẽ. Cha ông rất thất vọng.
+    chu: "Ông học luật rồi làm thư ký cho một văn phòng luật. Năm 1889, ông bị viêm ruột thừa, phải nằm dưỡng
+      bệnh khá lâu, mẹ đem cho hộp màu. Trong vòng hai năm, ông bỏ luật, lên Paris học vẽ."
     nguon:
-      - wiki
+      - ebsco
+      - met
   - loai: du-kien
-    chu: Về già ông yếu, không đứng vẽ được nữa, bèn cầm kéo cắt giấy màu làm tranh.
+    chu: "Về già ông yếu, phải làm việc trên giường hoặc xe lăn, bèn cầm kéo cắt giấy màu làm tranh. Ông gọi đó
+      là vẽ bằng kéo."
     nguon:
-      - wiki
+      - ebsco
+      - sothebys
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Henri Matisse"
-    url: https://en.wikipedia.org/wiki/Henri_Matisse
+  - id: met
+    ten: "Bảo tàng Met, New York: Henri Matisse (1869–1954)"
+    url: https://www.metmuseum.org/essays/henri-matisse-1869-1954
+  - id: ebsco
+    ten: "EBSCO Research Starters: Henri Matisse"
+    url: https://www.ebsco.com/research-starters/history/henri-matisse
+  - id: sothebys
+    ten: "Sotheby’s: 21 Facts About Henri Matisse"
+    url: https://www.sothebys.com/en/articles/21-facts-about-henri-matisse

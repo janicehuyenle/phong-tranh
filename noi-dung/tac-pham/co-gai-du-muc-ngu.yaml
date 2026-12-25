@@ -55,25 +55,26 @@ chiTiet:
     loi: Trăng có cả mắt mũi, hình như đang mỉm cười.
 cauChuyen:
   - loai: du-kien
-    chu: "Rousseau tự kể: một cô gái lang thang chơi đàn, mệt quá nên ngủ say. Sư tử tình cờ đi ngang, đánh hơi
-      thấy cô nhưng không ăn. Có ánh trăng, rất thơ."
+    chu: "Năm 1898, Rousseau viết thư mời thị trưởng quê nhà Laval mua tranh. Ông tự kể: một cô gái lang thang
+      chơi đàn, mệt quá nên ngủ say. Sư tử tình cờ đi ngang, đánh hơi thấy cô nhưng không ăn. Có ánh trăng, rất
+      thơ."
     nguon:
-      - wiki
+      - moma
   - loai: du-kien
-    chu: Tên tranh gọi cô là “bohémienne”, tức người Digan. Trong tranh, cô mặc áo kiểu phương Đông.
+    chu: "Tên tranh gọi cô là “bohémienne”, tức người Digan. Trong thư, ông tả cô mặc áo kiểu phương Đông."
     nguon:
-      - wiki
+      - moma
   - loai: du-kien
-    chu: Ông làm nhân viên thu thuế ở cửa ô Paris, ngoài bốn mươi tuổi mới vẽ nghiêm túc, không qua trường lớp
-      nào. Người ta cười ông vẽ như trẻ con.
+    chu: "Ông làm nhân viên thu thuế ở cửa ô Paris, nghỉ việc rồi mới dồn sức cho hội họa. Ông gần như tự học.
+      Một nhà báo chê ông vẽ bằng chân, mắt thì nhắm."
     nguon:
-      - rousseau
-  - loai: du-kien
-    chu: Ông ngỏ ý bán bức này cho thị trưởng quê nhà Laval mà không được. Nó nằm trong nhà một người buôn than ở
-      Paris tới năm 1924 mới được tìm ra. Lúc ấy lại có người ngờ là tranh giả.
-    nguon:
-      - wiki
+      - ng
       - artstory
+  - loai: du-kien
+    chu: "Thị trưởng không mua. Bức tranh biến mất tới năm 1923 mới được tìm ra. Người thì kể là ở nhà một ông
+      bán than, người thì bảo ở tiệm thợ ống nước. Sau đó lại có lời đồn đây là tranh giả."
+    nguon:
+      - moma
 yNghia:
   - loai: dien-giai
     chu: "Nguy hiểm và bình yên nằm chung một chỗ. Bức tranh không nói đây là chuyện thật hay là
@@ -104,15 +105,12 @@ cauHoiNhanh:
     - Thầy giáo dạy đàn
   giaiThich: Bạn bè gọi đùa ông là “Le Douanier”, nghĩa là người thu thuế quan.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: The Sleeping Gypsy"
-    url: https://en.wikipedia.org/wiki/The_Sleeping_Gypsy
-  - id: rousseau
-    ten: "Wikipedia: Henri Rousseau"
-    url: https://en.wikipedia.org/wiki/Henri_Rousseau
-  - id: artstory
-    ten: "The Art Story: Henri Rousseau"
-    url: https://www.theartstory.org/artist/rousseau-henri/
   - id: moma
     ten: "MoMA: Henri Rousseau, sách triển lãm, 1985 (PDF)"
     url: https://www.moma.org/documents/moma_catalogue_1706_300296456.pdf
+  - id: artstory
+    ten: "The Art Story: Henri Rousseau"
+    url: https://www.theartstory.org/artist/rousseau-henri/
+  - id: ng
+    ten: "National Gallery, London: Henri Rousseau"
+    url: https://www.nationalgallery.org.uk/artists/henri-rousseau

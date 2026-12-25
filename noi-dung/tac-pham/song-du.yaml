@@ -51,27 +51,26 @@ chiTiet:
       được năm vẽ.
 cauChuyen:
   - loai: du-kien
-    chu: Khoảng năm 1704, Kōrin rời Kyoto lên Edo, nay là Tokyo, vì ở đó dễ có khách đặt tranh. Bức này ra đời
-      trong những năm ấy.
+    chu: "Mùa đông năm 1704, Kōrin rời Kyoto lên Edo, nay là Tokyo, vì ở đó dễ có khách đặt tranh. Bức này ra
+      đời trong những năm ấy."
     nguon:
-      - korin
+      - nippon
       - met
   - loai: du-kien
-    chu: Ở Edo ông học thêm từ tranh mực của các họa sĩ đời trước, như Sesshū và Sesson. Sesson từng vẽ những con
-      sóng dữ dội và bí ẩn. Có lẽ Kōrin lấy ý từ đó.
+    chu: "Ở Edo ông học thêm từ tranh mực của các nhà sư họa sĩ đời trước, như Sesshū và Sesson. Sesson từng vẽ
+      những con sóng dữ dội và bí ẩn. Có lẽ Kōrin lấy ý từ đó."
     nguon:
-      - wiki
-      - korin
+      - met
+      - nippon
   - loai: du-kien
-    chu: Theo một nguồn, ông cầm hai cây bút trong một tay để kéo những đường song song. Đó là một lối vẽ cũ của
-      Trung Quốc.
+    chu: "Theo Bảo tàng Met, ông cầm hai cây bút trong một tay để kéo những đường song song. Đó là một lối vẽ cũ
+      của Trung Quốc."
     nguon:
-      - wiki
+      - met
   - loai: du-kien
-    chu: Khoảng một trăm năm sau, họa sĩ Sakai Hōitsu mê bức này tới mức vẽ một bức sóng của riêng mình
-      trên nền bạc.
+    chu: "Khoảng một trăm năm sau, họa sĩ Sakai Hōitsu mê bức này tới mức vẽ một bức sóng của riêng mình trên
+      nền bạc."
     nguon:
-      - wiki
       - cotter
 yNghia:
   - loai: dien-giai
@@ -101,18 +100,12 @@ cauHoiNhanh:
     - Nhờ lá thư ông gửi cho Hokusai
   giaiThich: Con dấu ghi “Dōsū”, cái tên ông bắt đầu dùng năm 1704.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Rough Waves"
-    url: https://en.wikipedia.org/wiki/Rough_Waves
   - id: met
     ten: "The Met: Rough Waves"
     url: https://www.metmuseum.org/art/collection/search/44918
-  - id: korin
-    ten: "Wikipedia: Ogata Kōrin"
-    url: https://en.wikipedia.org/wiki/Ogata_Kōrin
-  - id: cotter
-    ten: "The New York Times: Holland Cotter, bài về hai triển lãm Rinpa, 2012 (đăng lại ở Mirviss)"
-    url: https://www.mirviss.com/news/38-new-york-times-boldest-color-for-total-effect/
   - id: nippon
     ten: "Nippon.com: Ogata Kōrin, The Artistic Innovator Famed for His Folding Screens"
     url: https://www.nippon.com/en/japan-topics/b11605/ogata-korin-the-artistic-innovator-famed-for-his-folding-screens.html
+  - id: cotter
+    ten: "The New York Times: Holland Cotter, bài về hai triển lãm Rinpa, 2012 (đăng lại ở Mirviss)"
+    url: https://www.mirviss.com/news/38-new-york-times-boldest-color-for-total-effect/

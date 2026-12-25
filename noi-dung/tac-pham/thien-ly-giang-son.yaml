@@ -52,25 +52,30 @@ chiTiet:
     loi: Nhà, sân, hàng cây sát bờ. Núi tuy lớn nhưng vẫn có chỗ cho người ở.
 cauChuyen:
   - loai: du-kien
-    chu: Vương Hy Mạnh học ở trường vẽ của triều đình nhà Tống. Hoàng đế Tống Huy Tông thấy cậu có tài nên đích
-      thân dạy. Năm 1113, cậu vẽ xong cuộn tranh dài gần mười hai mét này.
+    chu: "Vương Hy Mạnh học ở trường vẽ của triều đình nhà Tống. Hoàng đế Tống Huy Tông thấy cậu có thể dạy được
+      nên đích thân chỉ bảo. Chưa đầy nửa năm sau, năm 1113, cậu dâng lên cuộn tranh dài gần mười hai mét này."
     nguon:
-      - wiki
+      - vi-tan
+      - du-huy
+  - loai: du-kien
+    chu: "Vài năm sau thì cậu mất, mới khoảng hai mươi tuổi. Không còn bức nào khác của cậu."
+    nguon:
       - sothebys
+      - du-huy
   - loai: du-kien
-    chu: Vài năm sau thì cậu mất, mới ngoài hai mươi tuổi. Không còn bức nào khác của cậu.
+    chu: "Lời đề của quan đại thần Thái Kinh ở cuối cuộn tranh là ghi chép duy nhất thời Tống về cậu. Trong đó
+      chỉ có tên Hy Mạnh. Họ Vương và chuyện mất sớm tới đầu thời Thanh, hơn năm trăm năm sau, mới thấy chép lại."
     nguon:
-      - wiki
-      - sothebys
+      - du-huy
   - loai: du-kien
-    chu: Gần như mọi điều ta biết về cậu đến từ lời đề của quan đại thần Thái Kinh ở cuối cuộn tranh. Có người ngờ
-      rằng mảnh lụa ấy được ghép vào sau.
+    chu: "Có học giả ngờ đây là tranh giả làm ở đời sau, nhiều người khác phản đối. Khi kiểm tra, lụa của tranh
+      gần giống loại lụa chính vua Huy Tông dùng."
     nguon:
-      - wiki
-      - wiki-zh
+      - vi-tan
+      - bac-dai
   - loai: du-kien
-    chu: Hình bạn đang xem chỉ là một đoạn ngắn. Cả cuộn chia thành sáu phần, ngăn nhau bằng những cây cầu và mặt
-      nước.
+    chu: "Hình bạn đang xem chỉ là một đoạn ngắn. Cả cuộn chia thành sáu phần, ngăn nhau bằng những cây cầu và
+      mặt nước."
     nguon:
       - sothebys
 yNghia:
@@ -83,7 +88,6 @@ yNghia:
     chu: "Đất nước yên bình: núi non có trật tự, dân có nhà, thuyền đi lại thong thả. Có người đọc đó là lời khen
       dành cho hoàng đế."
     nguon:
-      - wiki
       - sothebys
 kyThuatTrongTranh:
   mau-nuoc-duc: Màu xay từ hai loại khoáng vật, azurite cho màu lam và malachite cho màu lục, rồi phủ dày lên
@@ -101,12 +105,15 @@ cauHoiNhanh:
     - Cha của cậu
   giaiThich: Cậu học ở trường vẽ của triều đình và được vua để ý. Thái Kinh là người viết lời đề cuối tranh.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Wang Ximeng"
-    url: https://en.wikipedia.org/wiki/Wang_Ximeng
   - id: sothebys
     ten: "Sotheby’s: Zhang Daqian’s Reinvention of Wang Ximeng’s Singular Masterpiece"
     url: https://www.sothebys.com/en/articles/zhang-daqians-reinvention-of-wang-ximengs-singular-masterpiece
-  - id: wiki-zh
-    ten: "Wikipedia tiếng Trung: 王希孟"
-    url: https://zh.wikipedia.org/wiki/王希孟
+  - id: du-huy
+    ten: "The Paper (Bành Phái): Dư Huy, bài về họ và cái chết sớm của Vương Hy Mạnh (tiếng Trung)"
+    url: https://www.thepaper.cn/newsDetail_forward_7724167
+  - id: vi-tan
+    ten: "The Paper (Bành Phái): Vi Tân, trả lời những nghi ngờ của Tào Tinh Nguyên về Thiên lý giang sơn (tiếng Trung)"
+    url: https://www.thepaper.cn/newsDetail_forward_1881609
+  - id: bac-dai
+    ten: "The Paper (Bành Phái): tường thuật diễn đàn của Đại học Bắc Kinh về Thiên lý giang sơn (tiếng Trung)"
+    url: https://www.thepaper.cn/newsDetail_forward_2112697

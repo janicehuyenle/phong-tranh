@@ -58,26 +58,24 @@ chiTiet:
     loi: Degas ký tên trên chiếc bàn gần bạn nhất, cạnh tờ báo.
 cauChuyen:
   - loai: du-kien
-    chu: Trông như một cảnh bắt gặp tình cờ, nhưng Degas dựng nó trong xưởng vẽ. Người phụ nữ là Ellen Andrée, một
-      diễn viên. Người đàn ông là Marcellin Desboutin, họa sĩ, bạn của ông.
-    nguon:
-      - wiki
-      - bai-viet
-  - loai: du-kien
-    chu: Quán này là Nouvelle Athènes ở Paris, nơi giới họa sĩ hay ngồi.
-    nguon:
-      - wiki
-      - desboutin
-  - loai: du-kien
-    chu: Người xem tưởng hai người mẫu nghiện rượu thật. Tiếng xấu lan tới mức Degas phải lên tiếng thanh minh cho
-      họ.
+    chu: "Trông như một cảnh bắt gặp tình cờ, nhưng Degas dựng nó trong xưởng vẽ. Người phụ nữ là Ellen Andrée,
+      một diễn viên. Người đàn ông là Marcellin Desboutin, họa sĩ, bạn của ông."
     nguon:
       - bai-viet
   - loai: du-kien
-    chu: Tranh bị chê là xấu xí, ghê tởm. Năm 1893, khi bày ở London, nó mang tên L’Absinthe và gây ồn ào còn hơn
-      trước. Nhiều người Anh coi nó là bài học răn đe về rượu.
+    chu: "Quán trong tranh là Nouvelle Athènes ở Paris, nơi giới họa sĩ hay lui tới."
     nguon:
-      - wiki
+      - bai-viet
+  - loai: du-kien
+    chu: "Người xem tưởng hai người mẫu nghiện rượu thật. Tiếng xấu lan tới mức Degas phải lên tiếng thanh minh
+      cho họ."
+    nguon:
+      - bai-viet
+  - loai: du-kien
+    chu: "Năm 1893, tranh bày ở London và gây cãi nhau. Người thì khen nét vẽ và màu, người thì đòi một đề tài
+      cao đẹp hơn. Một tạp chí còn kể cảnh này như chuyện có thật."
+    nguon:
+      - bai-viet
 yNghia:
   - loai: dien-giai
     chu: "Quán đông vui mà người vẫn cô đơn. Hai người chung một băng ghế, không ai nhìn ai.
@@ -92,6 +90,7 @@ yNghia:
   - loai: dien-giai
     chu: Bố cục lệch, người bị cắt ở mép tranh. Người ta cho là Degas học từ tranh khắc gỗ Nhật Bản.
     nguon:
+      - met
       - bai-viet
 kyThuatTrongTranh:
   but-phap-tu-do: Lại gần, đôi giày trắng, tờ báo và mặt bàn chỉ là vài vệt cọ khô, quệt nhanh. Degas để yên như
@@ -108,15 +107,12 @@ cauHoiNhanh:
     - Vì ông bị tố là chép tranh người khác
   giaiThich: Họ là một diễn viên và một họa sĩ, bạn của Degas, tới ngồi mẫu.
 nguon:
-  - id: wiki
-    ten: "Wikipedia: L’Absinthe"
-    url: https://en.wikipedia.org/wiki/L%27Absinthe
   - id: bai-viet
     ten: "TheHistoryOfArt.org: Absinthe (dẫn theo Bảo tàng Orsay)"
     url: https://www.thehistoryofart.org/edgar-degas/absinthe/
-  - id: desboutin
-    ten: "Wikipedia: Marcellin Desboutin"
-    url: https://en.wikipedia.org/wiki/Marcellin_Desboutin
   - id: potter
     ten: "Tạp chí Emerging Infectious Diseases (CDC Mỹ): Polyxeni Potter, Alone Together Then and Now"
     url: https://pmc.ncbi.nlm.nih.gov/articles/PMC2866421/
+  - id: met
+    ten: "Bảo tàng Met, New York: Edgar Degas (1834–1917): Painting and Drawing"
+    url: https://www.metmuseum.org/essays/edgar-degas-1834-1917-painting-and-drawing
