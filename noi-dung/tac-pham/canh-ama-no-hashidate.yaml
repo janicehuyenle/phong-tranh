@@ -71,34 +71,31 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Đây là nơi có thật, một trong ba thắng cảnh nổi tiếng nhất nước Nhật. Dải cát dài hơn 3 cây số, có khoảng 7.000
-      cây thông.
+    chu: "Đây là nơi có thật, một trong ba thắng cảnh nổi tiếng nhất nước Nhật. Dải cát dài khoảng 3,6 cây số, có chừng 8.000 cây thông."
     nguon:
       - bao-tang
       - dia-danh
   - loai: du-kien
-    chu: Tranh không ghi năm, nhưng tự nó mách tuổi. Trong tranh có tòa tháp dựng năm 1501, lại còn cả những ngôi nhà của
-      chùa Nariai bị cháy năm 1507. Vậy nó phải ra đời ở giữa hai mốc ấy.
+    chu: "Tranh không ghi năm, nhưng tự nó mách tuổi. Trong tranh có tòa tháp dựng năm 1501, lại còn cả những ngôi nhà của chùa Nariai bị cháy năm 1507. Vậy nó phải ra đời ở giữa hai mốc ấy."
     nguon:
       - bao-tang
   - loai: du-kien
-    chu: Sesshū là một thiền sư. Ông từng sang Trung Quốc ba năm để học vẽ núi sông. Khi vẽ bức này, ông đã ngoài 80.
+    chu: "Sesshū là một thiền sư. Ông từng sang Trung Quốc từ năm 1467 tới 1469, thăm chùa và ngắm núi sông. Khi vẽ bức này, ông đã ngoài 80."
     nguon:
       - sesshu
       - bao-tang
   - loai: giai-thoai
-    chu: Người ta kể hồi nhỏ ông bị thầy trói vào cột chùa. Cậu bé khóc, lấy nước mắt vẽ con chuột trên sàn. Con chuột
-      sống dậy và cắn đứt dây trói.
+    chu: "Người ta kể hồi nhỏ ông mê vẽ, bỏ cả việc tu học, nên bị thầy trói vào cột chùa. Lát sau thầy thấy một con chuột to dưới chân cậu, đuổi mãi không đi. Hóa ra cậu vẽ nó bằng nước mắt và ngón chân cái. Bảo tàng Kyoto nói rõ đây chỉ là chuyện bịa."
     nguon:
-      - sesshu
+      - con-chuot
 
 yNghia:
   - loai: dien-giai
-    chu: Bảo tàng Kyoto coi bức này là đỉnh cao của một đời đi tìm chỗ gặp nhau giữa thiền và hội họa.
+    chu: "Bảo tàng Kyoto coi bức này là đỉnh cao của một đời đi tìm chỗ gặp nhau giữa thiền và hội họa."
     nguon:
       - bao-tang
   - loai: dien-giai
-    chu: "So với Rừng thông của Tōhaku, bức này đầy chi tiết. Một bên ghi cả tên địa điểm, một bên chỉ để lại cây và sương."
+    chu: "So với Rừng thông của Tōhaku, bức này đầy chi tiết. Một bên ghi cả tên địa điểm, một bên chỉ để lại cây và sương, tới nay người ta vẫn đoán đó là rừng thông ở đâu."
     nguon:
       - bao-tang
       - rung-thong
@@ -126,12 +123,15 @@ nguon:
   - id: bao-tang
     ten: "Bảo tàng Quốc gia Kyoto: View of Ama-no-hashidate"
     url: https://www.kyohaku.go.jp/eng/collection/meihin/suibokuga/item01/
+  - id: con-chuot
+    ten: "Bảo tàng Quốc gia Kyoto, giám tuyển Hideo Yamamoto: Sesshu Paints a Mouse with His Tears"
+    url: https://www.kyohaku.go.jp/eng/learn/home/dictio/kaiga/55sesshu/
   - id: sesshu
-    ten: "Wikipedia: Sesshū Tōyō"
-    url: https://en.wikipedia.org/wiki/Sesshū_Tōyō
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Toyo Sesshu"
+    url: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/toya-sesshu
   - id: dia-danh
-    ten: "Wikipedia: Amanohashidate"
-    url: https://en.wikipedia.org/wiki/Amanohashidate
+    ten: "Another Kyoto, trang du lịch chính thức của Kyoto: Amanohashidate"
+    url: https://www.kyototourism.org/en/?p=529
   - id: rung-thong
-    ten: "Wikipedia: Shōrin-zu byōbu"
-    url: https://en.wikipedia.org/wiki/Shōrin-zu_byōbu
+    ten: "Canon Tsuzuri Project (tiếng Nhật): Rừng thông của Hasegawa Tōhaku"
+    url: https://global.canon/ja/tsuzuri/works/05.html

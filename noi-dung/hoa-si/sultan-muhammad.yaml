@@ -1,18 +1,25 @@
 ten: Sultan Muhammad (được cho là)
-namChu: hoạt động đầu thế kỷ 16, mất trước 1555
+namChu: hoạt động nửa đầu thế kỷ 16
 
 tieuSu:
   - loai: du-kien
-    chu: Họa sĩ cung đình ở Tabriz, Iran. Ông là người đầu tiên phụ trách vẽ cuốn Sách của các vua cho vua Tahmasp, và từng dạy
-      nhà vua vẽ khi vua còn là hoàng tử.
+    chu: "Họa sĩ cung đình ở Tabriz, Iran. Ông được cho là người đầu tiên phụ trách vẽ cuốn Sách của các vua cho vua Tahmasp, và từng dạy nhà vua vẽ khi vua còn là hoàng tử."
     nguon:
-      - wiki
+      - met-hafiz
+      - met-sach
   - loai: du-kien
-    chu: Chỉ có hai bức mang chữ ký của ông. Những bức khác, kể cả Lễ hội Sada, được cho là của ông nhờ so phong cách.
+    chu: "Trong một bức vẽ quán rượu, ông ký tên ngay trên cánh cửa: \"Tác phẩm của Sultan Muhammad\". Lễ hội Sada thì không ký, chỉ được cho là của ông."
     nguon:
-      - wiki
+      - met-hafiz
+      - met
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Sultan Mohammed"
-    url: https://en.wikipedia.org/wiki/Sultan_Mohammed
+  - id: met-hafiz
+    ten: "Bảo tàng Met: Allegory of Worldly and Otherworldly Drunkenness"
+    url: https://www.metmuseum.org/art/collection/search/453311
+  - id: met-sach
+    ten: "Bảo tàng Met: The Shahnama of Shah Tahmasp"
+    url: https://www.metmuseum.org/essays/the-shahnama-of-shah-tahmasp
+  - id: met
+    ten: "Bảo tàng Met: The Feast of Sada"
+    url: https://www.metmuseum.org/art/collection/search/452111

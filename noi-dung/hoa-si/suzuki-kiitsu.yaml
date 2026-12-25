@@ -5,12 +5,19 @@ nam:
 
 tieuSu:
   - loai: du-kien
-    chu: Học trò của Sakai Hōitsu, người làm sống lại lối vẽ Rinpa. Ông hay vẽ lại đề tài của các bậc thầy đi trước theo cách của
-      mình, nhưng được khen nhất là những bình phong tự nghĩ ra, như Hoa bìm bìm.
+    chu: "Con một người thợ nhuộm vải. Ông là học trò giỏi nhất của Sakai Hōitsu, người làm sống lại lối vẽ Rinpa. Ông vẽ theo truyền thống ấy nhưng dùng màu gắt hơn và tả vật thật hơn. Bức nổi tiếng nhất của ông là Hoa bìm bìm."
     nguon:
-      - wiki
+      - met-phong-van
+      - met
+      - nikkei
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Suzuki Kiitsu"
-    url: https://en.wikipedia.org/wiki/Suzuki_Kiitsu
+  - id: met-phong-van
+    ten: "Bảo tàng Met: phỏng vấn giám tuyển Sinéad Kehoe về Morning Glories"
+    url: https://www.metmuseum.org/perspectives/curator-interview-suzuki-kiitsus-morning-glories
+  - id: met
+    ten: "Bảo tàng Met: Morning Glories"
+    url: https://www.metmuseum.org/art/collection/search/48982
+  - id: nikkei
+    ten: "Báo Nikkei, 2016: về triển lãm Suzuki Kiitsu ở Bảo tàng Suntory (tiếng Nhật)"
+    url: https://www.nikkei.com/article/DGXMZO07124500S6A910C1000000/

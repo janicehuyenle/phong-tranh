@@ -64,34 +64,31 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Pablo Picasso và Georges Braque là hai người khởi xướng Lập thể. Juan Gris cũng là người Tây Ban Nha sang Paris,
-      kết bạn với Picasso và coi ông là thầy.
+    chu: "Pablo Picasso và Georges Braque là hai người khởi xướng Lập thể. Juan Gris cũng là người Tây Ban Nha sang Paris, ở cùng khu nhà với Picasso. Nhờ noi theo Picasso mà ông bắt đầu vẽ."
     nguon:
-      - gris
       - tate
+      - christies
   - loai: du-kien
-    chu: Gris mới vẽ nghiêm túc từ năm 1911, trước đó ông vẽ tranh châm biếm cho báo. Năm 1912, ông lần đầu gửi tranh dự
-      một triển lãm lớn ở Paris, và đó là bức này.
+    chu: "Gris mới vẽ nghiêm túc từ năm 1910, trước đó ông vẽ tranh châm biếm cho báo. Năm 1912, ông lần đầu gửi tranh dự một triển lãm lớn ở Paris, trong đó có bức này. Nhờ nó, công chúng bắt đầu để ý tới ông."
     nguon:
-      - gris
+      - guggenheim
+      - christies
+      - nyrb
   - loai: giai-thoai
-    chu: Tình cảm ấy có vẻ không trọn vẹn. Nhà văn Gertrude Stein, bạn của cả hai, kể rằng Gris là người duy nhất mà
-      Picasso mong cho biến đi.
+    chu: "Nhà văn Gertrude Stein, bạn của cả hai, kể rằng Gris cứ gọi Picasso là \"thầy thân mến\" làm Picasso rất bực. Bà còn viết Gris là người duy nhất mà Picasso mong cho biến đi."
     nguon:
-      - gris
+      - stein
 
 yNghia:
   - loai: dien-giai
-    chu: Gris vẽ Picasso ngồi ngay ngắn, cài cúc cổ cao, choán gần hết bức tranh. Ông không mặc cho Picasso áo choàng
-      của thợ vẽ. Có người xem đó là dấu hiệu của sự kính trọng.
+    chu: "Gris vẽ Picasso ngồi ngay ngắn, cài cúc cổ cao, choán gần hết bức tranh. Encyclopedia.com thấy ở đây cái dáng oai như Napoléon của Picasso."
     nguon:
-      - artstory
+      - ency
   - loai: dien-giai
-    chu: Tranh của Picasso và Braque hồi đó khó nhận ra hình. Gris thì rõ ràng, ngăn nắp hơn. Ông vừa cảm ơn thầy, vừa
-      cho thấy mình có lối đi riêng.
+    chu: "Đây có phải chỉ là bắt chước không? Christie's nhận ra trong những đường nét gọn, sắc này bàn tay của người từng vẽ tranh châm biếm. Theo tạp chí New York Review of Books, Lập thể của Gris có nét riêng gần như ngay từ đầu."
     nguon:
-      - gris
-      - artstory
+      - christies
+      - nyrb
 
 kyThuatTrongTranh:
   hinh-hoc: Những đường chéo chạy khắp tranh, từ nền tường qua vai xuống tay áo. Người và nền như cùng cắt ra từ một tấm.
@@ -116,12 +113,21 @@ nguon:
   - id: amica
     ten: "Thư viện AMICA: hồ sơ do Viện Nghệ thuật Chicago cung cấp"
     url: https://amica.davidrumsey.com/amico449586-5537.html
-  - id: gris
-    ten: "Wikipedia: Juan Gris"
-    url: https://en.wikipedia.org/wiki/Juan_Gris
-  - id: artstory
-    ten: "The Art Story: Juan Gris"
-    url: https://www.theartstory.org/artist/gris-juan/
+  - id: christies
+    ten: "Christie's: Juan Gris, Le livre (có đoạn về Hommage à Pablo Picasso)"
+    url: https://www.christies.com.cn/en/lot/lot-5532366
+  - id: guggenheim
+    ten: "Bảo tàng Peggy Guggenheim, Venice: Juan Gris"
+    url: https://www.guggenheim-venice.it/en/art/artists/juan-gris/
+  - id: nyrb
+    ten: "The New York Review of Books, 1993: Living Still Life"
+    url: https://www.nybooks.com/articles/1993/01/28/living-still-life/
+  - id: stein
+    ten: "Gertrude Stein, The Autobiography of Alice B. Toklas, 1933 (Project Gutenberg Australia)"
+    url: https://gutenberg.net.au/ebooks06/0608711.txt
+  - id: ency
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Juan Gris"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/juan-gris
   - id: tate
     ten: "Tate: Cubism"
     url: https://www.tate.org.uk/art/art-terms/c/cubism

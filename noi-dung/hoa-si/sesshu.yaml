@@ -6,12 +6,11 @@ sinhTai: Tỉnh Bitchū, nay thuộc Okayama, Nhật Bản
 
 tieuSu:
   - loai: du-kien
-    chu: Một thiền sư mê vẽ. Ông học tranh mực ở một ngôi chùa lớn tại Kyoto, rồi sang Trung Quốc ba năm. Về nước, ông tìm ra nét
-      vẽ riêng, gãy gọn và mạnh. Nhiều trường phái Nhật sau này nhận ông làm tổ. Năm sinh của ông chỉ là ước chừng.
+    chu: "Một thiền sư mê vẽ. Ông vào chùa Shōkoku ở Kyoto từ trẻ và học vẽ ở đó, rồi sang Trung Quốc ba năm. Về nước, ông tìm ra lối vẽ riêng, nét đậm và mạnh. Tranh mực Nhật về sau chịu ảnh hưởng của ông rất nhiều."
     nguon:
-      - wiki
+      - ency
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Sesshū Tōyō"
-    url: https://en.wikipedia.org/wiki/Sesshū_Tōyō
+  - id: ency
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Toyo Sesshu"
+    url: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/toya-sesshu

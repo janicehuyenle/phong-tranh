@@ -70,37 +70,29 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Pierrot là một vai hề trong kịch hài Ý, thứ kịch có những nhân vật quen mặt, ai xem cũng nhận ra. Người ta từng
-      nhầm chàng với một vai hề khác, nên suốt một thời gian dài tranh mang tên "Gilles".
+    chu: "Pierrot là một vai hề trong kịch hài Ý, thứ kịch có những nhân vật quen mặt, ai xem cũng nhận ra. Người ta từng nhầm chàng với một vai hề khác, nên tới năm 1984 tranh vẫn mang tên \"Gilles\"."
     nguon:
-      - louvre
-      - wiki
+      - nyrb
   - loai: du-kien
-    chu: Bức tranh này đầy bí ẩn. Không giấy tờ nào của thế kỷ 18 nhắc tới nó. Lần đầu nó được ghi lại là năm 1826, hơn
-      một trăm năm sau khi vẽ.
+    chu: "Bức tranh này đầy bí ẩn. Không giấy tờ nào của thế kỷ 18 nhắc tới nó. Lần đầu nó được ghi lại chắc chắn là năm 1826, hơn một trăm năm sau khi vẽ."
     nguon:
       - louvre
   - loai: dien-giai
-    chu: Có người đoán đây là biển hiệu của một quán cà phê, do một diễn viên từng đóng Pierrot mở ra. Louvre thấy tranh
-      vẽ quá tinh tế so với một tấm biển, nên câu hỏi vẫn bỏ ngỏ.
+    chu: "Có người đoán đây là biển hiệu của một quán cà phê, do một diễn viên từng đóng Pierrot mở ra. Louvre thấy tranh vẽ quá tinh tế so với một tấm biển, nên câu hỏi vẫn bỏ ngỏ."
     nguon:
       - louvre
-  - loai: giai-thoai
-    chu: Có người buôn tranh mãi không bán được nó. Ông lấy phấn viết lên mặt tranh, đại ý là Pierrot sẽ vui biết mấy nếu
-      được bạn thích.
+  - loai: dien-giai
+    chu: "Người ta cho rằng khoảng năm 1804, Vivant Denon, giám đốc Louvre, thấy bức này trong một tiệm đồ cũ gần bảo tàng. Ông mua được nó với giá rất rẻ."
     nguon:
-      - wiki
+      - nyrb
 
 yNghia:
   - loai: dien-giai
-    chu: "Nhiều người thấy ở đây một chàng hề buồn, thậm chí là nỗi buồn của chính họa sĩ. Theo nhà nghiên cứu Judy
-      Sund, đó là cách nghĩ của người đời sau gán cho Watteau, khi ông đã mất từ lâu."
+    chu: "Nhiều người thấy ở đây một chàng hề buồn, thậm chí là nỗi buồn của chính họa sĩ. Theo nhà nghiên cứu Judy Sund, đó là cách nghĩ của người đời sau gán cho Watteau, khi ông đã mất từ lâu."
     nguon:
       - macksey
   - loai: dien-giai
-    chu: "Thời Watteau, Pierrot là anh hầu pha trò cho khán giả cười. Theo Louvre, từ những năm 1820, diễn viên kịch
-      câm Deburau mới biến Pierrot thành người mơ mộng, nghiêm hơn, có lúc bi thảm. Người ta nhìn bức tranh qua
-      hình ảnh mới ấy."
+    chu: "Thời Watteau, Pierrot là anh hầu pha trò cho khán giả cười. Theo Louvre, từ những năm 1820, diễn viên kịch câm Deburau mới biến Pierrot thành người mơ mộng, nghiêm hơn, có lúc bi thảm. Người ta nhìn bức tranh qua hình ảnh mới ấy."
     nguon:
       - louvre-bao-chi
 
@@ -128,9 +120,9 @@ nguon:
   - id: louvre
     ten: "Bảo tàng Louvre: Le Pierrot de Watteau"
     url: https://www.louvre.fr/expositions-et-evenements/expositions/revoir-watteau/le-pierrot-de-watteau
-  - id: wiki
-    ten: "Wikipedia: Pierrot (Watteau)"
-    url: https://en.wikipedia.org/wiki/Pierrot_(Watteau)
+  - id: nyrb
+    ten: "The New York Review of Books, 2025: Watteau's Theater (về Pierrot và triển lãm ở Louvre)"
+    url: https://www.nybooks.com/articles/2025/11/20/watteaus-theater-pierrot/
   - id: macksey
     ten: "The Macksey Journal (Đại học Johns Hopkins), 2021: bài về Watteau và Pierrot, dẫn Judy Sund (PDF)"
     url: https://mackseyjournal.scholasticahq.com/api/v1/articles/27863-the-painter-the-sad-clown-and-the-poet-an-inquiry-of-watteau-and-pierrot-s-linkage-in-tablada-s-poetry.pdf

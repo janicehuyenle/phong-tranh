@@ -3,16 +3,20 @@ namChu: 1745 – sau 1805
 
 tieuSu:
   - loai: du-kien
-    chu: Bút hiệu Danwon. Ông học vẽ từ nhỏ, 21 tuổi đã vào viện họa của triều đình Joseon và từng vẽ chân dung cho vua. Nhưng
-      người đời sau nhớ ông nhất nhờ tranh vẽ người thường làm lụng, vui chơi.
+    chu: "Bút hiệu Danwon. Ông là họa sĩ của triều đình Joseon, ba lần vẽ chân dung vua. Vua Jeongjo nói đã giao cho ông mọi bức tranh lớn trong cung suốt ba mươi năm. Nhưng người đời sau nhớ ông nhất nhờ tranh vẽ người thường làm lụng, vui chơi."
     nguon:
-      - wiki
+      - jkaa
+      - ency
   - loai: du-kien
-    chu: Cuối đời ông nghèo và cô đơn. Không ai biết chắc ông mất năm nào.
+    chu: "Cuối đời ông bệnh và nghèo, tới mức không có tiền học cho con trai. Không ai biết chắc ông mất năm nào."
     nguon:
-      - wiki
+      - jkaa
+      - ency
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Kim Hongdo"
-    url: https://en.wikipedia.org/wiki/Kim_Hong-do
+  - id: jkaa
+    ten: "Oh Ju-seok, Journal of Korean Art and Archaeology (Bảo tàng Quốc gia Hàn Quốc), 2007: bài về Kim Hong-do"
+    url: https://ijkaa.org/v.1/0/34/66
+  - id: ency
+    ten: "Bách khoa Văn hóa Dân tộc Hàn Quốc (tiếng Hàn): tập tranh phong tục của Kim Hong-do"
+    url: https://encykorea.aks.ac.kr/Article/E0013639

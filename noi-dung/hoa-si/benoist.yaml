@@ -6,21 +6,20 @@ sinhTai: Paris, Pháp
 
 tieuSu:
   - loai: du-kien
-    chu: Bà học nữ họa sĩ Vigée Le Brun, rồi học David, người dẫn đầu phái Tân cổ điển. Bà mở xưởng dạy vẽ riêng cho phụ nữ và
-      từng được đặt vẽ Napoléon.
+    chu: "Bà học nữ họa sĩ Vigée Le Brun, rồi học David, người dẫn đầu phái Tân cổ điển. Bà mở xưởng dạy vẽ riêng cho phụ nữ và từng được đặt vẽ Napoléon."
     nguon:
-      - wiki
+      - bo-van-hoa
       - louvre
   - loai: du-kien
-    chu: Khi chồng làm quan lớn cho triều vua mới, bà phải bỏ nghề để khỏi ảnh hưởng tới ông, dù đang nổi tiếng.
+    chu: "Khi chồng làm quan lớn cho triều vua mới, bà phải bỏ nghề để khỏi ảnh hưởng tới ông, dù đang nổi tiếng. Bà viết cho chồng rằng ngần ấy năm khổ công, mà nay thành công lại gần như bị coi là điều đáng xấu hổ."
     nguon:
-      - wiki
+      - bo-van-hoa
       - louvre
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Marie-Guillemine Benoist"
-    url: https://en.wikipedia.org/wiki/Marie-Guillemine_Benoist
+  - id: bo-van-hoa
+    ten: "Bộ Văn hóa Pháp: Marie-Guillemine Benoist (tiếng Pháp)"
+    url: https://www.culture.gouv.fr/Thematiques/Musees/Les-musees-en-France/Les-collections-des-musees-de-France/Decouvrir-les-collections/Les-femmes-artistes-sortent-de-leur-reserve/Icones/Benoist-Marie-Guillemine
   - id: louvre
     ten: "Bảo tàng Louvre: Portrait d'une femme noire"
     url: https://www.louvre.fr/decouvrir/les-parcours-de-visite/chefs-d-oeuvre-du-louvre/portrait-d-une-femme-noire-portrait-de-madeleine

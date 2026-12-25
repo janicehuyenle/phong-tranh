@@ -69,46 +69,39 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Tiếng Nga gọi họ là "burlak", người kéo thuyền thuê theo mùa. Họ kéo thuyền ngược dòng bằng dây quàng qua người. Đầu
-      thế kỷ 19, sông Volga và sông Oka có chừng 600.000 người làm nghề này.
+    chu: "Tiếng Nga gọi họ là \"burlak\", người kéo thuyền thuê. Lúc đông nhất, mỗi năm có hơn 650.000 người làm nghề này trên các con sông Nga. Khi tàu hơi nước phổ biến, nghề mất dần."
     nguon:
-      - burlak
-      - wiki
+      - snu
   - loai: du-kien
-    chu: Repin thấy họ lần đầu ở gần Saint Petersburg. Năm 1870 ông tới tận sông Volga, sống gần họ và vẽ phác từng người.
-      Trong số đó có một cựu lính, một cựu linh mục và một họa sĩ.
+    chu: "Repin thấy họ lần đầu ở gần Saint Petersburg. Năm 1870 ông tới sông Volga, ở lại vẽ suốt mùa hè. Trong số người ông vẽ có một linh mục đã bỏ áo tu và một người lính về hưu."
     nguon:
-      - wiki
+      - hoi-ky
+      - diletant
   - loai: du-kien
-    chu: Tìm người chịu làm mẫu không dễ, dù có trả tiền. Nhiều người tin rằng hình bị vẽ lên giấy thì hồn sẽ lìa khỏi xác.
+    chu: "Ông trả tiền, nhưng dân làng vẫn sợ. Họ đồn rằng ai bị vẽ thì sang năm hồn sẽ bị xích lại, dắt tới chỗ quỷ dữ."
     nguon:
-      - wiki
+      - hoi-ky
   - loai: du-kien
-    chu: Lúc đầu ông định vẽ người đi chơi vui vẻ bên cạnh những người kéo thuyền. Càng quen họ, ông càng bỏ dần ý ấy và chỉ
-      giữ lại họ.
+    chu: "Lúc đầu ông định vẽ các cô gái đi chơi, ăn diện, bên cạnh những người kéo thuyền. Bạn ông chê thế là gượng ép, cứ vẽ người kéo thuyền thôi. Ông nghe theo."
     nguon:
-      - wiki
+      - hoi-ky
   - loai: du-kien
-    chu: Người mua bức tranh về cảnh khổ này lại là một hoàng tử, con trai của Sa hoàng.
+    chu: "Người đặt bức tranh về cảnh khổ này lại là đại công tước Vladimir, người trong hoàng tộc Nga. Ông treo nó trong phòng chơi bi-a, và thích kể cho khách nghe về từng nhân vật."
     nguon:
-      - wiki
+      - hoi-ky
 
 yNghia:
   - loai: dien-giai
-    chu: "Nhà văn Dostoyevsky đã sợ sẽ gặp một bức tranh dạy đời. Xem xong, ông mừng vì không ai trong tranh kêu lên
-      rằng mình khổ và bạn mắc nợ họ. Họ chỉ là những người kéo thuyền thật, có hai người đi đầu gần như đang
-      cười."
+    chu: "Nhà văn Dostoyevsky đã sợ sẽ gặp một bức tranh dạy đời. Xem xong, ông mừng vì không ai trong tranh kêu lên rằng mình khổ và bạn mắc nợ họ. Họ chỉ là những người kéo thuyền thật, có hai người đi đầu gần như đang cười."
     nguon:
       - dostoyevsky
   - loai: dien-giai
-    chu: "Cậu trai áo hồng tên là Larka. Tạp chí lịch sử Diletant thấy cậu như đang muốn thoát khỏi dây kéo.
-      Dostoyevsky thì coi cậu gần như là nhân vật hay nhất trong tranh."
+    chu: "Cậu trai áo hồng tên là Larka. Tạp chí lịch sử Diletant thấy cậu như đang muốn thoát khỏi dây kéo. Dostoyevsky thì coi cậu gần như là nhân vật hay nhất trong tranh."
     nguon:
       - diletant
       - dostoyevsky
   - loai: dien-giai
-    chu: "Tranh không tả hết nghề kéo thuyền. Theo tạp chí Diletant, thường thì họ đứng ngay trên thuyền, kéo dây neo
-      để thuyền nhích lên. Cảnh lội bờ như thế này chỉ có khi thuyền mắc cạn, và được trả tiền riêng."
+    chu: "Tranh không tả hết nghề kéo thuyền. Theo tạp chí Diletant, thường thì họ đứng ngay trên thuyền, kéo dây neo để thuyền nhích lên. Cảnh lội bờ như thế này chỉ có khi thuyền mắc cạn, và được trả tiền riêng."
     nguon:
       - diletant
 
@@ -131,15 +124,12 @@ cauHoiNhanh:
   giaiThich: Repin vẽ nó nhỏ xíu ở chân trời, nhưng vệt khói thì không lẫn được.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Barge Haulers on the Volga"
-    url: https://en.wikipedia.org/wiki/Barge_Haulers_on_the_Volga
-  - id: burlak
-    ten: "Wikipedia: Burlak"
-    url: https://en.wikipedia.org/wiki/Burlak
-  - id: repin
-    ten: "Wikipedia: Ilya Repin"
-    url: https://en.wikipedia.org/wiki/Ilya_Repin
+  - id: hoi-ky
+    ten: "Ilya Repin, hồi ký Xa mà gần, chương VIII: Những người kéo thuyền trên sông Volga (tiếng Nga, Wikisource)"
+    url: https://ru.wikisource.org/wiki/%D0%94%D0%B0%D0%BB%D1%91%D0%BA%D0%BE%D0%B5_%D0%B1%D0%BB%D0%B8%D0%B7%D0%BA%D0%BE%D0%B5_(%D0%A0%D0%B5%D0%BF%D0%B8%D0%BD)/VIII._%D0%91%D1%83%D1%80%D0%BB%D0%B0%D0%BA%D0%B8_%D0%BD%D0%B0_%D0%92%D0%BE%D0%BB%D0%B3%D0%B5
+  - id: snu
+    ten: "D. V. Vinogradov, tạp chí Russian Studies (Đại học Quốc gia Seoul), 2018: lịch sử nghề kéo thuyền ở Nga (bản tóm tắt)"
+    url: https://s-space.snu.ac.kr/handle/10371/147467
   - id: dostoyevsky
     ten: "Dostoyevsky, Nhật ký nhà văn 1873, chương IX: Nhân một cuộc triển lãm (tiếng Nga, Wikisource)"
     url: https://ru.wikisource.org/wiki/%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA_%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D0%B5%D0%BB%D1%8F._1873_%D0%B3%D0%BE%D0%B4_(%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9)/IX

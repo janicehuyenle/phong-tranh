@@ -6,12 +6,19 @@ sinhTai: Dresden, Đức
 
 tieuSu:
   - loai: du-kien
-    chu: Cô chỉ vẽ khoảng mười năm mà để lại hơn 700 bức tranh. Cô là một trong những người đầu tiên của tranh Biểu hiện, và là
-      nữ họa sĩ đầu tiên có hẳn một bảo tàng riêng. Bạn cô, nhà thơ Rilke, viết một bài thơ tưởng nhớ cô.
+    chu: "Cô chỉ vẽ khoảng mười năm mà để lại chừng 400 bức tranh và 1.000 bản vẽ. Cô được coi là người đi trước tranh Biểu hiện, và là nữ họa sĩ đầu tiên trên thế giới có hẳn một bảo tàng riêng. Bạn cô, nhà thơ Rilke, viết một bài thơ tưởng nhớ cô."
     nguon:
-      - wiki
+      - ency
+      - women
+      - bremen
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Paula Modersohn-Becker"
-    url: https://en.wikipedia.org/wiki/Paula_Modersohn-Becker
+  - id: ency
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Paula Modersohn-Becker"
+    url: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/paula-modersohn-becker
+  - id: women
+    ten: "Encyclopedia.com (Women in World History): Modersohn-Becker, Paula"
+    url: https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907
+  - id: bremen
+    ten: "Museen Böttcherstraße, Bremen: Paula Modersohn-Becker Museum"
+    url: https://www.museen-boettcherstrasse.de/english/

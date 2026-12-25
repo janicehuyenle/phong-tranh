@@ -6,12 +6,15 @@ sinhTai: Chuguev, thời đó thuộc Đế quốc Nga, nay thuộc Ukraine
 
 tieuSu:
   - loai: du-kien
-    chu: Con một người lính, 16 tuổi đã đi vẽ tượng thánh. Bức Những người kéo thuyền làm ông nổi tiếng. Về sau ông vẽ cả nông
-      dân lẫn vua chúa, và nhiều chân dung nhà văn Tolstoy, bạn ông.
+    chu: "Con một người lính, 15 tuổi đã nhận vẽ tranh thánh cho nhà thờ. Bức Những người kéo thuyền làm ông nổi tiếng. Về sau ông vẽ cả nông dân lẫn vua chúa, và quen thân với nhà văn Tolstoy."
     nguon:
-      - wiki
+      - ency
+      - ng
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Ilya Repin"
-    url: https://en.wikipedia.org/wiki/Ilya_Repin
+  - id: ency
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Ilya Efimovich Repin"
+    url: https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/repin-ilya-efimovich
+  - id: ng
+    ten: "National Gallery, London: Ilya Repin"
+    url: https://nationalgallery.org.uk/artists/ilya-repin

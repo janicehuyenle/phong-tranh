@@ -69,34 +69,30 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Ssireum là môn vật cổ truyền của Triều Tiên. Người ta hay thi vào tết Đoan Ngọ, và giải thưởng truyền thống
-      là một con bò.
+    chu: "Ssireum là môn vật cổ truyền của Triều Tiên. Người ta hay thi vào các ngày lễ, nhất là tết Đoan Ngọ. Người thắng được thưởng một con bò."
     nguon:
-      - ssireum
+      - dano
+      - unesco
   - loai: du-kien
-    chu: Đô vật ngày nay quấn đai ở hông và đùi. Hai người trong tranh không đeo đai ở hông. Họ chỉ quấn một dải vải
-      gai quanh cánh tay rồi vòng qua đùi đối thủ.
-    nguon:
-      - seoul
-  - loai: du-kien
-    chu: Xem vật vui, nhưng hay sinh ẩu đả. Năm 1771, vua Yeongjo ra lệnh phạt 100 trượng ai đấu vật ở chợ. Lệnh cấm
-      chẳng mấy tác dụng.
+    chu: "Đô vật ngày nay quấn đai ở hông và đùi. Hai người trong tranh không đeo đai ở hông. Họ chỉ quấn một dải vải gai quanh cánh tay rồi vòng qua đùi đối thủ."
     nguon:
       - seoul
   - loai: du-kien
-    chu: Bức này nằm trong một tập 25 tranh vẽ đời thường, có cả lớp học, thợ rèn, đám cưới. Năm 1918, viện bảo
-      tàng thời đó mua lại cả tập.
+    chu: "Xem vật vui, nhưng hay sinh ẩu đả. Năm 1771, vua Yeongjo ra lệnh phạt 100 trượng ai đấu vật ở chợ. Lệnh cấm chẳng mấy tác dụng."
+    nguon:
+      - seoul
+  - loai: du-kien
+    chu: "Bức này nằm trong một tập 25 tranh vẽ đời thường, có cả lớp học, giếng nước, đám cưới. Năm 1918, viện bảo tàng thời đó mua lại cả tập."
     nguon:
       - ency
 
 yNghia:
   - loai: dien-giai
-    chu: Vòng người kéo mắt bạn vào giữa. Cậu bán kẹo, mấy cái mũ và đôi giày thì kéo ra ngoài, nên tranh không bị
-      đều đều.
+    chu: "Bách khoa Văn hóa Hàn Quốc xếp bức này vào những cảnh hay nhất của tập. Người xem ngồi thành vòng tròn, hai đô vật ở giữa. Một bên gồng hết sức, một bên háo hức dõi theo."
     nguon:
-      - itwiki
+      - ency
   - loai: dien-giai
-    chu: "Trong đám đông có người đội mũ rộng vành, có người để đầu trần, có cả người trẻ. Mỗi người một vẻ, nhưng cùng ngồi quanh một sân vật."
+    chu: "Nét vẽ trong tập không đều nhau, nên có người ngờ vài bức không phải do Kim Hong-do vẽ. Riêng Đấu vật khéo tới mức người theo ý này vẫn tin là tranh thật của ông."
     nguon:
       - ency
 
@@ -121,14 +117,14 @@ cauHoiNhanh:
 
 nguon:
   - id: ency
-    ten: "Bách khoa Văn hóa Hàn Quốc: Tập tranh phong tục của Kim Hong-do (tiếng Hàn)"
+    ten: "Bách khoa Văn hóa Dân tộc Hàn Quốc (tiếng Hàn): tập tranh phong tục của Kim Hong-do"
     url: https://encykorea.aks.ac.kr/Article/E0013639
   - id: seoul
-    ten: "Báo Seoul Shinmun: Sân vật ngày Đoan Ngọ (tiếng Hàn)"
+    ten: "Báo Seoul Shinmun, 2008 (tiếng Hàn): sân vật ngày Đoan Ngọ"
     url: https://www.seoul.co.kr/news/2008/09/01/20080901026001
-  - id: ssireum
-    ten: "Wikipedia: Ssireum"
-    url: https://en.wikipedia.org/wiki/Ssireum
-  - id: itwiki
-    ten: "IT Wiki (tiếng Hàn): Ssireum (Kim Hong-do)"
-    url: https://itwiki.kr/w/%EC%94%A8%EB%A6%84_(%EA%B9%80%ED%99%8D%EB%8F%84)
+  - id: dano
+    ten: "Bách khoa Văn hóa Dân tộc Hàn Quốc (tiếng Hàn): Dano"
+    url: https://encykorea.aks.ac.kr/Article/E0013638
+  - id: unesco
+    ten: "UNESCO, Di sản văn hóa phi vật thể: Traditional Korean wrestling (Ssirum/Ssireum)"
+    url: https://ich.unesco.org/en/RL/traditional-korean-wrestling-ssirum-ssireum-01533

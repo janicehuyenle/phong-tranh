@@ -71,37 +71,32 @@ chiTiet:
 
 cauChuyen:
   - loai: giai-thoai
-    chu: Truyện kể rằng vua Hushang gặp một con rắn trên núi. Ông ném đá, đá trượt con rắn, đập vào tảng đá khác và tóe lửa.
-      Thế là con người biết tạo ra lửa.
+    chu: "Truyện kể rằng vua Hushang thấy một con rồng nấp sau đá. Ông ném đá, đá trượt con rồng, đập vào tảng đá khác và tóe lửa. Vua hiểu ngay điều đó quý thế nào, bèn đốt lửa lớn và mở tiệc."
     nguon:
-      - sadeh
-      - hushang
-  - loai: du-kien
-    chu: Từ chuyện ấy có lễ hội Sada, mừng lửa giữa mùa đông, 50 ngày trước năm mới của người Iran. Ngày nay vẫn có nơi tổ
-      chức.
-    nguon:
-      - sadeh
-  - loai: du-kien
-    chu: Tranh là một trang trong Sách của các vua (Shahnameh), bộ sử thi lớn của Iran. Cuốn này làm cho vua Tahmasp, có tới
-      258 tranh. Nhiều họa sĩ giỏi nhất triều đình phải cùng làm.
-    nguon:
-      - sach
       - met
+      - iranica
   - loai: du-kien
-    chu: Năm 1568, cuốn sách được đem tặng vua Ottoman. Tới thế kỷ 20 nó bị tách rời, nên các trang tranh nay tản mác ở nhiều
-      nơi.
+    chu: "Từ chuyện ấy có lễ hội Sada, mừng lửa giữa mùa đông, 50 ngày trước năm mới của người Iran. Ngày nay người theo Hỏa giáo vẫn tổ chức."
     nguon:
-      - sach
+      - iranica
+      - avesta
+  - loai: du-kien
+    chu: "Tranh là một trang trong Sách của các vua (Shahnameh), bộ sử thi lớn của Iran. Cuốn này làm cho vua Tahmasp, có tới 258 tranh. Hai thế hệ họa sĩ nổi tiếng nhất thời đó cùng làm."
+    nguon:
+      - met-sach
+  - loai: du-kien
+    chu: "Năm 1568, cuốn sách được đem tặng vua Ottoman, cùng nhiều quà quý chất trên 34 con lạc đà. Tới thế kỷ 20 nó bị tháo rời, nên các trang tranh nay tản mác ở nhiều nơi."
+    nguon:
+      - met-sach
+      - courtauld
 
 yNghia:
   - loai: dien-giai
-    chu: "Lửa ở đây không chỉ để sưởi. Người theo Hỏa giáo, một tôn giáo lâu đời của Iran, vẫn đốt lửa lớn trong lễ
-      này để đuổi mùa đông và thách thức cái ác."
+    chu: "Lửa ở đây không chỉ để sưởi. Người theo Hỏa giáo, một tôn giáo lâu đời của Iran, vẫn đốt lửa lớn trong lễ này để đuổi mùa đông và thách thức cái ác."
     nguon:
       - avesta
   - loai: dien-giai
-    chu: "Tranh được cho là của Sultan Muhammad. Theo một bài nghiên cứu của Viện Courtauld, ông còn đùa với người
-      xem: trong đám đá hồng và tím có những khuôn mặt giấu kín. Bạn thử tìm xem."
+    chu: "Tranh được cho là của Sultan Muhammad. Theo một bài nghiên cứu của Viện Courtauld, ông còn đùa với người xem: trong đám đá hồng và tím có những khuôn mặt giấu kín. Bạn thử tìm xem."
     nguon:
       - courtauld
       - met
@@ -116,7 +111,7 @@ kyThuatGanDung:
 
 cauHoiNhanh:
   hoi: Trong truyện, lửa được tìm ra như thế nào?
-  dung: Một hòn đá ném trượt con rắn làm tóe lửa
+  dung: Một hòn đá ném trượt con rồng làm tóe lửa
   sai:
     - Sét đánh xuống một cái cây
     - Một con chim mang lửa tới
@@ -125,20 +120,14 @@ cauHoiNhanh:
 
 nguon:
   - id: met
-    ten: "The Met (API mở): The Feast of Sada"
-    url: https://collectionapi.metmuseum.org/public/collection/v1/objects/452111
-  - id: sadeh
-    ten: "Wikipedia: Sadeh"
-    url: https://en.wikipedia.org/wiki/Sadeh
-  - id: hushang
-    ten: "Wikipedia: Hushang"
-    url: https://en.wikipedia.org/wiki/Hushang
-  - id: sach
-    ten: "Wikipedia: Shahnameh of Shah Tahmasp"
-    url: https://en.wikipedia.org/wiki/Shahnameh_of_Shah_Tahmasp
-  - id: hoa-si
-    ten: "Wikipedia: Sultan Mohammed"
-    url: https://en.wikipedia.org/wiki/Sultan_Mohammed
+    ten: "Bảo tàng Met: The Feast of Sada"
+    url: https://www.metmuseum.org/art/collection/search/452111
+  - id: met-sach
+    ten: "Bảo tàng Met: The Shahnama of Shah Tahmasp"
+    url: https://www.metmuseum.org/essays/the-shahnama-of-shah-tahmasp
+  - id: iranica
+    ten: "Encyclopaedia Iranica: Sada Festival"
+    url: https://www.iranicaonline.org/articles/sada-festival/
   - id: avesta
     ten: "Avesta.org (kho tư liệu Hỏa giáo): The Zoroastrian festival of Sadeh"
     url: https://avesta.org/sadeh.htm

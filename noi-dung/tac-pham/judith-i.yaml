@@ -67,40 +67,30 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Sách Judith trong Kinh Thánh kể rằng quân Assyria vây một thành của người Do Thái. Góa phụ Judith vào trại giặc, làm
-      tướng Holofernes tin mình. Khi ông say, cô cắt đầu ông và cứu cả thành.
+    chu: "Sách Judith trong Kinh Thánh kể rằng quân địch vây thành của người Do Thái. Judith vào trại giặc, làm tướng Holofernes tin mình. Khi ông say, cô cắt đầu ông và cứu dân mình."
     nguon:
-      - sach
-      - wiki
+      - uffizi
   - loai: du-kien
-    chu: Nhiều họa sĩ đã vẽ Judith như một nữ anh hùng dũng cảm. Klimt bỏ thanh gươm, bỏ máu, chỉ giữ lại người phụ nữ.
-    nguon:
-      - wiki
-  - loai: du-kien
-    chu: Người xem hồi đó không tin đây là Judith. Họ bảo cô là Salome, một nhân vật khác cũng gắn với cái đầu bị chặt nhưng
-      mang tiếng xấu. Dù tên đã khắc ngay trên khung, tranh vẫn hay bị gọi nhầm.
+    chu: "Klimt bỏ thanh gươm, bỏ máu, chỉ giữ lại người phụ nữ. Cái đầu bị mép tranh che mất một nửa, như một món đồ đi kèm."
     nguon:
       - klimt-db
-      - wiki
+  - loai: du-kien
+    chu: "Tên Judith khắc ngay trên khung. Vậy mà nhiều người vẫn bảo cô là Salome, một nhân vật khác cũng gắn với cái đầu bị chặt nhưng mang tiếng xấu."
+    nguon:
+      - klimt-db
   - loai: dien-giai
-    chu: "Người mẫu là ai? Nhiều người thấy khuôn mặt này rất giống Adele Bloch-Bauer, người sau đó được Klimt vẽ
-      trong bức chân dung dát vàng nổi tiếng. Tạp chí Finestre sull'Arte viết chính là cô. Trang Gustav Klimt Home
-      thì nhắc rằng điều này chưa bao giờ được xác nhận."
+    chu: "Người mẫu là ai? Nhiều người thấy khuôn mặt này rất giống Adele Bloch-Bauer, người sau đó được Klimt vẽ trong bức chân dung dát vàng nổi tiếng. Tạp chí Finestre sull'Arte viết chính là cô. Trang Gustav Klimt Home thì nhắc rằng điều này chưa bao giờ được xác nhận."
     nguon:
       - finestre
       - klimt-home
 
 yNghia:
   - loai: dien-giai
-    chu: Người ta gọi kiểu nhân vật này là "femme fatale", người đàn bà quyến rũ mà nguy hiểm. Đầu thế kỷ 20, nhiều họa sĩ và
-      nhà văn vừa mê vừa sợ hình ảnh ấy.
+    chu: "Người ta gọi kiểu nhân vật này là \"femme fatale\", người đàn bà quyến rũ mà nguy hiểm. Quanh năm 1900, nhiều nhà văn và họa sĩ mê hình ảnh ấy, và họ hay gửi nó vào Judith."
     nguon:
       - klimt-db
-      - klimt
   - loai: dien-giai
-    chu: "Thử đặt cạnh Judith của Artemisia Gentileschi ở Bảo tàng Uffizi. Ở đó, thanh gươm đang cắm vào cổ vị tướng,
-      máu bắn cả lên người Judith. Ở đây mọi thứ đã xong. Cái đầu bị đẩy ra tận mép tranh, chỉ còn vẻ quyến rũ của
-      cô chiếm hết chỗ."
+    chu: "Thử đặt cạnh Judith của Artemisia Gentileschi ở Bảo tàng Uffizi. Ở đó, thanh gươm đang cắm vào cổ vị tướng, máu bắn cả lên người Judith. Ở đây mọi thứ đã xong. Cái đầu bị đẩy ra tận mép tranh, chỉ còn vẻ quyến rũ của cô chiếm hết chỗ."
     nguon:
       - uffizi
       - klimt-db
@@ -129,18 +119,6 @@ nguon:
   - id: klimt-db
     ten: "Klimt-Database (Quỹ Klimt, Vienna): The Golden Knight and Femmes Fatales"
     url: https://www.klimt-database.com/en/klimts-artworks/1901-1903/the-golden-knight-and-femmes-fatales/
-  - id: wiki
-    ten: "Wikipedia: Judith and the Head of Holofernes (Klimt)"
-    url: https://en.wikipedia.org/wiki/Judith_I
-  - id: klimt
-    ten: "Wikipedia: Gustav Klimt"
-    url: https://en.wikipedia.org/wiki/Gustav_Klimt
-  - id: sach
-    ten: "Wikipedia: Book of Judith"
-    url: https://en.wikipedia.org/wiki/Book_of_Judith
-  - id: gentileschi
-    ten: "Wikipedia: Judith Slaying Holofernes (Artemisia Gentileschi, Naples)"
-    url: https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_(Artemisia_Gentileschi,_Naples)
   - id: finestre
     ten: "Finestre sull'Arte: Adele Bloch-Bauer, Gustav Klimt's Woman in Gold"
     url: https://www.finestresullarte.info/en/works-and-artists/adele-bloch-bauer-gustav-klimt-s-woman-in-gold

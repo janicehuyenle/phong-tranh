@@ -27,7 +27,7 @@ anh:
   moTa: Chân dung hẹp và cao của một phụ nữ tóc nâu, mắt to thẫm, môi đỏ hơi cười, đeo chuỗi hạt lớn. Trước ngực cô là một
     cành lá xanh. Mặt chìm trong bóng, nền xanh ngọc sáng.
 
-cauMoDau: Cô mỉm cười, tay giữ một cành lá xanh, vài tháng trước khi mất.
+cauMoDau: Cô mỉm cười, tay giữ một cành lá xanh. Cô không sống được tới tuổi 32.
 
 quanSat:
   - hoi: Phần nào sáng hơn, khuôn mặt hay nền phía sau?
@@ -70,31 +70,28 @@ chiTiet:
 
 cauChuyen:
   - loai: du-kien
-    chu: Paula Modersohn-Becker là người Đức. Năm 1906, cô để chồng ở lại quê, một mình sang Paris vẽ. Cô viết cho chị rằng mình
-      đang trở thành một ai đó, và đây là quãng đời hạnh phúc nhất.
+    chu: "Paula Modersohn-Becker là người Đức. Năm 1906, cô để chồng ở lại quê, một mình sang Paris vẽ. Cô kể với chị em mình rằng đây là quãng đời hạnh phúc nhất, và nói với một người bạn rằng cô bắt đầu tin mình sẽ làm nên chuyện."
     nguon:
-      - wiki
+      - women
   - loai: du-kien
-    chu: Ở bảo tàng Louvre, cô mê những bức chân dung xác ướp Ai Cập, vẽ gương mặt người chết với đôi mắt mở to. Các tranh tự
-      họa sau đó của cô mang dấu vết ấy.
+    chu: "Cô mê những bức chân dung xác ướp Ai Cập, vẽ gương mặt người chết với đôi mắt mở to. Cô ngắm chúng trong bảo tàng và trong một cuốn sách ảnh được tặng sinh nhật. Bức tự họa này mang dấu vết ấy."
     nguon:
-      - dewiki
-      - obelisk
+      - ency
   - loai: du-kien
-    chu: Tháng 11 năm 1907 cô sinh con gái. Mười tám ngày sau cô mất, mới 31 tuổi. Đây được coi là bức tự họa cuối cùng.
+    chu: "Tháng 11 năm 1907 cô sinh con gái. Mười tám ngày sau cô mất, mới 31 tuổi."
     nguon:
-      - wiki
-      - dewiki
+      - ency
+      - dhm
   - loai: du-kien
-    chu: Lúc sống cô bán được rất ít tranh. Thời Đức Quốc xã, tranh của cô bị coi là "suy đồi" và bị gỡ khỏi các bảo tàng. Ngày
-      nay cô được xem là người mở đường cho tranh Biểu hiện.
+    chu: "Lúc sống cô bán được rất ít tranh. Năm 1937, Đức Quốc xã gọi tranh của cô là \"suy đồi\" và tịch thu 70 tác phẩm khỏi các bảo tàng. Ngày nay cô được xem là người mở đường cho tranh Biểu hiện."
     nguon:
-      - wiki
-      - dewiki
+      - women
+      - dhm
+      - ency
 
 yNghia:
   - loai: dien-giai
-    chu: Có người đọc cành lá xanh là vòng đời, nở rồi tàn, sống rồi chết.
+    chu: "Có người đọc cành lá xanh là vòng đời, nở rồi tàn, sống rồi chết."
     nguon:
       - obelisk
   - loai: dien-giai
@@ -118,15 +115,18 @@ cauHoiNhanh:
     - Bích họa trên trần nhà thờ
     - Tranh mực Trung Quốc
     - Tranh khắc gỗ Đông Hồ
-  giaiThich: Cô vẽ lại chúng ở Louvre. Đôi mắt to, cái nhìn thẳng là dấu vết còn lại.
+  giaiThich: Cô ngắm chúng trong bảo tàng và trong sách. Đôi mắt to, cái nhìn thẳng là dấu vết còn lại.
 
 nguon:
-  - id: wiki
-    ten: "Wikipedia: Paula Modersohn-Becker"
-    url: https://en.wikipedia.org/wiki/Paula_Modersohn-Becker
-  - id: dewiki
-    ten: "Wikipedia (tiếng Đức): Paula Modersohn-Becker"
-    url: https://de.wikipedia.org/wiki/Paula_Modersohn-Becker
+  - id: ency
+    ten: "Encyclopedia.com (Encyclopedia of World Biography): Paula Modersohn-Becker"
+    url: https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/paula-modersohn-becker
+  - id: women
+    ten: "Encyclopedia.com (Women in World History): Modersohn-Becker, Paula"
+    url: https://encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/modersohn-becker-paula-1876-1907
+  - id: dhm
+    ten: "Bảo tàng Lịch sử Đức (LeMO, tiếng Đức): Paula Modersohn-Becker"
+    url: https://www.dhm.de/lemo/biografie/paula-modersohn-becker
   - id: obelisk
     ten: "Obelisk Art History: Self-portrait with a camellia branch"
     url: https://www.arthistoryproject.com/artists/paula-modersohn-becker/self-portrait-with-a-camellia-branch/
